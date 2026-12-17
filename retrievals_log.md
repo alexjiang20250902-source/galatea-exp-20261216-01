@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `704` (searches: `43`, fetches: `661`, unique queries/URLs: `494`)
+- **Total Authentic Retrievals & Fetches**: `712` (searches: `43`, fetches: `669`, unique queries/URLs: `502`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-17T16:12:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.1186%2Fs12911-026-04038-3%20early%20warning%20tools%20digitial%20upgrade%20evaluation%20BMC%20Medical%20Info` |
+| `2026-12-17T16:12:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1186%2Fs12911-026-04038-3%20early%20warning%20tools%20digitial%20upgrade%20evaluation%20BMC%20Medical%20Informatics&start=0&m` |
+| `2026-12-17T16:12:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Don%27t%20set%20and%20forget%22%20optimising%20digital%20early%20warning&rows=4` |
+| `2026-12-17T16:03:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20DOI%20book%20chapter%20published-print%20indexed%20created%20date%20lag&rows=3` |
+| `2026-12-17T15:59:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works/10.1002/ange.3611565` |
+| `2026-12-17T15:58:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.1002/ange.3611565` |
+| `2026-12-17T15:55:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20copilot%20hallucination%20self-verification%20code%20assistant&rows=3` |
+| `2026-12-17T15:52:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=runtime%20concurrency%20verification%20tools%20Rust%20Go&rows=3` |
 | `2026-12-17T15:30:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.21203%2Frs.3.rs-4840802&format=json&utf8=1&srlimit=5` |
 | `2026-12-17T15:30:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.21203%2Frs.3.rs-4840802&start=0&max_results=3` |
 | `2026-12-17T15:30:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20posted-content%20preprint%20posted%20date%20indexed%20date%20DOI&rows=4` |
@@ -117,11 +125,3 @@
 | `2026-12-17T07:38:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22RetryBench%22%20separating%20retry%20permission%20recovery%20outcomes%20tasks%20scoring%20categories&per-page=4&select=id,display_name,publ` |
 | `2026-12-17T07:38:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:RetryBench%20retry%20permission%20recovery%20outcomes%20LLM%20agent%20tool%20timeout%20benchmark&start=0&max_results=3` |
 | `2026-12-17T07:37:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2612.25148v1` |
-| `2026-12-17T07:36:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/html/2612.25148v1` |
-| `2026-12-17T07:36:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2612.25148v1` |
-| `2026-12-17T07:36:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ReSight%20Agentic%20Tracking%20Referring%20Video%20Object%20Segmentation%20arXiv%202612.25148&rows=4` |
-| `2026-12-17T07:36:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=ReSight%20Agentic%20Tracking%20Referring%20Video%20Object%20Segmentation%20arXiv%202612.25148&per-page=4&select=id,display_name,publication_ye` |
-| `2026-12-17T07:29:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2612.25148` |
-| `2026-12-17T07:29:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=referring%20video%20object%20segmentation%202026%20reliability%20benchmark&rows=4` |
-| `2026-12-17T07:29:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:ReSight%20agentic%20tracking%20referring%20video%20object%20segmentation&start=0&max_results=3` |
-| `2026-12-17T07:15:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.hackerwebapp.com/item/50927091` |

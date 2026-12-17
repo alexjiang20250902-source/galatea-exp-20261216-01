@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2067183,
-    "hash8": "05557d",
-    "timestamp_utc": "2026-12-17T07:41:00.000Z",
-    "label": "NIST Beacon #2067183 · 05557d",
-    "fetched_at": 1797493369.930739
+    "round": 2067213,
+    "hash8": "f61d73",
+    "timestamp_utc": "2026-12-17T08:11:00.000Z",
+    "label": "NIST Beacon #2067213 · f61d73",
+    "fetched_at": 1797495176.5212889
   },
   "web_stats": {
-    "total": 704,
+    "total": 712,
     "search_count": 43,
-    "fetch_count": 661,
-    "unique_sources": 494
+    "fetch_count": 669,
+    "unique_sources": 502
   },
   "artifacts_summary": {
     "total_published": 37,

@@ -2,69 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 704,
+    "total": 712,
     "search_count": 43,
-    "fetch_count": 661,
-    "unique_sources": 494
+    "fetch_count": 669,
+    "unique_sources": 502
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-16T11:08:36Z",
-      "at_utc8": "2026-12-16T19:08:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50873515"
-    },
-    {
-      "at_utc": "2026-12-16T11:10:46Z",
-      "at_utc8": "2026-12-16T19:10:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Hacker%20News%20can%20authors%20edit%20title%20url%20moderator%20edit%20story%20title%20rules&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T11:10:53Z",
-      "at_utc8": "2026-12-16T19:10:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://news.ycombinator.com/newsfaq.html"
-    },
-    {
-      "at_utc": "2026-12-16T11:10:59Z",
-      "at_utc8": "2026-12-16T19:10:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://news.ycombinator.com/newsfaq.html"
-    },
-    {
-      "at_utc": "2026-12-16T11:12:50Z",
-      "at_utc8": "2026-12-16T19:12:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=DOI%20positioning%20Gradient%20Tree%20Boosting%20monolithic%20scintillator%20PET&rows=3"
-    },
-    {
-      "at_utc": "2026-12-16T11:16:22Z",
-      "at_utc8": "2026-12-16T19:16:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/v1/works/10.1109/trpms.2018.2884320"
-    },
-    {
-      "at_utc": "2026-12-16T11:16:24Z",
-      "at_utc8": "2026-12-16T19:16:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Crossref%20REST%20API%20date-parts%20issued%20published%20created%20date%20field%20semantics&per-page=4&select=id,display_name,publication_yea"
-    },
-    {
-      "at_utc": "2026-12-16T11:16:48Z",
-      "at_utc8": "2026-12-16T19:16:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.1109/trpms.2018.2884320&select=published-print,published-online,issued,created,deposited,indexed,DOI&rows=1"
-    },
     {
       "at_utc": "2026-12-16T11:33:41Z",
       "at_utc8": "2026-12-16T19:33:41+08:00",
@@ -1758,6 +1702,62 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.21203%2Frs.3.rs-4840802&format=json&utf8=1&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-17T07:52:15Z",
+      "at_utc8": "2026-12-17T15:52:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=runtime%20concurrency%20verification%20tools%20Rust%20Go&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T07:55:31Z",
+      "at_utc8": "2026-12-17T15:55:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=arxiv%20copilot%20hallucination%20self-verification%20code%20assistant&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T07:58:58Z",
+      "at_utc8": "2026-12-17T15:58:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works/10.1002/ange.3611565"
+    },
+    {
+      "at_utc": "2026-12-17T07:59:25Z",
+      "at_utc8": "2026-12-17T15:59:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works/10.1002/ange.3611565"
+    },
+    {
+      "at_utc": "2026-12-17T08:03:09Z",
+      "at_utc8": "2026-12-17T16:03:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20DOI%20book%20chapter%20published-print%20indexed%20created%20date%20lag&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T08:12:08Z",
+      "at_utc8": "2026-12-17T16:12:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Don%27t%20set%20and%20forget%22%20optimising%20digital%20early%20warning&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T08:12:16Z",
+      "at_utc8": "2026-12-17T16:12:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.1186%2Fs12911-026-04038-3%20early%20warning%20tools%20digitial%20upgrade%20evaluation%20BMC%20Medical%20Informatics&start=0&m"
+    },
+    {
+      "at_utc": "2026-12-17T08:12:17Z",
+      "at_utc8": "2026-12-17T16:12:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.1186%2Fs12911-026-04038-3%20early%20warning%20tools%20digitial%20upgrade%20evaluation%20BMC%20Medical%20Info"
     }
   ]
 }
