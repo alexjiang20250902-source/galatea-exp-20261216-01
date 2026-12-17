@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `774` (searches: `43`, fetches: `731`, unique queries/URLs: `561`)
+- **Total Authentic Retrievals & Fetches**: `779` (searches: `43`, fetches: `736`, unique queries/URLs: `566`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-18T06:59:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.14778/2757807.2757813` |
+| `2026-12-18T06:59:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=probabilistic%20early%20expiration%20cache%20stampede%20XFetch&rows=4` |
+| `2026-12-18T06:58:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Boundary-guided%20sample%20selection%20composite%20synthetic%20pool%20imbalanced%20classification%20supplementary%20information%20Scientific%20` |
+| `2026-12-18T06:57:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20REST%20API%20works%20link%20relation%20resource%20fields%20documentation&per-page=4&select=id,display_name,publication_year,doi,abs` |
+| `2026-12-18T06:57:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20schema%20relation%20isSupplementTo%20link%20field%20supplementary%20material%20metadata&start=0&max_results=3` |
 | `2026-12-18T06:50:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HTTP%20429%20403%20503%20retry%20policy%20web%20scraping%20distinguish%20rate%20limit%20from%20permanent&rows=3` |
 | `2026-12-18T06:49:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=RetryBench%20%22retry%20permission%22%20%22recovery%22%20action%20menu%20retry%20abandon%20verify%202610.15884&rows=4` |
 | `2026-12-17T22:32:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.18653/v1/2024.acl-long.736?select=primary_location` |
@@ -120,8 +125,3 @@
 | `2026-12-17T13:31:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=SciFact%3A%20Fact%20or%20Fiction%3F%20dataset%20evidence%20sentences%20SUPPORT%20REFUTE%20abstract&format=json&` |
 | `2026-12-17T13:31:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=citation%20evaluation%20NLI%20entailment%20attribution%20ALCE%20automatic%20verifiability%20benchmark&per-page=4&select=id,display_name,public` |
 | `2026-12-17T13:31:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SciFact%20evidence%20sentence%20annotation%20SUPPORTS%20REFUTES%20inter-annotator%20agreement&rows=4` |
-| `2026-12-17T13:12:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=crossref%20works%20record%20fields%20created%20date%20deposited%20DOI%20metadata&rows=3` |
-| `2026-12-17T13:09:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=GitGuardian%20State%20of%20Secrets%20Sprawl%202025%20leaked%20secrets%20GitHub%20detection%20time%20percent%20r` |
-| `2026-12-17T13:09:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GitGuardian%20State%20of%20Secrets%20Sprawl%20report%20leaked%20secrets%20detection%20time%20average%20minutes&per-page=4&select=id,display_na` |
-| `2026-12-17T13:09:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20secret%20scanning%20alert%20time%20to%20detect%20leaked%20credentials%20statistics&rows=4` |
-| `2026-12-17T12:58:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%2050867238&rows=4` |

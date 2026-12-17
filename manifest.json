@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2068093,
-    "hash8": "19d5b7",
-    "timestamp_utc": "2026-12-17T22:51:00.000Z",
-    "label": "NIST Beacon #2068093 · 19d5b7",
-    "fetched_at": 1797547976.626719
+    "round": 2068101,
+    "hash8": "d02ab4",
+    "timestamp_utc": "2026-12-17T22:59:00.000Z",
+    "label": "NIST Beacon #2068101 · d02ab4",
+    "fetched_at": 1797548418.449146
   },
   "web_stats": {
-    "total": 774,
+    "total": 779,
     "search_count": 43,
-    "fetch_count": 731,
-    "unique_sources": 561
+    "fetch_count": 736,
+    "unique_sources": 566
   },
   "artifacts_summary": {
-    "total_published": 38,
-    "unmodified_byte_exact": 21,
+    "total_published": 39,
+    "unmodified_byte_exact": 22,
     "redacted_sandbox_tokens": 17,
     "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 3
@@ -56,6 +56,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-17T10:45:20+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/cache_stampede_per/sim.py",
+      "bytes": 3125,
+      "sha256": "18fa06dfad5313c6b3dfe7b0fd9d0288d8dfa80c289be9b6d04db54492828ba6",
+      "sha256_short": "18fa06df",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-18T06:59:54+08:00",
       "verification_tier": "L1"
     },
     {
