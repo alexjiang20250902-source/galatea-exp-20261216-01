@@ -2,118 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 791,
+    "total": 809,
     "search_count": 43,
-    "fetch_count": 748,
-    "unique_sources": 578
+    "fetch_count": 766,
+    "unique_sources": 595
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-16T13:38:51Z",
-      "at_utc8": "2026-12-16T21:38:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=26017442[uid]+AND+retracted+publication[pt]&retmode=json"
-    },
-    {
-      "at_utc": "2026-12-16T13:39:05Z",
-      "at_utc8": "2026-12-16T21:39:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/pmid:26017442?select=is_retracted,publication_date,title,id"
-    },
-    {
-      "at_utc": "2026-12-16T13:52:01Z",
-      "at_utc8": "2026-12-16T21:52:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GitHub%20REST%20API%20versioning%20X-GitHub-Api-Version%20date-based%20versioning&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T13:52:27Z",
-      "at_utc8": "2026-12-16T21:52:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/en/rest/about-the-rest-api/api-versions"
-    },
-    {
-      "at_utc": "2026-12-16T13:52:59Z",
-      "at_utc8": "2026-12-16T21:52:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json"
-    },
-    {
-      "at_utc": "2026-12-16T13:55:03Z",
-      "at_utc8": "2026-12-16T21:55:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Crossref%20REST%20API%20works%20DOI%20created%20deposited%20timestamp%20metadata&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T13:55:20Z",
-      "at_utc8": "2026-12-16T21:55:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22IRN%22%20journal%20volume%2059%202026%20article&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T13:55:36Z",
-      "at_utc8": "2026-12-16T21:55:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.1017%2Firn.2025.10096%20IRN%20volume%2059%20issue%202%202025&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T13:55:37Z",
-      "at_utc8": "2026-12-16T21:55:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22International%20Review%20of%20Neurobiology%22%20volume%2059%202025%20issue&per-page=4&select=id,display_name,publication_year,doi,abstract_"
-    },
-    {
-      "at_utc": "2026-12-16T14:02:31Z",
-      "at_utc8": "2026-12-16T22:02:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26017442%20AND%20PUB_TYPE:%22Retracted%20Publication%22&format=json&resultType=lite"
-    },
-    {
-      "at_utc": "2026-12-16T14:02:40Z",
-      "at_utc8": "2026-12-16T22:02:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=26017442&rettype=abstract&retmode=text"
-    },
-    {
-      "at_utc": "2026-12-16T14:11:56Z",
-      "at_utc8": "2026-12-16T22:11:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=lost%20in%20the%20middle%20long%20context%20retrieval%20degradation&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_i"
-    },
-    {
-      "at_utc": "2026-12-16T14:16:56Z",
-      "at_utc8": "2026-12-16T22:16:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv-vanity.com/papers/2612.11795/"
-    },
-    {
-      "at_utc": "2026-12-16T14:17:19Z",
-      "at_utc8": "2026-12-16T22:17:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/https://doi.org/10.48550/arxiv.2612.11795?select=abstract_inverted_index"
-    },
-    {
-      "at_utc": "2026-12-16T14:17:22Z",
-      "at_utc8": "2026-12-16T22:17:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://ar5iv.org/html/2612.11795"
-    },
     {
       "at_utc": "2026-12-16T14:18:47Z",
       "at_utc8": "2026-12-16T22:18:47+08:00",
@@ -1758,6 +1653,111 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:policies.google.com%20terms%20archive%20%22Effective%22%20versions%20list&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T23:15:45Z",
+      "at_utc8": "2026-12-18T07:15:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://policies.google.com/terms/archive"
+    },
+    {
+      "at_utc": "2026-12-17T23:16:17Z",
+      "at_utc8": "2026-12-18T07:16:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://policies.google.com/terms/archive?hl=en"
+    },
+    {
+      "at_utc": "2026-12-17T23:16:41Z",
+      "at_utc8": "2026-12-18T07:16:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22July%2030%2C%202026%22%20Google%20Terms%20of%20Service&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T23:16:43Z",
+      "at_utc8": "2026-12-18T07:16:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Google%20Terms%20of%20Service%20update%202026%20changes%20archived%20versions&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T23:17:58Z",
+      "at_utc8": "2026-12-18T07:17:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=terms%20of%20service&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T23:18:00Z",
+      "at_utc8": "2026-12-18T07:18:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Google%20Terms%20of%20Service%20May%202024%20update%20effective%20date&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T23:18:26Z",
+      "at_utc8": "2026-12-18T07:18:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Terms%20of%20service%20Wikipedia&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-17T23:18:27Z",
+      "at_utc8": "2026-12-18T07:18:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=Hacker%20News%20Google%20Terms%20of%20Service%20updated&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-17T23:19:07Z",
+      "at_utc8": "2026-12-18T07:19:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E6%9C%8D%E5%8A%A1%E6%9D%A1%E6%AC%BE&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T23:19:17Z",
+      "at_utc8": "2026-12-18T07:19:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:google%20terms%20archive%20github%20tosdr&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T23:19:35Z",
+      "at_utc8": "2026-12-18T07:19:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=tosback2%20google%20terms%20of%20service%20history%20repository&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-17T23:20:32Z",
+      "at_utc8": "2026-12-18T07:20:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=clickwrap%20browsewrap%20contract%20modification%20notice%20effective%20date&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T23:20:41Z",
+      "at_utc8": "2026-12-18T07:20:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Effective%20date%20law%20enactment%20publication&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T23:20:43Z",
+      "at_utc8": "2026-12-18T07:20:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Coming%20into%20force%20statute&format=json&utf8=1&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-17T23:22:22Z",
+      "at_utc8": "2026-12-18T07:22:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://policies.google.com/terms?hl=en"
     }
   ]
 }

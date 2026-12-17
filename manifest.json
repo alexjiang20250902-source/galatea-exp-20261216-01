@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "drand",
-    "round": 6737277,
-    "hash8": "af1d5a",
-    "label": "drand #6737277 · af1d5a",
-    "fetched_at": 1797549335.990415
+    "round": 6737293,
+    "hash8": "79a67b",
+    "label": "drand #6737293 · 79a67b",
+    "fetched_at": 1797549829.245903
   },
   "web_stats": {
-    "total": 791,
+    "total": 809,
     "search_count": 43,
-    "fetch_count": 748,
-    "unique_sources": 578
+    "fetch_count": 766,
+    "unique_sources": 595
   },
   "artifacts_summary": {
-    "total_published": 44,
+    "total_published": 45,
     "unmodified_byte_exact": 26,
-    "redacted_sandbox_tokens": 18,
+    "redacted_sandbox_tokens": 19,
     "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 3
   },
@@ -517,6 +517,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-16T11:00:30+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/tos_effective_date_seman/project_report.md",
+      "bytes": 4566,
+      "sha256": "14465e42bcd19fee9c38e0f2cf3cbf3641ed7ced69ef5e000f482802f9f9f4a0",
+      "sha256_short": "14465e42",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-18T07:23:18+08:00",
       "verification_tier": "L1"
     }
   ]

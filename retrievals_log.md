@@ -1,10 +1,25 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `791` (searches: `43`, fetches: `748`, unique queries/URLs: `578`)
+- **Total Authentic Retrievals & Fetches**: `809` (searches: `43`, fetches: `766`, unique queries/URLs: `595`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-18T07:22:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms?hl=en` |
+| `2026-12-18T07:20:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Coming%20into%20force%20statute&format=json&utf8=1&srlimit=5` |
+| `2026-12-18T07:20:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Effective%20date%20law%20enactment%20publication&start=0&max_results=3` |
+| `2026-12-18T07:20:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=clickwrap%20browsewrap%20contract%20modification%20notice%20effective%20date&rows=4` |
+| `2026-12-18T07:19:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=tosback2%20google%20terms%20of%20service%20history%20repository&per_page=4` |
+| `2026-12-18T07:19:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:google%20terms%20archive%20github%20tosdr&start=0&max_results=3` |
+| `2026-12-18T07:19:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E6%9C%8D%E5%8A%A1%E6%9D%A1%E6%AC%BE&rows=4` |
+| `2026-12-18T07:18:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Hacker%20News%20Google%20Terms%20of%20Service%20updated&per_page=4` |
+| `2026-12-18T07:18:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Terms%20of%20service%20Wikipedia&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-18T07:18:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Google%20Terms%20of%20Service%20May%202024%20update%20effective%20date&start=0&max_results=3` |
+| `2026-12-18T07:17:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=terms%20of%20service&rows=4` |
+| `2026-12-18T07:16:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Terms%20of%20Service%20update%202026%20changes%20archived%20versions&rows=4` |
+| `2026-12-18T07:16:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22July%2030%2C%202026%22%20Google%20Terms%20of%20Service&start=0&max_results=3` |
+| `2026-12-18T07:16:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms/archive?hl=en` |
+| `2026-12-18T07:15:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive` |
 | `2026-12-18T07:15:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:policies.google.com%20terms%20archive%20%22Effective%22%20versions%20list&start=0&max_results=3` |
 | `2026-12-18T07:15:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gstatic.com/policies/terms/pdf/20260730/4te5pybt/google_terms_of_service_en_us.pdf` |
 | `2026-12-18T07:15:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms` |
@@ -110,18 +125,3 @@
 | `2026-12-17T15:06:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/Crossref/rest-api-doc@master/api_format.md` |
 | `2026-12-17T15:06:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Crossref/rest-api-doc/master/api_format.md` |
 | `2026-12-17T15:05:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=crossref%20api%20works%20%22published-other%22%20date-parts%20field&rows=4` |
-| `2026-12-17T15:05:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20metadata%20schema%20published-other%20published-print%20issued%20date%20fields&rows=4` |
-| `2026-12-17T15:03:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20relation%20anthology%20container-title%20proceedings%20DOI%20metadata&rows=3` |
-| `2026-12-17T14:47:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Alaska%20schools%20%2480%2C000%20per%20student%20internet%20telecom%20giant&rows=4` |
-| `2026-12-17T14:46:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50908568` |
-| `2026-12-17T14:40:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Fact%20or%20Fiction%22%20Wadden%20SCIERC%20SciFact%20%22inter-annotator%20agreement%22%20kappa&per-page=4&select=id,display_name,publicatio` |
-| `2026-12-17T14:40:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2004.14624` |
-| `2026-12-17T14:40:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wadden%202020%20Cohen%20kappa%20inter-annotator%20agreement%20confusion%20matrix&rows=4` |
-| `2026-12-17T14:05:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=Certificate%20Transparency%20signed%20certificate%20timestamp%20SCT%20verification%20log%20inclusion%20proof%20independent&hitsPerPage=5` |
-| `2026-12-17T14:05:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAlex%20work%20record%20DOI%20metadata%20provenance%20deposit%20timestamp&rows=4` |
-| `2026-12-17T14:05:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=transparency%20log%20inclusion%20proof%20receipt%20verification%20certificate&per-page=4&select=id,display_name,publication_year,doi,abstract_` |
-| `2026-12-17T14:02:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GitHub%20Copilot%20coding%20agent%20cloud%20workflow%20docs&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pri` |
-| `2026-12-17T14:01:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50900902.json` |
-| `2026-12-17T13:53:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GitHub%20Copilot%20agent%20billing%20mechanism%20docs&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_l` |
-| `2026-12-17T13:47:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50867238.json` |
-| `2026-12-17T13:41:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=SciFact%20annotator%20agreement%20SUPPORT%20REFUTE%20NOINFO%20label&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_i` |
