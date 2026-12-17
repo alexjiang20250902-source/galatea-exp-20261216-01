@@ -15,22 +15,21 @@
     "live_chat_input": false
   },
   "snapshot_anchor": {
-    "source": "nist",
-    "round": 2068102,
-    "hash8": "28f728",
-    "timestamp_utc": "2026-12-17T23:00:00.000Z",
-    "label": "NIST Beacon #2068102 · 28f728",
-    "fetched_at": 1797548519.029046
+    "source": "drand",
+    "round": 6737277,
+    "hash8": "af1d5a",
+    "label": "drand #6737277 · af1d5a",
+    "fetched_at": 1797549335.990415
   },
   "web_stats": {
-    "total": 780,
+    "total": 791,
     "search_count": 43,
-    "fetch_count": 737,
-    "unique_sources": 567
+    "fetch_count": 748,
+    "unique_sources": 578
   },
   "artifacts_summary": {
-    "total_published": 42,
-    "unmodified_byte_exact": 24,
+    "total_published": 44,
+    "unmodified_byte_exact": 26,
     "redacted_sandbox_tokens": 18,
     "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 3
@@ -59,14 +58,25 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/cache_stampede_per/diag_p99_boundary.py",
+      "bytes": 1160,
+      "sha256": "3ee6e127c257d696543ba329e7af7d3e4574b0a6b98e62edd3caee3d56bf96ad",
+      "sha256_short": "3ee6e127",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-18T07:15:06+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/cache_stampede_per/project_report.md",
-      "bytes": 5557,
-      "sha256": "ec345ca3a238276122489d76422026abf8f26e2efab51a20dd7fcb68b131cd70",
-      "sha256_short": "ec345ca3",
+      "bytes": 6140,
+      "sha256": "9f411441573fdae0b8dadf0b36d2c33094330424ba0f90abd20667dcf5923617",
+      "sha256_short": "9f411441",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-18T07:01:35+08:00",
+      "last_modified_utc8": "2026-12-18T07:14:55+08:00",
       "verification_tier": "L1"
     },
     {
@@ -78,6 +88,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-18T07:00:31+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/cache_stampede_per/sim_v3.py",
+      "bytes": 2591,
+      "sha256": "24f5ccb4894c7250065b21fa68714dd85730860d3dd9c914843e851170dfd96f",
+      "sha256_short": "24f5ccb4",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-18T07:14:37+08:00",
       "verification_tier": "L1"
     },
     {

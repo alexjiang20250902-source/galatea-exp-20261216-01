@@ -2,104 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 780,
+    "total": 791,
     "search_count": 43,
-    "fetch_count": 737,
-    "unique_sources": 567
+    "fetch_count": 748,
+    "unique_sources": 578
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-16T13:14:52Z",
-      "at_utc8": "2026-12-16T21:14:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=22829627&retmode=xml"
-    },
-    {
-      "at_utc": "2026-12-16T13:15:00Z",
-      "at_utc8": "2026-12-16T21:15:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22829627%20AND%20SRC:MED&format=json&resultType=lite"
-    },
-    {
-      "at_utc": "2026-12-16T13:15:48Z",
-      "at_utc8": "2026-12-16T21:15:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/pmid:22829627"
-    },
-    {
-      "at_utc": "2026-12-16T13:19:18Z",
-      "at_utc8": "2026-12-16T21:19:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:OpenAlex%20is_retracted%20PMID%2022829627%20Blood%20microparticles%20platelet%20granules%20retracted&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T13:19:24Z",
-      "at_utc8": "2026-12-16T21:19:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/pmid:22829627?select=is_retracted,publication_date"
-    },
-    {
-      "at_utc": "2026-12-16T13:35:48Z",
-      "at_utc8": "2026-12-16T21:35:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=22829627%5Buid%5D+AND+retracted+publication%5Bpt%5D&retmode=json"
-    },
-    {
-      "at_utc": "2026-12-16T13:36:18Z",
-      "at_utc8": "2026-12-16T21:36:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:When%20a%20Real%20PMID%20Is%20Not%20Evidence%20Three-Level%20Evaluation%20Biomedical%20Literature&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T13:36:22Z",
-      "at_utc8": "2026-12-16T21:36:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=When%20a%20Real%20PMID%20Is%20Not%20Evidence%20Three-Level%20Evaluation%20Biomedical%20Literature&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T13:37:01Z",
-      "at_utc8": "2026-12-16T21:37:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/https://doi.org/10.48550/arxiv.2612.11795?select=abstract_inverted_index,title,publication_date,is_retracted"
-    },
-    {
-      "at_utc": "2026-12-16T13:37:25Z",
-      "at_utc8": "2026-12-16T21:37:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=search%20engine%20false%20negatives%20reporting%20standard%20systematic%20review&rows=3"
-    },
-    {
-      "at_utc": "2026-12-16T13:37:36Z",
-      "at_utc8": "2026-12-16T21:37:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22829627%20AND%20PUB_TYPE:%22Retracted%20Publication%22&format=json&resultType=lite"
-    },
-    {
-      "at_utc": "2026-12-16T13:38:05Z",
-      "at_utc8": "2026-12-16T21:38:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.alphaxiv.org/abs/2612.11795"
-    },
-    {
-      "at_utc": "2026-12-16T13:38:44Z",
-      "at_utc8": "2026-12-16T21:38:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:PubMed%20PMID%2026017442&start=0&max_results=3"
-    },
     {
       "at_utc": "2026-12-16T13:38:51Z",
       "at_utc8": "2026-12-16T21:38:51+08:00",
@@ -1758,6 +1667,97 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=Optimal%20probabilistic%20cache%20stampede%20prevention%20Vattani%20Malavolta&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T23:04:28Z",
+      "at_utc8": "2026-12-18T07:04:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works/10.14778/2757807.2757813"
+    },
+    {
+      "at_utc": "2026-12-17T23:04:38Z",
+      "at_utc8": "2026-12-18T07:04:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Crossref%20relation%20%22is-supplemented-by%22%20supplementary%20material%20DOI%20metadata&per-page=4&select=id,display_name,publication_year,"
+    },
+    {
+      "at_utc": "2026-12-17T23:08:49Z",
+      "at_utc8": "2026-12-18T07:08:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?filter=doi:10.14778%2F2757807.2757813&select=DOI,link,relation&rows=1"
+    },
+    {
+      "at_utc": "2026-12-17T23:12:52Z",
+      "at_utc8": "2026-12-18T07:12:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Google%20Terms%20of%20Service%20effective%20date%20last%20modified&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T23:12:59Z",
+      "at_utc8": "2026-12-18T07:12:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://policies.google.com/terms"
+    },
+    {
+      "at_utc": "2026-12-17T23:13:07Z",
+      "at_utc8": "2026-12-18T07:13:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Google%20Terms%20of%20Service%20update%20%22effective%22%20date%202025%20changes&per-page=4&select=id,display_name,publication_year,doi,abstra"
+    },
+    {
+      "at_utc": "2026-12-17T23:13:59Z",
+      "at_utc8": "2026-12-18T07:13:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Google%20Terms%20of%20Service%20history%202012%202013%202014%20%22terms%20of%20service%22%20Wikipedia&per-page=4&select=id,display_name,public"
+    },
+    {
+      "at_utc": "2026-12-17T23:13:59Z",
+      "at_utc8": "2026-12-18T07:13:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.google.com/policies/terms/"
+    },
+    {
+      "at_utc": "2026-12-17T23:14:08Z",
+      "at_utc8": "2026-12-18T07:14:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Google%20Terms%20of%20Service&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T23:14:24Z",
+      "at_utc8": "2026-12-18T07:14:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Google%20Terms%20of%20Service%20wikipedia&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T23:15:15Z",
+      "at_utc8": "2026-12-18T07:15:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://policies.google.com/terms"
+    },
+    {
+      "at_utc": "2026-12-17T23:15:34Z",
+      "at_utc8": "2026-12-18T07:15:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.gstatic.com/policies/terms/pdf/20260730/4te5pybt/google_terms_of_service_en_us.pdf"
+    },
+    {
+      "at_utc": "2026-12-17T23:15:35Z",
+      "at_utc8": "2026-12-18T07:15:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:policies.google.com%20terms%20archive%20%22Effective%22%20versions%20list&start=0&max_results=3"
     }
   ]
 }

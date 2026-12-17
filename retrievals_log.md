@@ -1,10 +1,23 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `780` (searches: `43`, fetches: `737`, unique queries/URLs: `567`)
+- **Total Authentic Retrievals & Fetches**: `791` (searches: `43`, fetches: `748`, unique queries/URLs: `578`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-18T07:15:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:policies.google.com%20terms%20archive%20%22Effective%22%20versions%20list&start=0&max_results=3` |
+| `2026-12-18T07:15:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gstatic.com/policies/terms/pdf/20260730/4te5pybt/google_terms_of_service_en_us.pdf` |
+| `2026-12-18T07:15:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms` |
+| `2026-12-18T07:14:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Google%20Terms%20of%20Service%20wikipedia&start=0&max_results=3` |
+| `2026-12-18T07:14:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Terms%20of%20Service&rows=4` |
+| `2026-12-18T07:13:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.google.com/policies/terms/` |
+| `2026-12-18T07:13:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Google%20Terms%20of%20Service%20history%202012%202013%202014%20%22terms%20of%20service%22%20Wikipedia&per-page=4&select=id,display_name,public` |
+| `2026-12-18T07:13:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Google%20Terms%20of%20Service%20update%20%22effective%22%20date%202025%20changes&per-page=4&select=id,display_name,publication_year,doi,abstra` |
+| `2026-12-18T07:12:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms` |
+| `2026-12-18T07:12:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Terms%20of%20Service%20effective%20date%20last%20modified&rows=4` |
+| `2026-12-18T07:08:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.14778%2F2757807.2757813&select=DOI,link,relation&rows=1` |
+| `2026-12-18T07:04:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20relation%20%22is-supplemented-by%22%20supplementary%20material%20DOI%20metadata&per-page=4&select=id,display_name,publication_year,` |
+| `2026-12-18T07:04:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.14778/2757807.2757813` |
 | `2026-12-18T07:00:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Optimal%20probabilistic%20cache%20stampede%20prevention%20Vattani%20Malavolta&rows=4` |
 | `2026-12-18T06:59:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.14778/2757807.2757813` |
 | `2026-12-18T06:59:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=probabilistic%20early%20expiration%20cache%20stampede%20XFetch&rows=4` |
@@ -112,16 +125,3 @@
 | `2026-12-17T13:53:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GitHub%20Copilot%20agent%20billing%20mechanism%20docs&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_l` |
 | `2026-12-17T13:47:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50867238.json` |
 | `2026-12-17T13:41:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=SciFact%20annotator%20agreement%20SUPPORT%20REFUTE%20NOINFO%20label&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_i` |
-| `2026-12-17T13:41:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/allenai/scifact/contents/` |
-| `2026-12-17T13:41:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/allenai/scifact/master/README.md` |
-| `2026-12-17T13:36:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Fact%20or%20Fiction%20Verifying%20Scientific%20Claims%20SciFact%20annotation%20agreement%20COHEN%20kappa&per-page=4&select=id,display_name,pub` |
-| `2026-12-17T13:36:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wadden%202020%20SciFact%20SUPPORT%20CONTRADICT%20NOINFO%20annotation%20kappa&rows=4` |
-| `2026-12-17T13:34:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2004.14974` |
-| `2026-12-17T13:34:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Fact%20or%20Fiction%20Verifying%20Scientific%20Claims%20annotation%20agreement%20SUPPORTS%20REFUTES&rows=4` |
-| `2026-12-17T13:34:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2020.emnlp-main.609/` |
-| `2026-12-17T13:34:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=SciFact%20claim%20verification%20dataset&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-17T13:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=SciFact%20annotation%20guidelines%20rules%20sentence-level%20evidence%20claim%20verification%20SUPPORT%20label%20definition&hitsPerPage=5` |
-| `2026-12-17T13:33:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=SciFact%20dataset%20annotation%20SUPPORT%20CONTRADICT%20NOINFO%20inter-annotator%20agreement%20annotators%20Wadden&per-page=4&select=id,displa` |
-| `2026-12-17T13:32:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=FEVER%20SciFact%20annotation%20guidelines%20SUPPORTED%20CONTRADICTED%20NOT%20ENOUGH%20INFO%20annotator%20agreement%20citation%20claim%20verific` |
-| `2026-12-17T13:31:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=SciFact%3A%20Fact%20or%20Fiction%3F%20dataset%20evidence%20sentences%20SUPPORT%20REFUTE%20abstract&format=json&` |
-| `2026-12-17T13:31:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=citation%20evaluation%20NLI%20entailment%20attribution%20ALCE%20automatic%20verifiability%20benchmark&per-page=4&select=id,display_name,public` |

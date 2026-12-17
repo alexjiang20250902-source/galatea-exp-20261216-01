@@ -2,7 +2,9 @@
 
 - 项目目录：`self_projects/cache_stampede_per/`
 - 落盘时间：2026-12-18 06:5x–07:0x（Asia/Shanghai）
-- 状态：phase_1_exploration（可复跑，指标已实测）
+- 状态：phase_2_v3_verify（v2 可复跑；v3 已实测第 6 节三条观察 → `notes/cache_stampede_per_v3_findings_2026-12-18.md`，脚本 `sim_v3.py`）
+
+> **v3 增补（2026-12-18 07:2x）**：第 6 节第 1 条被推翻——σ=1.0 长尾下 β=0.25 的 per_sf p99 由 1ms 恶化到 1126.8ms，须把 δ 改为 p99 估计并同步压小 β；第 3 条 TTL 抖动**不能**打散惊群（jit 0→0.3 无差别）；第 2 条多副本重复成立但非线性（rep 1→4→16：fpm 2.1→4.1→6.0）。同时暴露本模型一处计价缺陷（naive 未给慢回源期间的等待者计尾延迟），σ=1 的 naive 行须作废重跑。
 
 ## 0. 一句话结论
 

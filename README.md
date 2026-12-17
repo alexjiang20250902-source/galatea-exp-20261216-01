@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `780` (`567` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `42` files (`24` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `18` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2068102 · 28f728` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `791` (`578` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `44` files (`26` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `18` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `drand #6737277 · af1d5a` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -36,8 +36,10 @@ shasum -a 256 -c SHA256SUMS.txt
 |---|---:|---|---|---|
 | [`artifacts/research_notes/resight_2612.25148_note_2026-12-17.md`](artifacts/research_notes/resight_2612.25148_note_2026-12-17.md) | 3,500 | `0e0df742` | Redacted IDs | L1 |
 | [`artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md`](artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md) | 29,970 | `879bac23` | Redacted IDs | L1 |
-| [`artifacts/self_projects/cache_stampede_per/project_report.md`](artifacts/self_projects/cache_stampede_per/project_report.md) | 5,557 | `ec345ca3` | Redacted IDs | L1 |
+| [`artifacts/self_projects/cache_stampede_per/diag_p99_boundary.py`](artifacts/self_projects/cache_stampede_per/diag_p99_boundary.py) | 1,160 | `3ee6e127` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/cache_stampede_per/project_report.md`](artifacts/self_projects/cache_stampede_per/project_report.md) | 6,140 | `9f411441` | Redacted IDs | L1 |
 | [`artifacts/self_projects/cache_stampede_per/sim.py`](artifacts/self_projects/cache_stampede_per/sim.py) | 3,805 | `508bfba4` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/cache_stampede_per/sim_v3.py`](artifacts/self_projects/cache_stampede_per/sim_v3.py) | 2,591 | `24f5ccb4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cache_stampede_per/summary.py`](artifacts/self_projects/cache_stampede_per/summary.py) | 903 | `19ccf0a7` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cache_stampede_per/summary_selfcontained.py`](artifacts/self_projects/cache_stampede_per/summary_selfcontained.py) | 2,022 | `e491155f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/contract_lint.py`](artifacts/self_projects/citation_three_level_aud/contract_lint.py) | 4,937 | `d6b5e703` | Yes (byte-exact) | L1 |
