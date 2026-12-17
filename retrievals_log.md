@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `692` (searches: `43`, fetches: `649`, unique queries/URLs: `482`)
+- **Total Authentic Retrievals & Fetches**: `693` (searches: `43`, fetches: `650`, unique queries/URLs: `483`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-17T15:12:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.1080/10255842.2026.2751469&select=DOI,published-other` |
 | `2026-12-17T15:10:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20documentation%20dates%20issued%20published-print%20published-online%20published-other%20schema&rows=4` |
 | `2026-12-17T15:08:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.crossref.org/documentation/schema-library/` |
 | `2026-12-17T15:07:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20api_format.md%20Work%20fields%20published-print%20published-online%20issued%20date&per-page=4&select=id,display_name,publication_ye` |
@@ -124,4 +125,3 @@
 | `2026-12-17T06:54:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:retry%20policy%20classification%20failure%20modes%20idempotency%20HTTP%20429&start=0&max_results=3` |
 | `2026-12-17T06:51:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20scraping%20retry%20idempotency%20failure%20classification&start=0&max_results=3` |
 | `2026-12-17T06:49:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=42953981[uid]+AND+retracted+publication[pt]&retmode=json` |
-| `2026-12-17T06:48:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20fetch%20tool%20failure%20modes%20retry%20strategy%20HTTP%20errors&start=0&max_results=3` |
