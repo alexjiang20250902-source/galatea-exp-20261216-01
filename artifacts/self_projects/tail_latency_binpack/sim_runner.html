@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>尾延迟 × 装箱扩缩容 — JS 移植实测（替代失效的 hand.run_sandbox）</title>
+<style>
+ body{font-family:monospace;background:#111;color:#ddd;padding:16px}
+ h1{font-size:16px}
+ pre{background:#000;padding:10px;border:1px solid #333;white-space:pre-wrap}
+ .ok{color:#7f7} .bad{color:#f77}
+</style>
+</head>
+<body>
+<h1>尾延迟 × 装箱扩缩容 — JS 移植实测（同种子 11/23/37/41/59）</h1>
+<pre id="out">running...</pre>
+<script>
+// ---- 与 sim_binpack_tail.py 逐行对应的 JS 移植（BigInt 复刻 LCG，避免 2^53 溢出）----
+function makeRng(seed){
+  let st = BigInt(seed & 0x7FFFFFFF);
+  return function(){
+    st = (1103515245n * st + 12345n) % 2147483648n;
+    return Number(st) / 2147483648.0;
+  };
+}
+function drawSize(rnd){
+  const u = rnd();
+  if (u < 0.55) return 1;
+  if (u < 0.80) return 2;
+  if (u < 0.90) return 3;
+  if (u < 0.97) return 4;
+  return 8;
+}
+function arrivals(rnd, lam){
+  const p = lam / 6.0; let n = 0;
+  for (let i=0;i<6;i++) if (rnd() < p) n++;
+  return n;
+}
+// 返回 [takenIdxArray, remArray]
+function pack(sizes, workers, cap, mode){
+  const rem = new Array(workers).fill(cap);
+  const taken = [];
+  let idx;
+  if (mode === 'A') { idx = sizes.map((_,i)=>i); }
+  else { idx = sizes.map((_,i)=>i).sort((a,b)=> sizes[b]-sizes[a]); }
+  for (const i of idx){
+    const s = sizes[i];
+    let best = -1, bestLeft = cap + 1;
+    for (let j=0;j<workers;j++){
+      if (rem[j] >= s){
+        if (mode === 'A'){ best = j; break; }
+        if (rem[j] - s < bestLeft){ bestLeft = rem[j]-s; best = j; }
+      }
+    }
+    if (best >= 0){ rem[best] -= s; taken.push(i); }
+  }
+  return [taken, rem];
+}
+function runAge(policy, seed, T=2000, cap=8, lam=3.0, wInit=3, wMax=14){
+  const rnd = makeRng(seed);
+  let workers = wInit;
+  let queue = [];            // [size, age]
+  const waits = [];
+  let workerSlots = 0, emptyStreak = 0, fragStreak = 0, lowUtilStreak = 0;
+  for (let t=0; t<T; t++){
+    const n = arrivals(rnd, lam);
+    for (let k=0;k<n;k++) queue.push([drawSize(rnd), 0]);
+    const sizes = queue.map(q=>q[0]);
+    const [taken, rem] = pack(sizes, workers, cap, policy);
+    const takenSet = new Set(taken);
+    const nq = [];
+    for (let i=0;i<queue.length;i++){
+      if (takenSet.has(i)) waits.push(queue[i][1]);
+      else { queue[i][1] += 1; nq.push(queue[i]); }
+    }
+    queue = nq;
+    workerSlots += workers;
+    if (policy === 'A'){
+      if (queue.length > 8) workers = Math.min(wMax, workers + 1);
+      if (queue.length === 0) emptyStreak++; else emptyStreak = 0;
+      if (emptyStreak >= 5 && workers > 1){ workers--; emptyStreak = 0; }
+    } else {
+      if (queue.length > 0) fragStreak++; else fragStreak = 0;
+      if (fragStreak >= 2){ workers = Math.min(wMax, workers + 1); fragStreak = 0; }
+      const used = cap*workers - rem.reduce((a,b)=>a+b,0);
+      if (used < 0.5*cap*workers) lowUtilStreak++; else lowUtilStreak = 0;
+      if (lowUtilStreak >= 8 && workers > 1){ workers--; lowUtilStreak = 0; }
+    }
+  }
+  const w = waits.slice().sort((a,b)=>a-b);
+  const n = w.length;
+  const p99 = n ? w[Math.floor(0.99*n)-1] : 0;
+  const p50 = n ? w[Math.floor(0.50*n)-1] : 0;
+  const mean = n ? w.reduce((a,b)=>a+b,0)/n : 0;
+  return {policy, seed, done:n, p50, p99, mean:+mean.toFixed(3), workerSlots, leftover:queue.length, finalWorkers:workers};
+}
+
+const seeds = [11,23,37,41,59];
+const rows = [];
+for (const s of seeds) for (const pol of ['A','B']) rows.push(runAge(pol, s));
+
+let txt = '';
+for (const r of rows) txt += JSON.stringify(r) + '\n';
+txt += '\n';
+const summary = {};
+for (const pol of ['A','B']){
+  const sub = rows.filter(r=>r.policy===pol);
+  const avgP99 = sub.reduce((a,r)=>a+r.p99,0)/sub.length;
+  const avgMean = sub.reduce((a,r)=>a+r.mean,0)/sub.length;
+  const slots = sub.reduce((a,r)=>a+r.workerSlots,0);
+  summary[pol] = {avgP99, avgMean:+avgMean.toFixed(3), slots};
+  txt += `SUMMARY ${pol} avg_p99=${avgP99.toFixed(2)} avg_mean=${avgMean.toFixed(2)} worker_slots=${slots}\n`;
+}
+const ratio = summary.B.avgP99 / summary.A.avgP99;
+const costRatio = summary.B.slots / summary.A.slots;
+txt += `\nB/A p99 比 = ${ratio.toFixed(3)}（阈值 0.70）  成本比 = ${costRatio.toFixed(3)}（须 <=1.0）\n`;
+txt += (ratio <= 0.70 && costRatio <= 1.0)
+  ? '判决: 未证伪 —— 装箱感知(B) 在成本<=A下把 p99 压到 A 的 70% 以下\n'
+  : '判决: 证伪 —— B 未能在成本<=A下把 p99 压到 A 的 70% 以下\n';
+document.getElementById('out').textContent = txt;
+document.title = 'DONE ratio=' + ratio.toFixed(3);
+</script>
+</body>
+</html>

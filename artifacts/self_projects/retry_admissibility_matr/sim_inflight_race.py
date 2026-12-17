@@ -1,0 +1,117 @@
+"""sim_inflight_race.py: the "still in flight" gap (stage 2).
+
+Trigger: arXiv 2611.31318 abstract -- a timed-out tool write may be
+absent, committed, or STILL IN FLIGHT. Stage-1 matrix reads a verifier
+"not applied" as "safe to retry"; if the original is still in flight,
+that answer is true in value but wrong in time -> retry collides.
+
+All priors ASSUMED (toy model). Deterministic LCG, no I/O.
+Policies: always_retry / never_retry / matrix_v1 (verify->retry) /
+matrix_v2 (verify->settle-wait->retry) / matrix_v3 (verify, never retry).
+"""
+M = (1 << 31) - 1
+
+
+class R:
+    def __init__(s, seed=20261217):
+        s.s = seed
+
+    def roll(s, n):
+        s.s = (1103515245 * s.s + 12345) & M
+        return (s.s >> 7) % n
+
+
+P_OK, P_PRE, P_APP, P_NOT, P_FLY, P_ERR = 52, 15, 13, 6, 9, 5
+P_ROK, P_VER, P_SET = 70, 60, 50
+IDEM = ("read", "idem_write", "keyed_write", "cond_write")
+
+
+def op_of(r):
+    u = r.roll(100)
+    if u < 25: return "read"
+    if u < 45: return "idem_write"
+    if u < 60: return "keyed_write"
+    if u < 70: return "cond_write"
+    return "nonidem_write"
+
+
+def first_of(r):
+    u = r.roll(100)
+    if u < P_OK: return "ok"
+    if u < P_OK + P_PRE: return "pre"
+    if u < P_OK + P_PRE + P_APP: return "app"
+    if u < P_OK + P_PRE + P_APP + P_NOT: return "not"
+    if u < P_OK + P_PRE + P_APP + P_NOT + P_FLY: return "fly"
+    return "err"
+
+
+def run(policy, trials=20000, seed=20261217, acc=100, pset=P_SET):
+    r = R(seed)
+    ap = dup = cf = at = 0
+    for _ in range(trials):
+        op = op_of(r); f = first_of(r)
+        ver = r.roll(100) < P_VER
+        ef = 0; pend = False; ack = False
+        at += 1
+        if f == "ok": ef = 1; ack = True
+        elif f == "app": ef = 1
+        elif f == "fly": pend = True
+
+        if f not in ("ok", "err"):
+            idem = op in IDEM
+            if policy == "always_retry": act = "retry"
+            elif policy == "never_retry": act = "stop"
+            elif policy == "matrix_v1": act = "retry" if idem else ("vg" if ver else "stop")
+            elif policy == "matrix_v2": act = "retry" if idem else ("vs" if ver else "stop")
+            else: act = "retry" if idem else ("vo" if ver else "stop")
+
+            go = False
+            if act == "retry": go = True
+            elif act in ("vg", "vs", "vo"):
+                at += 1
+                seen = (ef >= 1) and (r.roll(100) < acc)
+                if seen: ack = True
+                elif act == "vg": go = True
+                elif act == "vs":
+                    if pend and r.roll(100) < pset:
+                        pend = False; ef = max(ef, 1); ack = True
+                    else:
+                        at += 1; go = True
+            if go:
+                at += 1
+                if r.roll(100) < P_ROK:
+                    ef = max(ef, 1) if idem else ef + 1
+                    ack = True
+        if pend:
+            ef = max(ef, 1) if op in IDEM else ef + 1
+        if ef >= 1: ap += 1
+        if ef >= 2: dup += 1
+        if ack: cf += 1
+    return (round(100.0 * ap / trials, 2), round(100.0 * cf / trials, 2),
+            round(100.0 * dup / trials, 2), round(at / trials, 3))
+
+
+def main():
+    ps = ["always_retry", "never_retry", "matrix_v1", "matrix_v2", "matrix_v3"]
+    res = {}
+    print("=== base: P_FLY=%d settle=%d acc=100 ===" % (P_FLY, P_SET))
+    for p in ps:
+        a, c, d, k = run(p); res[p] = (a, c, d, k)
+        print("%-12s applied %5.2f conf %5.2f DUP %5.2f calls %.3f" % (p, a, c, d, k))
+    assert res["matrix_v1"][2] > 0.0, "v1 leak not reproduced"
+    assert res["matrix_v2"][2] < res["matrix_v1"][2], "settle-wait no gain"
+    assert res["matrix_v2"][1] > res["matrix_v3"][1], "settle-wait no confirm gain"
+    print("=== settle sensitivity (v2) ===")
+    for s in (0, 25, 50, 75, 100):
+        a, c, d, k = run("matrix_v2", pset=s)
+        print("settle %3d -> applied %5.2f conf %5.2f DUP %5.2f calls %.3f" % (s, a, c, d, k))
+    print("=== verifier acc sweep ===")
+    for a in (100, 90, 75, 50, 25, 0):
+        r1 = run("matrix_v1", acc=a); r2 = run("matrix_v2", acc=a)
+        print("acc %3d -> v1 DUP %5.2f conf %5.2f | v2 DUP %5.2f conf %5.2f"
+              % (a, r1[2], r1[1], r2[2], r2[1]))
+    print("OK: assertions passed")
+
+
+if __name__ == "__main__":
+    main()

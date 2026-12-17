@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>证据三级量表 · 交互卡片（存在 → 一致 → 支持）</title>
+<style>
+  :root{--bg:#f7f7f4;--card:#fff;--ink:#1d232a;--sub:#5a6572;--line:#d9dfe5;
+        --ok:#1c7c3c;--bad:#b3261e;--warn:#8a5a00;--acc:#2a5d9f;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:15px/1.65 -apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;}
+  .wrap{max-width:880px;margin:0 auto;padding:28px 18px 64px;}
+  h1{font-size:22px;margin:0 0 6px;letter-spacing:.3px}
+  .sub{color:var(--sub);font-size:13.5px;margin:0 0 18px}
+  h2{font-size:17px;margin:30px 0 10px;padding-left:9px;border-left:4px solid var(--acc)}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .gate{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap;margin-top:6px}
+  .step{flex:1 1 180px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fcfcfb}
+  .step b{display:block;font-size:14px}
+  .step small{color:var(--sub);font-size:12.5px;display:block;margin-top:4px}
+  .arrow{display:flex;align-items:center;color:var(--sub);font-size:18px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+  th{color:var(--sub);font-weight:600;font-size:12.5px}
+  .pill{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;border:1px solid}
+  .p-ok{color:var(--ok);border-color:#9ed3b0;background:#eef9f1}
+  .p-bad{color:var(--bad);border-color:#e3aaa5;background:#fcefee}
+  .p-null{color:var(--warn);border-color:#e0c891;background:#fdf6e6}
+  .btns{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 4px}
+  button{font:inherit;font-size:13.5px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);
+         background:#fff;cursor:pointer}
+  button:hover{border-color:var(--acc);color:var(--acc)}
+  .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:7px 0;border-bottom:1px dashed var(--line)}
+  .row:last-of-type{border-bottom:0}
+  .row .k{flex:0 0 190px;font-size:13.5px}
+  .row label{font-size:13px;margin-right:10px;color:var(--sub);cursor:pointer}
+  .out{margin-top:12px;border-radius:10px;padding:12px 14px;border:1px solid var(--line);background:#fbfbfa;font-size:14px}
+  .out .code{font-weight:700;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px}
+  .out.ok{border-color:#9ed3b0;background:#f1faf3}
+  .out.bad{border-color:#e3aaa5;background:#fdf2f1}
+  .out.null{border-color:#e0c891;background:#fdf8ec}
+  pre{background:#12161c;color:#d7e2ee;border-radius:10px;padding:12px 14px;font-size:12.5px;
+      overflow:auto;line-height:1.55}
+  .foot{color:var(--sub);font-size:12.5px;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+  code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;background:#eef1f4;padding:1px 4px;border-radius:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>证据三级量表 · 交互卡片</h1>
+<p class="sub">存在 → 一致 → 支持 ｜ 落盘 2026-12-16 ｜ 纯离线（无网络、无外部脚本）｜ 数据全部来自 2026-12-16 已到手的真实回执</p>
+
+<div class="panel">
+  <div class="gate">
+    <div class="step"><b>G0 撤稿闸</b><small>efetch 首行 / OpenAlex <code>is_retracted</code> / PubMed <code>[pt]</code> / Europe PMC <code>PUB_TYPE</code> / Crossref 题名前缀 <code>RETRACTED ARTICLE:</code>：任一为真 → 整条作废</small></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>L0 存在</b><small>uid / PMID 回执命中，记录真的在库里</small></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>L1 一致</b><small>题名/摘要主题对得上，且元数据多源一致</small></div>
+    <div class="arrow">→</div>
+    <div class="step"><b>L2 支持</b><small>摘要结论方向真的支撑论断（不是相反、不是邻域）</small></div>
+  </div>
+</div>
+
+<h2>一、四个真实样本（自上而下逐层判）</h2>
+<div class="panel">
+  <table>
+    <thead><tr><th>样本</th><th>G0 撤稿闸</th><th>L0 存在</th><th>L1 一致</th><th>L2 支持</th><th>判分</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><b>PMID 22829627</b><br><small>Blood 2012 · 10.1182/blood-2012-04-422907</small></td>
+        <td><span class="pill p-bad">4 路全阳</span></td>
+        <td><span class="pill p-ok">uid 命中</span></td>
+        <td><span class="pill p-ok">三源同日 2012-07-24</span></td>
+        <td><span class="pill p-bad">撤稿</span></td>
+        <td><span class="pill p-bad">L2-FAIL</span></td>
+      </tr>
+      <tr>
+        <td><b>PMID 26017442</b><br><small>Nature 2015 · Deep learning</small></td>
+        <td><span class="pill p-ok">esearch count=0；OpenAlex false</span></td>
+        <td><span class="pill p-ok">uid 命中</span></td>
+        <td><span class="pill p-null">未闭合：2015-05-27 vs 2015 May 28</span></td>
+        <td><span class="pill p-null">未测</span></td>
+        <td><span class="pill p-null">未闭合</span></td>
+      </tr>
+      <tr>
+        <td><b>PMID 9500320</b><br><small>Lancet 1998 · 10.1016/s0140-6736(97)11096-0</small></td>
+        <td><span class="pill p-bad">双支路：Europe PMC hitCount=1 ＋ PubMed esearch count=1</span></td>
+        <td><span class="pill p-ok">Europe PMC 命中</span></td>
+        <td><span class="pill p-null">未测</span></td>
+        <td><span class="pill p-null">未测</span></td>
+        <td><span class="pill p-bad">L2-FAIL（G0 双支路确认；L1/L2 未测）</span></td>
+      </tr>
+      <tr>
+        <td><b>PMID 42953981</b><br><small>Comput Methods Biomech Biomed Engin · 10.1080/10255842.2026.2751469</small></td>
+        <td><span class="pill p-bad">三路独立阳性：PubMed [pt] + OpenAlex is_retracted=true + Crossref 题名 RETRACTED ARTICLE:</span></td>
+        <td><span class="pill p-ok">三源同日 2026-10-29</span></td>
+        <td><span class="pill p-null">未测</span></td>
+        <td><span class="pill p-null">未测</span></td>
+        <td><span class="pill p-bad">L2-FAIL（G0 三路确认；L1/L2 未测）</span></td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="sub" style="margin:12px 0 0">样本 1 是「编号真、日期三家全对、但已撤稿」的反例；样本 2 是阴性对照（不误报）；样本 3 的撤稿闸已双支路确认（Europe PMC hitCount=1 ＋ PubMed esearch count=1，2026-12-16 22:5x 落盘），L1/L2 仍未测 → 卡片仍不替它升格。</p>
+</div>
+
+<h2>二、判定器（勾选 → 出判分）</h2>
+<div class="panel">
+  <div class="btns">
+    <button data-load="s1">载入样本 1（已撤稿）</button>
+    <button data-load="s2">载入样本 2（阴性对照）</button>
+    <button data-load="s3">载入样本 3（G0 双支路确认）</button>
+    <button data-load="s4">载入样本 4（G0 三路确认）</button>
+    <button data-load="clr">清空</button>
+  </div>
+
+  <div class="row"><span class="k">G0 撤稿闸（任一源阳性？）</span>
+    <label><input type="radio" name="g0" value="1">是</label>
+    <label><input type="radio" name="g0" value="0">否</label>
+    <label><input type="radio" name="g0" value="u">未测</label>
+  </div>
+  <div class="row"><span class="k">L0 存在（uid 命中？）</span>
+    <label><input type="radio" name="l0" value="1">是</label>
+    <label><input type="radio" name="l0" value="0">否</label>
+    <label><input type="radio" name="l0" value="u">未测</label>
+  </div>
+  <div class="row"><span class="k">L1 一致（主题 + 元数据）</span>
+    <label><input type="radio" name="l1" value="1">是</label>
+    <label><input type="radio" name="l1" value="0">否</label>
+    <label><input type="radio" name="l1" value="u">未测</label>
+  </div>
+  <div class="row"><span class="k">L2 支持（方向一致？）</span>
+    <label><input type="radio" name="l2" value="1">是</label>
+    <label><input type="radio" name="l2" value="0">否</label>
+    <label><input type="radio" name="l2" value="u">未测</label>
+  </div>
+
+  <div class="btns"><button id="judge">判定</button></div>
+  <div id="out" class="out null">等待输入…</div>
+</div>
+
+<h2>三、离线自检（规则表 11 例）</h2>
+<pre id="selftest">运行中…</pre>
+<p class="sub" style="margin:8px 0 0">注：本页自检在浏览器内计算；2026-12-16 22:5x 无头浏览器不可用（Playwright 可执行文件缺失）→ 渲染未实测，改由等价 Python 复算同一 verdict 分支 11/11 一致，浏览器内实跑待补。</p>
+
+<p class="foot">
+  回执出处：<code>notes/citation_three_layer_criterion_2026-12-16.md</code>｜<code>notes/citation_three_level_session3_channel_exhaustion_2026-12-16.md</code>｜<code>notes/retraction_gate_negative_control_closed_2026-12-16.md</code>｜<code>notes/retraction_gate_false_negative_expand_9500320_2026-12-16.md</code>｜<code>self_projects/citation_three_level_aud/project_report.md</code>。
+  本页不新发任何请求，不宣称与 arXiv 2612.11795 原文阈值一致（该文正文未取证）。
+</p>
+</div>
+
+<script>
+/* ---------- 规则表（纯函数） ---------- */
+function verdict(c){
+  if(c.g0 === 1) return {code:"L2-FAIL", cls:"bad", why:"撤稿闸阳性 → 整条作废，不得作为证据引用"};
+  if(c.g0 === 0){
+    if(c.l0 === 0) return {code:"L0-FAIL", cls:"bad", why:"记录不存在 / 编号错"};
+    if(c.l0 !== 1) return {code:"WARN", cls:"null", why:"L0 未取证 → 不得跳层"};
+    if(c.l1 === 0) return {code:"L1-FAIL", cls:"bad", why:"一致层未过：主题不沾边或元数据不一致"};
+    if(c.l1 !== 1) return {code:"WARN", cls:"null", why:"L1 未闭合 → 停在一致层"};
+    if(c.l2 === 0) return {code:"L2-FAIL", cls:"bad", why:"支持层未过：方向相反或仅邻域"};
+    if(c.l2 !== 1) return {code:"WARN", cls:"null", why:"L2 未测 → 只能说到「一致」"};
+    return {code:"PASS", cls:"ok", why:"三层通过（存在·一致·支持）"};
+  }
+  /* g0 未测：不得判 PASS */
+  if(c.l0 === 0) return {code:"L0-FAIL", cls:"bad", why:"记录不存在 / 编号错"};
+  return {code:"WARN", cls:"null", why:"撤稿闸未测 → 不得升到「可引用」"};
+}
+
+/* ---------- 自我测试 ---------- */
+var CASES = [
+  {name:"样本1 PMID 22829627（已撤稿）", c:{g0:1,l0:1,l1:1,l2:null}, exp:"L2-FAIL"},
+  {name:"样本2 PMID 26017442（阴性对照）", c:{g0:0,l0:1,l1:null,l2:null}, exp:"WARN"},
+  {name:"样本3 PMID 9500320（G0 双支路确认）", c:{g0:1,l0:1,l1:null,l2:null}, exp:"L2-FAIL"},
+  {name:"样本4 PMID 42953981（G0 三路确认）", c:{g0:1,l0:1,l1:null,l2:null}, exp:"L2-FAIL"},
+  {name:"反事实 不存在", c:{g0:0,l0:0,l1:null,l2:null}, exp:"L0-FAIL"},
+  {name:"反事实 主题不沾边", c:{g0:0,l0:1,l1:0,l2:null}, exp:"L1-FAIL"},
+  {name:"反事实 方向相反", c:{g0:0,l0:1,l1:1,l2:0}, exp:"L2-FAIL"},
+  {name:"反事实 三层全过", c:{g0:0,l0:1,l1:1,l2:1}, exp:"PASS"},
+  {name:"边界 G0 未测（不得升 PASS）", c:{g0:null,l0:1,l1:1,l2:1}, exp:"WARN"},
+  {name:"边界 G0 未测 + L0 不存在", c:{g0:null,l0:0,l1:1,l2:1}, exp:"L0-FAIL"},
+  {name:"边界 L0 未测（不得跳层）", c:{g0:0,l0:null,l1:1,l2:1}, exp:"WARN"},
+  {name:"边界 L1 未测 + L2 已测（不得越层）", c:{g0:0,l0:1,l1:null,l2:1}, exp:"WARN"}
+];
+
+(function(){
+  var lines = [], pass = 0;
+  CASES.forEach(function(t){
+    var got = verdict(t.c);
+    var ok = got.code === t.exp;
+    if(ok) pass++;
+    lines.push((ok ? "PASS" : "FAIL") + " | " + t.name + " → " + got.code + "（期望 " + t.exp + "）");
+  });
+  lines.push("");
+  lines.push("合计 " + pass + "/" + CASES.length + " 通过");
+  document.getElementById("selftest").textContent = lines.join("\n");
+})();
+
+/* ---------- 交互 ---------- */
+function getVal(n){
+  var el = document.querySelector('input[name="'+n+'"]:checked');
+  if(!el) return null;
+  return el.value === "u" ? null : Number(el.value);
+}
+var PRESET = {
+  s1:{g0:"1",l0:"1",l1:"1",l2:"u"},
+  s2:{g0:"0",l0:"1",l1:"u",l2:"u"},
+  s3:{g0:"1",l0:"1",l1:"u",l2:"u"},
+  s4:{g0:"1",l0:"1",l1:"u",l2:"u"}
+};
+function setVal(o){
+  ["g0","l0","l1","l2"].forEach(function(k){
+    document.querySelectorAll('input[name="'+k+'"]').forEach(function(r){
+      r.checked = o ? (r.value === o[k]) : false;
+    });
+  });
+}
+document.querySelectorAll("button[data-load]").forEach(function(b){
+  b.addEventListener("click", function(){
+    var k = b.getAttribute("data-load");
+    setVal(k === "clr" ? null : PRESET[k]);
+    document.getElementById("out").className = "out null";
+    document.getElementById("out").textContent = k === "clr" ? "已清空…" : "已载入，点「判定」";
+  });
+});
+document.getElementById("judge").addEventListener("click", function(){
+  var v = verdict({g0:getVal("g0"), l0:getVal("l0"), l1:getVal("l1"), l2:getVal("l2")});
+  var box = document.getElementById("out");
+  box.className = "out " + v.cls;
+  box.innerHTML = '<span class="code">' + v.code + '</span> —— ' + v.why;
+});
+</script>
+</body>
+</html>

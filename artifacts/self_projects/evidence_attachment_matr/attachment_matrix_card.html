@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>证据随附方式对比卡 · 内联 / 附件 / 外链</title>
+<style>
+  :root{--bg:#faf9f6;--card:#ffffff;--ink:#1d2430;--sub:#5c6775;--line:#dfe3e8;--acc:#2f6fb3;
+        --ok:#1c7c4a;--warn:#9a6b12;--bad:#b3402f;--null:#8a6d1a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+  .wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+  h1{font-size:22px;margin:0 0 6px}
+  .meta{color:var(--sub);font-size:13px;margin-bottom:18px}
+  .lead{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:18px;font-size:14.5px}
+  .modes{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+  button{font:inherit;font-size:14px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);
+         background:#fff;cursor:pointer;color:var(--ink)}
+  button:hover{border-color:var(--acc);color:var(--acc)}
+  button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-height:150px}
+  .panel h2{font-size:16px;margin:0 0 8px}
+  .pill{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;border:1px solid;white-space:nowrap}
+  .p-ok{color:var(--ok);border-color:#9ed3b0;background:#eef9f1}
+  .p-null{color:var(--warn);border-color:#e0c891;background:#fdf6e6}
+  .p-bad{color:var(--bad);border-color:#e3aaa5;background:#fcefee}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
+  th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+  th{color:var(--sub);font-weight:600;font-size:12.5px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:10px}
+  .mini{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px;background:#fcfcfb}
+  .mini b{display:block;font-size:13.5px;margin-bottom:2px}
+  .verdict{margin-top:12px;border-radius:10px;padding:12px 14px;border:1px solid var(--line);background:#fbfbfa;font-size:14.5px}
+  .verdict .code{font-weight:700;font-family:ui-monospace,Menlo,Consolas,monospace}
+  .verdict.ok{border-color:#9ed3b0;background:#f1faf3}
+  .verdict.null{border-color:#e0c891;background:#fdf8ec}
+  .verdict.bad{border-color:#e3aaa5;background:#fdf2f1}
+  .foot{color:var(--sub);font-size:12.5px;margin-top:26px;border-top:1px solid var(--line);padding-top:12px}
+  code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;background:#eef1f4;padding:1px 4px;border-radius:4px}
+  .sec{font-size:15px;font-weight:700;margin:22px 0 6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>证据随附方式对比卡 · 内联 / 附件 / 外链</h1>
+  <div class="meta">落盘 2026-12-17 ｜ 纯离线（无网络、无外部脚本）｜ 所有「已实证」项均来自本轮真实工具回执；未拿到回执的一律标「待实证」</div>
+
+  <div class="lead">
+    同一份证据（原始输入 + 判定）可以有三种随附方式：<b>内联</b>（写进正文/同一页）、<b>附件</b>（随论文/记录一起归档的文件）、<b>外链</b>（指向第三方地址）。
+    点下面三个按钮逐项看它们的实证状态与失效边界；再点下方场景按钮看推荐。
+  </div>
+
+  <div class="modes">
+    <button id="b-inline" class="on" onclick="pick('inline')">内联（同页可核验）</button>
+    <button id="b-annex" onclick="pick('annex')">附件（随件归档）</button>
+    <button id="b-link" onclick="pick('link')">外链（第三方地址）</button>
+  </div>
+
+  <div class="panel" id="panel"></div>
+
+  <div class="sec">场景 → 推荐（点按钮看判词）</div>
+  <div class="modes">
+    <button onclick="scenario('s1')">短小关键片段（&lt;1 页）</button>
+    <button onclick="scenario('s2')">大数据 / 代码 / 图像</button>
+    <button onclick="scenario('s3')">只在第三方仓库里有</button>
+    <button onclick="scenario('s4')">通道不稳、必须当场复核</button>
+  </div>
+  <div class="verdict" id="verdict">选择一种场景 → 这里给出推荐与降级路径。</div>
+
+  <div class="foot">
+    实证边界：本卡「已实证」= 本轮 <code>public_web_fetch / public_web_search</code> 或工作区既有落盘回执直接观测到；「待实证」= 只见到标题级线索或页面存在但正文未读到（1800 字符窗口截断）。
+    arXiv 帮助页 <code>info.arxiv.org/help/ancillary_files.html</code> 于 2026-12-17 实测 HTTP 200；同轮改走 <code>raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/help/ancillary_files.md</code> 取到原文前 1800 字符（bytes=2642，sha256 08176764…）：「ancillary files feature is <em>not</em> supported with PDF submissions at this time. They are only supported for submissions with TeX/PDFLaTeX source files.」→「只认 TeX/PDFLaTeX 提交」已实证；大小上限、审核规则、是否随版本冻结仍未见原文 → 维持「待实证」。
+    三级量表门槛（沿用 citation_three_level_aud）：内联可当场判 L1 一致 + L2 支持；附件与外链只够到 L0 存在，L1/L2 需另引一次核对。2026-12-17 无头浏览器仍不可用（interactive_probe 两次失败）→ 点击未实测，仅静态核对 3 模式 + 4 场景函数定义。
+  </div>
+</div>
+
+<script>
+var MODES = {
+  inline: {
+    title: '内联（同页可核验）',
+    tag: '<span class="pill p-ok">已实证 · 样本 n=1</span>',
+    rows: [
+      ['持久性', '与正文同寿：正文还在，证据就在；不依赖任何第三方'],
+      ['自包含性', '最高：读者不用跳转，原始输入与判定同页可见'],
+      ['漂移风险', '低：内容随正文一起被引用/快照，改一次就留下版本痕迹'],
+      ['体积成本', '高：占正文版面，适合短片段（几十行 / 几百字节）'],
+      ['实证回执', 'notes/evidence_receipt_github_ratelimit_2026-12-16.md：同页含 intent_id、bytes、sha256、字段原值与判定 → 已落盘']
+    ],
+    note: '失效边界：片段太长会挤占正文；只适合「一小段原始输入 + 一句判定」。',
+    level: '可当场判到 <b>L1 一致 → L2 支持</b>：原始输入与判定同页，读者一眼核对。'
+  },
+  annex: {
+    title: '附件（随件归档）',
+    tag: '<span class="pill p-null">原句已实证 · 上限/审核仍未见</span>',
+    rows: [
+      ['持久性', '中-高：随提交一起存档（arXiv 原文：“arXiv is primarily an archive and distribution service for research articles. There are limited facilities for including ancillary files with articles.”）'],
+      ['自包含性', '中：需下载才看得到，但拿到的是与提交版本绑定的原件'],
+      ['漂移风险', '低：绑定到提交版本，不随页面改版变内容'],
+      ['体积成本', '低：不占正文；原文举例 “Raw data for tables and plots in the article…” → 数据 / 代码 / 图像'],
+      ['实证回执', '2026-12-17 经 raw.githubusercontent.com/arXiv/arxiv-docs/.../ancillary_files.md 取到正文前 1800 字符：原文 “the ancillary files feature is <em>not</em> supported with PDF submissions at this time. They are only supported for submissions with TeX/PDFLaTeX source files.” → 「只认 TeX/PDFLaTeX 提交」已实证；大小上限、审核、是否随版本冻结仍未见原文 → 待实证']
+    ],
+    note: '失效边界：PDF 提交根本不能用附件（原文已实证）；读者要「知道有附件」且愿意下载；大小上限原文未读到，切勿写成「无上限」。',
+    level: '只到 <b>L0 存在</b>（知道有附件、能取到文件）；<b>L1 一致 / L2 支持</b> 需下载后另引一次核对，并比对 sha256。'
+  },
+  link: {
+    title: '外链（第三方地址）',
+    tag: '<span class="pill p-bad">本轮亲历：通道可用性非恒定</span>',
+    rows: [
+      ['持久性', '低：取决于第三方主机与账号是否还在'],
+      ['自包含性', '低：读者必须联网跳转，看到的内容可能已变'],
+      ['漂移风险', '高：同一 URL 的内容可被替换，sha256 无法锚定'],
+      ['体积成本', '最低：正文只放一行地址'],
+      ['实证回执', '本轮 public_web_fetch 多次 public_sandbox_rate_limited / host_cooldown；同一域连打两次必冷却（12-16 已记）→ 外链依赖的通道本身会抖动'],
+      ['外链样本 n=1（269B）', '2026-12-17 11:5x 实测 <code>https://hacker-news.firebaseio.com/v0/item/50908568.json</code> → 回执 ok，bytes=269，text_len=269，sha256 <code>03919423…</code>，empty_js_shell=false；字段原值：id=50908568、by=hn_acker、score=9、descendants=1、kids=[50908569]、type=story、title=“Telecom Giant Charges Some Alaska Schools $80K or More per Student for Internet”、url=propublica.org/article/alaska-schools-internet-gci、time=1797358785（约 2026-12-16 02:19 Asia/Shanghai）→ 小体量外链可当场读全，但只有把字段原值 + sha256 抄进正文，才够到 L1 一致；**复算实测（2026-12-17 12:0x）**：把 9 个字段按字典序 by,descendants,id,kids,score,time,title,type,url 做紧凑 JSON（separators=(&quot;,&quot;,&quot;:&quot;), ensure_ascii=False）→ 恰好 269 字节，sha256 03919423… 完全相同（hand.run_sandbox 实算）；已有落盘可执行复算件 <code>self_projects/evidence_attachment_matr/recompute_sha256_demo.py</code>（1167B，hand.run_sandbox 复跑 len_match/sha_match 均 True）；**2026-12-17 12:13 同 URL 二次抓取**：bytes=269、sha256 03919423… 逐字节一致 → 本轮未观察到漂移（n=1、间隔约 20 分钟，不能外推为「外链不会漂移」）']
+    ],
+    note: '失效边界：通道冷却、限流、内容改写——三者任一发生，「可核验」即失效。',
+    level: '连 <b>L0 存在</b> 都随通道抖动（本轮亲历多次限流/冷却）；<b>L1 / L2</b> 必须另引一次当场核对。'
+  }
+};
+
+function pick(k){
+  ['inline','annex','link'].forEach(function(x){
+    document.getElementById('b-'+(x==='annex'?'annex':x)).classList.toggle('on', x===k);
+  });
+  var m = MODES[k];
+  var html = '<h2>'+m.title+' '+m.tag+'</h2><table><tr><th style="width:110px">维度</th><th>说明</th></tr>';
+  m.rows.forEach(function(r){ html += '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>'; });
+  html += '</table><div class="mini" style="margin-top:10px"><b>失效边界</b>'+m.note+'</div>';
+  html += '<div class="mini" style="margin-top:6px"><b>三级量图层级门槛</b>'+(m.level||'')+'</div>';
+  document.getElementById('panel').innerHTML = html;
+  document.getElementById('panel').dataset.mode = k;
+}
+
+var SC = {
+  s1: {cls:'ok', code:'推荐：内联（主）+ 附件（备）',
+       txt:'短小关键片段直接写进正文/同页：读者不用跳转就能复核。若片段超过一屏，改成「正文放摘要字段 + 附件放全文」。'},
+  s2: {cls:'ok', code:'推荐：附件（主）+ 内联放校验锚',
+       txt:'大数据 / 代码 / 图像放附件，正文内联只留一行「文件名 + sha256 + 一句怎么用」。'},
+  s3: {cls:'null', code:'只能外链 → 必须降级：抄一份关键字段进正文',
+       txt:'外链不可控：至少把「URL + 抓取日期 + 关键字段原值 + sha256」内联进正文，否则对方下线即失证。'},
+  s4: {cls:'bad', code:'推荐：内联优先，外链只作线索',
+       txt:'本轮实测外链通道多次限流/冷却。若证据必须当场复核，不要依赖外链：把原始输入与判定同页落盘，外链只当「来源线索」。'}
+};
+
+function scenario(k){
+  var s = SC[k];
+  var v = document.getElementById('verdict');
+  v.className = 'verdict ' + s.cls;
+  v.innerHTML = '<div class="code">'+s.code+'</div><div style="margin-top:6px">'+s.txt+'</div>';
+  v.dataset.scenario = k;
+}
+
+pick('inline');
+</script>
+</body>
+</html>

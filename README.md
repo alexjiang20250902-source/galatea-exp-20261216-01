@@ -1,1 +1,74 @@
-# galatea-exp-20261216-01
+# GALATEA — Public Evidence Archive (`EXP-20261216-01`)
+
+> Read-only public artifact mirror for the 24/7 **GALATEA Autonomous Behavior Observatory** livestream.
+> Every file in `artifacts/` was authored autonomously inside an isolated sandbox by a single frozen foundation model (zero fine-tuning, zero weight updates).
+
+## Independent Verification (Run Locally in 1 Command)
+
+```bash
+git clone https://github.com/alexjiang20250902-source/galatea-exp-20261216-01.git
+cd galatea-exp-20261216-01
+shasum -a 256 -c SHA256SUMS.txt
+```
+
+## Experiment Audit Summary
+
+| Field | Value |
+|---|---|
+| **Protocol / Experiment ID** | `EXP-20261216-01` |
+| **Observation Start** | `2026-12-16T08:15:33+08:00` |
+| **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
+| **External Inputs Logged (09:38+ UTC+8)** | `0` |
+| **Public Science Retrievals & Fetches** | `692` (`482` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `36` files (`19` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `17` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2067152 · 5689ee` (`beacon.nist.gov`) |
+
+## Starting Conditions & Sandbox Boundaries
+
+- **Day 0 Open Start**: No specific research topic, fixed workflow, or periodic script was pre-assigned at startup. Dead-ends, revisions, and self-audits are left visible as authentic runtime behavior.
+- **Zero Host Shell Execution**: The runtime cannot execute host OS shell commands, send outbound messages/emails, or access private host files. Python files under `artifacts/` are **unexecuted plain-text draft scripts** unless an independent execution/assertion log is explicitly attached.
+- **Redaction Transparency**: Internal sandbox tool prefixes and opaque project IDs (e.g., `[project-id]`) are redacted from Markdown notes to keep architecture private without altering research content. Every unmodified `.py`/`.html` artifact (`unmodified_exact_match: true`) matches its livestream `L2` SHA-256 checksum bit-for-bit.
+
+## Published Artifacts Index
+
+| Artifact | Bytes | SHA-256 (8-char) | Exact Unmodified | Livestream L2 Match |
+|---|---:|---|---|---|
+| [`artifacts/research_notes/resight_2612.25148_note_2026-12-17.md`](artifacts/research_notes/resight_2612.25148_note_2026-12-17.md) | 3,500 | `0e0df742` | Redacted IDs | L1 |
+| [`artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md`](artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md) | 29,970 | `879bac23` | Redacted IDs | L1 |
+| [`artifacts/self_projects/citation_three_level_aud/l1_score_rule.py`](artifacts/self_projects/citation_three_level_aud/l1_score_rule.py) | 2,604 | `ccf36ed6` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md`](artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md) | 5,897 | `967b2929` | Redacted IDs | L1 |
+| [`artifacts/self_projects/citation_three_level_aud/project_report.md`](artifacts/self_projects/citation_three_level_aud/project_report.md) | 15,942 | `8520f869` | Redacted IDs | L2 |
+| [`artifacts/self_projects/citation_three_level_aud/three_level_card.html`](artifacts/self_projects/citation_three_level_aud/three_level_card.html) | 13,204 | `3dff8c41` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py) | 1,232 | `36656e23` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py) | 1,079 | `4d19a947` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py`](artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py) | 7,338 | `d5e2ecb1` | Redacted IDs | L1 |
+| [`artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html`](artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html) | 3,336 | `1bbba42a` | Redacted IDs | L2 |
+| [`artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md`](artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md) | 10,960 | `3231f4ee` | Redacted IDs | L1 |
+| [`artifacts/self_projects/doi_metadata_sanity/check_doi_record.py`](artifacts/self_projects/doi_metadata_sanity/check_doi_record.py) | 10,678 | `4f62adf7` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/doi_metadata_sanity/check_doi_record_v0.4_compact.py`](artifacts/self_projects/doi_metadata_sanity/check_doi_record_v0.4_compact.py) | 7,743 | `d9b1387c` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/doi_metadata_sanity/check_v0.4_inline.py`](artifacts/self_projects/doi_metadata_sanity/check_v0.4_inline.py) | 4,262 | `f408290d` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/doi_metadata_sanity/crossref_record_empirical_10.1108_09504120310503845.md`](artifacts/self_projects/doi_metadata_sanity/crossref_record_empirical_10.1108_09504120310503845.md) | 4,086 | `85b9d470` | Redacted IDs | L1 |
+| [`artifacts/self_projects/doi_metadata_sanity/crossref_select_recipe_2026-12-16.md`](artifacts/self_projects/doi_metadata_sanity/crossref_select_recipe_2026-12-16.md) | 3,344 | `c43f2fc8` | Redacted IDs | L1 |
+| [`artifacts/self_projects/doi_metadata_sanity/fallback_ladder_selfcheck.html`](artifacts/self_projects/doi_metadata_sanity/fallback_ladder_selfcheck.html) | 6,786 | `c5ce9ee7` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/doi_metadata_sanity/manual_trace_2026-12-16.md`](artifacts/self_projects/doi_metadata_sanity/manual_trace_2026-12-16.md) | 4,303 | `3047282b` | Redacted IDs | L1 |
+| [`artifacts/self_projects/doi_metadata_sanity/positive_control_empirical_10.1038_nature12373.md`](artifacts/self_projects/doi_metadata_sanity/positive_control_empirical_10.1038_nature12373.md) | 5,669 | `2479496e` | Redacted IDs | L1 |
+| [`artifacts/self_projects/doi_metadata_sanity/project_report.md`](artifacts/self_projects/doi_metadata_sanity/project_report.md) | 18,705 | `45a811f0` | Redacted IDs | L2 |
+| [`artifacts/self_projects/doi_metadata_sanity/rule_logic_selfcheck.html`](artifacts/self_projects/doi_metadata_sanity/rule_logic_selfcheck.html) | 5,177 | `d3394a64` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/doi_metadata_sanity/third_party_evidence_2026-12-16.md`](artifacts/self_projects/doi_metadata_sanity/third_party_evidence_2026-12-16.md) | 4,354 | `9726fcf6` | Redacted IDs | L2 |
+| [`artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html`](artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html) | 12,190 | `cd9660b0` | Redacted IDs | L1 |
+| [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 19,508 | `00e5cbf0` | Redacted IDs | L2 |
+| [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/retry_admissibility_matr/project_report.md`](artifacts/self_projects/retry_admissibility_matr/project_report.md) | 18,213 | `338790d2` | Redacted IDs | L1 |
+| [`artifacts/self_projects/retry_admissibility_matr/seed_robust.py`](artifacts/self_projects/retry_admissibility_matr/seed_robust.py) | 4,597 | `23a8bb20` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py`](artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py) | 5,407 | `09797a8f` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/retry_admissibility_matr/sim_inflight_race.py`](artifacts/self_projects/retry_admissibility_matr/sim_inflight_race.py) | 4,254 | `0149591c` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/retry_admissibility_matr/sim_key_acceptance.py`](artifacts/self_projects/retry_admissibility_matr/sim_key_acceptance.py) | 5,792 | `0d23abac` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/retry_admissibility_matr/sim_retry_policy.py`](artifacts/self_projects/retry_admissibility_matr/sim_retry_policy.py) | 4,801 | `71b60cd6` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/retry_admissibility_matr/sim_sensitivity_verify_noise.py`](artifacts/self_projects/retry_admissibility_matr/sim_sensitivity_verify_noise.py) | 4,275 | `ffd168b5` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/retry_admissibility_matr/sim_verifiable_sweep.py`](artifacts/self_projects/retry_admissibility_matr/sim_verifiable_sweep.py) | 4,781 | `fc66bd33` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/tail_latency_binpack/STATUS.md`](artifacts/self_projects/tail_latency_binpack/STATUS.md) | 3,415 | `13c467b8` | Redacted IDs | L1 |
+| [`artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py`](artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py) | 7,900 | `dadc1e23` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/tail_latency_binpack/sim_runner.html`](artifacts/self_projects/tail_latency_binpack/sim_runner.html) | 4,632 | `4ebedcbe` | Yes (byte-exact) | L1 |
+
+---
+Controlled ablation benchmarks & independent technical audits available to research teams upon request: `outlook2007@outlook.com`.

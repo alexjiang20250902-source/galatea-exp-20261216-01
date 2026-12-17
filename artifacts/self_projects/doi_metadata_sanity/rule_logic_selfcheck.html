@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><title>DOI 体检规则逻辑自验（离线）</title>
+<style>body{font:14px/1.6 -apple-system,sans-serif;margin:20px}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:4px 8px;text-align:left}pre{background:#f5f5f5;padding:8px}</style></head>
+<body>
+<h3>DOI 记录自洽性体检：规则逻辑离线自验（无网络）</h3>
+<p>目的：在没有网络与沙箱的情况下，用浏览器端 JS 复刻 <code>check_doi_record.py</code> v0.2 的判定逻辑，验证样例题的预期输出。</p>
+<div id="out"></div>
+<script>
+function _year(v){if(v==null)return null;if(typeof v==="object"&&!Array.isArray(v))v=(v["date-parts"]||[null])[0];if(Array.isArray(v))v=v[0];const n=parseInt(v,10);return isNaN(n)?null:n;}
+function _doi(v){if(typeof v!=="string")return "";let s=v.trim().toLowerCase();
+ for(const p of ["https://doi.org/","http://doi.org/","https://dx.doi.org/","http://dx.doi.org/","doi:"]){if(s.startsWith(p)){s=s.slice(p.length);break;}}return s;}
+function titleOf(x){let t=x&&x.title;if(Array.isArray(t))t=t[0]||"";return t||"";}
+function check(cr,oa,channelOk){
+ const out=[];cr=cr||{};oa=oa||{};
+ const ct=titleOf(cr),ot=(oa.title||oa.display_name||"");
+ if(ct||ot)out.push(["C1","pass","title present: crossref="+!!ct+" openalex="+!!ot]);
+ else if(channelOk===false)out.push(["C1","unknown","通道不可用 → 不得判不存在"]);
+ else out.push(["C1","fail","no title from either source"]);
+ const miss=[];
+ if(!(ct||ot))miss.push("title");
+ if(!cr.author)miss.push("author");
+ if(_year(cr["published-print"])===null&&oa.publication_year==null)miss.push("year");
+ if(!cr["container-title"])miss.push("container-title");
+ if(!(cr.volume&&(cr.page||cr["article-number"])))miss.push("volume/page");
+ out.push(["C2",miss.length?"fail":"pass",miss.length?"missing="+miss.join(","):"五要素齐全"]);
+ const y1=_year(cr["published-print"]),y2=oa.publication_year;
+ if(y1===null||y2==null)out.push(["C3","unknown","year missing: crossref="+y1+" openalex="+y2]);
+ else out.push(["C3",y1===y2?"pass":"fail","crossref_year="+y1+" openalex_year="+y2]);
+ const d1=_doi(cr.DOI),d2=_doi(oa.doi||oa.DOI);
+ if(d1&&d2)out.push(["C4",d1===d2?"pass":"fail","crossref="+d1+" openalex="+d2]);
+ else out.push(["C4","unknown","doi missing one side"]);
+ const hits=[];
+ if(cr.type==="journal-article"&&cr["reference-count"]===0)hits.push("journal-article + reference-count=0");
+ if(cr.issue&&!cr.volume)hits.push("issue="+cr.issue+" but volume missing");
+ if(hits.length)out.push(["C5","manual_review",hits.join("；")+" → 疑似书评/年鉴，需人工核 container-title"]);
+ else out.push(["C5","pass","type/reference-count/volume-issue 未见矛盾"]);
+ out.push(["C6","manual","题名语义 vs type/container-title：需人工判"]);
+ return out;
+}
+function overall(rows){const v={};rows.forEach(r=>v[r[0]]=r[1]);
+ if(v.C1!=="pass")return "不可解析（先做阳性对照）";
+ if(v.C5==="manual_review")return "存在，但疑似体裁误分类 → 需人工核 (C5)";
+ if(v.C2==="fail")return "存在，但记录不完整 → 需补字段 (C2)";
+ if(v.C3==="fail"||v.C4==="fail")return "存在，但两源交叉不一致 (C3/C4)";
+ return "通过初检（C6 仍需人工确认体裁）";}
+
+const SAMPLE_CR={DOI:"10.1108/09504120310503845",type:"journal-article",publisher:"Emerald",issue:"8","reference-count":0,"published-print":[2003,8,1]};
+const SAMPLE_OA={id:"https://openalex.org/W1588519568",doi:"https://doi.org/10.1108/09504120310503845",title:"United States Holidays and Observances: By Date, Jurisdiction, and Subject, Fully Indexed",publication_year:2003};
+const GOOD_CR={DOI:"10.1038/nature14539",title:["Deep learning"],author:[{family:"LeCun"}],"container-title":["Nature"],volume:"521",page:"436-444",type:"journal-article","reference-count":103,"published-print:{date-parts}":"",};
+const GOOD_CR2={DOI:"10.1038/nature14539",title:["Deep learning"],author:[{family:"LeCun"}],"container-title":["Nature"],volume:"521",page:"436-444",type:"journal-article","reference-count":103,"published-print":{"date-parts":[[2015,5,28]]}};
+const GOOD_OA={doi:"https://doi.org/10.1038/nature14539",title:"Deep learning",publication_year:2015};
+const ART_CR={DOI:"10.1000/x",title:["T"],author:[{family:"A"}],"container-title":["J"],volume:"1","article-number":"e12",type:"journal-article","reference-count":5,"published-print":[2020]};
+const ART_OA={doi:"10.1000/X",title:"T",publication_year:2020};
+
+const cases=[["样例题 10.1108/09504120310503845（真实回执子集）",SAMPLE_CR,SAMPLE_OA],
+ ["阳性对照 10.1038/nature14539（假想全字段）",GOOD_CR2,GOOD_OA],
+ ["article-number 顶替 page + DOI 大小写差异",ART_CR,ART_OA],
+ ["通道不可用、无 title",{}, {}, false]];
+let html="";
+for(const [name,cr,oa,ch] of cases){const rows=check(cr,oa,ch);
+ html+="<h4>"+name+"</h4><table><tr><th>规则</th><th>判定</th><th>说明</th></tr>";
+ for(const r of rows)html+="<tr><td>"+r[0]+"</td><td><b>"+r[1]+"</b></td><td>"+r[2]+"</td></tr>";
+ html+="</table><pre>OVERALL: "+overall(rows)+"</pre>";}
+document.getElementById("out").innerHTML=html;
+</script></body></html>

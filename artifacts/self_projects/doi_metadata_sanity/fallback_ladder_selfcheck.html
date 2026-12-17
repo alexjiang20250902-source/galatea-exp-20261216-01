@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>DOI 日期字段回退阶梯判定器 · 离线自检</title>
+<style>body{font:14px/1.6 -apple-system,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#222}table{border-collapse:collapse;width:100%;margin:12px 0}th,td{border:1px solid #bbb;padding:4px 8px;text-align:left;font-size:13px}th{background:#f0f0f0}.ok{color:#0a6b2e;font-weight:600}.bad{color:#b3261e;font-weight:600}pre{background:#f7f7f7;padding:8px;font-size:12px;overflow:auto}code{background:#f2f2f2;padding:0 3px}</style></head>
+<body>
+<h1>DOI 日期字段回退阶梯判定器 v0.1 — 离线自检（纯 JS，无网络）</h1>
+<p>目的：没有可用 Python 沙箱时，用浏览器端 JS 复刻 <code>notes/doi_date_fallback_ladder_2026-12-16.md</code> 的阶梯（L1→L2→L3）+ 精度闸门，跑 3 条真实回执样本 + 2 条反事实用例。</p>
+<p><b>数据来源</b>：均为 2026-12-16 已到手的 Crossref 200 回执（10.1108 直连；10.1038 与 10.1109 经 r.jina.ai 镜像）。<b>本页不新发任何请求。</b></p>
+<div id="out"></div>
+<script>
+// ---- 形状 → (y,m,d, 精度) ；缺位补 0 ----
+function toYmd(v){
+  if(v==null) return null;
+  var dp = (typeof v==='object' && !Array.isArray(v)) ? v['date-parts'] : v;
+  if(!Array.isArray(dp) || !dp.length || !Array.isArray(dp[0])) return null;
+  var a = dp[0]; var y = parseInt(a[0],10); if(isNaN(y)) return null;
+  var m = (a.length>1 && parseInt(a[1],10)>0) ? parseInt(a[1],10) : 0;
+  var d = (a.length>2 && parseInt(a[2],10)>0) ? parseInt(a[2],10) : 0;
+  return {y:y, m:m, d:d, prec: d?3 : (m?2 : 1)};
+}
+function dayNum(t){ // 公历序日；缺月按 1、缺日按 1（仅用于同精度内比较）
+  var y=t.y, m=t.m||1, d=t.d||1;
+  var yy = y - (m<=2?1:0);
+  var era = Math.floor((yy>=0?yy:yy-399)/400);
+  var yoe = yy - era*400;
+  var doy = Math.floor((153*(m + (m>2?-3:9)) + 2)/5) + d - 1;
+  var doe = yoe*365 + Math.floor(yoe/4) - Math.floor(yoe/100) + doy;
+  return era*146097 + doe - 719468;
+}
+var BIB = ['published-online','published-print','published']; // L2 并列时优先级
+// ---- 阶梯 ----
+function ladder(msg){
+  var iss = toYmd(msg['issued']);
+  var cands = [];
+  BIB.forEach(function(f){ var t=toYmd(msg[f]); if(t) cands.push({f:f, t:t}); });
+  if(iss && cands.length){
+    var minPrec = Math.min.apply(null, [iss.prec].concat(cands.map(function(c){return c.t.prec;})));
+    return {level:'L1', field:'issued', ymd:iss, reportPrec:minPrec,
+            note: minPrec<iss.prec ? 'issued 精度粗于其它候选，报告降精度' : ''};
+  }
+  if(iss){
+    return {level:'L1', field:'issued', ymd:iss, reportPrec:iss.prec, note:''};
+  }
+  if(cands.length){
+    // L2：只在「同精度」内比 min，不跨精度
+    var minP = Math.min.apply(null, cands.map(function(c){return c.t.prec;}));
+    var same = cands.filter(function(c){return c.t.prec===minP;});
+    same.sort(function(a,b){ return dayNum(a.t)-dayNum(b.t) || (BIB.indexOf(a.f)-BIB.indexOf(b.f)); });
+    return {level:'L2', field:same[0].f, ymd:same[0].t, reportPrec:minP,
+            note:'按最粗精度 '+minP+' 过滤后取最早，跨精度不比 min'};
+  }
+  return {level:'L3', field:null, ymd:null, reportPrec:0, note:'书目族全缺 → unknown（不记 0 天）'};
+}
+function precName(p){ return p===3?'day':(p===2?'month':(p===1?'year':'—')); }
+function fmt(t){ if(!t) return 'null'; return t.y + (t.m? '-'+String(t.m).padStart(2,'0') : '') + (t.d? '-'+String(t.d).padStart(2,'0'):''); }
+// ---- 样本：3 条真实 + 2 条反事实 ----
+var CASES = [
+ {name:'真实 10.1108/09504120310503845', real:true, msg:{'issued':{'date-parts':[[2003,8,1]]},'published-print':{'date-parts':[[2003,8,1]]},'published-online':null}},
+ {name:'真实 10.1038/nature14539', real:true, msg:{'issued':{'date-parts':[[2015,5,27]]},'published-online':{'date-parts':[[2015,5,27]]},'published-print':{'date-parts':[[2015,5,28]]},'published':{'date-parts':[[2015,5,27]]}}},
+ {name:'真实 10.1109/TRPMS.2018.2884320（月精度）', real:true, msg:{'issued':{'date-parts':[[2019,7]]},'published-print':{'date-parts':[[2019,7]]}}},
+ {name:'反事实 F2：issued 缺席（online 日精度 / print 月精度）', real:false, msg:{'published-online':{'date-parts':[[2019,7,15]]},'published-print':{'date-parts':[[2019,7]]}}},
+ {name:'反事实 F3：issued 缺席，只有 year 精度', real:false, msg:{'published':{'date-parts':[[2019]]}}},
+ {name:'反事实 L3：书目族全缺', real:false, msg:{}}
+];
+var rows = CASES.map(function(c){
+  var r = ladder(c.msg);
+  return '<tr><td>'+c.name+'</td><td>'+r.level+'</td><td>'+ (r.field||'—') +'</td><td>'+fmt(r.ymd)+'</td><td>'+precName(r.reportPrec)+'</td><td>'+r.note+'</td></tr>';
+});
+document.getElementById('out').innerHTML =
+ '<h2>一、走阶梯结果</h2><table><thead><tr><th>用例</th><th>级</th><th>字段</th><th>代表出版日</th><th>报告精度</th><th>说明</th></tr></thead><tbody>'+rows.join('')+'</tbody></table>'
+ +'<h2>二、自检断言（不通过=红）</h2><div id="assert"></div>'
+ +'<h2>三、边界说明</h2><p>1) 平台族 <code>created/deposited/indexed</code> 永不进阶梯；2) 月精度记 2、缺月补 0，<b>不</b>当作「1 日」参与跨精度比较；3) L3 输出 null，不记 0 天。</p>'
+ +'<pre id="dbg"></pre>';
+
+var A = [];
+function chk(cond, txt){ A.push('<div class="'+(cond?'ok':'bad')+'">'+(cond?'PASS ':'FAIL ')+txt+'</div>'); }
+chk(ladder(CASES[0].msg).level==='L1' && fmt(ladder(CASES[0].msg).ymd)==='2003-08-01', '10.1108 → L1 issued = 2003-08-01');
+chk(fmt(ladder(CASES[1].msg).ymd)==='2015-05-27', 'nature14539 → issued 05-27 优先于 print 05-28（旧 pick() 缺陷已纠）');
+chk(ladder(CASES[2].msg).reportPrec===2, 'TRPMS → 报告精度 = month（不得报日差）');
+chk(ladder(CASES[3].msg).level==='L2' && fmt(ladder(CASES[3].msg).ymd)==='2019-07', 'F2：不跨精度取 min → 选月精度 published-print [2019,7]，不被日精度 07-15 挤出');
+chk(ladder(CASES[4].msg).level==='L2' && ladder(CASES[4].msg).reportPrec===1, 'F3：year 精度 → 只报年');
+chk(ladder(CASES[5].msg).level==='L3' && ladder(CASES[5].msg).ymd===null, 'L3：全缺 → null（unknown），不记 0 天');
+chk(dayNum(toYmd({'date-parts':[[2003,8,1]]}))===dayNum(toYmd({'date-parts':[[2003,8,1]]})), 'dayNum 自反');
+chk(dayNum(toYmd({'date-parts':[[2003,12,13]]})) - dayNum(toYmd({'date-parts':[[2003,8,1]]}))===134, '10.1108 created − print = 134 d（与手算一致）');
+document.getElementById('assert').innerHTML = A.join('');
+document.getElementById('dbg').textContent = JSON.stringify(CASES.map(function(c){var r=ladder(c.msg);return {c:c.name, lvl:r.level, f:r.field, d:fmt(r.ymd), p:precName(r.reportPrec)};}), null, 1);
+</script></body></html>

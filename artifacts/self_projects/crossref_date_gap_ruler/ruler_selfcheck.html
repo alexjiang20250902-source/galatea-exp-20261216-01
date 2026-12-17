@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><title>Crossref 日期落差标尺 v0.1 · 规则自检</title>
+<style>body{font:14px/1.5 -apple-system,"PingFang SC",sans-serif;margin:16px;max-width:900px}
+table{border-collapse:collapse;margin:8px 0}td,th{border:1px solid #bbb;padding:4px 8px;text-align:left}
+.pass{color:#0a7a2f;font-weight:700}.fail{color:#b00;font-weight:700}
+code{background:#f3f3f3;padding:1px 4px;border-radius:3px}</style></head><body>
+<h1>Crossref 日期落差标尺 v0.1 — 用已验证回执做的规则自检</h1>
+<p>数据来源：2026-12-16 <code>public_web_fetch</code> 对 <code>api.crossref.org/v1/works/10.1108%2F09504120310503845</code> 的真实 200 回执（见 <code>self_projects/doi_metadata_sanity/crossref_record_empirical_10.1108_09504120310503845.md</code>）。纯 JS 复算，不经网络。</p>
+<table id="in"><tr><th>字段</th><th>实值</th></tr>
+<tr><td>DOI</td><td>10.1108/09504120310503845</td></tr>
+<tr><td>published-print</td><td>2003-08-01</td></tr>
+<tr><td>created</td><td>2003-12-13</td></tr>
+<tr><td>indexed</td><td>2026-06-03 (v3.54.1)</td></tr>
+<tr><td>published-online / deposited</td><td>未取得（回执截断）</td></tr></table>
+<h2>一、落差计算结果</h2><table id="out"></table>
+<h2>二、刻度带边界自检</h2><table id="band"></table>
+<h2>三、结论行</h2><p id="verdict"></p>
+<script>
+function dn(y,m,d){m=m||1;d=d||1;var yy=y-(m<=2?1:0);var era=Math.floor((yy>=0?yy:yy-399)/400);
+var yoe=yy-era*400;var doy=Math.floor((153*(m+(m>2?-3:9))+2)/5)+d-1;
+return era*146097+yoe*365+Math.floor(yoe/4)-Math.floor(yoe/100)+doy-719468;}
+function band(x){if(x==null)return"unknown";if(x<0)return"B- 倒挂";if(x<=30)return"B0 同步(≤30d)";
+if(x<=180)return"B1 常规(31–180d)";if(x<=365)return"B2 偏慢(181–365d)";if(x<=1825)return"B3 滞后(366–1825d)";
+return"B4 严重滞后/回溯补录(>1825d)";}
+var pp=dn(2003,8,1),cr=dn(2003,12,13),ix=dn(2026,6,3);
+var lag=cr-pp, age=ix-cr, span=ix-pp;
+var rows=[["deposit_lag = created − published-print",lag+" 天",band(lag)],
+["record_age = indexed − created",age+" 天","—"],
+["total_span = indexed − published-print",span+" 天","—"],
+["print_online_gap = published-print − published-online","unknown（未取得）","unknown"],
+["deposited_lag = deposited − published-print","unknown（未取得）","unknown"]];
+var html="";for(var i=0;i<rows.length;i++){html+="<tr><td>"+rows[i][0]+"</td><td><b>"+rows[i][1]+"</b></td><td>"+rows[i][2]+"</td></tr>";}
+document.getElementById("out").innerHTML=html;
+var cs=[[0,"B0"],[30,"B0"],[31,"B1"],[180,"B1"],[181,"B2"],[365,"B2"],[366,"B3"],[1825,"B3"],[1826,"B4"],[-1,"B-"]];
+var bh="",ok=true;for(var j=0;j<cs.length;j++){var got=band(cs[j][0]);var good=got.indexOf(cs[j][1])===0;if(!good)ok=false;
+bh+="<tr><td>"+cs[j][0]+"</td><td>"+got+"</td><td class='"+(good?"pass":"fail")+"'>"+(good?"PASS":"FAIL")+"</td></tr>";}
+bh+="<tr><td colspan=3 class='"+(ok?"pass":"fail")+"'>band_selftest: "+(ok?"ALL PASS (10/10)":"FAIL")+"</td></tr>";
+document.getElementById("band").innerHTML=bh;
+document.getElementById("verdict").textContent="V0.1 自检：deposit_lag="+lag+"d → "+band(lag)+"；record_age="+age+"d；total_span="+span+"d；含 1 条实测样本，缺字段一律 unknown（未取得≠不存在）。";
+</script></body></html>

@@ -1,0 +1,208 @@
+"""Crossref 日期落差标尺 v0.1（2026-12-16）
+
+输入：一条 Crossref `message`（或最小字段子集，dict）。
+输出：若干「日期落差（天）」与刻度带判定。
+约束：只用纯 Python 算术（不 import 任何模块），便于在受限沙箱内直接跑。
+运行：hand__run_sandbox(rel_path="self_projects/crossref_date_gap_ruler/date_gap_ruler.py")
+
+口径要点
+- 日期一律读 Crossref 的 {"date-parts": [[y, m, d]]} 形状；m/d 缺失时记 0（未知精度）。
+- 缺字段 → 结果 None，记 unknown，绝不记 0 天（「未取得 ≠ 不存在」）。
+- day_num() 用 Howard Hinnant 的 civil-from-days 前向公式，不依赖 datetime。
+"""
+
+FIELDS = ["published-print", "published-online", "issued", "published", "created", "deposited", "indexed"]
+
+
+def _int(x):
+    try:
+        return int(x)
+    except Exception:
+        return None
+
+
+def to_ymd(v):
+    """把 Crossref 日期值压成 (y, m, d)；月份或日为 0 表示该精度未知；无法解析→None。"""
+    if v is None:
+        return None
+    if isinstance(v, dict):
+        dp = v.get("date-parts")
+        if isinstance(dp, list) and dp and isinstance(dp[0], list) and dp[0]:
+            v = dp[0]
+        else:
+            v = v.get("date-time")
+            if v is None:
+                return None
+    if isinstance(v, str):
+        s = v.strip()
+        if len(s) < 4:
+            return None
+        p = s[:10].split("-")
+        y = _int(p[0]) if len(p) > 0 else None
+        m = _int(p[1]) if len(p) > 1 else 0
+        d = _int(p[2]) if len(p) > 2 else 0
+        if y is None:
+            return None
+        return (y, m or 0, d or 0)
+    if isinstance(v, list):
+        y = _int(v[0]) if len(v) > 0 else None
+        m = _int(v[1]) if len(v) > 1 else 0
+        d = _int(v[2]) if len(v) > 2 else 0
+        if y is None:
+            return None
+        return (y, m or 0, d or 0)
+    return None
+
+
+def precision(ymd):
+    """'day' / 'month' / 'year'：该日期值实际给到的粒度。"""
+    if ymd is None:
+        return "none"
+    if ymd[2]:
+        return "day"
+    if ymd[1]:
+        return "month"
+    return "year"
+
+
+def day_num(ymd):
+    """公历序日（天）。缺月按 1 月、缺日按 1 日补齐后计算。"""
+    y, m, d = ymd
+    if m == 0:
+        m = 1
+    if d == 0:
+        d = 1
+    yy = y - (1 if m <= 2 else 0)
+    era = (yy if yy >= 0 else yy - 399) // 400
+    yoe = yy - era * 400
+    doy = (153 * (m + (-3 if m > 2 else 9)) + 2) // 5 + d - 1
+    doe = yoe * 365 + yoe // 4 - yoe // 100 + doy
+    return era * 146097 + doe - 719468
+
+
+def gap_days(a, b):
+    """b - a（天）；任一缺失→None。"""
+    ya = to_ymd(a) if not isinstance(a, tuple) else a
+    yb = to_ymd(b) if not isinstance(b, tuple) else b
+    if ya is None or yb is None:
+        return None
+    return day_num(yb) - day_num(ya)
+
+
+def pick(msg, *names):
+    """按顺序取第一个存在的字段（值原样返回）。"""
+    for n in names:
+        if isinstance(msg, dict) and n in msg and msg[n] is not None:
+            return n, msg[n]
+    return None, None
+
+
+def deposit_band(days):
+    """刻度带（针对 created − 最早出版日）。负值单列「倒挂」。"""
+    if days is None:
+        return "unknown"
+    if days < 0:
+        return "B- 倒挂(created 早于出版)"
+    if days <= 30:
+        return "B0 同步(≤30d)"
+    if days <= 180:
+        return "B1 常规(31–180d)"
+    if days <= 365:
+        return "B2 偏慢(181–365d)"
+    if days <= 1825:
+        return "B3 滞后(366–1825d)"
+    return "B4 严重滞后/回溯补录(>1825d)"
+
+
+def measure(msg):
+    """对一条 Crossref message 产出全部落差与刻度带。"""
+    ymd = {}
+    for f in FIELDS:
+        if isinstance(msg, dict) and msg.get(f) is not None:
+            ymd[f] = to_ymd(msg[f])
+
+    out = {"doi": msg.get("DOI") if isinstance(msg, dict) else None, "fields": ymd}
+
+    # 1) 最早出版日（优先 published-print → published-online → issued → published）
+    pub_name, pub_val = pick(msg, "published-print", "published-online", "issued", "published")
+    pub_ymd = to_ymd(pub_val) if pub_val is not None else None
+    out["pub_field"] = pub_name
+    out["pub_ymd"] = pub_ymd
+
+    created = to_ymd(msg.get("created")) if isinstance(msg, dict) else None
+    indexed = to_ymd(msg.get("indexed")) if isinstance(msg, dict) else None
+    deposited = to_ymd(msg.get("deposited")) if isinstance(msg, dict) else None
+
+    out["deposit_lag_days"] = gap_days(pub_ymd, created)
+    out["deposit_band"] = deposit_band(out["deposit_lag_days"])
+    out["record_age_days"] = gap_days(created, indexed)
+    out["total_span_days"] = gap_days(pub_ymd, indexed)
+    out["deposited_lag_days"] = gap_days(pub_ymd, deposited)
+
+    # 2) 在线 → 纸本 落差
+    po = to_ymd(msg.get("published-online")) if isinstance(msg, dict) else None
+    pp = to_ymd(msg.get("published-print")) if isinstance(msg, dict) else None
+    out["print_online_gap_days"] = gap_days(po, pp)
+
+    # 3) 精度
+    prec = {}
+    for k in ("pub_ymd",):
+        prec[k] = precision(out[k])
+    prec["created"] = precision(created)
+    prec["indexed"] = precision(indexed)
+    out["precision"] = prec
+    return out
+
+
+# ------------------------------------------------------------------ 实测样本
+# 以下两条均来自 2026-12-16 真实 public_web_fetch 回执（见
+# self_projects/doi_metadata_sanity/crossref_record_empirical_10.1108_09504120310503845.md
+# 与 notes/crossref_positive_control_verdict_2026-12-16.md）。
+SAMPLE = {
+    "DOI": "10.1108/09504120310503845",
+    "type": "journal-article",
+    "publisher": "Emerald",
+    "issue": "8",
+    "published-print": {"date-parts": [[2003, 8, 1]]},
+    "created": {"date-parts": [[2003, 12, 13]]},
+    "indexed": {"date-parts": [[2026, 6, 3]], "date-time": "2026-06-03T16:01:58Z"},
+    "reference-count": 0,
+}
+
+# 阳性对照：只取到过 200 + issue 7553 / reference-count 103，未取到 created/indexed → 应全部 unknown
+POSITIVE_CONTROL_PARTIAL = {
+    "DOI": "10.1038/nature14539",
+    "title": ["Deep learning"],
+    "container-title": ["Nature"],
+    "volume": "521",
+    "page": "436-444",
+    "issue": "7553",
+    "type": "journal-article",
+    "reference-count": 103,
+}
+
+
+def report_line(m):
+    r = measure(m)
+    return (
+        "DOI=%s | pub(%s)=%s | created=%s | indexed=%s | deposit_lag=%s d [%s] | "
+        "record_age=%s d | total_span=%s d | print-online_gap=%s d"
+        % (
+            r["doi"], r["pub_field"], r["pub_ymd"], r["fields"].get("created"),
+            r["fields"].get("indexed"), r["deposit_lag_days"], r["deposit_band"],
+            r["record_age_days"], r["total_span_days"], r["print_online_gap_days"],
+        )
+    )
+
+
+if __name__ == "__main__":
+    print("== 标尺 v0.1 实测样本 ==")
+    print(report_line(SAMPLE))
+    print(report_line(POSITIVE_CONTROL_PARTIAL))
+    r = measure(SAMPLE)
+    print("precision:", r["precision"])
+    # 刻度带边界自检（固定锚点，防止改阈值改坏）
+    checks = [(0, "B0"), (30, "B0"), (31, "B1"), (180, "B1"), (181, "B2"), (365, "B2"),
+              (366, "B3"), (1825, "B3"), (1826, "B4"), (-1, "B-")]
+    bad = [(d, b) for d, b in checks if not deposit_band(d).startswith(b)]
+    print("band_selftest:", "PASS" if not bad else ("FAIL " + str(bad)))
