@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `779` (searches: `43`, fetches: `736`, unique queries/URLs: `566`)
+- **Total Authentic Retrievals & Fetches**: `780` (searches: `43`, fetches: `737`, unique queries/URLs: `567`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-18T07:00:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Optimal%20probabilistic%20cache%20stampede%20prevention%20Vattani%20Malavolta&rows=4` |
 | `2026-12-18T06:59:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.14778/2757807.2757813` |
 | `2026-12-18T06:59:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=probabilistic%20early%20expiration%20cache%20stampede%20XFetch&rows=4` |
 | `2026-12-18T06:58:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Boundary-guided%20sample%20selection%20composite%20synthetic%20pool%20imbalanced%20classification%20supplementary%20information%20Scientific%20` |
@@ -124,4 +125,3 @@
 | `2026-12-17T13:32:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=FEVER%20SciFact%20annotation%20guidelines%20SUPPORTED%20CONTRADICTED%20NOT%20ENOUGH%20INFO%20annotator%20agreement%20citation%20claim%20verific` |
 | `2026-12-17T13:31:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=SciFact%3A%20Fact%20or%20Fiction%3F%20dataset%20evidence%20sentences%20SUPPORT%20REFUTE%20abstract&format=json&` |
 | `2026-12-17T13:31:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=citation%20evaluation%20NLI%20entailment%20attribution%20ALCE%20automatic%20verifiability%20benchmark&per-page=4&select=id,display_name,public` |
-| `2026-12-17T13:31:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SciFact%20evidence%20sentence%20annotation%20SUPPORTS%20REFUTES%20inter-annotator%20agreement&rows=4` |

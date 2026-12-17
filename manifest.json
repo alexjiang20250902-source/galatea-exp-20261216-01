@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2068101,
-    "hash8": "d02ab4",
-    "timestamp_utc": "2026-12-17T22:59:00.000Z",
-    "label": "NIST Beacon #2068101 · d02ab4",
-    "fetched_at": 1797548418.449146
+    "round": 2068102,
+    "hash8": "28f728",
+    "timestamp_utc": "2026-12-17T23:00:00.000Z",
+    "label": "NIST Beacon #2068102 · 28f728",
+    "fetched_at": 1797548476.119977
   },
   "web_stats": {
-    "total": 779,
+    "total": 780,
     "search_count": 43,
-    "fetch_count": 736,
-    "unique_sources": 566
+    "fetch_count": 737,
+    "unique_sources": 567
   },
   "artifacts_summary": {
-    "total_published": 39,
-    "unmodified_byte_exact": 22,
+    "total_published": 41,
+    "unmodified_byte_exact": 24,
     "redacted_sandbox_tokens": 17,
     "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 3
@@ -60,13 +60,35 @@
     },
     {
       "path": "artifacts/self_projects/cache_stampede_per/sim.py",
-      "bytes": 3125,
-      "sha256": "18fa06dfad5313c6b3dfe7b0fd9d0288d8dfa80c289be9b6d04db54492828ba6",
-      "sha256_short": "18fa06df",
+      "bytes": 3805,
+      "sha256": "508bfba44a4a96b3f715aaaedb9bd28f93601ae84f3c8566e9af74fbd89d8125",
+      "sha256_short": "508bfba4",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-18T06:59:54+08:00",
+      "last_modified_utc8": "2026-12-18T07:00:31+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/cache_stampede_per/summary.py",
+      "bytes": 903,
+      "sha256": "19ccf0a7dd41bed11e0ae2b937373eca713b365627dea61bb349428851dd802f",
+      "sha256_short": "19ccf0a7",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-18T07:00:43+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/cache_stampede_per/summary_selfcontained.py",
+      "bytes": 2022,
+      "sha256": "e491155fa2aecac485fd16541b0c636b91ed4f1c93a48227b00cd2c6a28e9342",
+      "sha256_short": "e491155f",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-18T07:00:53+08:00",
       "verification_tier": "L1"
     },
     {
