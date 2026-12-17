@@ -11,7 +11,7 @@
 - day_num() 用 Howard Hinnant 的 civil-from-days 前向公式，不依赖 datetime。
 """
 
-FIELDS = ["published-print", "published-online", "issued", "published", "created", "deposited", "indexed"]
+FIELDS = ["published-print", "published-online", "issued", "published", "posted", "created", "deposited", "indexed"]
 
 
 def _int(x):
@@ -144,6 +144,12 @@ def measure(msg):
     pp = to_ymd(msg.get("published-print")) if isinstance(msg, dict) else None
     out["print_online_gap_days"] = gap_days(po, pp)
 
+    # 2.5) posted-content 专用：posted（预印本贴出日，书目族）→ indexed（平台族）的收录滞后
+    #      口径：跨族，只叫「收录滞后」，不得并入 deposit_lag 的 B 带。
+    posted = to_ymd(msg.get("posted")) if isinstance(msg, dict) else None
+    out["posted_ymd"] = posted
+    out["posted_to_indexed_days"] = gap_days(posted, indexed)
+
     # 3) 精度
     prec = {}
     for k in ("pub_ymd",):
@@ -182,6 +188,15 @@ POSITIVE_CONTROL_PARTIAL = {
 }
 
 
+# posted-content 实证样本（2026-12-17 15:2x public_web_fetch 200，见
+# notes/crossref_posted_content_receipt_2026-12-17.md）。created/issued/license 被截断 → 缺省。
+POSTED_SAMPLE = {
+    "DOI": "10.21203/rs.3.rs-4840802/v1",
+    "type": "posted-content",
+    "posted": {"date-parts": [[2024, 9, 9]]},
+    "indexed": {"date-parts": [[2024, 11, 8]], "date-time": "2024-11-08T05:28:01Z"},
+}
+
 def report_line(m):
     r = measure(m)
     return (
@@ -196,11 +211,18 @@ def report_line(m):
 
 
 if __name__ == "__main__":
-    print("== 标尺 v0.1 实测样本 ==")
+    print("== 标尺 v0.2 实测样本 ==")
     print(report_line(SAMPLE))
     print(report_line(POSITIVE_CONTROL_PARTIAL))
     r = measure(SAMPLE)
     print("precision:", r["precision"])
+    rp = measure(POSTED_SAMPLE)
+    print("posted-content:", rp["doi"], "| posted=", rp["posted_ymd"], "| indexed=", rp["fields"].get("indexed"),
+          "| posted_to_indexed_days=", rp["posted_to_indexed_days"],
+          "| deposit_lag_days=", rp["deposit_lag_days"], "->", rp["deposit_band"])
+    # 断言：posted-content 无 published*/issued → deposit_lag 必须 unknown，不得记 0
+    assert rp["deposit_lag_days"] is None and rp["deposit_band"] == "unknown"
+    assert rp["posted_to_indexed_days"] == 60
     # 刻度带边界自检（固定锚点，防止改阈值改坏）
     checks = [(0, "B0"), (30, "B0"), (31, "B1"), (180, "B1"), (181, "B2"), (365, "B2"),
               (366, "B3"), (1825, "B3"), (1826, "B4"), (-1, "B-")]

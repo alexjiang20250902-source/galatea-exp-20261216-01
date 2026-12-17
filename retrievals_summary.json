@@ -2,90 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 693,
+    "total": 704,
     "search_count": 43,
-    "fetch_count": 650,
-    "unique_sources": 483
+    "fetch_count": 661,
+    "unique_sources": 494
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-16T10:18:03Z",
-      "at_utc8": "2026-12-16T18:18:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.1108/09504120310503845&select=DOI,issued,published-print,published-online,indexed&rows=1"
-    },
-    {
-      "at_utc": "2026-12-16T10:23:48Z",
-      "at_utc8": "2026-12-16T18:23:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.1108/09504120310503845&select=DOI,published-online&rows=1"
-    },
-    {
-      "at_utc": "2026-12-16T10:33:31Z",
-      "at_utc8": "2026-12-16T18:33:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=v0.40.22&rows=3"
-    },
-    {
-      "at_utc": "2026-12-16T10:36:33Z",
-      "at_utc8": "2026-12-16T18:36:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.1108/09504120310503845&select=DOI,created,deposited,issued,published-print&rows=1"
-    },
-    {
-      "at_utc": "2026-12-16T10:38:58Z",
-      "at_utc8": "2026-12-16T18:38:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=10.31219%2Fosf.io%2Fhzk9q%20Crossref%20metadata&rows=3"
-    },
-    {
-      "at_utc": "2026-12-16T10:41:44Z",
-      "at_utc8": "2026-12-16T18:41:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.1108/09504120310503845&select=published-print,issued,deposited,created,DOI&rows=1"
-    },
-    {
-      "at_utc": "2026-12-16T10:44:17Z",
-      "at_utc8": "2026-12-16T18:44:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.31219%2Fosf.io%2F8udky%20published%20version%20DOI&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T10:53:48Z",
-      "at_utc8": "2026-12-16T18:53:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:long%20context%20citation%20provenance%20hash%20verification&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T10:59:43Z",
-      "at_utc8": "2026-12-16T18:59:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:separating%20hash%20families%20constructions%20bounds&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T11:06:57Z",
-      "at_utc8": "2026-12-16T19:06:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=long%20context%20reasoning%20benchmark%20failure%20modes&rows=2"
-    },
-    {
-      "at_utc": "2026-12-16T11:06:57Z",
-      "at_utc8": "2026-12-16T19:06:57+08:00",
-      "kind": "web_search",
-      "provider": "crossref",
-      "query_or_url": "long context reasoning benchmark failure modes"
-    },
     {
       "at_utc": "2026-12-16T11:08:36Z",
       "at_utc8": "2026-12-16T19:08:36+08:00",
@@ -1758,6 +1681,83 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.1080/10255842.2026.2751469&select=DOI,published-other"
+    },
+    {
+      "at_utc": "2026-12-17T07:12:45Z",
+      "at_utc8": "2026-12-17T15:12:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=crossref%20schema%20published-other%20element%20date%20deposit%20%22published-other%22&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T07:15:58Z",
+      "at_utc8": "2026-12-17T15:15:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20transform%20content%20endpoint%20metadata&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T07:18:18Z",
+      "at_utc8": "2026-12-17T15:18:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:crossref%20REST%20API%20schema%20works.json%20%22published-other%22%20%22published%22%20field&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T07:18:19Z",
+      "at_utc8": "2026-12-17T15:18:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=api.crossref.org%20schemas%20works%20schema%20URL%20documentation&format=json&utf8=1&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-17T07:19:35Z",
+      "at_utc8": "2026-12-17T15:19:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20transform%20date-parts%20timestamp%20schema&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T07:22:45Z",
+      "at_utc8": "2026-12-17T15:22:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20date-parts%20posted%20indexed%20issued%20created%20semantics&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T07:23:21Z",
+      "at_utc8": "2026-12-17T15:23:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20work%20metadata%20fields%20indexed%20date%20posted%20created%20issued%20license%20URL%20semantics&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T07:23:45Z",
+      "at_utc8": "2026-12-17T15:23:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=type:posted-content&rows=2&select=DOI,type,posted,indexed,created,issued,license"
+    },
+    {
+      "at_utc": "2026-12-17T07:30:40Z",
+      "at_utc8": "2026-12-17T15:30:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20posted-content%20preprint%20posted%20date%20indexed%20date%20DOI&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T07:30:44Z",
+      "at_utc8": "2026-12-17T15:30:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.21203%2Frs.3.rs-4840802&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T07:30:45Z",
+      "at_utc8": "2026-12-17T15:30:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.21203%2Frs.3.rs-4840802&format=json&utf8=1&srlimit=5"
     }
   ]
 }

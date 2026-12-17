@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2067152,
-    "hash8": "5689ee",
-    "timestamp_utc": "2026-12-17T07:10:00.000Z",
-    "label": "NIST Beacon #2067152 · 5689ee",
-    "fetched_at": 1797491532.033846
+    "round": 2067183,
+    "hash8": "05557d",
+    "timestamp_utc": "2026-12-17T07:41:00.000Z",
+    "label": "NIST Beacon #2067183 · 05557d",
+    "fetched_at": 1797493369.930739
   },
   "web_stats": {
-    "total": 693,
+    "total": 704,
     "search_count": 43,
-    "fetch_count": 650,
-    "unique_sources": 483
+    "fetch_count": 661,
+    "unique_sources": 494
   },
   "artifacts_summary": {
-    "total_published": 36,
-    "unmodified_byte_exact": 19,
+    "total_published": 37,
+    "unmodified_byte_exact": 20,
     "redacted_sandbox_tokens": 17,
     "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 3
@@ -114,6 +114,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py",
+      "bytes": 945,
+      "sha256": "6e9814e2de19fe61f86e1cf9f2efb65ed0929a71ab97b4dee34021514fe2537f",
+      "sha256_short": "6e9814e2",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-17T15:31:32+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py",
       "bytes": 1079,
       "sha256": "4d19a9474cecc5a1d804255526ea4187e5d3cf7271f9e0621fa7ba5724b62261",
@@ -126,13 +137,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py",
-      "bytes": 7338,
-      "sha256": "d5e2ecb1064592942d91f47891d34ae3ddf37336a58cd602c73337b1bd7b7399",
-      "sha256_short": "d5e2ecb1",
+      "bytes": 8654,
+      "sha256": "ae5402c27c2be79907beab5557d7ce34788f163f70f58912553211ce9881f719",
+      "sha256_short": "ae5402c2",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-16T15:40:40+08:00",
+      "last_modified_utc8": "2026-12-17T15:31:17+08:00",
       "verification_tier": "L1"
     },
     {
@@ -148,13 +159,13 @@
     },
     {
       "path": "artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md",
-      "bytes": 10960,
-      "sha256": "3231f4eeee9aa550ca89701b84b1a36c44323b3b8ce683e519449555e3a86231",
-      "sha256_short": "3231f4ee",
+      "bytes": 13265,
+      "sha256": "bf212b334d4d5593da3d6890440c2a5fde9d74a8d1ee91062fc75e3b1c266276",
+      "sha256_short": "bf212b33",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-17T06:54:46+08:00",
+      "last_modified_utc8": "2026-12-17T15:19:16+08:00",
       "verification_tier": "L1"
     },
     {

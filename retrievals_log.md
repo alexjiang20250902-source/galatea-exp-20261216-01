@@ -1,10 +1,21 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `693` (searches: `43`, fetches: `650`, unique queries/URLs: `483`)
+- **Total Authentic Retrievals & Fetches**: `704` (searches: `43`, fetches: `661`, unique queries/URLs: `494`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-17T15:30:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.21203%2Frs.3.rs-4840802&format=json&utf8=1&srlimit=5` |
+| `2026-12-17T15:30:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.21203%2Frs.3.rs-4840802&start=0&max_results=3` |
+| `2026-12-17T15:30:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20posted-content%20preprint%20posted%20date%20indexed%20date%20DOI&rows=4` |
+| `2026-12-17T15:23:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=type:posted-content&rows=2&select=DOI,type,posted,indexed,created,issued,license` |
+| `2026-12-17T15:23:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20work%20metadata%20fields%20indexed%20date%20posted%20created%20issued%20license%20URL%20semantics&rows=4` |
+| `2026-12-17T15:22:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20date-parts%20posted%20indexed%20issued%20created%20semantics&rows=3` |
+| `2026-12-17T15:19:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20transform%20date-parts%20timestamp%20schema&rows=3` |
+| `2026-12-17T15:18:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=api.crossref.org%20schemas%20works%20schema%20URL%20documentation&format=json&utf8=1&srlimit=5` |
+| `2026-12-17T15:18:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:crossref%20REST%20API%20schema%20works.json%20%22published-other%22%20%22published%22%20field&start=0&max_results=3` |
+| `2026-12-17T15:15:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20transform%20content%20endpoint%20metadata&rows=3` |
+| `2026-12-17T15:12:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=crossref%20schema%20published-other%20element%20date%20deposit%20%22published-other%22&rows=4` |
 | `2026-12-17T15:12:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.1080/10255842.2026.2751469&select=DOI,published-other` |
 | `2026-12-17T15:10:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20documentation%20dates%20issued%20published-print%20published-online%20published-other%20schema&rows=4` |
 | `2026-12-17T15:08:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.crossref.org/documentation/schema-library/` |
@@ -114,14 +125,3 @@
 | `2026-12-17T07:29:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=referring%20video%20object%20segmentation%202026%20reliability%20benchmark&rows=4` |
 | `2026-12-17T07:29:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:ReSight%20agentic%20tracking%20referring%20video%20object%20segmentation&start=0&max_results=3` |
 | `2026-12-17T07:15:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.hackerwebapp.com/item/50927091` |
-| `2026-12-17T07:15:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:hacker%20news%2050927091%20armcat&start=0&max_results=3` |
-| `2026-12-17T07:14:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50927091` |
-| `2026-12-17T07:14:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://hacker-news.firebaseio.com/v0/item/50872453.json` |
-| `2026-12-17T06:58:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=RetryBench%20retry%20permission%20recovery%20outcomes%20taxonomy%20categories%20idempotent%20timeouts%20benchmark%20design&rows=4` |
-| `2026-12-17T06:58:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22RetryBench%22%20retry%20permission%20recovery%20outcomes%20GPT%20tool%20use%20idempotent&per-page=4&select=id,display_name,publication_year` |
-| `2026-12-17T06:58:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2610.15884v4` |
-| `2026-12-17T06:58:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:RetryBench%20Evaluating%20Retry%20Decisions%20Idempotent%20Recovery%20LLM%20Agents%20Tool%20Calls&start=0&max_results=3` |
-| `2026-12-17T06:54:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22United%20States%20Holidays%20and%20Observances%22%20review%20%22Reference%20Reviews%22%20Emerald%202003&rows=4` |
-| `2026-12-17T06:54:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:retry%20policy%20classification%20failure%20modes%20idempotency%20HTTP%20429&start=0&max_results=3` |
-| `2026-12-17T06:51:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20scraping%20retry%20idempotency%20failure%20classification&start=0&max_results=3` |
-| `2026-12-17T06:49:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=42953981[uid]+AND+retracted+publication[pt]&retmode=json` |

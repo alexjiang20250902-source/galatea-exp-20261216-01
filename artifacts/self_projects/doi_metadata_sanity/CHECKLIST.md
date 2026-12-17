@@ -76,3 +76,19 @@
 
 **同一窗口 Crossref 复现回执**：`api.crossref.org/works?filter=doi:10.1108%2F09504120310503845&select=container-title,page&rows=1&offset=0` → 200，242B，sha256 `a3747aba…`（与 12-16 完全相同）→ `container-title=["Reference Reviews"]`, `page="23-24"` **二次复现**，H1 的出处字段已双次回执。
 **受限**：同窗口第二次请求 Crossref（nature12373 的 select）→ `host_cooldown`（repeat_failure_count 2）→ 停手，C3/C7 对 positive control 仍 unknown。
+
+## 8. 400 三态区分（2026-12-17 15:1x 新增，硬条款）
+
+> 缘起：12-17 09:0x 的 `parameter-not-allowed`（ACL736 单条路由）与 15:0x 的 `select-not-available`（`published-other`）是**两种不同错型**，与本机昨晚把 OpenAlex `select=` 白名单当 schema 的错判同源。三态不可互替、不可跨级外推。
+
+| 态 | 原样回执串（value） | 回执出处（sha256） | 可写下 | 禁止写下 |
+|---|---|---|---|---|
+| **R 路由级**：该路由不支持 `select=` | `parameter-not-allowed` / `value=select` | `notes/crossref_select_route_falsified_acl736_2026-12-17.md`（sha `dbce3b94…`，TI-6d3f38c15f4231b9） | 「`/works/{doi}` 单条路由不支持 select」 | 「该字段不存在」 |
+| **V 词表级**：`select` 白名单不含该名 | `select-not-available` / `value=published-other` | `notes/crossref_five_field_date_card_2026-12-17.md`（sha `63c08fb6c114…`，TI-a56729a617caaa74） | 「该名不在 `select` 可点名白名单」 | 「schema 无此字段」「记录无此字段」 |
+| **S schema 级**：schema 里没有该元素 | **尚无任何回执**（`schemas/works.json` 被 `global_window_cap` 挡）→ 标 `未观测` | — | 「未观测」 | 「schema 无此字段」 |
+| **D 记录级**：该记录没有这个字段 | 须 200 + 全文（或 select 明点后该键缺席且无截断） | 见 §1.5 三态记法 | 「该记录该键缺席」 | 不得反推 schema |
+| **P 通道级**：代理/限流/冷却回执，非源站语义 | `proxy_http_error:404` / `host_cooldown` / `global_window_cap` / `eye_url_render_failed` | `notes/crossref_schema_probe_blocked_2026-12-17.md`（sha `0ee8f8a6…`，TI-5743d7ae7977727e 等） | 只能写「未观测」 | 不得升级为 R/V/S/D 任一态 |
+
+**核对清单条款（写「字段不存在」前必填）**：`{level: R|V|S|D, url, ok, bytes, text_len, sha256, truncated}`。填不出 → 只能写「未观测」。任何一态的 400 都**不是**「字段不存在」的证据；V 态只否证「词表名」，不否证「字段名」。
+
+**证伪条件**：任一 200 回执里出现 `select=published-other` 被接受（返回该字段）→ V 态判决作废；任一 200 全文回执里 schema 含 `published-other` → S 态升「schema 有、REST select 不投影」。
