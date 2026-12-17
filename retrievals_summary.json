@@ -2,41 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 809,
+    "total": 815,
     "search_count": 43,
-    "fetch_count": 766,
-    "unique_sources": 595
+    "fetch_count": 772,
+    "unique_sources": 599
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-16T14:18:47Z",
-      "at_utc8": "2026-12-16T22:18:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:retracted%20paper%20PubMed%20PMID%20%22Retracted%20Publication%22%20example%202020%20journal&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T14:20:01Z",
-      "at_utc8": "2026-12-16T22:20:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50862399.json"
-    },
-    {
-      "at_utc": "2026-12-16T14:20:09Z",
-      "at_utc8": "2026-12-16T22:20:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:reaction-diffusion%20UI%20toolkit%20solitons%20hacker%20news%20danwills&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T14:20:14Z",
-      "at_utc8": "2026-12-16T22:20:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://hacker-news.firebaseio.com/v0/item/50874149.json"
-    },
     {
       "at_utc": "2026-12-16T14:28:31Z",
       "at_utc8": "2026-12-16T22:28:31+08:00",
@@ -1758,6 +1730,34 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://policies.google.com/terms?hl=en"
+    },
+    {
+      "at_utc": "2026-12-17T23:26:11Z",
+      "at_utc8": "2026-12-18T07:26:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50915267.json"
+    },
+    {
+      "at_utc": "2026-12-17T23:26:18Z",
+      "at_utc8": "2026-12-18T07:26:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/items/50915267"
+    },
+    {
+      "at_utc": "2026-12-17T23:29:38Z",
+      "at_utc8": "2026-12-18T07:29:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?filter=has-relation:true&select=DOI,relation&rows=1"
+    },
+    {
+      "at_utc": "2026-12-17T23:36:19Z",
+      "at_utc8": "2026-12-18T07:36:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://policies.google.com/terms?hl=en"
     }
   ]
 }

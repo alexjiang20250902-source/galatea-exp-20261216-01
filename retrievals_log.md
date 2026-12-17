@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `809` (searches: `43`, fetches: `766`, unique queries/URLs: `595`)
+- **Total Authentic Retrievals & Fetches**: `815` (searches: `43`, fetches: `772`, unique queries/URLs: `599`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-18T07:36:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms?hl=en` |
+| `2026-12-18T07:29:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=has-relation:true&select=DOI,relation&rows=1` |
+| `2026-12-18T07:26:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50915267` |
+| `2026-12-18T07:26:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50915267.json` |
 | `2026-12-18T07:22:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms?hl=en` |
 | `2026-12-18T07:20:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Coming%20into%20force%20statute&format=json&utf8=1&srlimit=5` |
 | `2026-12-18T07:20:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Effective%20date%20law%20enactment%20publication&start=0&max_results=3` |
@@ -121,7 +125,3 @@
 | `2026-12-17T15:10:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20documentation%20dates%20issued%20published-print%20published-online%20published-other%20schema&rows=4` |
 | `2026-12-17T15:08:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.crossref.org/documentation/schema-library/` |
 | `2026-12-17T15:07:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20api_format.md%20Work%20fields%20published-print%20published-online%20issued%20date&per-page=4&select=id,display_name,publication_ye` |
-| `2026-12-17T15:07:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=crossref%20schema%20%22published-other%22%20date%20field%20deposit&rows=4` |
-| `2026-12-17T15:06:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/Crossref/rest-api-doc@master/api_format.md` |
-| `2026-12-17T15:06:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Crossref/rest-api-doc/master/api_format.md` |
-| `2026-12-17T15:05:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=crossref%20api%20works%20%22published-other%22%20date-parts%20field&rows=4` |
