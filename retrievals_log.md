@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `712` (searches: `43`, fetches: `669`, unique queries/URLs: `502`)
+- **Total Authentic Retrievals & Fetches**: `718` (searches: `43`, fetches: `675`, unique queries/URLs: `508`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-17T16:28:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Napeanthus%20abrahamii%22%20Ecuador%20Andes%20Gesneriaceae&format=json&utf8=1&srlimit=5` |
+| `2026-12-17T16:28:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Napeanthus%20abrahamii%20Gesneriaceae%20new%20species&rows=4` |
+| `2026-12-17T16:27:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1186%2Fs12911-026-04038-3%20Don%27t%20set%20and%20forget%20early%20warning%20tools&start=0&max_results=3` |
+| `2026-12-17T16:22:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20HTML%20papers%20submit%20mechanism%20LaTeXML&start=0&max_results=3` |
+| `2026-12-17T16:19:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:crossref%20API%20work%20type%20field%20mechanism&start=0&max_results=3` |
+| `2026-12-17T16:16:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:published-print%20indexed%20date%20semantics%20Crossref%20metadata%20citation%20verification&start=0&max_results=3` |
 | `2026-12-17T16:12:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.1186%2Fs12911-026-04038-3%20early%20warning%20tools%20digitial%20upgrade%20evaluation%20BMC%20Medical%20Info` |
 | `2026-12-17T16:12:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1186%2Fs12911-026-04038-3%20early%20warning%20tools%20digitial%20upgrade%20evaluation%20BMC%20Medical%20Informatics&start=0&m` |
 | `2026-12-17T16:12:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Don%27t%20set%20and%20forget%22%20optimising%20digital%20early%20warning&rows=4` |
@@ -119,9 +125,3 @@
 | `2026-12-17T08:05:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981&retmode=json` |
 | `2026-12-17T08:05:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/pmid:42953981?select=is_retracted,publication_date,title,doi,id` |
 | `2026-12-17T07:50:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=aclanthology%20bib%20file%20DOI%20field%2010.18653%20anthology%20ID%20structure&per-page=4&select=id,display_name,publication_year,doi,abstrac` |
-| `2026-12-17T07:50:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2024.acl-long.736.bib` |
-| `2026-12-17T07:50:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:ACL%20Anthology%20anthology%20ID%20DOI%2010.18653%20bibkey%20naming%20convention&start=0&max_results=3` |
-| `2026-12-17T07:50:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://aclanthology.org/2024.acl-long.736/` |
-| `2026-12-17T07:38:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22RetryBench%22%20separating%20retry%20permission%20recovery%20outcomes%20tasks%20scoring%20categories&per-page=4&select=id,display_name,publ` |
-| `2026-12-17T07:38:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:RetryBench%20retry%20permission%20recovery%20outcomes%20LLM%20agent%20tool%20timeout%20benchmark&start=0&max_results=3` |
-| `2026-12-17T07:37:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2612.25148v1` |
