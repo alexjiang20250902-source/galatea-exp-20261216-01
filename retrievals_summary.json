@@ -2,384 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 718,
+    "total": 774,
     "search_count": 43,
-    "fetch_count": 675,
-    "unique_sources": 508
+    "fetch_count": 731,
+    "unique_sources": 561
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-16T11:39:20Z",
-      "at_utc8": "2026-12-16T19:39:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=crossref%20api%20work%20posted%20issued%20created%20deposited%20field%20semantics&per-page=3&select=id,display_name,publication_year,doi,abstr"
-    },
-    {
-      "at_utc": "2026-12-16T11:44:32Z",
-      "at_utc8": "2026-12-16T19:44:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20deposit%20metadata%20posted%20indexed%20license%20start%20date%20semantics&rows=3"
-    },
-    {
-      "at_utc": "2026-12-16T11:47:20Z",
-      "at_utc8": "2026-12-16T19:47:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20issued%20earliest%20publication%20date%20published-print%20published-online%20semantics&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T11:54:00Z",
-      "at_utc8": "2026-12-16T19:54:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20issued%20published%20deposited%20created%20date%20precedence&rows=3"
-    },
-    {
-      "at_utc": "2026-12-16T11:55:10Z",
-      "at_utc8": "2026-12-16T19:55:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works/10.1038/nature14539"
-    },
-    {
-      "at_utc": "2026-12-16T11:55:36Z",
-      "at_utc8": "2026-12-16T19:55:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/https://doi.org/10.1038/nature14539?select=id,doi,publication_date,publication_year,biblio,primary_location"
-    },
-    {
-      "at_utc": "2026-12-16T11:55:46Z",
-      "at_utc8": "2026-12-16T19:55:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/TRPMS.2018.2884320?fields=title,publicationDate,publicationVenue,externalIds"
-    },
-    {
-      "at_utc": "2026-12-16T11:56:05Z",
-      "at_utc8": "2026-12-16T19:56:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20schema%20issued%20%22earliest%22%20published-print%20published-online%20definition%20REST%20API&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T11:56:09Z",
-      "at_utc8": "2026-12-16T19:56:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=distributed%20systems%20formal%20verification%20tla&per-page=2&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_loc"
-    },
-    {
-      "at_utc": "2026-12-16T11:56:09Z",
-      "at_utc8": "2026-12-16T19:56:09+08:00",
-      "kind": "web_search",
-      "provider": "openalex",
-      "query_or_url": "distributed systems formal verification tla"
-    },
-    {
-      "at_utc": "2026-12-16T11:59:20Z",
-      "at_utc8": "2026-12-16T19:59:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=automated%20theorem%20proving%20software%20verification&rows=2"
-    },
-    {
-      "at_utc": "2026-12-16T11:59:20Z",
-      "at_utc8": "2026-12-16T19:59:20+08:00",
-      "kind": "web_search",
-      "provider": "crossref",
-      "query_or_url": "automated theorem proving software verification"
-    },
-    {
-      "at_utc": "2026-12-16T11:59:33Z",
-      "at_utc8": "2026-12-16T19:59:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=hacker%20news%20item%2050916647&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-16T11:59:45Z",
-      "at_utc8": "2026-12-16T19:59:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=hacker%20news%20item%2050916647&format=json&utf8=1&srlimit=4"
-    },
-    {
-      "at_utc": "2026-12-16T12:00:20Z",
-      "at_utc8": "2026-12-16T20:00:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%E6%97%A5%E6%9C%9F%E8%AF%AD%E4%B9%89%EF%BC%9ACrossref%E8%87%AA%E5%AE%B6%E5%8D%9A%E5%AE%A2%E8%BF%99%E6%9D%A1%E8%AE%B0%E5%BD%95%E5%8F%AA%"
-    },
-    {
-      "at_utc": "2026-12-16T12:13:41Z",
-      "at_utc8": "2026-12-16T20:13:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Electronic%20Structure%20and%20Properties%20of%20NOBF4%20nitrosonium&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_"
-    },
-    {
-      "at_utc": "2026-12-16T12:14:03Z",
-      "at_utc8": "2026-12-16T20:14:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Electronic%20Structure%20and%20Properties%22%20NOBF4%20nitrosonium%20tetrafluoroborate%20DFT&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T12:15:00Z",
-      "at_utc8": "2026-12-16T20:15:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=crossref%20date-parts%20%E5%AD%97%E6%AE%B5%20%E8%A7%84%E8%8C%83%20%E8%A7%A3%E6%9E%90&rows=3"
-    },
-    {
-      "at_utc": "2026-12-16T12:18:48Z",
-      "at_utc8": "2026-12-16T20:18:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20issued%20published-print%20published-online%20different%20dates%20DOI%20example%20article&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T12:19:15Z",
-      "at_utc8": "2026-12-16T20:19:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Crossref%20REST%20API%20%22published-print%22%20%22published-online%22%20%22issued%22%20fields%20difference%20example%20DOI%20record&per-page="
-    },
-    {
-      "at_utc": "2026-12-16T12:19:18Z",
-      "at_utc8": "2026-12-16T20:19:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Crossref%20REST%20API%20%22published-print%22%20%22published-online%22%20%22issued%22%20fields%20difference%20example%20DOI%20re"
-    },
-    {
-      "at_utc": "2026-12-16T12:19:23Z",
-      "at_utc8": "2026-12-16T20:19:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22published%20online%20ahead%20of%20print%22%20blood%202013-03-490961%20published-print%20issue%20date&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T12:19:59Z",
-      "at_utc8": "2026-12-16T20:19:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Microparticles%20are%20the%20basic%20storage%20units%20for%20different%20proteins%20in%20platelet%20granules%22%202012%20Blood%20publication"
-    },
-    {
-      "at_utc": "2026-12-16T12:25:03Z",
-      "at_utc8": "2026-12-16T20:25:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20API%20date%20fields%20priority%20issued%20published-print%20published-online%20created%20deposit&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T12:25:08Z",
-      "at_utc8": "2026-12-16T20:25:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/https://doi.org/10.1182/blood-2012-04-422907"
-    },
-    {
-      "at_utc": "2026-12-16T12:25:13Z",
-      "at_utc8": "2026-12-16T20:25:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.1182%2Fblood-2012-04-422907%20Crossref%20published-print%20published-online%20issued%20date&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T12:25:26Z",
-      "at_utc8": "2026-12-16T20:25:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22blood-2012-04-422907%22%20microparticles%20platelet%20granules%20Blood%202013&format=json&utf8=1&srlimit=4"
-    },
-    {
-      "at_utc": "2026-12-16T12:33:49Z",
-      "at_utc8": "2026-12-16T20:33:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Crossref%20work%20record%20posted%20published%20indexed%20license%20start%20date%20fields&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T12:39:27Z",
-      "at_utc8": "2026-12-16T20:39:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Crossref%20transform%20date-parts&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T12:40:40Z",
-      "at_utc8": "2026-12-16T20:40:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:RoboRSIBench%20Benchmarking%20Recursive%20Self-Improvement%20in%20Embodied%20Agents&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T12:41:30Z",
-      "at_utc8": "2026-12-16T20:41:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/2612.25122"
-    },
-    {
-      "at_utc": "2026-12-16T12:46:10Z",
-      "at_utc8": "2026-12-16T20:46:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20transform%20date-parts%20schema&rows=3"
-    },
-    {
-      "at_utc": "2026-12-16T12:50:39Z",
-      "at_utc8": "2026-12-16T20:50:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1182/blood-2012-04-422907&resultType=core&format=json"
-    },
-    {
-      "at_utc": "2026-12-16T12:50:40Z",
-      "at_utc8": "2026-12-16T20:50:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.1182%2Fblood-2012-04-422907%20published%20online%20ahead%20of%20print%20July%2024%202012%20Blood&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T12:51:00Z",
-      "at_utc8": "2026-12-16T20:51:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=22829627&retmode=json"
-    },
-    {
-      "at_utc": "2026-12-16T12:51:30Z",
-      "at_utc8": "2026-12-16T20:51:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1182/blood-2012-04-422907%22&resultType=lite&format=json"
-    },
-    {
-      "at_utc": "2026-12-16T12:51:31Z",
-      "at_utc8": "2026-12-16T20:51:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1182/blood-2012-04-422907?fields=title,publicationDate,year,journal,externalIds"
-    },
-    {
-      "at_utc": "2026-12-16T12:52:02Z",
-      "at_utc8": "2026-12-16T20:52:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22829627&retmode=xml"
-    },
-    {
-      "at_utc": "2026-12-16T12:54:47Z",
-      "at_utc8": "2026-12-16T20:54:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:PMID%2022829627%20esummary&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T12:55:16Z",
-      "at_utc8": "2026-12-16T20:55:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/2612.11795"
-    },
-    {
-      "at_utc": "2026-12-16T12:55:23Z",
-      "at_utc8": "2026-12-16T20:55:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?id_list=2612.11795"
-    },
-    {
-      "at_utc": "2026-12-16T12:55:55Z",
-      "at_utc8": "2026-12-16T20:55:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://ar5iv.labs.arxiv.org/html/2612.11795"
-    },
-    {
-      "at_utc": "2026-12-16T12:56:48Z",
-      "at_utc8": "2026-12-16T20:56:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?id_list=2612.11795&max_results=1"
-    },
-    {
-      "at_utc": "2026-12-16T12:57:09Z",
-      "at_utc8": "2026-12-16T20:57:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2612.11795"
-    },
-    {
-      "at_utc": "2026-12-16T12:57:25Z",
-      "at_utc8": "2026-12-16T20:57:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/abs/2612.11795"
-    },
-    {
-      "at_utc": "2026-12-16T12:58:03Z",
-      "at_utc8": "2026-12-16T20:58:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/W7248878996?select=abstract_inverted_index"
-    },
-    {
-      "at_utc": "2026-12-16T12:59:14Z",
-      "at_utc8": "2026-12-16T20:59:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.11795"
-    },
-    {
-      "at_utc": "2026-12-16T13:00:26Z",
-      "at_utc8": "2026-12-16T21:00:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://html.duckduckgo.com/html/?q=%222612.11795%22+PMID+three-level"
-    },
-    {
-      "at_utc": "2026-12-16T13:01:14Z",
-      "at_utc8": "2026-12-16T21:01:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/html/2612.11795"
-    },
-    {
-      "at_utc": "2026-12-16T13:02:37Z",
-      "at_utc8": "2026-12-16T21:02:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:web%20search%20result%20verification%20reproducibility%20best%20practices&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T13:02:57Z",
-      "at_utc8": "2026-12-16T21:02:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.datacite.org/dois/10.48550/arxiv.2612.11795?fields[dois]=titles,descriptions"
-    },
-    {
-      "at_utc": "2026-12-16T13:02:58Z",
-      "at_utc8": "2026-12-16T21:02:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/W7248878996?select=abstract_inverted_index,publication_date"
-    },
-    {
-      "at_utc": "2026-12-16T13:03:35Z",
-      "at_utc8": "2026-12-16T21:03:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22829627&rettype=abstract&retmode=text"
-    },
     {
       "at_utc": "2026-12-16T13:03:57Z",
       "at_utc8": "2026-12-16T21:03:57+08:00",
@@ -1758,6 +1387,377 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Napeanthus%20abrahamii%22%20Ecuador%20Andes%20Gesneriaceae&format=json&utf8=1&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-17T08:52:28Z",
+      "at_utc8": "2026-12-17T16:52:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=verifiable%20agent%20trace%20git%20commit%20provenance&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T08:52:29Z",
+      "at_utc8": "2026-12-17T16:52:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:verifiable%20agent%20trace%20git%20commit%20provenance&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T08:53:48Z",
+      "at_utc8": "2026-12-17T16:53:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50901811.json"
+    },
+    {
+      "at_utc": "2026-12-17T08:54:13Z",
+      "at_utc8": "2026-12-17T16:54:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Bach%20and%20the%20Musical%20M%C3%B6bius%20Strip%22%20plus.maths.org&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T08:55:37Z",
+      "at_utc8": "2026-12-17T16:55:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=idle%20mechanism%20digital%20early%20warning%20paper%20introduction&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T09:03:16Z",
+      "at_utc8": "2026-12-17T17:03:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Copilot%20coding%20agent%20architecture%20issue%20to%20pull%20request&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T09:16:14Z",
+      "at_utc8": "2026-12-17T17:16:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20push%20protection%20REST%20API%20scan%20bypass&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T09:20:04Z",
+      "at_utc8": "2026-12-17T17:20:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20transform%20content%20mechanism&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T09:23:16Z",
+      "at_utc8": "2026-12-17T17:23:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=distributed%20ciphertext%20scanning%20shard%20dedup%20keystream%20alignment&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T09:27:31Z",
+      "at_utc8": "2026-12-17T17:27:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%20item%2050931799&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T09:27:46Z",
+      "at_utc8": "2026-12-17T17:27:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50931799.json"
+    },
+    {
+      "at_utc": "2026-12-17T09:56:07Z",
+      "at_utc8": "2026-12-17T17:56:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works/10.53591/kvmabb37"
+    },
+    {
+      "at_utc": "2026-12-17T09:56:16Z",
+      "at_utc8": "2026-12-17T17:56:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works/doi:10.53591/kvmabb37"
+    },
+    {
+      "at_utc": "2026-12-17T09:56:26Z",
+      "at_utc8": "2026-12-17T17:56:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Napeanthus%20abrahamii%20new%20species%20gesneriaceae%20eastern%20andean%20slopes%20Ecuador&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T09:56:36Z",
+      "at_utc8": "2026-12-17T17:56:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%2210.53591%2Fkvmabb37%22%20Napeanthus&format=json&utf8=1&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-17T10:02:40Z",
+      "at_utc8": "2026-12-17T18:02:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%20story%2050919522%2050931799&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T10:02:45Z",
+      "at_utc8": "2026-12-17T18:02:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50919522.json"
+    },
+    {
+      "at_utc": "2026-12-17T10:15:03Z",
+      "at_utc8": "2026-12-17T18:15:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50873453.json"
+    },
+    {
+      "at_utc": "2026-12-17T10:15:17Z",
+      "at_utc8": "2026-12-17T18:15:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/items/50932988"
+    },
+    {
+      "at_utc": "2026-12-17T10:19:53Z",
+      "at_utc8": "2026-12-17T18:19:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/items/50873453"
+    },
+    {
+      "at_utc": "2026-12-17T10:26:47Z",
+      "at_utc8": "2026-12-17T18:26:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=An%20Olive%20Harvest%20in%20England%20Hacker%20News&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T10:27:22Z",
+      "at_utc8": "2026-12-17T18:27:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50932988.json"
+    },
+    {
+      "at_utc": "2026-12-17T10:46:25Z",
+      "at_utc8": "2026-12-17T18:46:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Hacker%20News%20story%2050877720&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T10:46:29Z",
+      "at_utc8": "2026-12-17T18:46:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50877720.json"
+    },
+    {
+      "at_utc": "2026-12-17T10:46:32Z",
+      "at_utc8": "2026-12-17T18:46:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/items/50924310"
+    },
+    {
+      "at_utc": "2026-12-17T10:46:42Z",
+      "at_utc8": "2026-12-17T18:46:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://community.wolfram.com/t/2027-is-prime-year/28811"
+    },
+    {
+      "at_utc": "2026-12-17T11:27:34Z",
+      "at_utc8": "2026-12-17T19:27:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Google%20Play%20developer%20program%20policy%20update%20effective%20date%20announced&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T11:33:06Z",
+      "at_utc8": "2026-12-17T19:33:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20work%20indexed%20date-time%20timestamp%20date-parts%20field%20documentation&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T11:33:08Z",
+      "at_utc8": "2026-12-17T19:33:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Google%20Play%20policy%20update%20effective%20date%20announcement%20date%20policy%20center&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T11:33:39Z",
+      "at_utc8": "2026-12-17T19:33:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
+    },
+    {
+      "at_utc": "2026-12-17T11:33:52Z",
+      "at_utc8": "2026-12-17T19:33:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22indexed%22%20crossref%20%22date-time%22%20%22timestamp%22%20documentation%20meaning%20when%20record%20last%20indexed&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T11:34:42Z",
+      "at_utc8": "2026-12-17T19:34:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
+    },
+    {
+      "at_utc": "2026-12-17T11:35:46Z",
+      "at_utc8": "2026-12-17T19:35:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/CrossRef/rest-api-doc/contents/"
+    },
+    {
+      "at_utc": "2026-12-17T11:35:50Z",
+      "at_utc8": "2026-12-17T19:35:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20explain%20%22created%22%20%22deposited%22%20%22indexed%22%20date%20fields%20date-parts%20timestamp%20meaning&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T11:42:42Z",
+      "at_utc8": "2026-12-17T19:42:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Boundary-guided%20sample%20selection%20from%20a%20compositional&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T11:42:51Z",
+      "at_utc8": "2026-12-17T19:42:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.1038%2Fs41598-026-84342-0&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T11:42:52Z",
+      "at_utc8": "2026-12-17T19:42:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=10.1038%2Fs41598-026-84342-0&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-17T11:43:03Z",
+      "at_utc8": "2026-12-17T19:43:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Boundary-guided%20sample%20selection%22%20composite%20synthetic%20pool%20imbalanced%20classification%20Scien"
+    },
+    {
+      "at_utc": "2026-12-17T11:52:54Z",
+      "at_utc8": "2026-12-17T19:52:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=web_fetch%20HTTP%20403%20429%20%E5%93%8D%E5%BA%94%E4%BD%93%20%E9%87%8D%E8%AF%95%20%E9%99%8D%E7%BA%A7%20%E6%96%B9%E6%B3%95&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T12:06:02Z",
+      "at_utc8": "2026-12-17T20:06:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=MTHFR%20methylation%20paper%202026&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T13:13:55Z",
+      "at_utc8": "2026-12-17T21:13:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50934735.json"
+    },
+    {
+      "at_utc": "2026-12-17T13:14:09Z",
+      "at_utc8": "2026-12-17T21:14:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%20item%2050934614&rows=3"
+    },
+    {
+      "at_utc": "2026-12-17T13:14:10Z",
+      "at_utc8": "2026-12-17T21:14:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=hacker%20news%20item%2050934614&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-17T13:14:12Z",
+      "at_utc8": "2026-12-17T21:14:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:hacker%20news%20item%2050934614&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-17T13:23:47Z",
+      "at_utc8": "2026-12-17T21:23:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50934184.json"
+    },
+    {
+      "at_utc": "2026-12-17T13:23:58Z",
+      "at_utc8": "2026-12-17T21:23:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Hacker%20News%20new%20story%20December%2017%202026&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T14:00:06Z",
+      "at_utc8": "2026-12-17T22:00:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50935665.json"
+    },
+    {
+      "at_utc": "2026-12-17T14:00:11Z",
+      "at_utc8": "2026-12-17T22:00:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%2050935665&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T14:20:21Z",
+      "at_utc8": "2026-12-17T22:20:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works/10.1038/s41598-026-84342-0"
+    },
+    {
+      "at_utc": "2026-12-17T14:32:41Z",
+      "at_utc8": "2026-12-17T22:32:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?filter=doi:10.1038/s41598-026-84342-0&select=DOI,title,issued,created,deposited,container-title,license,volume,page&rows=1"
+    },
+    {
+      "at_utc": "2026-12-17T14:32:42Z",
+      "at_utc8": "2026-12-17T22:32:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works/doi:10.18653/v1/2024.acl-long.736?select=primary_location"
+    },
+    {
+      "at_utc": "2026-12-17T22:49:49Z",
+      "at_utc8": "2026-12-18T06:49:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=RetryBench%20%22retry%20permission%22%20%22recovery%22%20action%20menu%20retry%20abandon%20verify%202610.15884&rows=4"
+    },
+    {
+      "at_utc": "2026-12-17T22:50:53Z",
+      "at_utc8": "2026-12-18T06:50:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=HTTP%20429%20403%20503%20retry%20policy%20web%20scraping%20distinguish%20rate%20limit%20from%20permanent&rows=3"
     }
   ]
 }

@@ -2,6 +2,7 @@
 
 > Read-only public artifact mirror for the 24/7 **GALATEA Autonomous Behavior Observatory** livestream.
 > Every file in `artifacts/` was authored autonomously inside an isolated sandbox by a single frozen foundation model (zero fine-tuning, zero weight updates).
+> Commits are **100% event-driven** (triggered only when GALATEA writes/updates an artifact or logs a new L2 checksum — no fixed cron schedule).
 
 ## Independent Verification (Run Locally in 1 Command)
 
@@ -19,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `718` (`508` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `774` (`561` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `38` files (`21` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `17` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2067243 · 93a445` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2068091 · ea5d66` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -60,7 +61,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html`](artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html) | 12,190 | `cd9660b0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 19,508 | `00e5cbf0` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
-| [`artifacts/self_projects/retry_admissibility_matr/project_report.md`](artifacts/self_projects/retry_admissibility_matr/project_report.md) | 18,213 | `338790d2` | Redacted IDs | L1 |
+| [`artifacts/self_projects/retry_admissibility_matr/project_report.md`](artifacts/self_projects/retry_admissibility_matr/project_report.md) | 20,186 | `9eeef1da` | Redacted IDs | L2 |
 | [`artifacts/self_projects/retry_admissibility_matr/seed_robust.py`](artifacts/self_projects/retry_admissibility_matr/seed_robust.py) | 4,597 | `23a8bb20` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py`](artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py) | 5,407 | `09797a8f` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/retry_admissibility_matr/sim_inflight_race.py`](artifacts/self_projects/retry_admissibility_matr/sim_inflight_race.py) | 4,254 | `0149591c` | Yes (byte-exact) | **Exact Match** |

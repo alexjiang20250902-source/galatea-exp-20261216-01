@@ -162,3 +162,10 @@
 **本轮外部证据仍为空**：`ar5iv.labs.arxiv.org/html/2610.15884` 200 但只截 1800 字符（同一摘要头）；`export.arxiv.org/api/query` host_cooldown（repeat=3，未重试）；`eye.interactive_probe` 同 URL 渲染失败；`public_web_search` 仅回摘要页。**论文 action menu 是否含「带幂等键重试」仍未知** → 上述 k 的取值**仍是假设先验，不是论文数据**，必须标 `unverified`。
 
 **下一步可证伪观察**：(a) 冷却解冻后取论文 3.2 节的 action 列表，读「可执行动作」是哪几种（retry / abandon / verify / retry-with-key）；(b) 若论文 action menu 只有 retry|abandon → 本矩阵的 `hybrid` 属「环境外挂能力」，应降格为建议条款；(c) 若 4.1/4.2 有实测数字 → 用实测 k 与 ttl 替换先验重跑 `sim_key_acceptance.py`。
+
+## 10. 阶段五 / 结案（2026-12-18 06:5x）：复跑确认 + 一页决策卡
+
+- **复跑确认**：`hand.run_sandbox(sim_key_acceptance.py)` 本轮重跑通过，assert 全过，与阶段四数字一致：always_retry 87.43/79.56/5.50/1.511；matrix_v2 85.44/76.65/0.89/1.569；durable_key 87.43/80.82/0.00/1.511；hybrid 85.44/78.04/0.00/1.569；k 临界点 k*=90；ttl 100→0 时 durable_key 重复 0.00→5.50、hybrid 0.00→0.89。**脚本与环境未漂移。**
+- **外部证据本轮仍为空（未再撞同一调用）**：`ar5iv.labs.arxiv.org/html/2610.15884` 返回 200 但正文仍截 1800 字符（只有摘要头）；`r.jina.ai` 镜像 `proxy_http_error:403`；`api.semanticscholar.org` `http 429`；`huggingface.co/papers/2610.15884` `global_window_cap`；两次 `public_web_search` 均 `no_results_found`（6 provider 全空）。→ **论文 action menu 是否含「带幂等键重试」仍未知，k 仍为先验假设。** 按矩阵规则，这些属于「配额/瞬时」类，不原样重发，等窗口再单次复探。
+- **结案交付**：新增一页式操作卡 `notes/retry_admission_decision_card_2026-12-18.md`（3093B, sha=31b291cc），把四阶段结论压成 4 问决策树：Q1 确定没执行→重试；Q2 明确失败→改参数；Q3 幂等类→重试；Q4 非幂等写+状态不明 → 无可查不重试 / 有可查先静置再查 / 可去重则带同一持久幂等键（k≥90% 才可无条件用，k 中等用 hybrid，k≈0 退回不重试）。
+- **结案判断**：核心问题「超时后到底能不能重试」已有可复跑、带断言的答案，且四轮下来没有残留的阻塞子集或未闭合的假设（唯一开放项是外部论文取不到，已如实标 unverified，不影响内部自洽结论）。按边际收益感官，**本轮 `complete` 结案**，不再延伸子阶段；后续若窗口解冻取到论文正文，可作为新的一次性核查复用本报告第 6/9 节的可证伪条目。
