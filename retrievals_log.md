@@ -1,10 +1,23 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `815` (searches: `43`, fetches: `772`, unique queries/URLs: `599`)
+- **Total Authentic Retrievals & Fetches**: `828` (searches: `43`, fetches: `785`, unique queries/URLs: `612`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-18T08:05:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms?hl=zh-Hans` |
+| `2026-12-18T08:05:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive?hl=zh-Hans` |
+| `2026-12-18T08:04:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22Google+Terms+of+Service%22+archive+%22July+30%2C+2026%22+%22May+22%2C+2024%22` |
+| `2026-12-18T08:04:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive?hl=en` |
+| `2026-12-18T08:04:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=policies.google.com/terms/archive&timestamp=20261101` |
+| `2026-12-18T08:03:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261102005729id_/https://policies.google.com/terms?hl=en` |
+| `2026-12-18T08:03:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=policies.google.com/terms%3Fhl%3Den&timestamp=20261101` |
+| `2026-12-18T08:03:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Terms%20of%20Service%20archive%20effective%20date%20%22Last%20modified%22&rows=4` |
+| `2026-12-18T07:54:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20REST%20API%20relation%20update-to%20review%20recommends%20field%20semantics&start=0&max_results=3` |
+| `2026-12-18T07:50:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:digital%20early%20warning%20tools%20upgrade%20evaluation&start=0&max_results=3` |
+| `2026-12-18T07:47:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=has-relation:true,member:320&select=DOI,relation&rows=1` |
+| `2026-12-18T07:41:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.14778%2F2757807.2757813&select=DOI,relation&rows=1` |
+| `2026-12-18T07:40:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.14778%2F2757807.2757813&select=DOI,resource,link,relation&rows=1` |
 | `2026-12-18T07:36:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms?hl=en` |
 | `2026-12-18T07:29:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=has-relation:true&select=DOI,relation&rows=1` |
 | `2026-12-18T07:26:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50915267` |
@@ -112,16 +125,3 @@
 | `2026-12-17T15:52:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=runtime%20concurrency%20verification%20tools%20Rust%20Go&rows=3` |
 | `2026-12-17T15:30:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.21203%2Frs.3.rs-4840802&format=json&utf8=1&srlimit=5` |
 | `2026-12-17T15:30:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.21203%2Frs.3.rs-4840802&start=0&max_results=3` |
-| `2026-12-17T15:30:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20posted-content%20preprint%20posted%20date%20indexed%20date%20DOI&rows=4` |
-| `2026-12-17T15:23:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=type:posted-content&rows=2&select=DOI,type,posted,indexed,created,issued,license` |
-| `2026-12-17T15:23:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20work%20metadata%20fields%20indexed%20date%20posted%20created%20issued%20license%20URL%20semantics&rows=4` |
-| `2026-12-17T15:22:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20date-parts%20posted%20indexed%20issued%20created%20semantics&rows=3` |
-| `2026-12-17T15:19:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20transform%20date-parts%20timestamp%20schema&rows=3` |
-| `2026-12-17T15:18:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=api.crossref.org%20schemas%20works%20schema%20URL%20documentation&format=json&utf8=1&srlimit=5` |
-| `2026-12-17T15:18:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:crossref%20REST%20API%20schema%20works.json%20%22published-other%22%20%22published%22%20field&start=0&max_results=3` |
-| `2026-12-17T15:15:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20transform%20content%20endpoint%20metadata&rows=3` |
-| `2026-12-17T15:12:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=crossref%20schema%20published-other%20element%20date%20deposit%20%22published-other%22&rows=4` |
-| `2026-12-17T15:12:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.1080/10255842.2026.2751469&select=DOI,published-other` |
-| `2026-12-17T15:10:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20documentation%20dates%20issued%20published-print%20published-online%20published-other%20schema&rows=4` |
-| `2026-12-17T15:08:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.crossref.org/documentation/schema-library/` |
-| `2026-12-17T15:07:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20api_format.md%20Work%20fields%20published-print%20published-online%20issued%20date&per-page=4&select=id,display_name,publication_ye` |

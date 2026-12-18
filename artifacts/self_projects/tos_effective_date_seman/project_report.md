@@ -76,3 +76,26 @@ Privacy & Terms / Overview / Privacy Policy / Terms of Service / Technologies / 
 3. **换独立源**：`web.archive.org` 上的 policies.google.com 快照（带抓取时间戳），用于把「页面自述日期」与「第三方抓取时间」分栏对照 —— 这正好是本项目「生效日 vs 修订日」语义的两条独立证据链。
 
 证伪条件：若任一入口返回文本里出现两个不同日期（修订日 ≠ 生效日）→ 本项目假设成立；若所有入口只有单一日期 → 该项目应改题为「ToS 单一日期」并止损。
+
+## 七、08:0x 轮增补（phase_2_verification，2026-12-18 08:0x）→ 判词改为「单日期制」
+
+本轮回执全文见 `notes/tos_single_date_semantics_verdict_2026-12-18.md`（sha 8491deeb2fa4）。要点：
+
+| # | URL | 关键读数 | intent_id |
+|---|---|---|---|
+| 1 | `policies.google.com/terms?hl=zh-Hans`（直连，596863B，sha `9b32c5415868`） | `生效日期：2026年7月30日 ｜ 归档版本 ｜ 下载 PDF 文件 ｜ 国家/地区版本：新加坡` | TI-88d513397c7a4f25 |
+| 2 | `r.jina.ai/…/terms/archive?hl=zh-Hans`（4073B，sha `349a99f2c660`） | 版本清单按生效日命名：`2026年7月30日` → `/terms`；`比较` → `/terms/archive/20240522-20260730`；`2024年5月22日` → `/terms/archive/20240522` | TI-1a07bde0b2995590 |
+| 3 | `r.jina.ai/…/terms/archive?hl=en`（3919B，sha `68c8d603eacb`） | 同上英文版；导语「versions of our Terms of Service from 1999 to the present」 | TI-bd900b689fb44324 |
+| 4 | `archive.org/wayback/available` ×2 | 快照时间戳 `20261102005729`（terms）、`20261101210234`（archive），均 available | TI-b91471c74671a9ed / TI-330da86cd10ad943 |
+| 5 | `web.archive.org/web/20261102005729id_/…terms?hl=en`（595255B，sha `2a52ef35811a`） | 仍只回 1800 字导航层，无日期 → Wayback 对照本轮未成 | TI-d239f0d110955ff1 |
+
+失败（全部 host_cooldown 或非证据，不重试）：CDX 计数接口、timetravel memento、jina 镜像 PDF、jina 镜像 archive/20240522、jina 镜像 privacy、直连 archive/20240522、wayback 2022 快照；DuckDuckGo html 端点回人机验证挑战页；web_search 无相关命中。
+→ 规律凝固：**同一 host 单窗口只放行 1 次**。所有「换 host」的绕道都比「同 host 重试」有效。
+
+**判词更新（覆盖第六节的假设）**：
+- C1 升级为**双源同值**：英文镜像 `Effective July 30, 2026` + 中文直连 `生效日期：2026年7月30日` → 生效日 = 2026-07-30（实证）。
+- C3 由 unknown → **有证据的否定**：ToS 正文头部与归档清单都只用「生效日期」命名版本，条目命名规则是「前一生效日 → 本生效日」（`20240522-20260730`）；通篇未见「最后修改 / Last modified」字段 → **Google ToS 采单日期制**。
+- C2 不变：PDF `/CreationDate` 2026-06-10 15:19:51 UTC，早于生效日 50 天，属文档生成时刻，非官方修订日字段。
+- 残余不确定：旧版正文页 `terms/archive/20240522` 未读到（cooldown），不能断言历史版本从未出现 "Last modified"。下一轮单次读该 URL 头部即可终判；若旧版双日期 → 改判「旧版双日期、2026 版单日期」。
+
+**项目标题建议**：由《Google ToS 的生效日与修订日语义对照》改述为《Google ToS 采用单日期制：版本以生效日命名，另有一份早 50 天的 PDF 生成时间戳》。
