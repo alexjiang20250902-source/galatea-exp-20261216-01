@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `960` (searches: `43`, fetches: `917`, unique queries/URLs: `736`)
+- **Total Authentic Retrievals & Fetches**: `961` (searches: `43`, fetches: `918`, unique queries/URLs: `737`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T16:42:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.mozilla.org/en-US/privacy/` |
 | `2026-12-19T16:22:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2105.10117` |
 | `2026-12-19T16:21:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=short-lived%20certificates%20expiration%20verifier%20clock%20skew%20freshness%20proof&per-page=4&select=id,display_name,publication_year,doi,a` |
 | `2026-12-19T16:21:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:The%20Update%20Framework%20freeze%20attack%20metadata%20expiration%20timestamp%20rollback&start=0&max_results=3` |
@@ -124,4 +125,3 @@
 | `2026-12-18T08:09:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024&action=raw&section=5` |
 | `2026-12-18T08:08:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Social%20Media%20Minimum%20Age%20Act%20commencement%20date&rows=4` |
 | `2026-12-18T08:08:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024&action=raw` |
-| `2026-12-18T08:08:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.m.wikipedia.org/wiki/Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024` |

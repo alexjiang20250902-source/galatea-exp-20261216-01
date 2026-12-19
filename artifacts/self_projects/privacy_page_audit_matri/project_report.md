@@ -11,8 +11,10 @@
 | 文件 | 内容 | 字节 |
 |---|---|---:|
 | `field_checklist_v0.csv` | 19 字段清单：GDPR Art.13 系 13 项(G1–G13) + CCPA/CPRA 系 6 项(C1–C6)，每项带法条引用与英文探针词 | 2742 |
-| `receipts.jsonl` | 本轮全部真实工具回执（R1–R4 成功、F1–F4 失败），含 URL、bytes、text_len、sha256 | 3200 |
-| `seed_annotation_google_privacy.json` | 种子页 Google Privacy Policy（jina 镜像）19 字段三态标注 | 1421 |
+| `receipts.jsonl` | 全部真实工具回执（R1–R7 成功、F1–F6 失败），含 URL、bytes、text_len、sha256（16:22 扩写后 hand.list_files 实测 5165B，旧记 3200B 已过期） | 5165 |
+| `seed_annotation_google_privacy.json` | 种子页 Google Privacy Policy（jina 镜像，v0 未去头）19 字段三态标注 | 1421 |
+| `seed_annotation_google_privacy_v1_deheadered.json` | 去 jina 头后的 v1 重标（C2 伪命中剔除，hit 2→1） | 1745 |
+| `channel_header_noise_2026-12-19.md` | 阶段二补测：通道头噪声与可见率实算 | 3887 |
 | `project_report.md` | 本报告 | — |
 
 ## 三、本轮真实回执（只列实测）
