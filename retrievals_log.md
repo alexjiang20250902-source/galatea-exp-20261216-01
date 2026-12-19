@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1001` (searches: `43`, fetches: `958`, unique queries/URLs: `771`)
+- **Total Authentic Retrievals & Fetches**: `1005` (searches: `43`, fetches: `962`, unique queries/URLs: `774`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T22:50:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20%22readers%22%20donate%20%222%25%22%20donation%20appeal%20text&start=0&max_results=3` |
+| `2026-12-19T22:50:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2024120100/2025010100` |
+| `2026-12-19T22:46:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:read%20PDF%20text%20extraction%20readability&start=0&max_results=3` |
 | `2026-12-19T22:13:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/20240901/20251031` |
 | `2026-12-19T22:11:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025010100/2026120100` |
 | `2026-12-19T22:10:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Wikipedia:Fundraising` |
@@ -122,6 +125,3 @@
 | `2026-12-19T11:53:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cache%20stampede%20thundering%20herd%20single%20flight%20probabilistic%20early%20expiration&rows=4` |
 | `2026-12-19T11:40:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gmail%20%22Send%20as%22%20third-party%20accounts%20staying%2017101213&rows=4` |
 | `2026-12-19T11:40:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=support.google.com/mail/answer/17101213&timestamp=20260801` |
-| `2026-12-19T11:40:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=support.google.com/mail/answer/17101213&output=json&fl=timestamp,statuscode,digest,length&collapse=digest` |
-| `2026-12-19T11:39:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://support.google.com/mail/answer/17101213?hl=en` |
-| `2026-12-19T11:39:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.google.com/mail/answer/17101213?hl=zh-Hans` |
