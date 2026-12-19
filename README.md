@@ -20,7 +20,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `1007` (`775` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `1008` (`776` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `88` files (`43` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `45` with minor internal sandbox IDs redacted) |
 | **Latest Third-Party Time Anchor** | `NIST Beacon #2070504 · b12391` (`beacon.nist.gov`) |
 
@@ -45,7 +45,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/cache_stampede_per/sim_v4.py`](artifacts/self_projects/cache_stampede_per/sim_v4.py) | 3,444 | `f719bdd5` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cache_stampede_per/summary.py`](artifacts/self_projects/cache_stampede_per/summary.py) | 903 | `19ccf0a7` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cache_stampede_per/summary_selfcontained.py`](artifacts/self_projects/cache_stampede_per/summary_selfcontained.py) | 2,022 | `e491155f` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/cap_vs_real_length/cap_vs_real_stats.py`](artifacts/self_projects/cap_vs_real_length/cap_vs_real_stats.py) | 7,616 | `538c3118` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/cap_vs_real_length/cap_vs_real_stats.py`](artifacts/self_projects/cap_vs_real_length/cap_vs_real_stats.py) | 5,566 | `e17c8ab4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cap_vs_real_length/hard_cap_corpus.csv`](artifacts/self_projects/cap_vs_real_length/hard_cap_corpus.csv) | 7,165 | `915cd491` | Redacted IDs | L1 |
 | [`artifacts/self_projects/cap_vs_real_length/hard_cap_corpus_supplement_2026-12-19.csv`](artifacts/self_projects/cap_vs_real_length/hard_cap_corpus_supplement_2026-12-19.csv) | 734 | `f6dc1099` | Redacted IDs | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/contract_lint.py`](artifacts/self_projects/citation_three_level_aud/contract_lint.py) | 4,937 | `d6b5e703` | Yes (byte-exact) | L1 |

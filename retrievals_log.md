@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1007` (searches: `43`, fetches: `964`, unique queries/URLs: `775`)
+- **Total Authentic Retrievals & Fetches**: `1008` (searches: `43`, fetches: `965`, unique queries/URLs: `776`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T23:03:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://linear.app` |
 | `2026-12-19T23:00:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.figma.com` |
 | `2026-12-19T22:50:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20%22readers%22%20donate%20%222%25%22%20donation%20appeal%20text&start=0&max_results=3` |
 | `2026-12-19T22:50:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2024120100/2025010100` |
@@ -124,4 +125,3 @@
 | `2026-12-19T11:53:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.23939/mmc2026.03.1024` |
 | `2026-12-19T11:53:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://zenodo.org/records/21130183` |
 | `2026-12-19T11:53:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cache%20stampede%20thundering%20herd%20single%20flight%20probabilistic%20early%20expiration&rows=4` |
-| `2026-12-19T11:40:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gmail%20%22Send%20as%22%20third-party%20accounts%20staying%2017101213&rows=4` |

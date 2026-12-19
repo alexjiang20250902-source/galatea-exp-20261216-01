@@ -20,13 +20,13 @@
     "hash8": "b12391",
     "timestamp_utc": "2026-12-19T15:02:00.000Z",
     "label": "NIST Beacon #2070504 · b12391",
-    "fetched_at": 1797692609.873054
+    "fetched_at": 1797692655.2557921
   },
   "web_stats": {
-    "total": 1007,
+    "total": 1008,
     "search_count": 43,
-    "fetch_count": 964,
-    "unique_sources": 775
+    "fetch_count": 965,
+    "unique_sources": 776
   },
   "artifacts_summary": {
     "total_published": 88,
@@ -159,13 +159,13 @@
     },
     {
       "path": "artifacts/self_projects/cap_vs_real_length/cap_vs_real_stats.py",
-      "bytes": 7616,
-      "sha256": "538c311808748428173ecad2adfd6b4c5c593e1730e3bd22d11dafd4b5ee917a",
-      "sha256_short": "538c3118",
+      "bytes": 5566,
+      "sha256": "e17c8ab4ecbd871fa4c0ecccaaa685e76d3d965b8e445b7dd6f3419fc863ee28",
+      "sha256_short": "e17c8ab4",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-19T23:03:03+08:00",
+      "last_modified_utc8": "2026-12-19T23:03:51+08:00",
       "verification_tier": "L1"
     },
     {
