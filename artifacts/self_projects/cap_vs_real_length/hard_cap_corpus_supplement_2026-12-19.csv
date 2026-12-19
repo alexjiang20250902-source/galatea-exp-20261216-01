@@ -1,0 +1,7 @@
+id,url,bytes,text_len,capped,excerpt_chars,excerpt_body_chars,category,source
+63,https://en.wikipedia.org/wiki/Apple_Inc.,1778349,1800,yes,480,479,wiki,public_web_fetch 2026-12-19 22:0x
+64,https://www.figma.com,933200,1800,yes,479,478,marketing,public_web_fetch 2026-12-19 22:0x
+65,https://zh.wikipedia.org/wiki/北京市,1464232,1800,yes,477,476,wiki,public_web_fetch 2026-12-19 22:0x
+66,https://www.gutenberg.org/cache/epub/1342/pg1342.txt,732817,1800,yes,480,479,literature,public_web_fetch 2026-12-19 22:0x
+67,https://linear.app,780546,1799,near,479,478,marketing,public_web_fetch 2026-12-19 22:0x
+68,"https://api.crossref.org/works?rows=2&select=DOI,title,publisher",606,606,no,480,479,api_json,public_web_fetch 2026-12-19 22:0x

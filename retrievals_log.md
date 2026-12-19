@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `989` (searches: `43`, fetches: `946`, unique queries/URLs: `761`)
+- **Total Authentic Retrievals & Fetches**: `995` (searches: `43`, fetches: `952`, unique queries/URLs: `765`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T22:04:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?rows=2&select=DOI,title,publisher` |
+| `2026-12-19T22:03:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gutenberg.org/cache/epub/1342/pg1342.txt` |
+| `2026-12-19T22:03:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82` |
+| `2026-12-19T22:02:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Apple_Inc.` |
 | `2026-12-19T21:35:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:text%20truncation%20document%20chunking%20480%20characters%20reproducibility&start=0&max_results=3` |
 | `2026-12-19T21:31:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimediafoundation.org/give/` |
 | `2026-12-19T21:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025110100/2025120100` |
@@ -121,7 +125,3 @@
 | `2026-12-19T11:37:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2217101213%22%20Gmail%20send%20as%20third-party%20accounts&rows=4` |
 | `2026-12-19T11:36:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.google.com/mail/answer/17101213?hl=en` |
 | `2026-12-19T11:36:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Gmail%20%22send%20as%22%20third-party%20email%20address%20support.google.com&per-page=4&select=id,display_name,publication_year,doi,abstract_i` |
-| `2026-12-19T11:32:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20detection&per-page=4&select=id,display_name,publication_y` |
-| `2026-12-19T11:32:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2604.10390` |
-| `2026-12-19T11:32:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%202026%20LLM%20inference%20silent%20data%20corruption%20reliability%20hardware%20faults%20detection&start=0&max_results=3` |
-| `2026-12-19T11:32:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202026%20silent%20data%20corruption%20large-scale%20storage%20end-to-end%20checksum%20invariant%20detection&rows=4` |

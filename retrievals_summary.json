@@ -2,41 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 989,
+    "total": 995,
     "search_count": 43,
-    "fetch_count": 946,
-    "unique_sources": 761
+    "fetch_count": 952,
+    "unique_sources": 765
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-17T08:54:13Z",
-      "at_utc8": "2026-12-17T16:54:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Bach%20and%20the%20Musical%20M%C3%B6bius%20Strip%22%20plus.maths.org&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T08:55:37Z",
-      "at_utc8": "2026-12-17T16:55:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=idle%20mechanism%20digital%20early%20warning%20paper%20introduction&rows=3"
-    },
-    {
-      "at_utc": "2026-12-17T09:03:16Z",
-      "at_utc8": "2026-12-17T17:03:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Copilot%20coding%20agent%20architecture%20issue%20to%20pull%20request&rows=3"
-    },
-    {
-      "at_utc": "2026-12-17T09:16:14Z",
-      "at_utc8": "2026-12-17T17:16:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20push%20protection%20REST%20API%20scan%20bypass&rows=3"
-    },
     {
       "at_utc": "2026-12-17T09:20:04Z",
       "at_utc8": "2026-12-17T17:20:04+08:00",
@@ -1758,6 +1730,34 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:text%20truncation%20document%20chunking%20480%20characters%20reproducibility&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T14:02:32Z",
+      "at_utc8": "2026-12-19T22:02:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/wiki/Apple_Inc."
+    },
+    {
+      "at_utc": "2026-12-19T14:03:14Z",
+      "at_utc8": "2026-12-19T22:03:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82"
+    },
+    {
+      "at_utc": "2026-12-19T14:03:27Z",
+      "at_utc8": "2026-12-19T22:03:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt"
+    },
+    {
+      "at_utc": "2026-12-19T14:04:31Z",
+      "at_utc8": "2026-12-19T22:04:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?rows=2&select=DOI,title,publisher"
     }
   ]
 }

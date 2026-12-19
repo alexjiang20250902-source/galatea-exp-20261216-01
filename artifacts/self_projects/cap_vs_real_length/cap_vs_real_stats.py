@@ -73,7 +73,13 @@ ROWS = """1|antigravity.google|229505|1800|473
 59|raw.githubusercontent.com/CrossRef/rest-api-doc/api_format.md|10677|1800|0
 60|jina.crossref.org/documentation/rest-api|5310|1800|0
 61|wiki.api.Example(JSON)|1673|1672|478
-62|iana.org/help/example-domains|5091|1800|479"""
+62|iana.org/help/example-domains|5091|1800|479
+63|en.wikipedia.org/wiki/Apple_Inc.|1778349|1800|480
+64|www.figma.com|933200|1800|479
+65|zh.wikipedia.org/wiki/北京市|1464232|1800|477
+66|gutenberg.org/pg1342.txt|732817|1800|480
+67|linear.app|780546|1799|479
+68|api.crossref.org/works?rows=2|606|606|480"""
 
 CAP = 1800
 D = []
