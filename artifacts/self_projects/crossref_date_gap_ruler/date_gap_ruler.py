@@ -80,13 +80,43 @@ def day_num(ymd):
     return era * 146097 + doe - 719468
 
 
-def gap_days(a, b):
-    """b - a（天）；任一缺失→None。"""
+def gap_days(a, b, gate=True):
+    """b - a（天）；任一缺失→None。
+
+    F4 同精度闸门（2026-12-20 补）：两侧 precision 不同 → 返回 None，
+    绝不把月精度补成 1 日后跨精度相减（会造出伪数，如 195 天 / −213 天）。
+    """
     ya = to_ymd(a) if not isinstance(a, tuple) else a
     yb = to_ymd(b) if not isinstance(b, tuple) else b
     if ya is None or yb is None:
         return None
+    if gate and precision(ya) != precision(yb):
+        return None
     return day_num(yb) - day_num(ya)
+
+
+def gap_detail(a, b):
+    """(days, flag)；flag ∈ ok | day/stage 粒度标记 | missing | precision_mismatch。"""
+    ya = to_ymd(a) if not isinstance(a, tuple) else a
+    yb = to_ymd(b) if not isinstance(b, tuple) else b
+    if ya is None or yb is None:
+        return None, "missing"
+    pa, pb = precision(ya), precision(yb)
+    if pa != pb:
+        return None, "precision_mismatch"
+    return day_num(yb) - day_num(ya), ("ok" if pa == "day" else pa + "_granularity")
+
+
+PLACEHOLDER_YMD = {(1900, 1, 1), (1970, 1, 1), (0, 0, 0)}
+
+
+def is_placeholder(ymd):
+    """疑似占位日期（体检卡 §三）：year < 1000 或命中黑名单 → True。"""
+    if ymd is None:
+        return False
+    if ymd in PLACEHOLDER_YMD:
+        return True
+    return ymd[0] < 1000
 
 
 def pick(msg, *names):
@@ -138,6 +168,25 @@ def measure(msg):
     out["record_age_days"] = gap_days(created, indexed)
     out["total_span_days"] = gap_days(pub_ymd, indexed)
     out["deposited_lag_days"] = gap_days(pub_ymd, deposited)
+
+    # 2026-12-20 补：逐项 flag（precision_mismatch / missing / day_granularity …）
+    flags = {}
+    for key, a, b in (
+        ("deposit_lag", pub_ymd, created),
+        ("record_age", created, indexed),
+        ("total_span", pub_ymd, indexed),
+        ("deposited_lag", pub_ymd, deposited),
+    ):
+        flags[key] = gap_detail(a, b)[1]
+    out["gap_flags"] = flags
+
+    # 占位日期体检：任一入参命中黑名单 → 整体标记，不进落差统计
+    ph = sorted(k for k, v in ymd.items() if is_placeholder(v))
+    out["placeholder_fields"] = ph
+    out["placeholder_suspect"] = bool(ph)
+    if ph:
+        out["deposit_lag_days"] = None
+        out["deposit_band"] = "unknown(placeholder)"
 
     # 2) 在线 → 纸本 落差
     po = to_ymd(msg.get("published-online")) if isinstance(msg, dict) else None
@@ -230,3 +279,32 @@ if __name__ == "__main__":
     print("band_selftest:", "PASS" if not bad else ("FAIL " + str(bad)))
     # 2026-12-19 22:2x 补：print 不入 rc，失败必须转成非零退出码
     assert not bad, "band_selftest FAIL: " + str(bad)
+
+    # 2026-12-20 补：F4 同精度闸门回归（TRPMS 真实回执：issued/published-print 月精度，created 日精度）
+    print("-- F4 same-precision gate selftest --")
+    trpms = {
+        "DOI": "10.1109/TRPMS.2018.2884320",
+        "issued": {"date-parts": [[2019, 7]]},
+        "published-print": {"date-parts": [[2019, 7]]},
+        "created": {"date-parts": [[2018, 11, 30]]},
+    }
+    rt = measure(trpms)
+    print("TRPMS pub_ymd=%s created=%s deposit_lag_days=%s band=%s flags=%s"
+          % (rt["pub_ymd"], rt["fields"].get("created"), rt["deposit_lag_days"],
+             rt["deposit_band"], rt["gap_flags"]))
+    assert rt["deposit_lag_days"] is None, rt["deposit_lag_days"]
+    assert rt["deposit_band"] == "unknown", rt["deposit_band"]
+    assert rt["gap_flags"]["deposit_lag"] == "precision_mismatch"
+    # 同精度月-月仍可算（8 个月对照，走 day_num 但带 month_granularity 标记，不得标 day）
+    dd, fl = gap_detail((2018, 11, 0), (2019, 7, 0))
+    print("same-precision month 2018-11 -> 2019-07:", dd, fl)
+    assert dd == 242 and fl == "month_granularity", (dd, fl)
+    # 年精度 vs 日精度 → 必须被闸门拦下（旧版会造 195 天伪数）
+    assert gap_days((2019, 0, 0), (2019, 7, 15)) is None
+    # 占位日期 → 标 suspect 且不进 B 带
+    ph = {"DOI": "x", "issued": {"date-parts": [[1900, 1, 1]]},
+          "created": {"date-parts": [[2019, 1, 1]]}}
+    rph = measure(ph)
+    print("placeholder sample:", rph["deposit_lag_days"], rph["deposit_band"], rph["placeholder_fields"])
+    assert rph["placeholder_suspect"] and rph["deposit_lag_days"] is None
+

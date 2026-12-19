@@ -1,10 +1,19 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1016` (searches: `43`, fetches: `973`, unique queries/URLs: `784`)
+- **Total Authentic Retrievals & Fetches**: `1025` (searches: `43`, fetches: `982`, unique queries/URLs: `793`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T00:09:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50963334.json` |
+| `2026-12-19T23:51:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/w/api.php?action=query&list=search&srsearch=financial%20statements%20annual%20report&format=json&srlimit=10` |
+| `2026-12-19T23:51:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20financial%20statements%20annual%20report&format=json&srlimit=5` |
+| `2026-12-19T23:50:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20Form%20990%20revenue%20expenses%20audit&start=0&max_results=3` |
+| `2026-12-19T23:50:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20annual%20report%20financial%20statements%20revenue%20expenses&rows=4` |
+| `2026-12-19T23:49:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimediafoundation.org/about/financial-reports/` |
+| `2026-12-19T23:49:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/wiki/Financial_reports` |
+| `2026-12-19T23:49:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20Form%20990%20revenue%20expenses%202024&rows=4` |
+| `2026-12-19T23:49:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20annual%20report%20financial%20statements%202025%20audit&start=0&max_results=3` |
 | `2026-12-19T23:32:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20pageview%20statistics%20monthly%20pageviews%202025%20less%20than%202024&start=0&max_results=3` |
 | `2026-12-19T23:32:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia%20pageviews%20by%20language%20edition%20statistics&rows=4` |
 | `2026-12-19T23:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20fundraising&format=json&utf8=1&srlimit=5` |
@@ -116,12 +125,3 @@
 | `2026-12-19T13:56:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ruanyifeng.com/blog/` |
 | `2026-12-19T13:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.feishu.cn/` |
 | `2026-12-19T13:51:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.figma.com/` |
-| `2026-12-19T13:51:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://vercel.com/` |
-| `2026-12-19T13:39:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=goal%20checkpointing%20long-horizon%20agent%20state%20recovery&rows=3` |
-| `2026-12-19T13:31:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://families.google/familylink/` |
-| `2026-12-19T13:31:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Family%20Link%20parental%20controls%20Google%20app%20features&rows=4` |
-| `2026-12-19T13:20:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://stripe.com/payments` |
-| `2026-12-19T13:20:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://linear.app/` |
-| `2026-12-19T13:20:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://antigravity.google/` |
-| `2026-12-19T13:20:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Antigravity%20automated%20testing%20mocking%20QA%20verification&rows=4` |
-| `2026-12-19T12:47:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50935628` |

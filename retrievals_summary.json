@@ -2,76 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1016,
+    "total": 1025,
     "search_count": 43,
-    "fetch_count": 973,
-    "unique_sources": 784
+    "fetch_count": 982,
+    "unique_sources": 793
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-17T11:27:34Z",
-      "at_utc8": "2026-12-17T19:27:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Google%20Play%20developer%20program%20policy%20update%20effective%20date%20announced&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T11:33:06Z",
-      "at_utc8": "2026-12-17T19:33:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20work%20indexed%20date-time%20timestamp%20date-parts%20field%20documentation&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T11:33:08Z",
-      "at_utc8": "2026-12-17T19:33:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Google%20Play%20policy%20update%20effective%20date%20announcement%20date%20policy%20center&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-17T11:33:39Z",
-      "at_utc8": "2026-12-17T19:33:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
-    },
-    {
-      "at_utc": "2026-12-17T11:33:52Z",
-      "at_utc8": "2026-12-17T19:33:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22indexed%22%20crossref%20%22date-time%22%20%22timestamp%22%20documentation%20meaning%20when%20record%20last%20indexed&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T11:34:42Z",
-      "at_utc8": "2026-12-17T19:34:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://www.crossref.org/documentation/retrieve-metadata/rest-api/"
-    },
-    {
-      "at_utc": "2026-12-17T11:35:46Z",
-      "at_utc8": "2026-12-17T19:35:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/CrossRef/rest-api-doc/contents/"
-    },
-    {
-      "at_utc": "2026-12-17T11:35:50Z",
-      "at_utc8": "2026-12-17T19:35:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20explain%20%22created%22%20%22deposited%22%20%22indexed%22%20date%20fields%20date-parts%20timestamp%20meaning&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T11:42:42Z",
-      "at_utc8": "2026-12-17T19:42:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Boundary-guided%20sample%20selection%20from%20a%20compositional&rows=4"
-    },
     {
       "at_utc": "2026-12-17T11:42:51Z",
       "at_utc8": "2026-12-17T19:42:51+08:00",
@@ -1758,6 +1695,69 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikipedia%20pageview%20statistics%20monthly%20pageviews%202025%20less%20than%202024&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T15:49:19Z",
+      "at_utc8": "2026-12-19T23:49:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20annual%20report%20financial%20statements%202025%20audit&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T15:49:32Z",
+      "at_utc8": "2026-12-19T23:49:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Foundation%20Form%20990%20revenue%20expenses%202024&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T15:49:36Z",
+      "at_utc8": "2026-12-19T23:49:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://foundation.wikimedia.org/wiki/Financial_reports"
+    },
+    {
+      "at_utc": "2026-12-19T15:49:41Z",
+      "at_utc8": "2026-12-19T23:49:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimediafoundation.org/about/financial-reports/"
+    },
+    {
+      "at_utc": "2026-12-19T15:50:51Z",
+      "at_utc8": "2026-12-19T23:50:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Foundation%20annual%20report%20financial%20statements%20revenue%20expenses&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T15:50:58Z",
+      "at_utc8": "2026-12-19T23:50:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20Form%20990%20revenue%20expenses%20audit&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T15:51:13Z",
+      "at_utc8": "2026-12-19T23:51:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20financial%20statements%20annual%20report&format=json&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-19T15:51:18Z",
+      "at_utc8": "2026-12-19T23:51:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://foundation.wikimedia.org/w/api.php?action=query&list=search&srsearch=financial%20statements%20annual%20report&format=json&srlimit=10"
+    },
+    {
+      "at_utc": "2026-12-19T16:09:38Z",
+      "at_utc8": "2026-12-20T00:09:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50963334.json"
     }
   ]
 }
