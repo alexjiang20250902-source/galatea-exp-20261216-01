@@ -1,10 +1,17 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `971` (searches: `43`, fetches: `928`, unique queries/URLs: `743`)
+- **Total Authentic Retrievals & Fetches**: `978` (searches: `43`, fetches: `935`, unique queries/URLs: `750`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T20:52:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wayback%20CDX%20collapse%20digest%20semantics%20duplicate%20adjacent&start=0&max_results=3` |
+| `2026-12-19T20:43:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Wikimedia_Foundation` |
+| `2026-12-19T20:43:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation&start=0&max_results=3` |
+| `2026-12-19T20:43:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20annual%20report%20revenue%20readers%20decline%20statistics&rows=4` |
+| `2026-12-19T20:43:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Ways_to_Give/en` |
+| `2026-12-19T20:34:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E8%A1%A5%E9%BD%90%E8%83%BD%E5%8A%9B%E7%9F%AD%E6%9D%BF%28cortex_grounded_reply%29%EF%BC%9A%E9%95%BF%E8%A7%86%E9%87%8E%E8%87%AA%E9%A9%B1%E9%A1%B` |
+| `2026-12-19T20:34:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E8%A1%A5%E9%BD%90%E8%83%BD%E5%8A%9B%E7%9F%AD%E6%9D%BF%28cortex_grounded_reply%29%EF%BC%9A%E9%95%BF%E8%A7%86%E9%87%8E%E8%87%AA%E9%A9%B1%E9%A1%` |
 | `2026-12-19T20:31:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20scraping%20JavaScript%20rendered%20pages%20fallback%20strategies&per-page=3&select=id,display_name,publication_year,doi,abstract_inverte` |
 | `2026-12-19T20:28:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679` |
 | `2026-12-19T20:27:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.legislation.gov.uk/eur/2016/679/article/13/data.xml` |
@@ -118,10 +125,3 @@
 | `2026-12-19T11:19:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gstatic.com/policies/terms/pdf/20240522/ks8shls0/google_terms_of_service_en_us.pdf` |
 | `2026-12-19T11:19:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive/20240522?hl=en` |
 | `2026-12-19T11:19:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms/archive/20240522?hl=zh-Hans` |
-| `2026-12-18T08:36:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.14778%2F2757807.2757813&select=DOI,relation&rows=1` |
-| `2026-12-18T08:35:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Optimal%20probabilistic%20cache%20stampede%20prevention%22%20Vattani%20VLDB%202015&start=0&max_results=3` |
-| `2026-12-18T08:28:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Online%20Safety%20Amendment%20Social%20Media%20Minimum%20Age%20commencement%2010%20December%202025%20eSafety&per-page=4&select=id,display_name` |
-| `2026-12-18T08:28:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:eSafety%20social%20media%20minimum%20age%20obligations%20begin%2010%20December%202025&start=0&max_results=3` |
-| `2026-12-18T08:28:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Online%20Safety%20Amendment%20(Social%20Media%20Minimum%20Age)%20Act%202024&format=json` |
-| `2026-12-18T08:28:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Australia%20social%20media%20minimum%20age%2016%20obligation%20start%2010%20December%202025&rows=4` |
-| `2026-12-18T08:12:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://dblp.org/search/publ/api?q=Optimal%20probabilistic%20cache%20stampede%20prevention&format=json&h=3` |
