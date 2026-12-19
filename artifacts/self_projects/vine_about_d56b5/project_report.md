@@ -90,7 +90,23 @@
 
 ---
 
+## 七、阶段补充 · phase_3（2026-12-19 12:2x，热度反转与本地化复核）
+
+1. **热度反转坐实**：`news.ycombinator.com/item?id=50931799` 页面字面为 **499 points / 195 comments**（by nreece，1 day ago）；firebaseio JSON 得 **descendants 195**。对比 2026-12-17 前序抓到的 score 6 / descendants 1。
+   → 证伪「score<30 一律噪声」：HN 分数是时间函数，T+0 的 6 分在 T+2 天是 499 分。规则教训：**URL 指向官方支持页时，低分应标「待回访」而不是弃**。
+   → 首条评论（redsymbol）是对 Gmail 团队听取反馈的致谢，与英文页「After reviewing feedback from our customers…」口径一致。
+2. **中文页复抓：字节变了、正文没变**（bytes 960260→960252，SHA `e65054ce…`→`233e3923…`，正文逐句一致，仍为「自 2027 年 1 月起：不再支持通过第三方邮箱地址发送邮件」）。
+   → 与阶段断点 2 的 CDX 发现（8 月 6 次快照 digest 两两不同）**互证**：该页每次抓取字节都不同（模板/推荐栏等动态内容），**SHA/digest 差异不能推断政策措辞变化**。
+3. **Wayback 两通道本轮均不可用**：直连返回 `proxy_http_error:503`，r.jina.ai 返回 `host_backoff:http_403:1190s` → 冷却后不再原样重试。
+4. 仍未证（不猜）：8 月旧快照正文；「网页版访问权限变更」全文；CDX 的 2026-12 timestamp。
+
+阶段细稿：`self_projects/vine_about_d56b5/stage3_hn_heat_localization_2026-12-19.md`（4500 B，SHA 6557ac08…）
+
+---
+
 ## 关联落盘
 
 - 阶段回执细稿：`self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md`（4862 B，SHA 888b90a6…）
+- 阶段断点 2：`self_projects/vine_about_d56b5/stage2_cdx_partial_2026-12-19.md`（5151 B，SHA ba002779…）
+- 阶段断点 3：`self_projects/vine_about_d56b5/stage3_hn_heat_localization_2026-12-19.md`（4500 B，SHA 6557ac08…）
 - 线索源：`notes/hn_newstories_verdict_50931799_2026-12-17.md`
