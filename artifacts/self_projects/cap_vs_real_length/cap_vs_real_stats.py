@@ -19,7 +19,7 @@ ROWS = """1|antigravity.google|229505|1800|473
 5|figma.com|933194|1800|478
 6|notion.com|327483|1800|479
 7|airtable.com|394193|1800|479
-8|aliyun.com|265049|1800|1800
+8|aliyun.com|265049|1800|474
 9|dingtalk.com|49230|117|117
 10|anthropic.com/pricing|1343154|1800|477
 11|openai.com/chatgpt/pricing|347675|1800|475

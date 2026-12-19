@@ -6,7 +6,7 @@ id,url,bytes,text_len,capped,excerpt_chars,category,source
 5,https://figma.com,933194,1800,yes,478,marketing,substance_ratio.csv
 6,https://notion.com,327483,1800,yes,479,marketing,substance_ratio.csv
 7,https://airtable.com,394193,1800,yes,479,marketing,substance_ratio.csv
-8,https://aliyun.com,265049,1800,yes,1800,marketing_cn,substance_ratio.csv
+8,https://aliyun.com,265049,1800,yes,474,marketing_cn,substance_ratio.csv
 9,https://dingtalk.com,49230,117,no,117,marketing_cn,substance_ratio.csv
 10,https://anthropic.com/pricing,1343154,1800,yes,477,marketing_pricing,substance_ratio.csv
 11,https://openai.com/chatgpt/pricing,347675,1800,yes,475,marketing_pricing,substance_ratio.csv

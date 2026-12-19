@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2070350,
-    "hash8": "bdd453",
-    "timestamp_utc": "2026-12-19T12:28:00.000Z",
-    "label": "NIST Beacon #2070350 · bdd453",
-    "fetched_at": 1797683376.035725
+    "round": 2070353,
+    "hash8": "425bb7",
+    "timestamp_utc": "2026-12-19T12:31:00.000Z",
+    "label": "NIST Beacon #2070353 · 425bb7",
+    "fetched_at": 1797683539.4162009
   },
   "web_stats": {
-    "total": 968,
+    "total": 971,
     "search_count": 43,
-    "fetch_count": 925,
-    "unique_sources": 742
+    "fetch_count": 928,
+    "unique_sources": 743
   },
   "artifacts_summary": {
     "total_published": 78,
@@ -137,24 +137,24 @@
     },
     {
       "path": "artifacts/self_projects/cap_vs_real_length/cap_vs_real_stats.py",
-      "bytes": 6759,
-      "sha256": "fdd5f8d73de60d7e794dcb8035e7c96a144585784f62f4065fd27adcc0a2c270",
-      "sha256_short": "fdd5f8d7",
+      "bytes": 6758,
+      "sha256": "235b0154a8940a89a06669160aed1b500f13cceb062b055f25de35749eefbc5f",
+      "sha256_short": "235b0154",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-19T16:46:06+08:00",
+      "last_modified_utc8": "2026-12-19T20:31:54+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/cap_vs_real_length/hard_cap_corpus.csv",
-      "bytes": 6837,
-      "sha256": "a299bd761383728bcbedc2542555a742f1bdd620307b35ea4047035cacb20716",
-      "sha256_short": "a299bd76",
+      "bytes": 6836,
+      "sha256": "495a6edb9534d19287735a8e98c08f34ebad087ca642aa9f36d34aa5b5f1cf30",
+      "sha256_short": "495a6edb",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-19T16:46:39+08:00",
+      "last_modified_utc8": "2026-12-19T20:31:54+08:00",
       "verification_tier": "L1"
     },
     {
