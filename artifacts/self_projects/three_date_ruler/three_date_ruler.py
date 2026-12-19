@@ -122,6 +122,10 @@ def main():
                               sum(d is not None for d in derived(s))))
     bad = [c for c in cells if (c[4] > 0) != (c[3] in TIER_DER)]
     print("5e) 8-cell truth table mismatches:", len(bad), cells)
+    # 5f (2026-12-19 22:0x): 5e 只检布尔等价，(0,1,0)->T0 变异仍 0 不一致；
+    # 改为逐格硬断言 T0 <=> (P is None and A is None and V is not None)
+    t0bad = [c[:3] for c in cells if (c[3] == "T0") != (c[:3] == (0, 0, 1))]
+    print("5f) 8-cell T0 <=> (0,0,1) mismatches:", len(t0bad), t0bad)
 
     # v1.2 闸门 A：None 必须带原因码，不允许「静默缺字段」
     silent = [(s["name"], f) for s in SAMPLES for f in ("P", "A", "V")
