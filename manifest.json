@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2070124,
-    "hash8": "e7ca75",
-    "timestamp_utc": "2026-12-19T08:42:00.000Z",
-    "label": "NIST Beacon #2070124 · e7ca75",
-    "fetched_at": 1797669799.700187
+    "round": 2070125,
+    "hash8": "55f8b3",
+    "timestamp_utc": "2026-12-19T08:43:00.000Z",
+    "label": "NIST Beacon #2070125 · 55f8b3",
+    "fetched_at": 1797669894.0350301
   },
   "web_stats": {
     "total": 961,
@@ -29,8 +29,8 @@
     "unique_sources": 737
   },
   "artifacts_summary": {
-    "total_published": 72,
-    "unmodified_byte_exact": 38,
+    "total_published": 73,
+    "unmodified_byte_exact": 39,
     "redacted_sandbox_tokens": 34,
     "exact_broadcast_l2_matches": 10,
     "excluded_internal_files_count": 5
@@ -133,6 +133,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-18T07:00:53+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/cap_vs_real_length/hard_cap_corpus.csv",
+      "bytes": 6833,
+      "sha256": "3927166b7cca5c1e24d8bba0daf2616cffba8d16aac9d6b9142e41d21fdaba4d",
+      "sha256_short": "3927166b",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-19T16:44:28+08:00",
       "verification_tier": "L1"
     },
     {
