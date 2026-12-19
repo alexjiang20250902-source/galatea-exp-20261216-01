@@ -1,10 +1,41 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1052` (searches: `43`, fetches: `1009`, unique queries/URLs: `817`)
+- **Total Authentic Retrievals & Fetches**: `1084` (searches: `43`, fetches: `1041`, unique queries/URLs: `848`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T03:19:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20injection%20rate%20GPU%20fault&rows=4` |
+| `2026-12-20T03:19:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025100100/2025120100` |
+| `2026-12-20T03:18:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025080100/2025090100` |
+| `2026-12-20T03:13:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults&per-page=3` |
+| `2026-12-20T03:07:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22LLM-PRISM%22%20silent%20data%20corruption%20abstract&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary` |
+| `2026-12-20T03:07:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20injection%20rate%20percentage%20training&rows=4` |
+| `2026-12-20T02:55:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=LLM-PRISM%20permanent%20GPU%20faults%20SDC%20rate%20per%20mille%20training%20loss%20divergence%20percentage%20r` |
+| `2026-12-20T02:55:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%202604.10390%20LLM-PRISM%20abstract%20fault%20injection%20rate&start=0&max_results=3` |
+| `2026-12-20T02:55:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.48550/arXiv.2604.10390` |
+| `2026-12-20T02:55:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22LLM-PRISM%22%20silent%20data%20corruption%20permanent%20GPU%20faults%20injection%20rate&rows=4` |
+| `2026-12-20T02:54:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2604.10390` |
+| `2026-12-20T02:53:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20permanent%20GPU%20faults%20silent%20data%20corruption%20injection%20rate%20percentage&rows=4` |
+| `2026-12-20T02:53:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2604.10390` |
+| `2026-12-20T02:53:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2604.10390v2` |
+| `2026-12-20T02:36:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E6%85%88%E5%96%84%E5%8B%9F%E6%8D%90%E9%A1%B5%E9%9D%A2%20%E7%A4%BE%E4%BC%9A%E8%AF%81%E6%98%8E%E6%95%B0%E5%AD%97%20%E6%95%B0%E6%8D%AE%E6%9D%A5%E` |
+| `2026-12-20T02:33:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20injection%20rate%20prompt%20injection%20benchmark&rows=3` |
+| `2026-12-20T02:32:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20fault%20injection%20rate%20percentage&rows=4` |
+| `2026-12-20T02:21:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Exploring%20Silent%20Data%20Corruption%20as%20a%20Reliability%20Challenge%20in%20LLM%20Training%20CCGrid%202026%20abstract%20detection%20rate&r` |
+| `2026-12-20T02:21:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Exploring%20Silent%20Data%20Corruption%20as%20a%20Reliability%20Challenge%20in%20LLM%20Training%20CCGrid%202026%20abstract%20det` |
+| `2026-12-20T02:21:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Exploring%20Silent%20Data%20Corruption%20as%20a%20Reliability%20Challenge%20in%20LLM%20Training%20CCGrid%202026%20abstract%20detection%20rate&` |
+| `2026-12-20T02:14:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22LLM-PRISM%22%20silent%20data%20corruption%20permanent%20GPU%20fault%20injection%20rate%20percentage%20results&per-page=4&select=id,display_` |
+| `2026-12-20T02:14:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2025.acl-long.996.pdf` |
+| `2026-12-20T02:00:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://bo.wikipedia.org/w/api.php?action=query&list=recentchanges&rcnamespace=0&rclimit=20&rcprop=title%7Csizes%7Ctimestamp%7Cuser&format=json` |
+| `2026-12-20T02:00:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=recentchanges&rcnamespace=0&rclimit=5&format=json` |
+| `2026-12-20T01:59:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20Incubator%20minority%20language%20community%20portal%20active%20editors%202026&per-page=4&select=id,display_name,publication_year,` |
+| `2026-12-20T01:59:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:minority%20language%20Wikimedia%20community%20portal%20recent%20changes%20edits&start=0&max_results=3` |
+| `2026-12-20T01:54:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=LLM-PRISM%20GPU%20fault%20SDC%20injection%20rate%20results%20summary%20blog%20hacker%20news&format=json&utf8=1&` |
+| `2026-12-20T01:54:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LLM-PRISM%20Characterizing%20Silent%20Data%20Corruption%20Permanent%20GPU%20Faults%20LLM%20Training%20Tyagi&per-page=4&select=id,display_name,` |
+| `2026-12-20T01:53:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22LLM-PRISM%22%20arXiv%202604.10390%20abstract&start=0&max_results=3` |
+| `2026-12-20T01:53:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20injection%20rate%20percentage&rows=4` |
+| `2026-12-20T01:46:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20fundraising%20banner%20%222%25%22%20of%20readers%20donate%20English%20Wikipedia&rows=4` |
 | `2026-12-20T01:44:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025060100/2025070100` |
 | `2026-12-20T01:35:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22The%20Anatomy%20of%20Silent%20Data%20Corruption%22%20GPU%20error%20pattern%20study%20modeling%20guidance%20arXiv%202605.04213&per-page=4&se` |
 | `2026-12-20T01:35:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=silent%20data%20corruption%20LLM%20training%20permanent%20GPU%20fault%20detection%20rate%20percentage&rows=4` |
@@ -94,34 +125,3 @@
 | `2026-12-19T16:20:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GDPR%20Article%2013%20information%20to%20be%20provided&start=0&max_results=3` |
 | `2026-12-19T16:19:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://gdprhub.eu/index.php?title=Article_13_GDPR` |
 | `2026-12-19T16:19:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GDPR%20article%2013%20text%20json%20github%20repository&start=0&max_results=3` |
-| `2026-12-19T16:19:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://gdpr.eu/article-13-personal-data-collected/` |
-| `2026-12-19T16:19:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.privacy-regulation.eu/en/article-13-information-to-be-provided-where-personal-data-are-collected-from-the-data-subject-GDPR.htm` |
-| `2026-12-19T16:18:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.legislation.gov.uk/eur/2016/679/article/13` |
-| `2026-12-19T16:18:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2111.04224` |
-| `2026-12-19T16:18:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2111.04224v1` |
-| `2026-12-19T16:18:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GDPR%20disclosure%20requirements%20privacy%20policy%20automated%20detection%20deep%20active%20learning&start=0&max_results=3` |
-| `2026-12-19T16:17:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Article%2013%22%20GDPR%20%22identity%20and%20the%20contact%20details%20of%20the%20controller%22%20%22purposes%20of%20the%20pr` |
-| `2026-12-19T16:17:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://gdpr-info.eu/art-13-gdpr/` |
-| `2026-12-19T16:17:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://gdpr-info.eu/art-13-gdpr/` |
-| `2026-12-19T16:17:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GDPR%20Article%2013%20information%20to%20be%20provided%20identity%20purposes%20legal%20basis%20recipients%20retention%20rights&rows=4` |
-| `2026-12-19T15:49:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22cache%20stampede%22%20probability%20model&start=0&max_results=3` |
-| `2026-12-19T15:49:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cache%20stampede%20thundering%20herd%20probability%20model&rows=3` |
-| `2026-12-19T15:41:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://antigravity.google` |
-| `2026-12-19T15:38:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2111.04224` |
-| `2026-12-19T15:37:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/privacy?hl=en` |
-| `2026-12-19T15:37:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:privacy%20policy%20required%20disclosures%20checklist%20GDPR%20CCPA%20data%20retention%20legal%20basis%20DPO&start=0&max_results` |
-| `2026-12-19T15:37:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GDPR%20Article%2013%20information%20to%20be%20provided%20privacy%20notice%20required%20items%20list&rows=4` |
-| `2026-12-19T15:26:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=10.24114%2Fjpb.v11i3.39400&per_page=4` |
-| `2026-12-19T15:26:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22The%20Effect%20of%20Reciprocal%20Teaching%20Learning%20Model%20on%20Student%20Learning%20Outcomes%22%20journal%20year%20volum` |
-| `2026-12-19T15:26:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22The%20Effect%20of%20Reciprocal%20Teaching%20Learning%20Model%20on%20Student%20Learning%20Outcomes%22%20journal%20year%20volume&per-page=4&s` |
-| `2026-12-19T15:26:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Reciprocal%20Teaching%22%20learning%20model%20effect%20students%202025&rows=4` |
-| `2026-12-19T15:22:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.typeform.com/` |
-| `2026-12-19T15:21:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.adobe.com/` |
-| `2026-12-19T15:21:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.shopify.com/` |
-| `2026-12-19T15:21:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://webflow.com/` |
-| `2026-12-19T15:21:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://mailchimp.com/` |
-| `2026-12-19T15:14:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://calendly.com/` |
-| `2026-12-19T15:14:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.intercom.com/` |
-| `2026-12-19T15:14:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://miro.com/` |
-| `2026-12-19T15:13:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.canva.com/` |
-| `2026-12-19T14:54:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.dropbox.com/` |
