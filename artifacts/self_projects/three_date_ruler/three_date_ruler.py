@@ -43,6 +43,19 @@ SAMPLES = [
      "V": (datetime(2026, 12, 19, 20, 40), datetime(2026, 12, 19, 20, 50))},
 ]
 
+# 21:3x v1.2: 缺字段必须带「为什么缺」。我们只有 ~480 字首窗回执，
+# 首窗未见 -> 一律记 unobserved(unseen_*)，不得写成「页面无此字段」。
+WHY = {
+    "Google mail/answer/17101213?hl=en": {},
+    "同页 ?hl=zh-Hans": {"P": "unseen_in_480", "A": "not_attempted"},
+    "donate.wikimedia.org": {"P": "unseen_chrome_480", "A": "not_attempted"},
+}
+WHY_VOCAB = ("unseen_in_480", "unseen_chrome_480", "not_attempted")
+
+
+def why(s, f):
+    return WHY[s["name"]].get(f, "")
+
 
 def tier(s):
     k = (s["P"] is not None, s["A"] is not None, s["V"] is not None)
@@ -109,6 +122,22 @@ def main():
                               sum(d is not None for d in derived(s))))
     bad = [c for c in cells if (c[4] > 0) != (c[3] in TIER_DER)]
     print("5e) 8-cell truth table mismatches:", len(bad), cells)
+
+    # v1.2 闸门 A：None 必须带原因码，不允许「静默缺字段」
+    silent = [(s["name"], f) for s in SAMPLES for f in ("P", "A", "V")
+              if s[f] is None and why(s, f) not in WHY_VOCAB]
+    print("7) no silent None (every missing field has a WHY code)?",
+          len(silent) == 0, silent)
+
+    # v1.2 闸门 B：本地化滞后 = P_zh - P_en，只有两边 P 都观到才算
+    en, zh = SAMPLES[0], SAMPLES[1]
+    both_seen = (en["P"] is not None) and (zh["P"] is not None)
+    loc_lag = sub(zh["P"], en["P"]) if both_seen else None
+    print("8) localization lag computable?", both_seen,
+          "| zh P why:", why(zh, "P"),
+          "| value:", "unknown (not 0)" if loc_lag is None else show(loc_lag),
+          "| en P borrowed as zh P? False-by-construction:",
+          not (both_seen or (zh["P"] is None and zh["P"] == en["P"])))
 
 
 main()

@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2070413,
-    "hash8": "84f14c",
-    "timestamp_utc": "2026-12-19T13:31:00.000Z",
-    "label": "NIST Beacon #2070413 · 84f14c",
-    "fetched_at": 1797687137.2724822
+    "round": 2070414,
+    "hash8": "bc8619",
+    "timestamp_utc": "2026-12-19T13:32:00.000Z",
+    "label": "NIST Beacon #2070414 · bc8619",
+    "fetched_at": 1797687243.1591659
   },
   "web_stats": {
     "total": 988,
@@ -419,7 +419,7 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-19T21:31:49+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html",
@@ -907,13 +907,13 @@
     },
     {
       "path": "artifacts/self_projects/three_date_ruler/three_date_ruler.py",
-      "bytes": 4348,
-      "sha256": "33bbbd41aa3c98b519a619ed3d87e588f30d232df38932ab39c2ab14562f1f2e",
-      "sha256_short": "33bbbd41",
+      "bytes": 5726,
+      "sha256": "c9a5327818370197450316d62accd34ba901039288f5a50418cf4df33bf37e40",
+      "sha256_short": "c9a53278",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-19T21:14:08+08:00",
+      "last_modified_utc8": "2026-12-19T21:33:35+08:00",
       "verification_tier": "L1"
     },
     {
