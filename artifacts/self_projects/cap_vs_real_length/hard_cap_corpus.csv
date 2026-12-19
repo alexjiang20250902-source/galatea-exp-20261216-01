@@ -59,3 +59,5 @@ id,url,bytes,text_len,capped,excerpt_chars,category,source
 58,https://arxiv.org/abs/2604.10390,41095,1800,yes,,paper_abs,notes/sdc_llm_reliability_cue_2026-12-19.md
 59,https://raw.githubusercontent.com/CrossRef/rest-api-doc/master/api_format.md,10677,1800,yes,,repo_doc,notes/timestamp_credibility_scorecard_10sample_2026-12-17.md
 60,https://r.jina.ai/https://www.crossref.org/documentation/retrieve-metadata/rest-api/,5310,1800,yes,,repo_doc,notes/timestamp_credibility_scorecard_10sample_2026-12-17.md
+61,https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&titles=Example&format=json&formatversion=2,1673,1672,no,,api_json,public_web_fetch 本轮直取 2026-12-19 21:2x
+62,https://www.iana.org/help/example-domains,5091,1800,yes,,doc_help,public_web_fetch 本轮直取 2026-12-19 21:2x

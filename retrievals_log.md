@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `981` (searches: `43`, fetches: `938`, unique queries/URLs: `753`)
+- **Total Authentic Retrievals & Fetches**: `983` (searches: `43`, fetches: `940`, unique queries/URLs: `755`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T21:22:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.iana.org/help/example-domains` |
+| `2026-12-19T21:21:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&titles=Example&format=json&formatversion=2` |
 | `2026-12-19T21:08:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/wiki/Policy:Privacy_policy` |
 | `2026-12-19T21:08:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.cloudflare.com/privacypolicy/` |
 | `2026-12-19T21:07:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.apple.com/legal/privacy/en-ww/` |
@@ -123,5 +125,3 @@
 | `2026-12-19T11:26:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20item%2050890188&rows=4` |
 | `2026-12-19T11:23:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web_fetch%20tool%20limitations%20SSRF%20redirect%20fallback&rows=3` |
 | `2026-12-19T11:21:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.23939/mmc2026.03.1024` |
-| `2026-12-19T11:21:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Optimal%20Probabilistic%20Cache%20Stampede%20Prevention%20XFetch%20Vattani&rows=4` |
-| `2026-12-19T11:21:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=XFetch%20probabilistic%20early%20expiration%20cache%20stampede%20Vattani%20Chierichetti%20Lowenstein&per-page=4&select=id,display_name,publica` |

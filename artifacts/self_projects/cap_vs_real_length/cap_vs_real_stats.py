@@ -71,7 +71,9 @@ ROWS = """1|antigravity.google|229505|1800|473
 57|api.crossref.org/v1/works/...9450-4_15/transform|25582|1800|0
 58|arxiv.org/abs/2604.10390|41095|1800|0
 59|raw.githubusercontent.com/CrossRef/rest-api-doc/api_format.md|10677|1800|0
-60|jina.crossref.org/documentation/rest-api|5310|1800|0"""
+60|jina.crossref.org/documentation/rest-api|5310|1800|0
+61|wiki.api.Example(JSON)|1673|1672|0
+62|iana.org/help/example-domains|5091|1800|0"""
 
 CAP = 1800
 D = []
