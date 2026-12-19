@@ -144,4 +144,39 @@ def main():
           not (both_seen or (zh["P"] is None and zh["P"] == en["P"])))
 
 
+# v1.3 (2026-12-19 22:3x): 硬闸门。原版 main() 只有 print，rc 恒为 0，
+# 无论校验真假都「退出成功」——5)/5f 的 True 不能由 rc 佐证。
+# 注: 5) 的第二个合取 all(d is None for s in t0) 是重言式
+# (tier==T0 只在 P,A 均 None 时成立，derived 必然全 None)，对变异不敏感；
+# 真正可证伪的是 5f 的逐格 T0 <=> (0,0,1)。gate() 用变异用例守住这一点。
+def gate():
+    cells = []
+    for p in (0, 1):
+        for a in (0, 1):
+            for v in (0, 1):
+                s = {"P": day_span(2026, 12, 16) if p else None,
+                     "A": A_PT if a else None, "V": V_WIN if v else None}
+                cells.append((p, a, v, tier(s)))
+    real_bad = [c[:3] for c in cells if (c[3] == "T0") != (c[:3] == (0, 0, 1))]
+    if real_bad:
+        raise AssertionError("5f real mismatch: %r" % real_bad)
+    mut = {(0, 0, 0): "T0", (0, 0, 1): "T-"}  # 变异: T0 错标到全未知格
+    mutbad = [c[:3] for c in cells
+              if (mut.get(c[:3], c[3]) == "T0") != (c[:3] == (0, 0, 1))]
+    if not mutbad:
+        raise AssertionError("5f is insensitive: mutation not caught")
+    t0 = [s for s in SAMPLES if tier(s) == "T0"]
+    if [s["name"] for s in t0] != [SAMPLES[1]["name"], SAMPLES[2]["name"]]:
+        raise AssertionError("5) T0 set unexpected: %r" % [s["name"] for s in t0])
+    silent = [(s["name"], f) for s in SAMPLES for f in ("P", "A", "V")
+              if s[f] is None and why(s, f) not in WHY_VOCAB]
+    if silent:
+        raise AssertionError("7) silent None: %r" % silent)
+    if (SAMPLES[1]["P"] is not None) and (SAMPLES[0]["P"] is not None):
+        raise AssertionError("8) zh P would be borrowed without evidence")
+    print("GATE: PASS (5f mismatch=0, mutation caught=%r)" % mutbad)
+
+
 main()
+gate()
+

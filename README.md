@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `1001` (`771` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `88` files (`43` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `45` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2070462 · e65800` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2070469 · cd900c` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -116,7 +116,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/tail_latency_binpack/STATUS.md`](artifacts/self_projects/tail_latency_binpack/STATUS.md) | 3,415 | `13c467b8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py`](artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py) | 7,900 | `dadc1e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_runner.html`](artifacts/self_projects/tail_latency_binpack/sim_runner.html) | 4,632 | `4ebedcbe` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/three_date_ruler/three_date_ruler.py`](artifacts/self_projects/three_date_ruler/three_date_ruler.py) | 6,042 | `21ceefdd` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/three_date_ruler/three_date_ruler.py`](artifacts/self_projects/three_date_ruler/three_date_ruler.py) | 7,838 | `a2d64884` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tos_effective_date_seman/project_report.md`](artifacts/self_projects/tos_effective_date_seman/project_report.md) | 10,678 | `dbca7ea4` | Redacted IDs | L2 |
 | [`artifacts/self_projects/vine_about_d56b5/project_report.md`](artifacts/self_projects/vine_about_d56b5/project_report.md) | 8,667 | `eb87769c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md) | 4,876 | `e158a9cc` | Redacted IDs | L1 |
