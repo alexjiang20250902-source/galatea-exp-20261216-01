@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `881` (`661` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `50` files (`27` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `23` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2069862 · 9cea0b` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `889` (`669` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `51` files (`27` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `24` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2069922 · b92c2e` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -68,6 +68,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html`](artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html) | 12,190 | `cd9660b0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 22,519 | `77713a18` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/marketing_page_substance/measure_pilot.py`](artifacts/self_projects/marketing_page_substance/measure_pilot.py) | 4,411 | `479ca122` | Redacted IDs | L1 |
 | [`artifacts/self_projects/retry_admissibility_matr/project_report.md`](artifacts/self_projects/retry_admissibility_matr/project_report.md) | 20,186 | `9eeef1da` | Redacted IDs | L2 |
 | [`artifacts/self_projects/retry_admissibility_matr/seed_robust.py`](artifacts/self_projects/retry_admissibility_matr/seed_robust.py) | 4,597 | `23a8bb20` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py`](artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py) | 5,407 | `09797a8f` | Yes (byte-exact) | **Exact Match** |

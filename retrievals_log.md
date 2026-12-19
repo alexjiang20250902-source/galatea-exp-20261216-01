@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `881` (searches: `43`, fetches: `838`, unique queries/URLs: `661`)
+- **Total Authentic Retrievals & Fetches**: `889` (searches: `43`, fetches: `846`, unique queries/URLs: `669`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T13:20:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://stripe.com/payments` |
+| `2026-12-19T13:20:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://linear.app/` |
+| `2026-12-19T13:20:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://antigravity.google/` |
+| `2026-12-19T13:20:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Antigravity%20automated%20testing%20mocking%20QA%20verification&rows=4` |
+| `2026-12-19T12:47:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50935628` |
+| `2026-12-19T12:47:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50935628.json` |
+| `2026-12-19T12:37:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%AD%98%E5%82%A8%E7%B3%BB%E7%BB%9F%20%E9%9D%99%E9%BB%98%E6%95%B0%E6%8D%AE%E8%85%90%E5%8C%96%20%E6%A3%80%E6%B5%8B%` |
+| `2026-12-19T12:37:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works/10.1007%2F978-981-95-9450-4_15/transform` |
 | `2026-12-19T12:21:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50931799` |
 | `2026-12-19T11:54:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.23939/mmc2026.03.1024?select=title,publication_year,abstract_inverted_index` |
 | `2026-12-19T11:53:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.23939/mmc2026.03.1024` |
@@ -117,11 +125,3 @@
 | `2026-12-17T21:14:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:hacker%20news%20item%2050934614&start=0&max_results=3` |
 | `2026-12-17T21:14:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=hacker%20news%20item%2050934614&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2026-12-17T21:14:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%20item%2050934614&rows=3` |
-| `2026-12-17T21:13:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50934735.json` |
-| `2026-12-17T20:06:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MTHFR%20methylation%20paper%202026&rows=4` |
-| `2026-12-17T19:52:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web_fetch%20HTTP%20403%20429%20%E5%93%8D%E5%BA%94%E4%BD%93%20%E9%87%8D%E8%AF%95%20%E9%99%8D%E7%BA%A7%20%E6%96%B9%E6%B3%95&rows=3` |
-| `2026-12-17T19:43:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Boundary-guided%20sample%20selection%22%20composite%20synthetic%20pool%20imbalanced%20classification%20Scien` |
-| `2026-12-17T19:42:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.1038%2Fs41598-026-84342-0&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-17T19:42:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1038%2Fs41598-026-84342-0&start=0&max_results=3` |
-| `2026-12-17T19:42:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Boundary-guided%20sample%20selection%20from%20a%20compositional&rows=4` |
-| `2026-12-17T19:35:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20explain%20%22created%22%20%22deposited%22%20%22indexed%22%20date%20fields%20date-parts%20timestamp%20meaning&rows=4` |
