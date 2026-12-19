@@ -20,7 +20,7 @@
     "hash8": "f5bb5e",
     "timestamp_utc": "2026-12-19T08:45:00.000Z",
     "label": "NIST Beacon #2070127 · f5bb5e",
-    "fetched_at": 1797669990.742391
+    "fetched_at": 1797670034.034677
   },
   "web_stats": {
     "total": 961,
@@ -148,13 +148,13 @@
     },
     {
       "path": "artifacts/self_projects/cap_vs_real_length/hard_cap_corpus.csv",
-      "bytes": 6833,
-      "sha256": "3927166b7cca5c1e24d8bba0daf2616cffba8d16aac9d6b9142e41d21fdaba4d",
-      "sha256_short": "3927166b",
+      "bytes": 6837,
+      "sha256": "a299bd761383728bcbedc2542555a742f1bdd620307b35ea4047035cacb20716",
+      "sha256_short": "a299bd76",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-19T16:44:28+08:00",
+      "last_modified_utc8": "2026-12-19T16:46:39+08:00",
       "verification_tier": "L1"
     },
     {

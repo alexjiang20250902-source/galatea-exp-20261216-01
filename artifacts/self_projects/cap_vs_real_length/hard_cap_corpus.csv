@@ -17,13 +17,13 @@ id,url,bytes,text_len,capped,excerpt_chars,category,source
 16,https://monday.com,620175,1800,yes,480,marketing,substance_ratio.csv
 17,https://dropbox.com,645872,1800,yes,480,marketing,substance_ratio.csv
 18,https://intercom.com,1367033,1800,yes,479,marketing,substance_ratio.csv
-19,https://calendly.com,915789,1799,no,478,marketing,substance_ratio.csv
+19,https://calendly.com,915789,1799,near,478,marketing,substance_ratio.csv
 20,https://canva.com,8016,342,no,342,marketing_rejected,substance_ratio.csv
 21,https://mailchimp.com,436020,1800,yes,480,marketing,substance_ratio.csv
 22,https://webflow.com,617744,1800,yes,479,marketing,substance_ratio.csv
 23,https://shopify.com,694527,1800,yes,480,marketing,substance_ratio.csv
 24,https://adobe.com,49920,1800,yes,480,marketing,substance_ratio.csv
-25,https://typeform.com,262144,1799,no,480,marketing,substance_ratio.csv
+25,https://typeform.com,262144,1799,near,480,marketing,substance_ratio.csv
 26,https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025,152365,1800,yes,,wiki,notes/year_end_list_density_scorecard_first_receipt_2026-12-19.md
 27,https://simple.wikipedia.org/wiki/Billboard_Hot_100,173157,1800,yes,,wiki,notes/year_end_list_density_scorecard_first_receipt_2026-12-19.md
 28,https://families.google/familylink/,154870,1800,yes,,policy_marketing,notes/familylink_promise_clause_audit_2026-12-19.md
