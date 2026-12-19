@@ -1,0 +1,8 @@
+page,channel,url,bytes,text_len,excerpt_chars,chrome_chars,body_chars,body_share_pct,probe_hits_after_dechrome,note
+Google Privacy Policy,jina_mirror,https://r.jina.ai/https://policies.google.com/privacy?hl=en,59130,1800,480,120,360,75.0,1(C1)+2partial(G3|C3),R1/R8 16:22
+gdpr-info Art.13,jina_mirror,https://r.jina.ai/https://gdpr-info.eu/art-13-gdpr/,3774,1800,479,258,221,46.1,1(G1),R6
+Mozilla Privacy,jina_mirror,https://r.jina.ai/https://www.mozilla.org/en-US/privacy/,4564,1800,480,74,406,84.6,0,R8 16:4x
+privacy-regulation.eu Art.13,direct,https://www.privacy-regulation.eu/en/article-13-information-to-be-provided-where-personal-data-are-collected-from-the-data-subject-GDPR.htm,24696,1799,479,407,72,15.0,0,R13 20:2x
+Apple Privacy Policy,jina_mirror,https://r.jina.ai/https://www.apple.com/legal/privacy/en-ww/,53155,1800,480,480,0,0.0,0,R15 21:0x 首窗=116头+364站点导航
+Cloudflare Privacy Policy,direct,https://www.cloudflare.com/privacypolicy/,194939,1800,480,480,0,0.0,0,R16 21:0x 首窗=40标题+440语言选择器
+Wikimedia Privacy Policy,direct,https://foundation.wikimedia.org/wiki/Policy:Privacy_policy,208548,1800,480,420,60,12.5,0,R17 21:0x 首窗=420理事会批准声明+60正文起头

@@ -2,34 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 978,
+    "total": 981,
     "search_count": 43,
-    "fetch_count": 935,
-    "unique_sources": 750
+    "fetch_count": 938,
+    "unique_sources": 753
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-17T08:12:16Z",
-      "at_utc8": "2026-12-17T16:12:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.1186%2Fs12911-026-04038-3%20early%20warning%20tools%20digitial%20upgrade%20evaluation%20BMC%20Medical%20Informatics&start=0&m"
-    },
-    {
-      "at_utc": "2026-12-17T08:12:17Z",
-      "at_utc8": "2026-12-17T16:12:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.1186%2Fs12911-026-04038-3%20early%20warning%20tools%20digitial%20upgrade%20evaluation%20BMC%20Medical%20Info"
-    },
-    {
-      "at_utc": "2026-12-17T08:16:03Z",
-      "at_utc8": "2026-12-17T16:16:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:published-print%20indexed%20date%20semantics%20Crossref%20metadata%20citation%20verification&start=0&max_results=3"
-    },
     {
       "at_utc": "2026-12-17T08:19:49Z",
       "at_utc8": "2026-12-17T16:19:49+08:00",
@@ -1758,6 +1737,27 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wayback%20CDX%20collapse%20digest%20semantics%20duplicate%20adjacent&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T13:07:25Z",
+      "at_utc8": "2026-12-19T21:07:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://www.apple.com/legal/privacy/en-ww/"
+    },
+    {
+      "at_utc": "2026-12-19T13:08:00Z",
+      "at_utc8": "2026-12-19T21:08:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.cloudflare.com/privacypolicy/"
+    },
+    {
+      "at_utc": "2026-12-19T13:08:21Z",
+      "at_utc8": "2026-12-19T21:08:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://foundation.wikimedia.org/wiki/Policy:Privacy_policy"
     }
   ]
 }

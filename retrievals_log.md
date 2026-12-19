@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `978` (searches: `43`, fetches: `935`, unique queries/URLs: `750`)
+- **Total Authentic Retrievals & Fetches**: `981` (searches: `43`, fetches: `938`, unique queries/URLs: `753`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T21:08:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/wiki/Policy:Privacy_policy` |
+| `2026-12-19T21:08:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.cloudflare.com/privacypolicy/` |
+| `2026-12-19T21:07:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.apple.com/legal/privacy/en-ww/` |
 | `2026-12-19T20:52:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wayback%20CDX%20collapse%20digest%20semantics%20duplicate%20adjacent&start=0&max_results=3` |
 | `2026-12-19T20:43:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Wikimedia_Foundation` |
 | `2026-12-19T20:43:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation&start=0&max_results=3` |
@@ -122,6 +125,3 @@
 | `2026-12-19T11:21:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.23939/mmc2026.03.1024` |
 | `2026-12-19T11:21:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Optimal%20Probabilistic%20Cache%20Stampede%20Prevention%20XFetch%20Vattani&rows=4` |
 | `2026-12-19T11:21:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=XFetch%20probabilistic%20early%20expiration%20cache%20stampede%20Vattani%20Chierichetti%20Lowenstein&per-page=4&select=id,display_name,publica` |
-| `2026-12-19T11:19:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gstatic.com/policies/terms/pdf/20240522/ks8shls0/google_terms_of_service_en_us.pdf` |
-| `2026-12-19T11:19:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive/20240522?hl=en` |
-| `2026-12-19T11:19:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms/archive/20240522?hl=zh-Hans` |

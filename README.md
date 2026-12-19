@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `978` (`750` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `79` files (`41` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `38` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2070387 · b9f165` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `981` (`753` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `81` files (`42` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `39` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2070390 · 1c7a69` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -89,8 +89,10 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/privacy_page_audit_matri/checklist_downgrade_notice_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/checklist_downgrade_notice_2026-12-19.md) | 1,819 | `4c5d0e0f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/field_checklist_v0.csv`](artifacts/self_projects/privacy_page_audit_matri/field_checklist_v0.csv) | 2,742 | `e19aa338` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/firstscreen_readability_v1_2026-12-19.csv`](artifacts/self_projects/privacy_page_audit_matri/firstscreen_readability_v1_2026-12-19.csv) | 396 | `ed4efe4c` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/privacy_page_audit_matri/firstscreen_readability_v2_2026-12-19.csv`](artifacts/self_projects/privacy_page_audit_matri/firstscreen_readability_v2_2026-12-19.csv) | 1,214 | `af8dc4f9` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/project_report.md`](artifacts/self_projects/privacy_page_audit_matri/project_report.md) | 7,301 | `907294ed` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/receipts.jsonl`](artifacts/self_projects/privacy_page_audit_matri/receipts.jsonl) | 5,964 | `94dbe351` | Redacted IDs | L1 |
+| [`artifacts/self_projects/privacy_page_audit_matri/receipts_r10.jsonl`](artifacts/self_projects/privacy_page_audit_matri/receipts_r10.jsonl) | 2,210 | `828aeea8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/receipts_r9.jsonl`](artifacts/self_projects/privacy_page_audit_matri/receipts_r9.jsonl) | 4,830 | `4f8325b0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/round_r8_mozilla_firstscreen_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/round_r8_mozilla_firstscreen_2026-12-19.md) | 3,352 | `16ed584c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/round_r9_final_window_cap_downgrade_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/round_r9_final_window_cap_downgrade_2026-12-19.md) | 4,301 | `db46b67d` | Redacted IDs | L2 |
