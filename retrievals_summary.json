@@ -2,97 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 902,
+    "total": 914,
     "search_count": 43,
-    "fetch_count": 859,
-    "unique_sources": 682
+    "fetch_count": 871,
+    "unique_sources": 694
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-17T04:02:49Z",
-      "at_utc8": "2026-12-17T12:02:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/arXiv/arxiv-docs/contents/source/help/ancillary_files.md"
-    },
-    {
-      "at_utc": "2026-12-17T04:02:55Z",
-      "at_utc8": "2026-12-17T12:02:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%20ancillary%20files%20size%20limit%20100%20MB%20submission&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T04:03:01Z",
-      "at_utc8": "2026-12-17T12:03:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22ancillary%20files%22%20arXiv%20submission%20%22size%22%20limit%20TeX%20PDFLaTeX%20requirements&per-page=4&select=id,display_name,publicatio"
-    },
-    {
-      "at_utc": "2026-12-17T04:50:20Z",
-      "at_utc8": "2026-12-17T12:50:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=web%20fetch%20JavaScript%20rendering%20scraping%20fallback%20strategy&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted"
-    },
-    {
-      "at_utc": "2026-12-17T04:51:58Z",
-      "at_utc8": "2026-12-17T12:51:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50890124.json"
-    },
-    {
-      "at_utc": "2026-12-17T04:52:04Z",
-      "at_utc8": "2026-12-17T12:52:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/"
-    },
-    {
-      "at_utc": "2026-12-17T04:57:58Z",
-      "at_utc8": "2026-12-17T12:57:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50843120.json"
-    },
-    {
-      "at_utc": "2026-12-17T04:58:02Z",
-      "at_utc8": "2026-12-17T12:58:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50867238"
-    },
-    {
-      "at_utc": "2026-12-17T04:58:08Z",
-      "at_utc8": "2026-12-17T12:58:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=hacker%20news%2050867238&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-17T04:58:11Z",
-      "at_utc8": "2026-12-17T12:58:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%2050867238&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T05:09:20Z",
-      "at_utc8": "2026-12-17T13:09:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20secret%20scanning%20alert%20time%20to%20detect%20leaked%20credentials%20statistics&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T05:09:31Z",
-      "at_utc8": "2026-12-17T13:09:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=GitGuardian%20State%20of%20Secrets%20Sprawl%20report%20leaked%20secrets%20detection%20time%20average%20minutes&per-page=4&select=id,display_na"
-    },
     {
       "at_utc": "2026-12-17T05:09:43Z",
       "at_utc8": "2026-12-17T13:09:43+08:00",
@@ -1758,6 +1674,90 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://openai.com/chatgpt/pricing/"
+    },
+    {
+      "at_utc": "2026-12-19T06:32:06Z",
+      "at_utc8": "2026-12-19T14:32:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wayback%20CDX%20API%20collapse%20digest%20collapse%20consecutive%20records&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T06:32:12Z",
+      "at_utc8": "2026-12-19T14:32:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/internetarchive/wayback/master/wayback-cdx-server/README.md"
+    },
+    {
+      "at_utc": "2026-12-19T06:32:35Z",
+      "at_utc8": "2026-12-19T14:32:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22collapse%22%20cdx%20server%20wayback%20%22digest%22%20%22consecutive%22%20filter%20results%20one%20capture%20per%20digest&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T06:32:37Z",
+      "at_utc8": "2026-12-19T14:32:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=wayback%20machine%20cdx%20api%20collapse%20parameter%20how%20it%20works%20first%20capture%20unique%20digest&per-page=4&select=id,display_name,"
+    },
+    {
+      "at_utc": "2026-12-19T06:38:18Z",
+      "at_utc8": "2026-12-19T14:38:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%E5%B9%B4%E5%BA%A6%E6%A6%9C%E5%8D%95%202025%20Billboard%20Year-End%20Hot%20100%20list&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T06:38:24Z",
+      "at_utc8": "2026-12-19T14:38:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025"
+    },
+    {
+      "at_utc": "2026-12-19T06:38:26Z",
+      "at_utc8": "2026-12-19T14:38:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=2025%E5%B9%B4%E5%BA%A6%E6%A6%9C%E5%8D%95%20%E8%B1%86%E7%93%A3%20%E5%B9%B4%E5%BA%A6%E7%94%B5%E5%BD%B1&per-page=4&select=id,display_name,publica"
+    },
+    {
+      "at_utc": "2026-12-19T06:38:41Z",
+      "at_utc8": "2026-12-19T14:38:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://simple.wikipedia.org/wiki/Billboard_Hot_100"
+    },
+    {
+      "at_utc": "2026-12-19T06:41:04Z",
+      "at_utc8": "2026-12-19T14:41:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://slack.com"
+    },
+    {
+      "at_utc": "2026-12-19T06:41:10Z",
+      "at_utc8": "2026-12-19T14:41:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://asana.com"
+    },
+    {
+      "at_utc": "2026-12-19T06:41:20Z",
+      "at_utc8": "2026-12-19T14:41:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.zapier.com"
+    },
+    {
+      "at_utc": "2026-12-19T06:41:25Z",
+      "at_utc8": "2026-12-19T14:41:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.hubspot.com"
     }
   ]
 }

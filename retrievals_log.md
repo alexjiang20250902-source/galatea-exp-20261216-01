@@ -1,10 +1,22 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `902` (searches: `43`, fetches: `859`, unique queries/URLs: `682`)
+- **Total Authentic Retrievals & Fetches**: `914` (searches: `43`, fetches: `871`, unique queries/URLs: `694`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T14:41:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hubspot.com` |
+| `2026-12-19T14:41:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.zapier.com` |
+| `2026-12-19T14:41:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://asana.com` |
+| `2026-12-19T14:41:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://slack.com` |
+| `2026-12-19T14:38:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://simple.wikipedia.org/wiki/Billboard_Hot_100` |
+| `2026-12-19T14:38:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=2025%E5%B9%B4%E5%BA%A6%E6%A6%9C%E5%8D%95%20%E8%B1%86%E7%93%A3%20%E5%B9%B4%E5%BA%A6%E7%94%B5%E5%BD%B1&per-page=4&select=id,display_name,publica` |
+| `2026-12-19T14:38:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025` |
+| `2026-12-19T14:38:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%B9%B4%E5%BA%A6%E6%A6%9C%E5%8D%95%202025%20Billboard%20Year-End%20Hot%20100%20list&rows=4` |
+| `2026-12-19T14:32:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=wayback%20machine%20cdx%20api%20collapse%20parameter%20how%20it%20works%20first%20capture%20unique%20digest&per-page=4&select=id,display_name,` |
+| `2026-12-19T14:32:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22collapse%22%20cdx%20server%20wayback%20%22digest%22%20%22consecutive%22%20filter%20results%20one%20capture%20per%20digest&rows=4` |
+| `2026-12-19T14:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/internetarchive/wayback/master/wayback-cdx-server/README.md` |
+| `2026-12-19T14:32:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wayback%20CDX%20API%20collapse%20digest%20collapse%20consecutive%20records&rows=4` |
 | `2026-12-19T14:24:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://openai.com/chatgpt/pricing/` |
 | `2026-12-19T14:23:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.anthropic.com/pricing` |
 | `2026-12-19T14:00:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.airtable.com/` |
@@ -113,15 +125,3 @@
 | `2026-12-18T07:14:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Google%20Terms%20of%20Service%20wikipedia&start=0&max_results=3` |
 | `2026-12-18T07:14:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Terms%20of%20Service&rows=4` |
 | `2026-12-18T07:13:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.google.com/policies/terms/` |
-| `2026-12-18T07:13:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Google%20Terms%20of%20Service%20history%202012%202013%202014%20%22terms%20of%20service%22%20Wikipedia&per-page=4&select=id,display_name,public` |
-| `2026-12-18T07:13:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Google%20Terms%20of%20Service%20update%20%22effective%22%20date%202025%20changes&per-page=4&select=id,display_name,publication_year,doi,abstra` |
-| `2026-12-18T07:12:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms` |
-| `2026-12-18T07:12:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Terms%20of%20Service%20effective%20date%20last%20modified&rows=4` |
-| `2026-12-18T07:08:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.14778%2F2757807.2757813&select=DOI,link,relation&rows=1` |
-| `2026-12-18T07:04:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20relation%20%22is-supplemented-by%22%20supplementary%20material%20DOI%20metadata&per-page=4&select=id,display_name,publication_year,` |
-| `2026-12-18T07:04:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.14778/2757807.2757813` |
-| `2026-12-18T07:00:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Optimal%20probabilistic%20cache%20stampede%20prevention%20Vattani%20Malavolta&rows=4` |
-| `2026-12-18T06:59:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.14778/2757807.2757813` |
-| `2026-12-18T06:59:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=probabilistic%20early%20expiration%20cache%20stampede%20XFetch&rows=4` |
-| `2026-12-18T06:58:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Boundary-guided%20sample%20selection%20composite%20synthetic%20pool%20imbalanced%20classification%20supplementary%20information%20Scientific%20` |
-| `2026-12-18T06:57:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20REST%20API%20works%20link%20relation%20resource%20fields%20documentation&per-page=4&select=id,display_name,publication_year,doi,abs` |
