@@ -135,12 +135,28 @@ for d in sorted(free, key=lambda x: x["bytes"]):
            100.0 * d["text_len"] / d["bytes"]))
 
 print("\n== 5. 第二层天花板：excerpt_chars ==")
-ex = [d["excerpt"] for d in D if d["excerpt"] is not None]
+ex_rows = [d for d in D if d["excerpt"] is not None]
+ex = [d["excerpt"] for d in ex_rows]
 inb = [e for e in ex if 473 <= e <= 482]
-print("  有摘录记录 n=%d ; 落在 [473,482] 内的 = %d (%.0f%%)" % (len(ex), len(inb), 100.0 * len(inb) / len(ex)))
+print("  有摘录记录 n=%d ; 落在 [473,482] 内的 = %d (%.0f%%)  <- 混合组(含 2 条 NEAR)"
+      % (len(ex), len(inb), 100.0 * len(inb) / len(ex)))
+exc = [d for d in ex_rows if d["text_len"] == CAP]
+print("  仅 CAPPED 有摘录 n=%d ; 落在 [473,482] 内的 = %d (%.0f%%)"
+      % (len(exc), sum(1 for d in exc if 473 <= d["excerpt"] <= 482),
+         100.0 * sum(1 for d in exc if 473 <= d["excerpt"] <= 482) / len(exc)))
 print("  窗外值: %s" % sorted(set(ex) - set(range(473, 483))))
 print("  480/1800 = %.1f%% → 你实际看到的只是一扇 1800 窗的 1/4 多一点" % (100.0 * 480 / 1800))
 
 print("\n== 6. 三层天花板后的「可见占比」 ==")
+print("  (名义 480 字，非逐行实测；Billboard 行 excerpt 未记录)")
 for lab, b in [("Billboard 榜单页", 152365), ("stripe.com/payments", 1231820), ("intercom.com", 1367033)]:
     print("  %-20s bytes=%8d  可见 480 字 = %.4f%% of bytes" % (lab, b, 100.0 * 480 / b))
+
+vis = sorted(100.0 * d["excerpt"] / d["bytes"] for d in exc)
+win = sorted(100.0 * CAP / d["bytes"] for d in exc)
+print("  逐行实测可见密度 (CAPPED+有摘录 n=%d): min=%.4f%%  med=%.4f%%  max=%.4f%%"
+      % (len(exc), vis[0], vis[len(vis) // 2], vis[-1]))
+print("  窗口密度 text_len/bytes 同组:       med=%.4f%%  -> 可见/窗 中位比 %.2fx"
+      % (win[len(win) // 2], win[len(win) // 2] / vis[len(vis) // 2]))
+print("  可见密度 <1%% 的条数 = %d/%d ; <0.1%% 的条数 = %d/%d"
+      % (sum(1 for v in vis if v < 1), len(vis), sum(1 for v in vis if v < 0.1), len(vis)))
