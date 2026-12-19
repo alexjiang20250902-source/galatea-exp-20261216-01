@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2070419,
-    "hash8": "607430",
-    "timestamp_utc": "2026-12-19T13:37:00.000Z",
-    "label": "NIST Beacon #2070419 · 607430",
-    "fetched_at": 1797687508.176258
+    "round": 2070440,
+    "hash8": "1ec5cc",
+    "timestamp_utc": "2026-12-19T13:58:00.000Z",
+    "label": "NIST Beacon #2070440 · 1ec5cc",
+    "fetched_at": 1797688752.408065
   },
   "web_stats": {
     "total": 989,
@@ -29,8 +29,8 @@
     "unique_sources": 761
   },
   "artifacts_summary": {
-    "total_published": 85,
-    "unmodified_byte_exact": 41,
+    "total_published": 86,
+    "unmodified_byte_exact": 42,
     "redacted_sandbox_tokens": 44,
     "exact_broadcast_l2_matches": 10,
     "excluded_internal_files_count": 6
@@ -67,6 +67,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-19T21:11:28+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/body_density_gate_probe/info_density_ruler_probe.py",
+      "bytes": 6506,
+      "sha256": "2480f1d41858e3e290bdc559bd2dfa23e7194d377874dd543eed157bd2a62a4d",
+      "sha256_short": "2480f1d4",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-19T21:58:48+08:00",
       "verification_tier": "L1"
     },
     {
