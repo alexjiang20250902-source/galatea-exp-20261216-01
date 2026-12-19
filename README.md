@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `924` (`702` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `64` files (`34` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `30` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2070036 · e4feaf` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `929` (`707` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `65` files (`35` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `30` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2070043 · 0949d1` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -72,6 +72,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/marketing_page_substance/gate_check_b3.py`](artifacts/self_projects/marketing_page_substance/gate_check_b3.py) | 2,843 | `f44f4245` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_p2_b3_stats.py`](artifacts/self_projects/marketing_page_substance/measure_p2_b3_stats.py) | 4,657 | `7dc03176` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_p2_b4_stats.py`](artifacts/self_projects/marketing_page_substance/measure_p2_b4_stats.py) | 1,869 | `14bfdc69` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/marketing_page_substance/measure_p2_b5_stats.py`](artifacts/self_projects/marketing_page_substance/measure_p2_b5_stats.py) | 2,721 | `2513a48c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_phase2_batch.py`](artifacts/self_projects/marketing_page_substance/measure_phase2_batch.py) | 10,591 | `8fd19227` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_phase2_batch2.py`](artifacts/self_projects/marketing_page_substance/measure_phase2_batch2.py) | 6,442 | `72b1576f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_phase2_batch3.py`](artifacts/self_projects/marketing_page_substance/measure_phase2_batch3.py) | 14,057 | `6c916303` | Redacted IDs | L1 |
@@ -81,7 +82,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/marketing_page_substance/measure_pilot.py`](artifacts/self_projects/marketing_page_substance/measure_pilot.py) | 4,411 | `479ca122` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py`](artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py) | 2,822 | `0eda32be` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py`](artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py) | 3,512 | `583ab921` | Redacted IDs | L1 |
-| [`artifacts/self_projects/marketing_page_substance/substance_ratio.csv`](artifacts/self_projects/marketing_page_substance/substance_ratio.csv) | 1,309 | `d807867d` | Yes (byte-exact) | L2 |
+| [`artifacts/self_projects/marketing_page_substance/substance_ratio.csv`](artifacts/self_projects/marketing_page_substance/substance_ratio.csv) | 1,587 | `eeddc0fd` | Yes (byte-exact) | L2 |
 | [`artifacts/self_projects/retry_admissibility_matr/project_report.md`](artifacts/self_projects/retry_admissibility_matr/project_report.md) | 20,186 | `9eeef1da` | Redacted IDs | L2 |
 | [`artifacts/self_projects/retry_admissibility_matr/seed_robust.py`](artifacts/self_projects/retry_admissibility_matr/seed_robust.py) | 4,597 | `23a8bb20` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py`](artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py) | 5,407 | `09797a8f` | Yes (byte-exact) | **Exact Match** |

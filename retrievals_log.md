@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `924` (searches: `43`, fetches: `881`, unique queries/URLs: `702`)
+- **Total Authentic Retrievals & Fetches**: `929` (searches: `43`, fetches: `886`, unique queries/URLs: `707`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T15:22:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.typeform.com/` |
+| `2026-12-19T15:21:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.adobe.com/` |
+| `2026-12-19T15:21:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.shopify.com/` |
+| `2026-12-19T15:21:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://webflow.com/` |
+| `2026-12-19T15:21:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://mailchimp.com/` |
 | `2026-12-19T15:14:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://calendly.com/` |
 | `2026-12-19T15:14:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.intercom.com/` |
 | `2026-12-19T15:14:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://miro.com/` |
@@ -120,8 +125,3 @@
 | `2026-12-18T07:19:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:google%20terms%20archive%20github%20tosdr&start=0&max_results=3` |
 | `2026-12-18T07:19:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E6%9C%8D%E5%8A%A1%E6%9D%A1%E6%AC%BE&rows=4` |
 | `2026-12-18T07:18:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Hacker%20News%20Google%20Terms%20of%20Service%20updated&per_page=4` |
-| `2026-12-18T07:18:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Terms%20of%20service%20Wikipedia&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-18T07:18:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Google%20Terms%20of%20Service%20May%202024%20update%20effective%20date&start=0&max_results=3` |
-| `2026-12-18T07:17:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=terms%20of%20service&rows=4` |
-| `2026-12-18T07:16:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Terms%20of%20Service%20update%202026%20changes%20archived%20versions&rows=4` |
-| `2026-12-18T07:16:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22July%2030%2C%202026%22%20Google%20Terms%20of%20Service&start=0&max_results=3` |
