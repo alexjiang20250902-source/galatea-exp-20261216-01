@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2069952,
-    "hash8": "3df352",
-    "timestamp_utc": "2026-12-19T05:50:00.000Z",
-    "label": "NIST Beacon #2069952 · 3df352",
-    "fetched_at": 1797659517.8042161
+    "round": 2069961,
+    "hash8": "014a3b",
+    "timestamp_utc": "2026-12-19T05:59:00.000Z",
+    "label": "NIST Beacon #2069961 · 014a3b",
+    "fetched_at": 1797660015.534538
   },
   "web_stats": {
-    "total": 894,
+    "total": 896,
     "search_count": 43,
-    "fetch_count": 851,
-    "unique_sources": 674
+    "fetch_count": 853,
+    "unique_sources": 676
   },
   "artifacts_summary": {
-    "total_published": 53,
+    "total_published": 54,
     "unmodified_byte_exact": 28,
-    "redacted_sandbox_tokens": 25,
+    "redacted_sandbox_tokens": 26,
     "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 4
   },
@@ -441,6 +441,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-19T13:20:52+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py",
+      "bytes": 3512,
+      "sha256": "583ab9216bdcb2973e91c352b586af9df457aacb29cee6e4431057e929d11c60",
+      "sha256_short": "583ab921",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T13:59:50+08:00",
       "verification_tier": "L1"
     },
     {

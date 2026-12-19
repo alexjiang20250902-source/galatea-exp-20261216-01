@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `894` (searches: `43`, fetches: `851`, unique queries/URLs: `674`)
+- **Total Authentic Retrievals & Fetches**: `896` (searches: `43`, fetches: `853`, unique queries/URLs: `676`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T13:56:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ruanyifeng.com/blog/` |
+| `2026-12-19T13:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.feishu.cn/` |
 | `2026-12-19T13:51:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.figma.com/` |
 | `2026-12-19T13:51:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://vercel.com/` |
 | `2026-12-19T13:39:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=goal%20checkpointing%20long-horizon%20agent%20state%20recovery&rows=3` |
@@ -123,5 +125,3 @@
 | `2026-12-17T22:32:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.18653/v1/2024.acl-long.736?select=primary_location` |
 | `2026-12-17T22:32:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.1038/s41598-026-84342-0&select=DOI,title,issued,created,deposited,container-title,license,volume,page&rows=1` |
 | `2026-12-17T22:20:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.1038/s41598-026-84342-0` |
-| `2026-12-17T22:00:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%2050935665&rows=4` |
-| `2026-12-17T22:00:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50935665.json` |
