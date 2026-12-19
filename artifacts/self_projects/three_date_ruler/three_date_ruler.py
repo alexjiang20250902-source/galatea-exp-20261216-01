@@ -75,7 +75,7 @@ def derived(s):
 
 
 def main():
-    print("== three_date_ruler v1.1 (2026-12-19 21:1x) ==")
+    print("== three_date_ruler v1.2 (2026-12-19 21:3x) ==")
     for s in SAMPLES:
         lag, stale, age = derived(s)
         print("\n[" + tier(s) + "] " + s["name"])
