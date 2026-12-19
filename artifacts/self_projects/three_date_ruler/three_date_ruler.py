@@ -1,18 +1,12 @@
-"""三日期标尺（P 发布 / A 存档 / V 访问）—— 区间实算脚本 v1（2026-12-19 20:5x）
-
-目的：把 notes/three_date_ruler_publish_archive_visit_2026-12-19.md §3 里
-"P 区间为手工推" 的那一格，换成能真跑出数的脚本。
-
-规则（与 note 一致）：
-  P = 页面自报 Last updated，日精度 → 区间 [当日 00:00:00, 当日 23:59:59]
-  A = Wayback 快照时刻（秒精度）→ 点
-  V = 本次 fetch 回执时间（分钟级，"11:4x"）→ 区间 [11:40:00, 11:50:00]
-派生量都按区间减法：[lo, hi] = [a_lo - b_hi, a_hi - b_lo]
-缺任一字段 → None → "unknown"（绝不写 0 天）
+"""three_date_ruler v1.1 (2026-12-19 21:1x)
+P=Last updated(day) / A=Wayback snapshot(sec) / V=fetch receipt(min window).
+Interval subtraction; missing field -> None -> unknown (never 0 days).
+21:1x fix: tier() now an 8-cell truth table; old version labeled (P,noA,V) T0
+and (P,A,noV) T- although both yield derived values (neg-injection N1/N2).
 """
-from datetime import datetime, timedelta
+from datetime import datetime
 
-DAY_SEC = 86400.0
+DAY = 86400.0
 
 
 def day_span(y, m, d):
@@ -24,100 +18,97 @@ def point(dt):
 
 
 def sub(a, b):
-    """区间减法: [a_lo - b_hi, a_hi - b_lo]"""
     return (a[0] - b[1], a[1] - b[0])
 
 
 def F(td):
-    s = td.total_seconds()
-    return "%+.3f" % (s / DAY_SEC)
+    return "%+.3f" % (td.total_seconds() / DAY)
 
 
 def show(iv):
     if iv is None:
         return "unknown"
     lo, hi = iv
-    return "[" + F(lo) + ", " + F(hi) + "] 天  |  " + "%.1f" % (
-        lo.total_seconds() / 3600.0) + " ~ " + "%.1f" % (
-        hi.total_seconds() / 3600.0) + " h"
+    return ("[" + F(lo) + ", " + F(hi) + "] d | %.1f ~ %.1f h"
+            % (lo.total_seconds() / 3600.0, hi.total_seconds() / 3600.0))
 
 
 V_WIN = (datetime(2026, 12, 19, 11, 40), datetime(2026, 12, 19, 11, 50))
-
+A_PT = point(datetime(2026, 12, 18, 12, 15, 35))
 SAMPLES = [
     {"name": "Google mail/answer/17101213?hl=en",
-     "P": day_span(2026, 12, 16),
-     "A": point(datetime(2026, 12, 18, 12, 15, 35)),   # 20261218041535 UTC -> 沪 +8
-     "V": V_WIN,
-     "receipt": "noted 12-19 20:47 (three_date_ruler note §3)"},
-    {"name": "同页 ?hl=zh-Hans",
-     "P": None, "A": None, "V": V_WIN,
-     "receipt": "同页首窗被截断，P 未读到"},
-    {"name": "donate.wikimedia.org",
-     "P": None, "A": None,
-     "V": (datetime(2026, 12, 19, 20, 40), datetime(2026, 12, 19, 20, 50)),
-     "receipt": "20:4x fetch 回执：全 CSS 无日期"},
+     "P": day_span(2026, 12, 16), "A": A_PT, "V": V_WIN},
+    {"name": "同页 ?hl=zh-Hans", "P": None, "A": None, "V": V_WIN},
+    {"name": "donate.wikimedia.org", "P": None, "A": None,
+     "V": (datetime(2026, 12, 19, 20, 40), datetime(2026, 12, 19, 20, 50))},
 ]
 
 
 def tier(s):
-    n = sum(x is not None for x in (s["P"], s["A"], s["V"]))
-    if n == 3:
-        return "T2"
-    if s["A"] is not None and s["V"] is not None:
-        return "T1"
-    if s["V"] is not None:
-        return "T0"
-    return "T-"
+    k = (s["P"] is not None, s["A"] is not None, s["V"] is not None)
+    return {(True, True, True): "T2", (False, True, True): "T1",
+            (True, False, True): "T1p", (True, True, False): "T1a",
+            (False, False, True): "T0"}.get(k, "T-")
+
+
+TIER_DER = ("T1", "T1p", "T1a", "T2")
 
 
 def derived(s):
     P, A, V = s["P"], s["A"], s["V"]
-    lag = sub(A, P) if (A and P) else None          # witness_lag  = A - P
-    stale = sub(V, A) if (V and A) else None        # staleness    = V - A
-    age = sub(V, P) if (V and P) else None          # claim_age    = V - P
-    return lag, stale, age
+    return (sub(A, P) if (A and P) else None,
+            sub(V, A) if (V and A) else None,
+            sub(V, P) if (V and P) else None)
 
 
 def main():
-    print("== 三日期标尺 · 区间实算 v1 (2026-12-19 20:5x) ==")
+    print("== three_date_ruler v1.1 (2026-12-19 21:1x) ==")
     for s in SAMPLES:
         lag, stale, age = derived(s)
         print("\n[" + tier(s) + "] " + s["name"])
-        print("   witness_lag  (A-P) :", show(lag))
-        print("   staleness    (V-A) :", show(stale))
-        print("   claim_age    (V-P) :", show(age))
+        print("   witness_lag (A-P):", show(lag))
+        print("   staleness   (V-A):", show(stale))
+        print("   claim_age   (V-P):", show(age))
 
-    print("\n== 校验（可证伪断言） ==")
-    t2 = SAMPLES[0]
-    lag, stale, age = derived(t2)
-    print("1) witness_lag 下限 > 0 ?", lag[0].total_seconds() > 0,
-          "->", F(lag[0]))
-    print("2) witness_lag 上界 <= 3 天 ?", lag[1].total_seconds() <= 3 * DAY_SEC,
-          "->", F(lag[1]))
-    print("3) claim_age 区间宽度 == 1 天 ?",
-          abs(age[1].total_seconds() - age[0].total_seconds() - DAY_SEC) < 1.0,
-          "-> 宽 %.4f 天" % ((age[1] - age[0]).total_seconds() / DAY_SEC))
-    print("4) staleness 区间宽度 == 10 分钟 ?",
+    print("\n== checks ==")
+    lag, stale, age = derived(SAMPLES[0])
+    print("1) lag_lo > 0?", lag[0].total_seconds() > 0, F(lag[0]))
+    print("2) lag_hi <= 3d?", lag[1].total_seconds() <= 3 * DAY, F(lag[1]))
+    print("3) claim_age width == 1d?",
+          abs(age[1].total_seconds() - age[0].total_seconds() - DAY) < 1.0,
+          "%.4f d" % ((age[1] - age[0]).total_seconds() / DAY))
+    print("4) staleness width == 10min?",
           abs((stale[1] - stale[0]).total_seconds() - 600) < 1.0)
     t0 = [s for s in SAMPLES if tier(s) == "T0"]
-    unknown_ok = (len(t0) == len(SAMPLES) - 1) and all(
-        d is None for s in t0 for d in derived(s))
-    print("5) T0 样本三量全 unknown（未写 0 天）? [样本数=%d, tier 已绑]" % len(t0),
-          unknown_ok)
-    # 5c) 反向复核：t0 的 tier 标签须与原始字段一致（P/A 缺、V 在），防 tier() 写错
-    fields_ok = all(s["P"] is None and s["A"] is None and s["V"] is not None
-                    for s in t0) and all(
-        tier(s) == "T0" for s in SAMPLES
-        if s["P"] is None and s["A"] is None and s["V"] is not None)
-    print("5c) T0 集合与原始字段双向一致 ?", fields_ok,
-          "-> 名:", [s["name"][:24] for s in t0])
-    # 5b) 反向对照：T- (连 V 都没有) 也必须全 None，但不得被计入 T0
-    t_minus = {"P": None, "A": None, "V": None}
-    print("5b) T- 样本 tier == 'T-' ?", tier(t_minus) == "T-",
-          "| 三量全 None ?", all(d is None for d in derived(t_minus)))
-    print("6) 旧 note 手写 claim_age [2.5,3.5] vs 实算:",
-          F(age[0]), "~", F(age[1]))
+    print("5) T0 all-unknown? [n=%d]" % len(t0),
+          len(t0) == len(SAMPLES) - 1 and all(
+              d is None for s in t0 for d in derived(s)))
+    print("5c) T0 <-> raw fields both ways?", all(
+        s["P"] is None and s["A"] is None and s["V"] is not None
+        for s in t0) and all(tier(s) == "T0" for s in SAMPLES
+                             if s["P"] is None and s["A"] is None
+                             and s["V"] is not None))
+    tm = {"P": None, "A": None, "V": None}
+    print("5b) T- tier ok & all None?",
+          tier(tm) == "T-" and all(d is None for d in derived(tm)))
+    print("6) note claim_age [2.5,3.5] vs calc:", F(age[0]), "~", F(age[1]))
+    n1 = {"name": "N1", "P": day_span(2026, 12, 17), "A": None, "V": V_WIN}
+    n2 = {"name": "N2", "P": day_span(2026, 12, 16), "A": A_PT, "V": None}
+    print("5d) tier-in-%s <=> has-derived? (with N1/N2)" % (TIER_DER,),
+          all(any(d is not None for d in derived(s))
+              == (tier(s) in TIER_DER) for s in SAMPLES + [n1, n2]),
+          "| N1:", tier(n1), sum(d is not None for d in derived(n1)),
+          "| N2:", tier(n2), sum(d is not None for d in derived(n2)))
+    cells = []
+    for p in (0, 1):
+        for a in (0, 1):
+            for v in (0, 1):
+                s = {"P": day_span(2026, 12, 16) if p else None,
+                     "A": A_PT if a else None, "V": V_WIN if v else None}
+                cells.append((p, a, v, tier(s),
+                              sum(d is not None for d in derived(s))))
+    bad = [c for c in cells if (c[4] > 0) != (c[3] in TIER_DER)]
+    print("5e) 8-cell truth table mismatches:", len(bad), cells)
 
 
 main()
