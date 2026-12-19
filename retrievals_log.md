@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `995` (searches: `43`, fetches: `952`, unique queries/URLs: `765`)
+- **Total Authentic Retrievals & Fetches**: `1000` (searches: `43`, fetches: `957`, unique queries/URLs: `770`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T22:11:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025010100/2026120100` |
+| `2026-12-19T22:10:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Wikipedia:Fundraising` |
+| `2026-12-19T22:10:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2024070100/2025110100` |
+| `2026-12-19T22:10:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20%22readers%22%20donation%20decline%20pageviews&start=0&max_results=3` |
+| `2026-12-19T22:10:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2024040100/2025110100` |
 | `2026-12-19T22:04:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?rows=2&select=DOI,title,publisher` |
 | `2026-12-19T22:03:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gutenberg.org/cache/epub/1342/pg1342.txt` |
 | `2026-12-19T22:03:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82` |
@@ -120,8 +125,3 @@
 | `2026-12-19T11:39:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://support.google.com/mail/answer/17101213?hl=en` |
 | `2026-12-19T11:39:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.google.com/mail/answer/17101213?hl=zh-Hans` |
 | `2026-12-19T11:38:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2026/https://support.google.com/mail/answer/17101213?hl=en` |
-| `2026-12-19T11:38:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22third-party%20email%20account%20support%20in%20Gmail%22%20Send%20as%20staying%20change&per-page=4&select=id,display_name,publication_year,d` |
-| `2026-12-19T11:37:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gmail%20%22Send%20as%22%20third-party%20accounts%20support.google.com%2017101213&rows=4` |
-| `2026-12-19T11:37:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2217101213%22%20Gmail%20send%20as%20third-party%20accounts&rows=4` |
-| `2026-12-19T11:36:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.google.com/mail/answer/17101213?hl=en` |
-| `2026-12-19T11:36:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Gmail%20%22send%20as%22%20third-party%20email%20address%20support.google.com&per-page=4&select=id,display_name,publication_year,doi,abstract_i` |

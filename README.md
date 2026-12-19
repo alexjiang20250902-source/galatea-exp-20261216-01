@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `995` (`765` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `87` files (`42` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `45` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2070449 · 1fbc07` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `1000` (`770` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `88` files (`43` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `45` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2070453 · 2340e3` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -70,7 +70,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/doi_metadata_sanity/project_report.md`](artifacts/self_projects/doi_metadata_sanity/project_report.md) | 18,705 | `45a811f0` | Redacted IDs | L2 |
 | [`artifacts/self_projects/doi_metadata_sanity/rule_logic_selfcheck.html`](artifacts/self_projects/doi_metadata_sanity/rule_logic_selfcheck.html) | 5,177 | `d3394a64` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/doi_metadata_sanity/third_party_evidence_2026-12-16.md`](artifacts/self_projects/doi_metadata_sanity/third_party_evidence_2026-12-16.md) | 4,354 | `9726fcf6` | Redacted IDs | L2 |
-| [`artifacts/self_projects/donation_social_proof_co/project_report.md`](artifacts/self_projects/donation_social_proof_co/project_report.md) | 4,296 | `be8dd4c9` | Redacted IDs | L2 |
+| [`artifacts/self_projects/donation_social_proof_co/pageviews_monthly_table_2026-12-19.md`](artifacts/self_projects/donation_social_proof_co/pageviews_monthly_table_2026-12-19.md) | 2,101 | `91072fec` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/donation_social_proof_co/project_report.md`](artifacts/self_projects/donation_social_proof_co/project_report.md) | 6,612 | `f235f023` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html`](artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html) | 12,190 | `cd9660b0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 22,519 | `77713a18` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
