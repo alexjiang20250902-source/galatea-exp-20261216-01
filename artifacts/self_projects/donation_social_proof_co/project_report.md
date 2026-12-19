@@ -201,3 +201,33 @@
 - **phase_1_pageviews_series_backfill：24/24 月完成 → 可结此阶段。** 下一次进入 phase_2「主张原文 vs 可核字段对照面板」，左列仍缺募捐文案含数字原句（`2% 声明` 已判幻影前提，见 notes 结案卡）。
 - 下一阶段第一步（一枪）：闸解除后取 1 份完整募捐文案（`donate.wikimedia.org` / `wikimediafoundation.org/give/` 经 r.jina.ai），若仍 1800 字截断 → 换 `news/` 或 FAQ 入口；拿到含数字原句才建表，否则不建。
 - 备选可核扩展（未做，留作 phase_2 旁支）：同 API 的 `access=desktop` / `agent=user` 拆分，可回答「去掉爬虫后是否同样 +2.27%」。
+
+## 十四、07:4x 第九窗（phase_2 第一枪：**跨语言维度拿到首份真数字**，zh.wikipedia 3 个月）
+
+本轮换了正交维度：不再追问「募捐文案原文」，先把**可核字段**扩到第二种语言——`zh.wikipedia` 同口径月页面浏览量。
+
+- 回执：`public_web_fetch(https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2025010100/2026010100)` → ok，bytes=1793，**1793 字处截断**（第 4 条 "access":"a… 断），sha256 `1c33cc1baf5461…aaafab`。只取前 3 个月整数，不补不猜。
+
+| month | zh views | days | daily_mean |
+|---|---:|---:|---:|
+| 2025-01 | 816,463,975 | 31 | 26,337,548 |
+| 2025-02 | 868,420,298 | 28 | 31,015,011 |
+| 2025-03 | 997,002,681 | 31 | 32,161,377 |
+
+- 沙箱复算（rc=0）：zh 环比日均 +17.76% / +3.70%；2025 Q1 合计 2,681,886,954 / 90 天 / 日均 **29,798,744**（比 1 月日均 +13.14%）；zh 2025-01 日均 = en 同月的 **7.09%**。
+- 与 en 同季形状对照：en 2025 Q1 同比 −6.22%（1 月 −9.37% 最差、跌幅递减）；zh 是「1 月谷底后连涨两月」。**但 zh 的 2024 基线未取到 → 不写「zh 涨 en 跌」的跨语言结论。**
+
+### 本轮两条有价的否定回执
+
+1. `donate.wikimedia.org/w/index.php?title=Ways_to_Give/en&action=raw` **ok 但仅 98 字**：`#REDIRECT [[foundationsite:/give/#ways-to-give]]` → **该页是重定向壳，无募捐文案**，phase_2 不该再打这个 URL。
+2. 同时坐实：`action=raw` 这条路能拿到维基纯文本（一次成功）→ 「募捐页首窗全是 CSS」是提取器/渲染页问题，非页面真无文案。
+
+### 闸况（不原样复唱）
+
+zh 2024 段直连与 r.jina.ai 镜像各 1 次 → `global_window_cap`；donate `Main_Page&action=raw` → `host_cooldown`；meta `Fundraising/Translation&action=raw` → `global_window_cap`。近 30min 累计 7 次同错 → 停手。
+
+### 下一窗的无阻塞动作（只发 1 枪，按序）
+
+1. zh.wikipedia 2024 半年段（`monthly/2024010100/2024070100`；若再截断则缩到 2 月窗）→ 补出 zh 的 Q1 同比，届时「zh 与 en 形状是否同向」第一次可判（阈值已备：持平需 2024Q1 日均 29,798,744；+10% 需 ≤27,089,767；−10% 需 ≥33,109,715）。
+2. 募捐文案两新入口：`wikimediafoundation.org/give/`（foundationsite）或 `donate.wikimedia.org/w/index.php?title=Main_Page&action=raw` → 首窗出现含数字原句才建「主张 vs 字段」面板，否则不建。
+3. 明细回执卡：`notes/donation_zh_pageviews_first_receipt_2026-12-20.md`（3851B）。

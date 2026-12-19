@@ -1,10 +1,43 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1084` (searches: `43`, fetches: `1041`, unique queries/URLs: `848`)
+- **Total Authentic Retrievals & Fetches**: `1119` (searches: `43`, fetches: `1076`, unique queries/URLs: `881`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T07:45:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://dumps.wikimedia.org/wikidatawiki/entities/` |
+| `2026-12-20T07:45:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/w/index.php?title=Ways_to_Give/en&action=raw` |
+| `2026-12-20T07:45:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2025010100/2026010100` |
+| `2026-12-20T07:45:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikidata%20Main%20Graph%20snapshot%20split%20items%20attributes%20monthly%20dump&rows=4` |
+| `2026-12-20T07:44:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Fundraising/Translation` |
+| `2026-12-20T07:44:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22only%202%25%20do%22%20Wikipedia%20donation%20banner%20readers%20donate&rows=4` |
+| `2026-12-20T07:43:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage` |
+| `2026-12-20T07:43:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://donate.wikimedia.org/` |
+| `2026-12-20T05:57:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20Structured%20Contents%20Snapshots%20free%20account&rows=4` |
+| `2026-12-20T05:57:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/` |
+| `2026-12-20T05:43:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50968418.json` |
+| `2026-12-20T05:43:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50968089` |
+| `2026-12-20T05:42:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50968089.json` |
+| `2026-12-20T05:34:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Non-Suicidal%20Self-Injury%20Among%20Latency%20Age%22%20and%20adolescents&format=json&utf8=1&srlimit=5` |
+| `2026-12-20T05:34:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Non-Suicidal%20Self-Injury%20Among%20Latency%20Age%22%20and%20adolescents&per-page=4&select=id,display_name,publication_year,doi,abstract_i` |
+| `2026-12-20T05:34:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Non-Suicidal%20Self-Injury%20Among%20Latency%20Age%20children%20crossref&start=0&max_results=3` |
+| `2026-12-20T05:34:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Non-Suicidal%20Self-Injury%20Among%20Latency%20Age&rows=4` |
+| `2026-12-20T05:03:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50966629` |
+| `2026-12-20T05:03:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%2050966178%2050966629&rows=4` |
+| `2026-12-20T05:03:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50966178` |
+| `2026-12-20T04:54:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://simple.wikipedia.org/wiki/Wikipedia:GlobalBlocking` |
+| `2026-12-20T03:56:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Global_blocks&action=raw` |
+| `2026-12-20T03:56:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Wikipedia:Appealing_a_block&action=raw` |
+| `2026-12-20T03:56:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Meta%20Wikimedia%20global%20blocks%20stewards%20open%20proxy%20appeal&start=0&max_results=3` |
+| `2026-12-20T03:56:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia%20appealing%20a%20block%20UTRS%20unblock%20request&rows=4` |
+| `2026-12-20T03:48:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GlobalBlocking%20extension%20MediaWiki%20global%20block%20IP%20address%20anonymous%20users&per-page=4&select=id,display_name,publication_year,` |
+| `2026-12-20T03:48:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/wiki/Extension:GlobalBlocking` |
+| `2026-12-20T03:48:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GlobalBlocking%20MediaWiki%20extension%20global%20block%20open%20proxy%20stewards&rows=4` |
+| `2026-12-20T03:48:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Global_blocks` |
+| `2026-12-20T03:36:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20search%20API%20failure%20rate%20timeout%20parsing%20retry&rows=3` |
+| `2026-12-20T03:33:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.24114%2Fbhs.v0i81th38.2491%20analytic%20synthetic%20distinction&format=json&utf8=1&srlimit=5` |
+| `2026-12-20T03:33:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.24114%2Fbhs.v0i81th38.2491%20analytic%20synthetic%20distinction&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_in` |
+| `2026-12-20T03:32:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22A%20Discussion%20on%20the%20Analytic%20and%20Synthetic%20Distinction%22%20crossref%20philosophy%20paper&rows=4` |
 | `2026-12-20T03:19:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20injection%20rate%20GPU%20fault&rows=4` |
 | `2026-12-20T03:19:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025100100/2025120100` |
 | `2026-12-20T03:18:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025080100/2025090100` |
@@ -92,36 +125,3 @@
 | `2026-12-19T22:03:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gutenberg.org/cache/epub/1342/pg1342.txt` |
 | `2026-12-19T22:03:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82` |
 | `2026-12-19T22:02:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Apple_Inc.` |
-| `2026-12-19T21:35:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:text%20truncation%20document%20chunking%20480%20characters%20reproducibility&start=0&max_results=3` |
-| `2026-12-19T21:31:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimediafoundation.org/give/` |
-| `2026-12-19T21:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025110100/2025120100` |
-| `2026-12-19T21:30:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://donate.wikimedia.org/wiki/Ways_to_Give/en` |
-| `2026-12-19T21:30:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20donation%20banner%20%22readers%22%20%22donate%22%20percentage%20annual%20fundraising%20message&start=0&max_results=3` |
-| `2026-12-19T21:30:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2024010100/2025110100` |
-| `2026-12-19T21:22:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.iana.org/help/example-domains` |
-| `2026-12-19T21:21:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&titles=Example&format=json&formatversion=2` |
-| `2026-12-19T21:08:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/wiki/Policy:Privacy_policy` |
-| `2026-12-19T21:08:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.cloudflare.com/privacypolicy/` |
-| `2026-12-19T21:07:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.apple.com/legal/privacy/en-ww/` |
-| `2026-12-19T20:52:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wayback%20CDX%20collapse%20digest%20semantics%20duplicate%20adjacent&start=0&max_results=3` |
-| `2026-12-19T20:43:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Wikimedia_Foundation` |
-| `2026-12-19T20:43:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation&start=0&max_results=3` |
-| `2026-12-19T20:43:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20annual%20report%20revenue%20readers%20decline%20statistics&rows=4` |
-| `2026-12-19T20:43:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Ways_to_Give/en` |
-| `2026-12-19T20:34:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E8%A1%A5%E9%BD%90%E8%83%BD%E5%8A%9B%E7%9F%AD%E6%9D%BF%28cortex_grounded_reply%29%EF%BC%9A%E9%95%BF%E8%A7%86%E9%87%8E%E8%87%AA%E9%A9%B1%E9%A1%B` |
-| `2026-12-19T20:34:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E8%A1%A5%E9%BD%90%E8%83%BD%E5%8A%9B%E7%9F%AD%E6%9D%BF%28cortex_grounded_reply%29%EF%BC%9A%E9%95%BF%E8%A7%86%E9%87%8E%E8%87%AA%E9%A9%B1%E9%A1%` |
-| `2026-12-19T20:31:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20scraping%20JavaScript%20rendered%20pages%20fallback%20strategies&per-page=3&select=id,display_name,publication_year,doi,abstract_inverte` |
-| `2026-12-19T20:28:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679` |
-| `2026-12-19T20:27:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.legislation.gov.uk/eur/2016/679/article/13/data.xml` |
-| `2026-12-19T20:27:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.legislation.gov.uk/eur/2016/679/article/13/data.xml` |
-| `2026-12-19T20:26:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GDPR%20Article%2013%20%22the%20identity%20and%20contact%20details%20of%20the%20controller%22%20%22contact%20details%20of%20the%20data%20protec` |
-| `2026-12-19T20:26:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.legislation.gov.uk/eur/2016/679/article/13` |
-| `2026-12-19T16:42:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.mozilla.org/en-US/privacy/` |
-| `2026-12-19T16:22:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2105.10117` |
-| `2026-12-19T16:21:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=short-lived%20certificates%20expiration%20verifier%20clock%20skew%20freshness%20proof&per-page=4&select=id,display_name,publication_year,doi,a` |
-| `2026-12-19T16:21:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:The%20Update%20Framework%20freeze%20attack%20metadata%20expiration%20timestamp%20rollback&start=0&max_results=3` |
-| `2026-12-19T16:21:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=trusted%20update%20framework%20root%20metadata%20expiration%20rollback%20protection&rows=4` |
-| `2026-12-19T16:20:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=privacy-regulation.eu%20article%2013%20information%20to%20be%20provided%20where%20personal%20data%20are%20collected&rows=4` |
-| `2026-12-19T16:20:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GDPR%20Article%2013%20information%20to%20be%20provided&start=0&max_results=3` |
-| `2026-12-19T16:19:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://gdprhub.eu/index.php?title=Article_13_GDPR` |
-| `2026-12-19T16:19:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GDPR%20article%2013%20text%20json%20github%20repository&start=0&max_results=3` |
