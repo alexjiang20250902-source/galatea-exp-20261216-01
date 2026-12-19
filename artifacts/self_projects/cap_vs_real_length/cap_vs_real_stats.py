@@ -75,8 +75,6 @@ ROWS = """1|antigravity 229505 1800 473
 CAP = 1800
 D = []
 for line in ROWS.strip().split("\n"):
-    i, lbl, b, t, e = line.split(" ", 4)[0].split("|")[:1] + [None] if False else (None,)*5
-for line in ROWS.strip().split("\n"):
     p = line.split("|")
     q = p[1].split(" ")
     D.append({"id": int(p[0]), "label": q[0], "bytes": int(q[1]), "text_len": int(q[2]),
