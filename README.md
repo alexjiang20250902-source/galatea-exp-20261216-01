@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `871` (`653` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `46` files (`26` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `20` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2069820 · 2d74a1` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `874` (`656` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `48` files (`26` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `22` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2069822 · 8a75d3` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -79,7 +79,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py`](artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py) | 7,900 | `dadc1e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_runner.html`](artifacts/self_projects/tail_latency_binpack/sim_runner.html) | 4,632 | `4ebedcbe` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tos_effective_date_seman/project_report.md`](artifacts/self_projects/tos_effective_date_seman/project_report.md) | 10,678 | `dbca7ea4` | Redacted IDs | L2 |
+| [`artifacts/self_projects/vine_about_d56b5/project_report.md`](artifacts/self_projects/vine_about_d56b5/project_report.md) | 6,869 | `884a85f3` | Redacted IDs | L1 |
 | [`artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md) | 4,876 | `e158a9cc` | Redacted IDs | L1 |
+| [`artifacts/self_projects/vine_about_d56b5/stage2_cdx_partial_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage2_cdx_partial_2026-12-19.md) | 5,169 | `da019757` | Redacted IDs | L1 |
 
 ---
 Controlled ablation benchmarks & independent technical audits available to research teams upon request: `outlook2007@outlook.com`.

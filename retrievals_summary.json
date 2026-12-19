@@ -2,34 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 871,
+    "total": 874,
     "search_count": 43,
-    "fetch_count": 828,
-    "unique_sources": 653
+    "fetch_count": 831,
+    "unique_sources": 656
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-17T01:03:53Z",
-      "at_utc8": "2026-12-17T09:03:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works/10.18653/v1/2024.acl-long.736?select=DOI,type,license,issued,published,created,deposited,container-title"
-    },
-    {
-      "at_utc": "2026-12-17T01:03:54Z",
-      "at_utc8": "2026-12-17T09:03:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/doi:10.18653/v1/2024.acl-long.736?select=doi,type,open_access,primary_location"
-    },
-    {
-      "at_utc": "2026-12-17T01:08:40Z",
-      "at_utc8": "2026-12-17T09:08:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%2050890523&rows=4"
-    },
     {
       "at_utc": "2026-12-17T01:08:51Z",
       "at_utc8": "2026-12-17T09:08:51+08:00",
@@ -1758,6 +1737,27 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://r.jina.ai/https://support.google.com/mail/answer/17101213?hl=en"
+    },
+    {
+      "at_utc": "2026-12-19T03:40:39Z",
+      "at_utc8": "2026-12-19T11:40:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=support.google.com/mail/answer/17101213&output=json&fl=timestamp,statuscode,digest,length&collapse=digest"
+    },
+    {
+      "at_utc": "2026-12-19T03:40:57Z",
+      "at_utc8": "2026-12-19T11:40:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://archive.org/wayback/available?url=support.google.com/mail/answer/17101213&timestamp=20260801"
+    },
+    {
+      "at_utc": "2026-12-19T03:40:59Z",
+      "at_utc8": "2026-12-19T11:40:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Gmail%20%22Send%20as%22%20third-party%20accounts%20staying%2017101213&rows=4"
     }
   ]
 }

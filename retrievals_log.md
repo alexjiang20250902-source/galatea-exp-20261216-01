@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `871` (searches: `43`, fetches: `828`, unique queries/URLs: `653`)
+- **Total Authentic Retrievals & Fetches**: `874` (searches: `43`, fetches: `831`, unique queries/URLs: `656`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T11:40:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gmail%20%22Send%20as%22%20third-party%20accounts%20staying%2017101213&rows=4` |
+| `2026-12-19T11:40:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=support.google.com/mail/answer/17101213&timestamp=20260801` |
+| `2026-12-19T11:40:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=support.google.com/mail/answer/17101213&output=json&fl=timestamp,statuscode,digest,length&collapse=digest` |
 | `2026-12-19T11:39:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://support.google.com/mail/answer/17101213?hl=en` |
 | `2026-12-19T11:39:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.google.com/mail/answer/17101213?hl=zh-Hans` |
 | `2026-12-19T11:38:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2026/https://support.google.com/mail/answer/17101213?hl=en` |
@@ -122,6 +125,3 @@
 | `2026-12-17T19:33:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22indexed%22%20crossref%20%22date-time%22%20%22timestamp%22%20documentation%20meaning%20when%20record%20last%20indexed&rows=4` |
 | `2026-12-17T19:33:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.crossref.org/documentation/retrieve-metadata/rest-api/` |
 | `2026-12-17T19:33:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Google%20Play%20policy%20update%20effective%20date%20announcement%20date%20policy%20center&start=0&max_results=3` |
-| `2026-12-17T19:33:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20work%20indexed%20date-time%20timestamp%20date-parts%20field%20documentation&rows=4` |
-| `2026-12-17T19:27:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Play%20developer%20program%20policy%20update%20effective%20date%20announced&rows=4` |
-| `2026-12-17T18:46:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://community.wolfram.com/t/2027-is-prime-year/28811` |
