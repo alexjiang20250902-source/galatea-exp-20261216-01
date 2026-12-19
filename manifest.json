@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2070003,
-    "hash8": "784a31",
-    "timestamp_utc": "2026-12-19T06:41:00.000Z",
-    "label": "NIST Beacon #2070003 · 784a31",
-    "fetched_at": 1797662562.606665
+    "round": 2070016,
+    "hash8": "c5b10d",
+    "timestamp_utc": "2026-12-19T06:54:00.000Z",
+    "label": "NIST Beacon #2070016 · c5b10d",
+    "fetched_at": 1797663364.758909
   },
   "web_stats": {
-    "total": 914,
+    "total": 920,
     "search_count": 43,
-    "fetch_count": 871,
-    "unique_sources": 694
+    "fetch_count": 877,
+    "unique_sources": 698
   },
   "artifacts_summary": {
-    "total_published": 60,
-    "unmodified_byte_exact": 31,
-    "redacted_sandbox_tokens": 29,
-    "exact_broadcast_l2_matches": 8,
+    "total_published": 63,
+    "unmodified_byte_exact": 33,
+    "redacted_sandbox_tokens": 30,
+    "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 4
   },
   "artifacts": [
@@ -422,6 +422,28 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/marketing_page_substance/gate_check_b3.py",
+      "bytes": 2843,
+      "sha256": "f44f42453194e392f6d0baaac651ccff826b489654ddb4c694c5d426919ceafc",
+      "sha256_short": "f44f4245",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-19T14:55:16+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/marketing_page_substance/measure_p2_b3_stats.py",
+      "bytes": 4657,
+      "sha256": "7dc03176074fb42e5f9ff13fb97ab62597719f43640d828d0f9e4e4525f4c9f4",
+      "sha256_short": "7dc03176",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-19T14:55:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/marketing_page_substance/measure_phase2_batch.py",
       "bytes": 10591,
       "sha256": "8fd1922703dba306a27591920ca526fbd7d2d454b14dca9fb7d6a49eed543c49",
@@ -441,6 +463,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-19T14:41:39+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/marketing_page_substance/measure_phase2_batch3.py",
+      "bytes": 14057,
+      "sha256": "6c91630358427d32cebbf6c5a4833d5c1ea0ad38d41bee5f00e53e0b8bfc70de",
+      "sha256_short": "6c916303",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T14:54:55+08:00",
       "verification_tier": "L1"
     },
     {
@@ -511,13 +544,13 @@
     },
     {
       "path": "artifacts/self_projects/marketing_page_substance/substance_ratio.csv",
-      "bytes": 973,
-      "sha256": "f68c659f946ebb887e755ca5952050949df6b8b59f268faef217bc892229a978",
-      "sha256_short": "f68c659f",
+      "bytes": 1143,
+      "sha256": "07159390c1c50b44db7298da7531a19193edfcd609b5fe0fced200df62bd492f",
+      "sha256_short": "07159390",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": true,
+      "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-19T14:41:51+08:00",
+      "last_modified_utc8": "2026-12-19T14:55:32+08:00",
       "verification_tier": "L2"
     },
     {

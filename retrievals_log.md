@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `914` (searches: `43`, fetches: `871`, unique queries/URLs: `694`)
+- **Total Authentic Retrievals & Fetches**: `920` (searches: `43`, fetches: `877`, unique queries/URLs: `698`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T14:54:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.dropbox.com/` |
+| `2026-12-19T14:54:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://monday.com/` |
+| `2026-12-19T14:54:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.atlassian.com/` |
+| `2026-12-19T14:54:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hubspot.com/` |
 | `2026-12-19T14:41:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hubspot.com` |
 | `2026-12-19T14:41:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.zapier.com` |
 | `2026-12-19T14:41:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://asana.com` |
@@ -121,7 +125,3 @@
 | `2026-12-18T07:15:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive` |
 | `2026-12-18T07:15:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:policies.google.com%20terms%20archive%20%22Effective%22%20versions%20list&start=0&max_results=3` |
 | `2026-12-18T07:15:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gstatic.com/policies/terms/pdf/20260730/4te5pybt/google_terms_of_service_en_us.pdf` |
-| `2026-12-18T07:15:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms` |
-| `2026-12-18T07:14:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Google%20Terms%20of%20Service%20wikipedia&start=0&max_results=3` |
-| `2026-12-18T07:14:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Terms%20of%20Service&rows=4` |
-| `2026-12-18T07:13:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.google.com/policies/terms/` |
