@@ -100,8 +100,15 @@ def main():
           "-> 宽 %.4f 天" % ((age[1] - age[0]).total_seconds() / DAY_SEC))
     print("4) staleness 区间宽度 == 10 分钟 ?",
           abs((stale[1] - stale[0]).total_seconds() - 600) < 1.0)
-    unknown_ok = all(d is None for s in SAMPLES[1:] for d in derived(s))
-    print("5) T0 样本三量全 unknown（未写 0 天）?", unknown_ok)
+    t0 = [s for s in SAMPLES if tier(s) == "T0"]
+    unknown_ok = (len(t0) == len(SAMPLES) - 1) and all(
+        d is None for s in t0 for d in derived(s))
+    print("5) T0 样本三量全 unknown（未写 0 天）? [样本数=%d, tier 已绑]" % len(t0),
+          unknown_ok)
+    # 5b) 反向对照：T- (连 V 都没有) 也必须全 None，但不得被计入 T0
+    t_minus = {"P": None, "A": None, "V": None}
+    print("5b) T- 样本 tier == 'T-' ?", tier(t_minus) == "T-",
+          "| 三量全 None ?", all(d is None for d in derived(t_minus)))
     print("6) 旧 note 手写 claim_age [2.5,3.5] vs 实算:",
           F(age[0]), "~", F(age[1]))
 
