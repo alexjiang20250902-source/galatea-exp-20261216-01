@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `889` (searches: `43`, fetches: `846`, unique queries/URLs: `669`)
+- **Total Authentic Retrievals & Fetches**: `894` (searches: `43`, fetches: `851`, unique queries/URLs: `674`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T13:51:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.figma.com/` |
+| `2026-12-19T13:51:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://vercel.com/` |
+| `2026-12-19T13:39:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=goal%20checkpointing%20long-horizon%20agent%20state%20recovery&rows=3` |
+| `2026-12-19T13:31:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://families.google/familylink/` |
+| `2026-12-19T13:31:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Family%20Link%20parental%20controls%20Google%20app%20features&rows=4` |
 | `2026-12-19T13:20:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://stripe.com/payments` |
 | `2026-12-19T13:20:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://linear.app/` |
 | `2026-12-19T13:20:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://antigravity.google/` |
@@ -120,8 +125,3 @@
 | `2026-12-17T22:20:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.1038/s41598-026-84342-0` |
 | `2026-12-17T22:00:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%2050935665&rows=4` |
 | `2026-12-17T22:00:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50935665.json` |
-| `2026-12-17T21:23:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20new%20story%20December%2017%202026&rows=4` |
-| `2026-12-17T21:23:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50934184.json` |
-| `2026-12-17T21:14:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:hacker%20news%20item%2050934614&start=0&max_results=3` |
-| `2026-12-17T21:14:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=hacker%20news%20item%2050934614&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-17T21:14:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%20item%2050934614&rows=3` |

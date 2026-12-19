@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2069922,
-    "hash8": "b92c2e",
-    "timestamp_utc": "2026-12-19T05:20:00.000Z",
-    "label": "NIST Beacon #2069922 · b92c2e",
-    "fetched_at": 1797657689.945039
+    "round": 2069952,
+    "hash8": "3df352",
+    "timestamp_utc": "2026-12-19T05:50:00.000Z",
+    "label": "NIST Beacon #2069952 · 3df352",
+    "fetched_at": 1797659517.8042161
   },
   "web_stats": {
-    "total": 889,
+    "total": 894,
     "search_count": 43,
-    "fetch_count": 846,
-    "unique_sources": 669
+    "fetch_count": 851,
+    "unique_sources": 674
   },
   "artifacts_summary": {
-    "total_published": 51,
-    "unmodified_byte_exact": 27,
-    "redacted_sandbox_tokens": 24,
+    "total_published": 53,
+    "unmodified_byte_exact": 28,
+    "redacted_sandbox_tokens": 25,
     "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 4
   },
@@ -409,6 +409,28 @@
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-17T12:03:39+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py",
+      "bytes": 5658,
+      "sha256": "916c40d35c964d0dbb0cc0b844261682f30ea0bb79c6c047c2633812c8b8e30c",
+      "sha256_short": "916c40d3",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-19T13:51:52+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/marketing_page_substance/measure_phase2_partial.py",
+      "bytes": 3765,
+      "sha256": "5a2e5f61f92a8142758affe4b15973a37f3c31d07395d69d60ac18514e52b229",
+      "sha256_short": "5a2e5f61",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T13:51:32+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/marketing_page_substance/measure_pilot.py",
