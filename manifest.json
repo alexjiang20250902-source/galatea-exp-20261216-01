@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2069963,
-    "hash8": "fc5f14",
-    "timestamp_utc": "2026-12-19T06:01:00.000Z",
-    "label": "NIST Beacon #2069963 · fc5f14",
-    "fetched_at": 1797660172.449377
+    "round": 2069985,
+    "hash8": "367b1f",
+    "timestamp_utc": "2026-12-19T06:23:00.000Z",
+    "label": "NIST Beacon #2069985 · 367b1f",
+    "fetched_at": 1797661497.052274
   },
   "web_stats": {
-    "total": 900,
+    "total": 902,
     "search_count": 43,
-    "fetch_count": 857,
-    "unique_sources": 680
+    "fetch_count": 859,
+    "unique_sources": 682
   },
   "artifacts_summary": {
-    "total_published": 58,
+    "total_published": 59,
     "unmodified_byte_exact": 31,
-    "redacted_sandbox_tokens": 27,
+    "redacted_sandbox_tokens": 28,
     "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 4
   },
@@ -477,6 +477,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py",
+      "bytes": 2822,
+      "sha256": "0eda32be47588c6215b17c9ddfa0aac425d7b6672a969a22dcad538d85fc5d67",
+      "sha256_short": "0eda32be",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T14:24:20+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py",
       "bytes": 3512,
       "sha256": "583ab9216bdcb2973e91c352b586af9df457aacb29cee6e4431057e929d11c60",
@@ -489,14 +500,14 @@
     },
     {
       "path": "artifacts/self_projects/marketing_page_substance/substance_ratio.csv",
-      "bytes": 664,
-      "sha256": "95470cf67a62f348355250bc3fc17c495486ce4b377aa5322c9a813cdce3967f",
-      "sha256_short": "95470cf6",
+      "bytes": 800,
+      "sha256": "971c255d76443b7108b2a3bb56b64d2dd10a2182c0e9acd6a21764a2bcd671bd",
+      "sha256_short": "971c255d",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-19T14:02:19+08:00",
-      "verification_tier": "L1"
+      "last_modified_utc8": "2026-12-19T14:24:25+08:00",
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/retry_admissibility_matr/project_report.md",

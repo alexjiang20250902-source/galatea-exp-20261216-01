@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `900` (searches: `43`, fetches: `857`, unique queries/URLs: `680`)
+- **Total Authentic Retrievals & Fetches**: `902` (searches: `43`, fetches: `859`, unique queries/URLs: `682`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T14:24:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://openai.com/chatgpt/pricing/` |
+| `2026-12-19T14:23:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.anthropic.com/pricing` |
 | `2026-12-19T14:00:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.airtable.com/` |
 | `2026-12-19T14:00:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.aliyun.com/` |
 | `2026-12-19T14:00:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.dingtalk.com/` |
@@ -123,5 +125,3 @@
 | `2026-12-18T06:59:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=probabilistic%20early%20expiration%20cache%20stampede%20XFetch&rows=4` |
 | `2026-12-18T06:58:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Boundary-guided%20sample%20selection%20composite%20synthetic%20pool%20imbalanced%20classification%20supplementary%20information%20Scientific%20` |
 | `2026-12-18T06:57:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20REST%20API%20works%20link%20relation%20resource%20fields%20documentation&per-page=4&select=id,display_name,publication_year,doi,abs` |
-| `2026-12-18T06:57:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20schema%20relation%20isSupplementTo%20link%20field%20supplementary%20material%20metadata&start=0&max_results=3` |
-| `2026-12-18T06:50:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HTTP%20429%20403%20503%20retry%20policy%20web%20scraping%20distinguish%20rate%20limit%20from%20permanent&rows=3` |

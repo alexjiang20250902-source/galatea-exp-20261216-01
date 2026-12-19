@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `900` (`680` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `58` files (`31` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `27` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2069963 · fc5f14` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `902` (`682` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `59` files (`31` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `28` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2069985 · 367b1f` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -74,8 +74,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/marketing_page_substance/measure_phase2_batch_en.py`](artifacts/self_projects/marketing_page_substance/measure_phase2_batch_en.py) | 5,759 | `fff00157` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_phase2_partial.py`](artifacts/self_projects/marketing_page_substance/measure_phase2_partial.py) | 3,765 | `5a2e5f61` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_pilot.py`](artifacts/self_projects/marketing_page_substance/measure_pilot.py) | 4,411 | `479ca122` | Redacted IDs | L1 |
+| [`artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py`](artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py) | 2,822 | `0eda32be` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py`](artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py) | 3,512 | `583ab921` | Redacted IDs | L1 |
-| [`artifacts/self_projects/marketing_page_substance/substance_ratio.csv`](artifacts/self_projects/marketing_page_substance/substance_ratio.csv) | 664 | `95470cf6` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/marketing_page_substance/substance_ratio.csv`](artifacts/self_projects/marketing_page_substance/substance_ratio.csv) | 800 | `971c255d` | Yes (byte-exact) | L2 |
 | [`artifacts/self_projects/retry_admissibility_matr/project_report.md`](artifacts/self_projects/retry_admissibility_matr/project_report.md) | 20,186 | `9eeef1da` | Redacted IDs | L2 |
 | [`artifacts/self_projects/retry_admissibility_matr/seed_robust.py`](artifacts/self_projects/retry_admissibility_matr/seed_robust.py) | 4,597 | `23a8bb20` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py`](artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py) | 5,407 | `09797a8f` | Yes (byte-exact) | **Exact Match** |

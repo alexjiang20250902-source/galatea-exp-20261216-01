@@ -2,27 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 900,
+    "total": 902,
     "search_count": 43,
-    "fetch_count": 857,
-    "unique_sources": 680
+    "fetch_count": 859,
+    "unique_sources": 682
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-17T03:22:42Z",
-      "at_utc8": "2026-12-17T11:22:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22ancillary%20files%22%20arXiv%20%22100%20MB%22%20OR%20%22size%20limit%22%20OR%20%22size%20limit%22%20help&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T03:51:44Z",
-      "at_utc8": "2026-12-17T11:51:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50908568.json"
-    },
     {
       "at_utc": "2026-12-17T04:02:49Z",
       "at_utc8": "2026-12-17T12:02:49+08:00",
@@ -1758,6 +1744,20 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://www.airtable.com/"
+    },
+    {
+      "at_utc": "2026-12-19T06:23:55Z",
+      "at_utc8": "2026-12-19T14:23:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.anthropic.com/pricing"
+    },
+    {
+      "at_utc": "2026-12-19T06:24:15Z",
+      "at_utc8": "2026-12-19T14:24:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://openai.com/chatgpt/pricing/"
     }
   ]
 }
