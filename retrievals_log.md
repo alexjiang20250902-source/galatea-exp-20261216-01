@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1000` (searches: `43`, fetches: `957`, unique queries/URLs: `770`)
+- **Total Authentic Retrievals & Fetches**: `1001` (searches: `43`, fetches: `958`, unique queries/URLs: `771`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T22:13:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/20240901/20251031` |
 | `2026-12-19T22:11:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025010100/2026120100` |
 | `2026-12-19T22:10:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Wikipedia:Fundraising` |
 | `2026-12-19T22:10:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2024070100/2025110100` |
@@ -124,4 +125,3 @@
 | `2026-12-19T11:40:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=support.google.com/mail/answer/17101213&output=json&fl=timestamp,statuscode,digest,length&collapse=digest` |
 | `2026-12-19T11:39:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://support.google.com/mail/answer/17101213?hl=en` |
 | `2026-12-19T11:39:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.google.com/mail/answer/17101213?hl=zh-Hans` |
-| `2026-12-19T11:38:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2026/https://support.google.com/mail/answer/17101213?hl=en` |
