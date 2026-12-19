@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1025` (searches: `43`, fetches: `982`, unique queries/URLs: `793`)
+- **Total Authentic Retrievals & Fetches**: `1027` (searches: `43`, fetches: `984`, unique queries/URLs: `794`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T00:28:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/w/api.php?action=query&prop=extracts&explaintext=1&pageids=27191&format=json` |
 | `2026-12-20T00:09:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50963334.json` |
 | `2026-12-19T23:51:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/w/api.php?action=query&list=search&srsearch=financial%20statements%20annual%20report&format=json&srlimit=10` |
 | `2026-12-19T23:51:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20financial%20statements%20annual%20report&format=json&srlimit=5` |
@@ -124,4 +125,3 @@
 | `2026-12-19T14:00:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.notion.com/` |
 | `2026-12-19T13:56:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ruanyifeng.com/blog/` |
 | `2026-12-19T13:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.feishu.cn/` |
-| `2026-12-19T13:51:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.figma.com/` |
