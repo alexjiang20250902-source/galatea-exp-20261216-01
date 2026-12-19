@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `983` (searches: `43`, fetches: `940`, unique queries/URLs: `755`)
+- **Total Authentic Retrievals & Fetches**: `988` (searches: `43`, fetches: `945`, unique queries/URLs: `760`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T21:31:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimediafoundation.org/give/` |
+| `2026-12-19T21:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025110100/2025120100` |
+| `2026-12-19T21:30:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://donate.wikimedia.org/wiki/Ways_to_Give/en` |
+| `2026-12-19T21:30:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20donation%20banner%20%22readers%22%20%22donate%22%20percentage%20annual%20fundraising%20message&start=0&max_results=3` |
+| `2026-12-19T21:30:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2024010100/2025110100` |
 | `2026-12-19T21:22:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.iana.org/help/example-domains` |
 | `2026-12-19T21:21:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&titles=Example&format=json&formatversion=2` |
 | `2026-12-19T21:08:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/wiki/Policy:Privacy_policy` |
@@ -120,8 +125,3 @@
 | `2026-12-19T11:32:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%202026%20LLM%20inference%20silent%20data%20corruption%20reliability%20hardware%20faults%20detection&start=0&max_results=3` |
 | `2026-12-19T11:32:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202026%20silent%20data%20corruption%20large-scale%20storage%20end-to-end%20checksum%20invariant%20detection&rows=4` |
 | `2026-12-19T11:29:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=end-to-end%20checksum%20silent%20data%20corruption%20storage&rows=3` |
-| `2026-12-19T11:26:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Hacker%20News%20item%2050891687&format=json&utf8=1&srlimit=5` |
-| `2026-12-19T11:26:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Hacker%20News%20item%2050891687&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-19T11:26:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20item%2050890188&rows=4` |
-| `2026-12-19T11:23:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web_fetch%20tool%20limitations%20SSRF%20redirect%20fallback&rows=3` |
-| `2026-12-19T11:21:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.23939/mmc2026.03.1024` |
