@@ -2,160 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 937,
+    "total": 960,
     "search_count": 43,
-    "fetch_count": 894,
-    "unique_sources": 715
+    "fetch_count": 917,
+    "unique_sources": 736
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-17T06:05:02Z",
-      "at_utc8": "2026-12-17T14:05:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=transparency%20log%20inclusion%20proof%20receipt%20verification%20certificate&per-page=4&select=id,display_name,publication_year,doi,abstract_"
-    },
-    {
-      "at_utc": "2026-12-17T06:05:10Z",
-      "at_utc8": "2026-12-17T14:05:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAlex%20work%20record%20DOI%20metadata%20provenance%20deposit%20timestamp&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T06:05:19Z",
-      "at_utc8": "2026-12-17T14:05:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/search?query=Certificate%20Transparency%20signed%20certificate%20timestamp%20SCT%20verification%20log%20inclusion%20proof%20independent&hitsPerPage=5"
-    },
-    {
-      "at_utc": "2026-12-17T06:40:41Z",
-      "at_utc8": "2026-12-17T14:40:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wadden%202020%20Cohen%20kappa%20inter-annotator%20agreement%20confusion%20matrix&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T06:40:45Z",
-      "at_utc8": "2026-12-17T14:40:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/2004.14624"
-    },
-    {
-      "at_utc": "2026-12-17T06:40:49Z",
-      "at_utc8": "2026-12-17T14:40:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22Fact%20or%20Fiction%22%20Wadden%20SCIERC%20SciFact%20%22inter-annotator%20agreement%22%20kappa&per-page=4&select=id,display_name,publicatio"
-    },
-    {
-      "at_utc": "2026-12-17T06:46:51Z",
-      "at_utc8": "2026-12-17T14:46:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50908568"
-    },
-    {
-      "at_utc": "2026-12-17T06:47:26Z",
-      "at_utc8": "2026-12-17T14:47:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Alaska%20schools%20%2480%2C000%20per%20student%20internet%20telecom%20giant&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T07:03:00Z",
-      "at_utc8": "2026-12-17T15:03:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20relation%20anthology%20container-title%20proceedings%20DOI%20metadata&rows=3"
-    },
-    {
-      "at_utc": "2026-12-17T07:05:08Z",
-      "at_utc8": "2026-12-17T15:05:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20metadata%20schema%20published-other%20published-print%20issued%20date%20fields&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T07:05:39Z",
-      "at_utc8": "2026-12-17T15:05:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=crossref%20api%20works%20%22published-other%22%20date-parts%20field&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T07:06:17Z",
-      "at_utc8": "2026-12-17T15:06:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/Crossref/rest-api-doc/master/api_format.md"
-    },
-    {
-      "at_utc": "2026-12-17T07:06:54Z",
-      "at_utc8": "2026-12-17T15:06:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/Crossref/rest-api-doc@master/api_format.md"
-    },
-    {
-      "at_utc": "2026-12-17T07:07:20Z",
-      "at_utc8": "2026-12-17T15:07:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=crossref%20schema%20%22published-other%22%20date%20field%20deposit&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T07:07:21Z",
-      "at_utc8": "2026-12-17T15:07:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Crossref%20api_format.md%20Work%20fields%20published-print%20published-online%20issued%20date&per-page=4&select=id,display_name,publication_ye"
-    },
-    {
-      "at_utc": "2026-12-17T07:08:05Z",
-      "at_utc8": "2026-12-17T15:08:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.crossref.org/documentation/schema-library/"
-    },
-    {
-      "at_utc": "2026-12-17T07:10:14Z",
-      "at_utc8": "2026-12-17T15:10:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20documentation%20dates%20issued%20published-print%20published-online%20published-other%20schema&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T07:12:02Z",
-      "at_utc8": "2026-12-17T15:12:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.1080/10255842.2026.2751469&select=DOI,published-other"
-    },
-    {
-      "at_utc": "2026-12-17T07:12:45Z",
-      "at_utc8": "2026-12-17T15:12:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=crossref%20schema%20published-other%20element%20date%20deposit%20%22published-other%22&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T07:15:58Z",
-      "at_utc8": "2026-12-17T15:15:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20transform%20content%20endpoint%20metadata&rows=3"
-    },
-    {
-      "at_utc": "2026-12-17T07:18:18Z",
-      "at_utc8": "2026-12-17T15:18:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:crossref%20REST%20API%20schema%20works.json%20%22published-other%22%20%22published%22%20field&start=0&max_results=3"
-    },
     {
       "at_utc": "2026-12-17T07:18:19Z",
       "at_utc8": "2026-12-17T15:18:19+08:00",
@@ -1758,6 +1611,153 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://arxiv.org/abs/2111.04224"
+    },
+    {
+      "at_utc": "2026-12-19T07:41:30Z",
+      "at_utc8": "2026-12-19T15:41:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://antigravity.google"
+    },
+    {
+      "at_utc": "2026-12-19T07:49:19Z",
+      "at_utc8": "2026-12-19T15:49:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=cache%20stampede%20thundering%20herd%20probability%20model&rows=3"
+    },
+    {
+      "at_utc": "2026-12-19T07:49:26Z",
+      "at_utc8": "2026-12-19T15:49:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22cache%20stampede%22%20probability%20model&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T08:17:12Z",
+      "at_utc8": "2026-12-19T16:17:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GDPR%20Article%2013%20information%20to%20be%20provided%20identity%20purposes%20legal%20basis%20recipients%20retention%20rights&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T08:17:18Z",
+      "at_utc8": "2026-12-19T16:17:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://gdpr-info.eu/art-13-gdpr/"
+    },
+    {
+      "at_utc": "2026-12-19T08:17:23Z",
+      "at_utc8": "2026-12-19T16:17:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://gdpr-info.eu/art-13-gdpr/"
+    },
+    {
+      "at_utc": "2026-12-19T08:17:31Z",
+      "at_utc8": "2026-12-19T16:17:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Article%2013%22%20GDPR%20%22identity%20and%20the%20contact%20details%20of%20the%20controller%22%20%22purposes%20of%20the%20pr"
+    },
+    {
+      "at_utc": "2026-12-19T08:18:17Z",
+      "at_utc8": "2026-12-19T16:18:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GDPR%20disclosure%20requirements%20privacy%20policy%20automated%20detection%20deep%20active%20learning&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T08:18:22Z",
+      "at_utc8": "2026-12-19T16:18:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arxiv.org/abs/2111.04224v1"
+    },
+    {
+      "at_utc": "2026-12-19T08:18:26Z",
+      "at_utc8": "2026-12-19T16:18:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://ar5iv.labs.arxiv.org/html/2111.04224"
+    },
+    {
+      "at_utc": "2026-12-19T08:18:31Z",
+      "at_utc8": "2026-12-19T16:18:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.legislation.gov.uk/eur/2016/679/article/13"
+    },
+    {
+      "at_utc": "2026-12-19T08:19:22Z",
+      "at_utc8": "2026-12-19T16:19:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.privacy-regulation.eu/en/article-13-information-to-be-provided-where-personal-data-are-collected-from-the-data-subject-GDPR.htm"
+    },
+    {
+      "at_utc": "2026-12-19T08:19:32Z",
+      "at_utc8": "2026-12-19T16:19:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://gdpr.eu/article-13-personal-data-collected/"
+    },
+    {
+      "at_utc": "2026-12-19T08:19:40Z",
+      "at_utc8": "2026-12-19T16:19:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GDPR%20article%2013%20text%20json%20github%20repository&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T08:19:43Z",
+      "at_utc8": "2026-12-19T16:19:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://gdprhub.eu/index.php?title=Article_13_GDPR"
+    },
+    {
+      "at_utc": "2026-12-19T08:20:45Z",
+      "at_utc8": "2026-12-19T16:20:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GDPR%20Article%2013%20information%20to%20be%20provided&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T08:20:56Z",
+      "at_utc8": "2026-12-19T16:20:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=privacy-regulation.eu%20article%2013%20information%20to%20be%20provided%20where%20personal%20data%20are%20collected&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T08:21:46Z",
+      "at_utc8": "2026-12-19T16:21:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=trusted%20update%20framework%20root%20metadata%20expiration%20rollback%20protection&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T08:21:57Z",
+      "at_utc8": "2026-12-19T16:21:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:The%20Update%20Framework%20freeze%20attack%20metadata%20expiration%20timestamp%20rollback&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T08:21:58Z",
+      "at_utc8": "2026-12-19T16:21:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=short-lived%20certificates%20expiration%20verifier%20clock%20skew%20freshness%20proof&per-page=4&select=id,display_name,publication_year,doi,a"
+    },
+    {
+      "at_utc": "2026-12-19T08:22:03Z",
+      "at_utc8": "2026-12-19T16:22:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arxiv.org/abs/2105.10117"
     }
   ]
 }

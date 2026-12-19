@@ -42,7 +42,14 @@
 - B. 再抓 2 个不同公司的隐私页（走同一 jina 通道），看首窗是否同样以「Information we collect」开篇 → 检验「隐私页首窗=收集类别」是否普遍。
 - C. 若窗口放开（text_len>1800 或换到能拿全文的通道），再升级为全页字段矩阵；否则定稿为「首窗可读性对照」。
 
-## 七、未做/边界
+## 七、阶段二补测（2026-12-19 16:2x，见 `channel_header_noise_2026-12-19.md`）
+
+- **新回执**：R5 直连 gdpr-info 被 cookie 墙挡（text_len 168，`Search for: Please wait...`）；R6 走 jina 镜像成功（3774B，首窗 479 字）；R7 arxiv 2105.10117 首窗仅标题。F5/F6 三条检索与两条镜像仍失败。
+- **沙箱复算 `_sandbox_runs/03_window_budget.py`**：按 `Markdown Content:` 切头后，两页各剔掉 1 个伪命中 **C2**（探针词 `source` 命中 `URL Source:`）。gdpr 头 258 字符（占可见摘录 53.9%）、google 头 120 字符（25.0%）；可见率 26.6% vs 26.7% → 抓取器常量。
+- **结论更新**：1) 探针法须先去头（Google 种子页 hit 2→1）；2) GDPR Art.13 的逐项措辞仍未验真，但条文标题与「controller 须向数据主体提供全部下列信息」总括句已由 R6 真实回执确认，披露义务结构属实。
+- **下一步**：优先 eur-lex HTML 版/全文通道取 Art.13 逐项文本；3 轮内未取得则清单正式降级为「未验真探索性工具」。
+
+## 八、未做/边界（原七节）
 
 - 未对 Apple/Microsoft 隐私页取得任何回执，本报告不含它们的任何字段判断。
 - 未使用 eye.interactive_probe（impaired:true，不碰）。

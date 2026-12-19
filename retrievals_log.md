@@ -1,10 +1,31 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `937` (searches: `43`, fetches: `894`, unique queries/URLs: `715`)
+- **Total Authentic Retrievals & Fetches**: `960` (searches: `43`, fetches: `917`, unique queries/URLs: `736`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T16:22:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2105.10117` |
+| `2026-12-19T16:21:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=short-lived%20certificates%20expiration%20verifier%20clock%20skew%20freshness%20proof&per-page=4&select=id,display_name,publication_year,doi,a` |
+| `2026-12-19T16:21:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:The%20Update%20Framework%20freeze%20attack%20metadata%20expiration%20timestamp%20rollback&start=0&max_results=3` |
+| `2026-12-19T16:21:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=trusted%20update%20framework%20root%20metadata%20expiration%20rollback%20protection&rows=4` |
+| `2026-12-19T16:20:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=privacy-regulation.eu%20article%2013%20information%20to%20be%20provided%20where%20personal%20data%20are%20collected&rows=4` |
+| `2026-12-19T16:20:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GDPR%20Article%2013%20information%20to%20be%20provided&start=0&max_results=3` |
+| `2026-12-19T16:19:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://gdprhub.eu/index.php?title=Article_13_GDPR` |
+| `2026-12-19T16:19:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GDPR%20article%2013%20text%20json%20github%20repository&start=0&max_results=3` |
+| `2026-12-19T16:19:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://gdpr.eu/article-13-personal-data-collected/` |
+| `2026-12-19T16:19:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.privacy-regulation.eu/en/article-13-information-to-be-provided-where-personal-data-are-collected-from-the-data-subject-GDPR.htm` |
+| `2026-12-19T16:18:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.legislation.gov.uk/eur/2016/679/article/13` |
+| `2026-12-19T16:18:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2111.04224` |
+| `2026-12-19T16:18:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2111.04224v1` |
+| `2026-12-19T16:18:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GDPR%20disclosure%20requirements%20privacy%20policy%20automated%20detection%20deep%20active%20learning&start=0&max_results=3` |
+| `2026-12-19T16:17:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Article%2013%22%20GDPR%20%22identity%20and%20the%20contact%20details%20of%20the%20controller%22%20%22purposes%20of%20the%20pr` |
+| `2026-12-19T16:17:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://gdpr-info.eu/art-13-gdpr/` |
+| `2026-12-19T16:17:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://gdpr-info.eu/art-13-gdpr/` |
+| `2026-12-19T16:17:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GDPR%20Article%2013%20information%20to%20be%20provided%20identity%20purposes%20legal%20basis%20recipients%20retention%20rights&rows=4` |
+| `2026-12-19T15:49:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22cache%20stampede%22%20probability%20model&start=0&max_results=3` |
+| `2026-12-19T15:49:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cache%20stampede%20thundering%20herd%20probability%20model&rows=3` |
+| `2026-12-19T15:41:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://antigravity.google` |
 | `2026-12-19T15:38:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2111.04224` |
 | `2026-12-19T15:37:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/privacy?hl=en` |
 | `2026-12-19T15:37:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:privacy%20policy%20required%20disclosures%20checklist%20GDPR%20CCPA%20data%20retention%20legal%20basis%20DPO&start=0&max_results` |
@@ -104,24 +125,3 @@
 | `2026-12-18T08:08:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Social%20Media%20Minimum%20Age%20Act%20commencement%20date&rows=4` |
 | `2026-12-18T08:08:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024&action=raw` |
 | `2026-12-18T08:08:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.m.wikipedia.org/wiki/Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024` |
-| `2026-12-18T08:08:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Australia%20social%20media%20age%20restriction%2016%20eSafety%20obligations%20platforms&start=0&max_results=3` |
-| `2026-12-18T08:07:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024` |
-| `2026-12-18T08:07:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:UK%20Online%20Safety%20Act%20age%20assurance%20duties%20effective%2025%20July%202025%20Ofcom&start=0&max_results=3` |
-| `2026-12-18T08:07:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Australia%20social%20media%20minimum%20age%2016%20law%20effective%2010%20December%202025&rows=4` |
-| `2026-12-18T08:05:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms?hl=zh-Hans` |
-| `2026-12-18T08:05:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive?hl=zh-Hans` |
-| `2026-12-18T08:04:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22Google+Terms+of+Service%22+archive+%22July+30%2C+2026%22+%22May+22%2C+2024%22` |
-| `2026-12-18T08:04:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive?hl=en` |
-| `2026-12-18T08:04:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=policies.google.com/terms/archive&timestamp=20261101` |
-| `2026-12-18T08:03:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261102005729id_/https://policies.google.com/terms?hl=en` |
-| `2026-12-18T08:03:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=policies.google.com/terms%3Fhl%3Den&timestamp=20261101` |
-| `2026-12-18T08:03:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Terms%20of%20Service%20archive%20effective%20date%20%22Last%20modified%22&rows=4` |
-| `2026-12-18T07:54:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20REST%20API%20relation%20update-to%20review%20recommends%20field%20semantics&start=0&max_results=3` |
-| `2026-12-18T07:50:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:digital%20early%20warning%20tools%20upgrade%20evaluation&start=0&max_results=3` |
-| `2026-12-18T07:47:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=has-relation:true,member:320&select=DOI,relation&rows=1` |
-| `2026-12-18T07:41:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.14778%2F2757807.2757813&select=DOI,relation&rows=1` |
-| `2026-12-18T07:40:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.14778%2F2757807.2757813&select=DOI,resource,link,relation&rows=1` |
-| `2026-12-18T07:36:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms?hl=en` |
-| `2026-12-18T07:29:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=has-relation:true&select=DOI,relation&rows=1` |
-| `2026-12-18T07:26:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50915267` |
-| `2026-12-18T07:26:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50915267.json` |

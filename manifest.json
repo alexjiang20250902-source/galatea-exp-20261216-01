@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2070060,
-    "hash8": "90cc5d",
-    "timestamp_utc": "2026-12-19T07:38:00.000Z",
-    "label": "NIST Beacon #2070060 · 90cc5d",
-    "fetched_at": 1797665961.0827148
+    "round": 2070103,
+    "hash8": "d71cbf",
+    "timestamp_utc": "2026-12-19T08:21:00.000Z",
+    "label": "NIST Beacon #2070103 · d71cbf",
+    "fetched_at": 1797668586.852654
   },
   "web_stats": {
-    "total": 937,
+    "total": 960,
     "search_count": 43,
-    "fetch_count": 894,
-    "unique_sources": 715
+    "fetch_count": 917,
+    "unique_sources": 736
   },
   "artifacts_summary": {
-    "total_published": 69,
-    "unmodified_byte_exact": 37,
-    "redacted_sandbox_tokens": 32,
-    "exact_broadcast_l2_matches": 8,
+    "total_published": 71,
+    "unmodified_byte_exact": 38,
+    "redacted_sandbox_tokens": 33,
+    "exact_broadcast_l2_matches": 10,
     "excluded_internal_files_count": 5
   },
   "artifacts": [
@@ -576,6 +576,17 @@
       "verification_tier": "L2"
     },
     {
+      "path": "artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md",
+      "bytes": 3893,
+      "sha256": "f39faf14bb0c93e917b7116201294b50efb879ebb0cf3e97ac70cb7d2de65de3",
+      "sha256_short": "f39faf14",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T16:22:18+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/privacy_page_audit_matri/field_checklist_v0.csv",
       "bytes": 2742,
       "sha256": "e19aa338bf84dc08b21eb3b0cb35bc3d3d98171a74c169b491513e0b0b890a98",
@@ -588,24 +599,24 @@
     },
     {
       "path": "artifacts/self_projects/privacy_page_audit_matri/project_report.md",
-      "bytes": 4338,
-      "sha256": "a3bfb495d6698ceab3248270710613b628e5b09fde3934666bd0386923e02bb5",
-      "sha256_short": "a3bfb495",
+      "bytes": 5426,
+      "sha256": "1be86b380b89df3321a30070699c70ecc1534d312109fcdf60d3c858e528bda6",
+      "sha256_short": "1be86b38",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-19T15:38:53+08:00",
+      "last_modified_utc8": "2026-12-19T16:22:25+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/privacy_page_audit_matri/receipts.jsonl",
-      "bytes": 3216,
-      "sha256": "2628c2b3f78413ff663573035a1ad3bfd8ea5e2bc8fdd197a69625d259e6af5e",
-      "sha256_short": "2628c2b3",
+      "bytes": 5191,
+      "sha256": "e75b1fa6564a646a8140eb7c450d4dfd159d6c82cb5a85faa254ae92cc158244",
+      "sha256_short": "e75b1fa6",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-19T15:38:39+08:00",
+      "last_modified_utc8": "2026-12-19T16:22:11+08:00",
       "verification_tier": "L1"
     },
     {
@@ -614,10 +625,21 @@
       "sha256": "53164c8e90ea0c7ec695e3edbb1ebac138b9e7999b1790aced94255b7f733e45",
       "sha256_short": "53164c8e",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-19T15:38:39+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy_v1_deheadered.json",
+      "bytes": 1745,
+      "sha256": "e26e6576017854939ab542a4e31b098872f7db93a42b5c6c11d2a22e61d31d98",
+      "sha256_short": "e26e6576",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": true,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-19T16:22:25+08:00",
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/retry_admissibility_matr/project_report.md",
