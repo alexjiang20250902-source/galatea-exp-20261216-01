@@ -105,6 +105,13 @@ def main():
         d is None for s in t0 for d in derived(s))
     print("5) T0 样本三量全 unknown（未写 0 天）? [样本数=%d, tier 已绑]" % len(t0),
           unknown_ok)
+    # 5c) 反向复核：t0 的 tier 标签须与原始字段一致（P/A 缺、V 在），防 tier() 写错
+    fields_ok = all(s["P"] is None and s["A"] is None and s["V"] is not None
+                    for s in t0) and all(
+        tier(s) == "T0" for s in SAMPLES
+        if s["P"] is None and s["A"] is None and s["V"] is not None)
+    print("5c) T0 集合与原始字段双向一致 ?", fields_ok,
+          "-> 名:", [s["name"][:24] for s in t0])
     # 5b) 反向对照：T- (连 V 都没有) 也必须全 None，但不得被计入 T0
     t_minus = {"P": None, "A": None, "V": None}
     print("5b) T- 样本 tier == 'T-' ?", tier(t_minus) == "T-",
