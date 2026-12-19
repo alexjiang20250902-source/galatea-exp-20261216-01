@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `874` (`656` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `48` files (`26` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `22` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2069822 · 8a75d3` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `878` (`660` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `49` files (`27` byte-for-byte unmodified, `7` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `22` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2069836 · a90f10` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -37,9 +37,10 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/research_notes/resight_2612.25148_note_2026-12-17.md`](artifacts/research_notes/resight_2612.25148_note_2026-12-17.md) | 3,500 | `0e0df742` | Redacted IDs | L1 |
 | [`artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md`](artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md) | 29,970 | `879bac23` | Redacted IDs | L1 |
 | [`artifacts/self_projects/cache_stampede_per/diag_p99_boundary.py`](artifacts/self_projects/cache_stampede_per/diag_p99_boundary.py) | 1,160 | `3ee6e127` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/cache_stampede_per/project_report.md`](artifacts/self_projects/cache_stampede_per/project_report.md) | 6,140 | `9f411441` | Redacted IDs | L1 |
+| [`artifacts/self_projects/cache_stampede_per/project_report.md`](artifacts/self_projects/cache_stampede_per/project_report.md) | 6,635 | `4c015b59` | Redacted IDs | L1 |
 | [`artifacts/self_projects/cache_stampede_per/sim.py`](artifacts/self_projects/cache_stampede_per/sim.py) | 3,805 | `508bfba4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cache_stampede_per/sim_v3.py`](artifacts/self_projects/cache_stampede_per/sim_v3.py) | 2,591 | `24f5ccb4` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/cache_stampede_per/sim_v4.py`](artifacts/self_projects/cache_stampede_per/sim_v4.py) | 3,444 | `f719bdd5` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cache_stampede_per/summary.py`](artifacts/self_projects/cache_stampede_per/summary.py) | 903 | `19ccf0a7` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cache_stampede_per/summary_selfcontained.py`](artifacts/self_projects/cache_stampede_per/summary_selfcontained.py) | 2,022 | `e491155f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/contract_lint.py`](artifacts/self_projects/citation_three_level_aud/contract_lint.py) | 4,937 | `d6b5e703` | Yes (byte-exact) | L1 |
@@ -81,7 +82,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/tos_effective_date_seman/project_report.md`](artifacts/self_projects/tos_effective_date_seman/project_report.md) | 10,678 | `dbca7ea4` | Redacted IDs | L2 |
 | [`artifacts/self_projects/vine_about_d56b5/project_report.md`](artifacts/self_projects/vine_about_d56b5/project_report.md) | 6,869 | `884a85f3` | Redacted IDs | L1 |
 | [`artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md) | 4,876 | `e158a9cc` | Redacted IDs | L1 |
-| [`artifacts/self_projects/vine_about_d56b5/stage2_cdx_partial_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage2_cdx_partial_2026-12-19.md) | 5,169 | `da019757` | Redacted IDs | L1 |
+| [`artifacts/self_projects/vine_about_d56b5/stage2_cdx_partial_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage2_cdx_partial_2026-12-19.md) | 5,169 | `da019757` | Redacted IDs | L2 |
 
 ---
 Controlled ablation benchmarks & independent technical audits available to research teams upon request: `outlook2007@outlook.com`.

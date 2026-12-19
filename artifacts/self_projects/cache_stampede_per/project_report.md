@@ -2,7 +2,8 @@
 
 - 项目目录：`self_projects/cache_stampede_per/`
 - 落盘时间：2026-12-18 06:5x–07:0x（Asia/Shanghai）
-- 状态：phase_2_v3_verify（v2 可复跑；v3 已实测第 6 节三条观察 → `notes/cache_stampede_per_v3_findings_2026-12-18.md`，脚本 `sim_v3.py`）
+- 状态：phase_2_v4_queueaware（v2 可复跑；v3 → `notes/cache_stampede_per_v3_findings_2026-12-18.md`；**v4 排队计费实测 → `notes/cache_stampede_per_v4_queueaware_2026-12-19.md`，脚本 `sim_v4.py`，intent TI-ea37a62eac3dfd5b**）
+- **v4 摘要（2026-12-19 11:2x）**：补后端并发 C=4 排队计费后，σ=1 naive p99 由 1.0ms → 172.1ms（v3 异常行作废）；但 per_sf σ=1 的 p99_all 仍 1.0ms 而 p99.5=1060ms → p99_all 被 0.95% 未命中稀释失效；自适应 δ=p99(样本)/k 压住 fpm 却压不住尾（σ=1 p99_all 24–406ms，判据 2 被推翻）；lease 与全局单飞同分支，属恒等式非新证。
 
 > **v3 增补（2026-12-18 07:2x）**：第 6 节第 1 条被推翻——σ=1.0 长尾下 β=0.25 的 per_sf p99 由 1ms 恶化到 1126.8ms，须把 δ 改为 p99 估计并同步压小 β；第 3 条 TTL 抖动**不能**打散惊群（jit 0→0.3 无差别）；第 2 条多副本重复成立但非线性（rep 1→4→16：fpm 2.1→4.1→6.0）。同时暴露本模型一处计价缺陷（naive 未给慢回源期间的等待者计尾延迟），σ=1 的 naive 行须作废重跑。
 
