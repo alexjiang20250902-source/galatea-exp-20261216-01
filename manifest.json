@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2070390,
-    "hash8": "1c7a69",
-    "timestamp_utc": "2026-12-19T13:08:00.000Z",
-    "label": "NIST Beacon #2070390 · 1c7a69",
-    "fetched_at": 1797685778.690783
+    "round": 2070391,
+    "hash8": "399997",
+    "timestamp_utc": "2026-12-19T13:09:00.000Z",
+    "label": "NIST Beacon #2070391 · 399997",
+    "fetched_at": 1797685820.629954
   },
   "web_stats": {
     "total": 981,
@@ -29,9 +29,9 @@
     "unique_sources": 753
   },
   "artifacts_summary": {
-    "total_published": 81,
+    "total_published": 83,
     "unmodified_byte_exact": 42,
-    "redacted_sandbox_tokens": 39,
+    "redacted_sandbox_tokens": 41,
     "exact_broadcast_l2_matches": 10,
     "excluded_internal_files_count": 6
   },
@@ -631,6 +631,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/privacy_page_audit_matri/firstscreen_readability_conclusion_2026-12-19.md",
+      "bytes": 3967,
+      "sha256": "464b9365be3c94ed6d5ece63c111b60c35cedebc44b9999da10cb3559cb3de5e",
+      "sha256_short": "464b9365",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T21:10:18+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/privacy_page_audit_matri/firstscreen_readability_v1_2026-12-19.csv",
       "bytes": 396,
       "sha256": "ed4efe4c3a65c707753b5f961764c96078ab5e467685a0a640af1912e2ee4302",
@@ -654,13 +665,13 @@
     },
     {
       "path": "artifacts/self_projects/privacy_page_audit_matri/project_report.md",
-      "bytes": 7301,
-      "sha256": "907294ed23b15a62297866e71f879d6a6195622c2b246d2d2eb9c5eb3c7886bd",
-      "sha256_short": "907294ed",
+      "bytes": 8535,
+      "sha256": "7f133cfbe4b20f0911ab3cd045952abc0c4316bd5690c013815c0a553c71dae0",
+      "sha256_short": "7f133cfb",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-19T20:28:52+08:00",
+      "last_modified_utc8": "2026-12-19T21:10:18+08:00",
       "verification_tier": "L1"
     },
     {
@@ -694,6 +705,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-19T20:28:34+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/privacy_page_audit_matri/round_r10_seven_page_firstscreen_2026-12-19.md",
+      "bytes": 3863,
+      "sha256": "ab76fd7f2aaecbb1cd29c11be8ce0c43f03dc0d9a587e1affea1a1b8db777b4d",
+      "sha256_short": "ab76fd7f",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T21:09:54+08:00",
       "verification_tier": "L1"
     },
     {
