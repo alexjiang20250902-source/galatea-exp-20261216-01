@@ -148,7 +148,7 @@ print("  窗外值: %s" % sorted(set(ex) - set(range(473, 483))))
 print("  480/1800 = %.1f%% → 你实际看到的只是一扇 1800 窗的 1/4 多一点" % (100.0 * 480 / 1800))
 
 print("\n== 6. 三层天花板后的「可见占比」 ==")
-print("  (名义 480 字，非逐行实测；Billboard 行 excerpt 未记录)")
+print("  (名义 480 字 = 常数，非逐行实测；仅作名义参照，不是污染源、也不是折减因子)")
 for lab, b in [("Billboard 榜单页", 152365), ("stripe.com/payments", 1231820), ("intercom.com", 1367033)]:
     print("  %-20s bytes=%8d  可见 480 字 = %.4f%% of bytes" % (lab, b, 100.0 * 480 / b))
 
