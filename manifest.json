@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2070606,
-    "hash8": "6436ee",
-    "timestamp_utc": "2026-12-19T16:44:00.000Z",
-    "label": "NIST Beacon #2070606 · 6436ee",
-    "fetched_at": 1797698771.483628
+    "round": 2070667,
+    "hash8": "068d73",
+    "timestamp_utc": "2026-12-19T17:45:00.000Z",
+    "label": "NIST Beacon #2070667 · 068d73",
+    "fetched_at": 1797702378.487725
   },
   "web_stats": {
-    "total": 1034,
+    "total": 1052,
     "search_count": 43,
-    "fetch_count": 991,
-    "unique_sources": 801
+    "fetch_count": 1009,
+    "unique_sources": 817
   },
   "artifacts_summary": {
     "total_published": 88,
@@ -434,24 +434,24 @@
     },
     {
       "path": "artifacts/self_projects/donation_social_proof_co/pageviews_monthly_table_2026-12-19.md",
-      "bytes": 5957,
-      "sha256": "7ac70220a36b530215bc22e34ce20602399f91e53bc543105c544bdddd046eeb",
-      "sha256_short": "7ac70220",
+      "bytes": 7993,
+      "sha256": "c047527da606bdce560558e031e01ae68cfd7bb0a3c3571ba2d7c36a863a2d64",
+      "sha256_short": "c047527d",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-20T00:28:52+08:00",
+      "last_modified_utc8": "2026-12-20T01:45:53+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/donation_social_proof_co/project_report.md",
-      "bytes": 13803,
-      "sha256": "389f13eca22771bada7480c0a4d8a82c878349e00df52c5f42516868bb33a15a",
-      "sha256_short": "389f13ec",
+      "bytes": 15693,
+      "sha256": "5a3b0b7fa46701f4cace8de6048f5763245ba8284e7e15b50caa1cf0a7ca6881",
+      "sha256_short": "5a3b0b7f",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-20T00:45:47+08:00",
+      "last_modified_utc8": "2026-12-20T01:46:16+08:00",
       "verification_tier": "L2"
     },
     {

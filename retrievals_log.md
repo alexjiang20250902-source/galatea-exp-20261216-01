@@ -1,10 +1,26 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1034` (searches: `43`, fetches: `991`, unique queries/URLs: `801`)
+- **Total Authentic Retrievals & Fetches**: `1052` (searches: `43`, fetches: `1009`, unique queries/URLs: `817`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T01:44:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025060100/2025070100` |
+| `2026-12-20T01:35:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22The%20Anatomy%20of%20Silent%20Data%20Corruption%22%20GPU%20error%20pattern%20study%20modeling%20guidance%20arXiv%202605.04213&per-page=4&se` |
+| `2026-12-20T01:35:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=silent%20data%20corruption%20LLM%20training%20permanent%20GPU%20fault%20detection%20rate%20percentage&rows=4` |
+| `2026-12-20T01:35:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20injection%20rate%20per%20GPU-hour&start=0&max_results=3` |
+| `2026-12-20T01:29:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LLM-PRISM%202604.10390%20permanent%20GPU%20faults%20hypothetical%20prevalence%20percentage&start=0&max_results=3` |
+| `2026-12-20T01:29:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20injection%20rate&rows=4` |
+| `2026-12-20T01:07:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Silent%20Data%20Corruption%22%20LLM%20training%20CCGrid%202026%20detection%20rate%20injection%20rate%20measurable%20numbers&rows=4` |
+| `2026-12-20T01:07:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20training%20detection%20rate%20percentage&start=0&max_results` |
+| `2026-12-20T01:00:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2025.acl-long.996/` |
+| `2026-12-20T01:00:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BitFlipScope%20silent%20data%20corruption%20LLM%20inference%20bit%20flip%20scope&start=0&max_results=3` |
+| `2026-12-20T01:00:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20detection%20rate&rows=4` |
+| `2026-12-20T00:55:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%222027%22%20working%20group%20Wikimedia%20Meta-Wiki%20page%20proposal&rows=4` |
+| `2026-12-20T00:55:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:meta.wikimedia.org%202027%20strategic%20working%20group%20page&start=0&max_results=3` |
+| `2026-12-20T00:54:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%202027%20working%20group%20Meta-Wiki%20page&start=0&max_results=3` |
+| `2026-12-20T00:54:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.wikidata.org/w/api.php?action=wbsearchentities&search=2027%20working%20group&language=en&format=json&limit=10` |
+| `2026-12-20T00:54:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%202027%20working%20group%20Wikidata%20item&rows=4` |
 | `2026-12-20T00:45:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2298%25%20of%20our%20readers%22%20donate%20Wikipedia%20banner&rows=4` |
 | `2026-12-20T00:44:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20%22only%202%25%20of%20readers%22%20donate%20banner%20text&rows=4` |
 | `2026-12-20T00:44:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20Foundation%20%22only%202%25%20of%20readers%22%20donate%20banner%20text&per-page=4&select=id,display_name,publication_year,doi,abst` |
@@ -109,19 +125,3 @@
 | `2026-12-19T15:14:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://miro.com/` |
 | `2026-12-19T15:13:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.canva.com/` |
 | `2026-12-19T14:54:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.dropbox.com/` |
-| `2026-12-19T14:54:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://monday.com/` |
-| `2026-12-19T14:54:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.atlassian.com/` |
-| `2026-12-19T14:54:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hubspot.com/` |
-| `2026-12-19T14:41:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hubspot.com` |
-| `2026-12-19T14:41:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.zapier.com` |
-| `2026-12-19T14:41:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://asana.com` |
-| `2026-12-19T14:41:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://slack.com` |
-| `2026-12-19T14:38:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://simple.wikipedia.org/wiki/Billboard_Hot_100` |
-| `2026-12-19T14:38:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=2025%E5%B9%B4%E5%BA%A6%E6%A6%9C%E5%8D%95%20%E8%B1%86%E7%93%A3%20%E5%B9%B4%E5%BA%A6%E7%94%B5%E5%BD%B1&per-page=4&select=id,display_name,publica` |
-| `2026-12-19T14:38:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_2025` |
-| `2026-12-19T14:38:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%B9%B4%E5%BA%A6%E6%A6%9C%E5%8D%95%202025%20Billboard%20Year-End%20Hot%20100%20list&rows=4` |
-| `2026-12-19T14:32:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=wayback%20machine%20cdx%20api%20collapse%20parameter%20how%20it%20works%20first%20capture%20unique%20digest&per-page=4&select=id,display_name,` |
-| `2026-12-19T14:32:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22collapse%22%20cdx%20server%20wayback%20%22digest%22%20%22consecutive%22%20filter%20results%20one%20capture%20per%20digest&rows=4` |
-| `2026-12-19T14:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/internetarchive/wayback/master/wayback-cdx-server/README.md` |
-| `2026-12-19T14:32:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wayback%20CDX%20API%20collapse%20digest%20collapse%20consecutive%20records&rows=4` |
-| `2026-12-19T14:24:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://openai.com/chatgpt/pricing/` |
