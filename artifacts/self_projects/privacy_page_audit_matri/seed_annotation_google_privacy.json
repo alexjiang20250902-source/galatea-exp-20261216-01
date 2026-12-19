@@ -1,0 +1,27 @@
+{
+  "page_id": "google_privacy_jina",
+  "receipt_id": "R1",
+  "window_chars": 1800,
+  "annotation_scope": "仅依据工具返回的可见摘录（约前 470 字符），非完整 1800 字窗口；状态三态：hit / partial / not_in_excerpt",
+  "fields": {
+    "G1": {"status": "not_in_excerpt"},
+    "G2": {"status": "not_in_excerpt"},
+    "G3": {"status": "partial", "evidence": "We collect information to provide better services to all our users — from figuring out basic stuff like which language you speak, to more complex things like which ads you'll find m…"},
+    "G4": {"status": "not_in_excerpt"},
+    "G5": {"status": "not_in_excerpt"},
+    "G6": {"status": "not_in_excerpt"},
+    "G7": {"status": "not_in_excerpt"},
+    "G8": {"status": "not_in_excerpt"},
+    "G9": {"status": "not_in_excerpt"},
+    "G10": {"status": "not_in_excerpt"},
+    "G11": {"status": "not_in_excerpt"},
+    "G12": {"status": "not_in_excerpt"},
+    "G13": {"status": "not_in_excerpt"},
+    "C1": {"status": "hit", "evidence": "## Information Google collects ## We want you to understand the types of information we collect as you use our services"},
+    "C2": {"status": "not_in_excerpt"},
+    "C3": {"status": "partial", "evidence": "We collect information to provide better services to all our users"},
+    "C4": {"status": "not_in_excerpt"},
+    "C5": {"status": "not_in_excerpt"},
+    "C6": {"status": "not_in_excerpt"}
+  }
+}

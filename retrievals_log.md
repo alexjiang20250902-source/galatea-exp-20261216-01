@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `929` (searches: `43`, fetches: `886`, unique queries/URLs: `707`)
+- **Total Authentic Retrievals & Fetches**: `937` (searches: `43`, fetches: `894`, unique queries/URLs: `715`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T15:38:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2111.04224` |
+| `2026-12-19T15:37:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/privacy?hl=en` |
+| `2026-12-19T15:37:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:privacy%20policy%20required%20disclosures%20checklist%20GDPR%20CCPA%20data%20retention%20legal%20basis%20DPO&start=0&max_results` |
+| `2026-12-19T15:37:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GDPR%20Article%2013%20information%20to%20be%20provided%20privacy%20notice%20required%20items%20list&rows=4` |
+| `2026-12-19T15:26:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=10.24114%2Fjpb.v11i3.39400&per_page=4` |
+| `2026-12-19T15:26:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22The%20Effect%20of%20Reciprocal%20Teaching%20Learning%20Model%20on%20Student%20Learning%20Outcomes%22%20journal%20year%20volum` |
+| `2026-12-19T15:26:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22The%20Effect%20of%20Reciprocal%20Teaching%20Learning%20Model%20on%20Student%20Learning%20Outcomes%22%20journal%20year%20volume&per-page=4&s` |
+| `2026-12-19T15:26:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Reciprocal%20Teaching%22%20learning%20model%20effect%20students%202025&rows=4` |
 | `2026-12-19T15:22:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.typeform.com/` |
 | `2026-12-19T15:21:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.adobe.com/` |
 | `2026-12-19T15:21:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.shopify.com/` |
@@ -117,11 +125,3 @@
 | `2026-12-18T07:29:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=has-relation:true&select=DOI,relation&rows=1` |
 | `2026-12-18T07:26:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50915267` |
 | `2026-12-18T07:26:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50915267.json` |
-| `2026-12-18T07:22:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms?hl=en` |
-| `2026-12-18T07:20:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Coming%20into%20force%20statute&format=json&utf8=1&srlimit=5` |
-| `2026-12-18T07:20:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Effective%20date%20law%20enactment%20publication&start=0&max_results=3` |
-| `2026-12-18T07:20:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=clickwrap%20browsewrap%20contract%20modification%20notice%20effective%20date&rows=4` |
-| `2026-12-18T07:19:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=tosback2%20google%20terms%20of%20service%20history%20repository&per_page=4` |
-| `2026-12-18T07:19:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:google%20terms%20archive%20github%20tosdr&start=0&max_results=3` |
-| `2026-12-18T07:19:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E6%9C%8D%E5%8A%A1%E6%9D%A1%E6%AC%BE&rows=4` |
-| `2026-12-18T07:18:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Hacker%20News%20Google%20Terms%20of%20Service%20updated&per_page=4` |

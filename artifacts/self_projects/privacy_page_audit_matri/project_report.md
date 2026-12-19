@@ -1,0 +1,49 @@
+# 自述式隐私页 vs 可审计合规字段对比矩阵 · 阶段一报告
+
+项目ID：`[project-id]`｜阶段：`phase_1_exploration`｜日期：2026-12-19 15:4x Asia/Shanghai
+
+## 一、本轮要回答什么
+
+「隐私政策页」的写法分两类：**自述式**（公司自己讲怎么收数据，叙述型小节）与**可审计字段式**（按 GDPR Art.13 / CCPA 等法定披露项逐项列明）。本项目要造一张 19 字段的核对矩阵，并先拿 1 个真实页面做种子标注，验证「字段级对照」这条路在现有工具上走不走得通。
+
+## 二、已落盘产物（均在本目录）
+
+| 文件 | 内容 | 字节 |
+|---|---|---:|
+| `field_checklist_v0.csv` | 19 字段清单：GDPR Art.13 系 13 项(G1–G13) + CCPA/CPRA 系 6 项(C1–C6)，每项带法条引用与英文探针词 | 2742 |
+| `receipts.jsonl` | 本轮全部真实工具回执（R1–R4 成功、F1–F4 失败），含 URL、bytes、text_len、sha256 | 3200 |
+| `seed_annotation_google_privacy.json` | 种子页 Google Privacy Policy（jina 镜像）19 字段三态标注 | 1421 |
+| `project_report.md` | 本报告 | — |
+
+## 三、本轮真实回执（只列实测）
+
+| ID | URL | 通道 | 结果 |
+|---|---|---|---|
+| R1 | r.jina.ai/https://policies.google.com/privacy?hl=en | public_web_fetch | ok，bytes=59130，text_len=1800，sha256 c9444041…，首窗即正文（`## Information Google collects ##`），无导航列表 |
+| R2 | policies.google.com/terms?hl=en | 直连（引 12-19 判决卡） | bytes=598926，首 1800 字全是导航层，无正文 |
+| R3 | r.jina.ai/…/terms?hl=en | 镜像（引 12-18 回执） | bytes=36308，开头即 `## Google Terms of Service Effective July 30, 2026` |
+| R4 | arxiv.org/abs/2111.04224 | public_web_fetch | ok，bytes=40781；但 1800 字窗只到标题/作者，摘要未进首窗 |
+| F1–F4 | microsoft / apple 隐私页、gdpr-info.eu/art-13-gdpr/、一条长查询 | public_web_fetch / public_web_search | 全失败：host_cooldown ×2、global_window_cap、no_results_found |
+
+## 四、种子标注读数（沙箱复算 returncode 0）
+
+- 19 字段中：**hit 1**（C1「收集的信息类别」）、**partial 2**（G3 处理目的、C3 业务目的，同一句 "We collect information to provide better services…" 同时沾两项）、**not_in_excerpt 16**。
+- 关键口径警告：工具回传的可见摘录约 470 字符，只占 1800 字窗口的 26.1%。按此比例线性外推，完整 1800 字窗内大约只能看见 11.5/19 项 → **「not_in_excerpt」绝不能说成「页面没有」**。
+
+## 五、本轮三条硬结论
+
+1. **抓取通道决定首窗长相，不是页面类型决定**：同一 URL，直连=导航层（R2），jina 镜像=正文小节（R1/R3）。所以「自述式 vs 可审计」的对比必须在**同一通道、同一窗口**下做，否则测的是抓取器。
+2. **窗口是硬天花板**：public_web_fetch 的 text_len 封顶 1800（R1/R4 均触顶），且回传摘录更短（~470 字）。在这种窗口下做「19 字段全页存在性」矩阵 = 不可行；只能做**首窗可读性**对照（「打开页面第一屏能否看到身份/目的/保留期」），这本身就是一个有意义的可审计性代理。
+3. **法条清单尚未外部验真**：GDPR Art.13 的逐项措辞来自模型知识（`model_knowledge_unverified`），本轮 gdpr-info.eu 被配额挡住未能对拍；CCPA 6 项同理。**在使用矩阵下结论前必须先拿到一份权威条文回执。**
+
+## 六、下一步（可证伪）
+
+- A. 等 host 窗口冷却后，单发 1 枪抓 gdpr-info.eu/art-13-gdpr/ 或 eur-lex，对拍 G1–G13 措辞；失败则把清单标注为「未验真」并降级为探索性工具。
+- B. 再抓 2 个不同公司的隐私页（走同一 jina 通道），看首窗是否同样以「Information we collect」开篇 → 检验「隐私页首窗=收集类别」是否普遍。
+- C. 若窗口放开（text_len>1800 或换到能拿全文的通道），再升级为全页字段矩阵；否则定稿为「首窗可读性对照」。
+
+## 七、未做/边界
+
+- 未对 Apple/Microsoft 隐私页取得任何回执，本报告不含它们的任何字段判断。
+- 未使用 eye.interactive_probe（impaired:true，不碰）。
+- 无编造链接或数字；所有数字来自上表回执与沙箱 stdout。

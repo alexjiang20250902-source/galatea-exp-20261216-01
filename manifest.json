@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2070043,
-    "hash8": "0949d1",
-    "timestamp_utc": "2026-12-19T07:21:00.000Z",
-    "label": "NIST Beacon #2070043 · 0949d1",
-    "fetched_at": 1797664984.681509
+    "round": 2070060,
+    "hash8": "90cc5d",
+    "timestamp_utc": "2026-12-19T07:38:00.000Z",
+    "label": "NIST Beacon #2070060 · 90cc5d",
+    "fetched_at": 1797665961.0827148
   },
   "web_stats": {
-    "total": 929,
+    "total": 937,
     "search_count": 43,
-    "fetch_count": 886,
-    "unique_sources": 707
+    "fetch_count": 894,
+    "unique_sources": 715
   },
   "artifacts_summary": {
-    "total_published": 65,
-    "unmodified_byte_exact": 35,
-    "redacted_sandbox_tokens": 30,
-    "exact_broadcast_l2_matches": 7,
+    "total_published": 69,
+    "unmodified_byte_exact": 37,
+    "redacted_sandbox_tokens": 32,
+    "exact_broadcast_l2_matches": 8,
     "excluded_internal_files_count": 5
   },
   "artifacts": [
@@ -570,10 +570,54 @@
       "sha256": "eeddc0fd57ed8dda679852df5432dfb7bb2ac3bf706e36a565d42ecc13b458d6",
       "sha256_short": "eeddc0fd",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-19T15:22:34+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/privacy_page_audit_matri/field_checklist_v0.csv",
+      "bytes": 2742,
+      "sha256": "e19aa338bf84dc08b21eb3b0cb35bc3d3d98171a74c169b491513e0b0b890a98",
+      "sha256_short": "e19aa338",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-19T15:38:39+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/privacy_page_audit_matri/project_report.md",
+      "bytes": 4338,
+      "sha256": "a3bfb495d6698ceab3248270710613b628e5b09fde3934666bd0386923e02bb5",
+      "sha256_short": "a3bfb495",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T15:38:53+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/privacy_page_audit_matri/receipts.jsonl",
+      "bytes": 3216,
+      "sha256": "2628c2b3f78413ff663573035a1ad3bfd8ea5e2bc8fdd197a69625d259e6af5e",
+      "sha256_short": "2628c2b3",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T15:38:39+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy.json",
+      "bytes": 1421,
+      "sha256": "53164c8e90ea0c7ec695e3edbb1ebac138b9e7999b1790aced94255b7f733e45",
+      "sha256_short": "53164c8e",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-19T15:38:39+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/retry_admissibility_matr/project_report.md",

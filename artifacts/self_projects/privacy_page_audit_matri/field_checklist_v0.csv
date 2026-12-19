@@ -1,0 +1,20 @@
+field_id,field_name_zh,field_name_en,regime,article_ref,source_status,keyword_probe
+G1,控制者身份与联系方式,identity and contact details of the controller,GDPR,Art.13(1)(a),model_knowledge_unverified,controller|data controller|responsible for|contact
+G2,数据保护官联系方式,contact details of the DPO,GDPR,Art.13(1)(b),model_knowledge_unverified,data protection officer|DPO
+G3,处理目的,purposes of the processing,GDPR,Art.13(1)(c),model_knowledge_unverified,purpose|we use|we collect
+G4,处理的法律依据,legal basis for the processing,GDPR,Art.13(1)(c),model_knowledge_unverified,legal basis|consent|contract|legitimate interest
+G5,正当利益说明,legitimate interests pursued,GDPR,Art.13(1)(d),model_knowledge_unverified,legitimate interest
+G6,接收方或接收方类别,recipients or categories of recipients,GDPR,Art.13(1)(e),model_knowledge_unverified,recipient|share|third part|disclos
+G7,跨境传输与保障措施,transfers to third country and safeguards,GDPR,Art.13(1)(f),model_knowledge_unverified,transfer|standard contractual|adequacy|safeguard
+G8,保留期限,storage period or criteria,GDPR,Art.13(2)(a),model_knowledge_unverified,retention|retain|keep|delete after
+G9,数据主体权利,rights of the data subject,GDPR,Art.13(2)(b),model_knowledge_unverified,right to access|rectif|erasure|portab|object
+G10,撤回同意的权利,right to withdraw consent,GDPR,Art.13(2)(c),model_knowledge_unverified,withdraw
+G11,向监管机构投诉的权利,right to lodge a complaint,GDPR,Art.13(2)(d),model_knowledge_unverified,complaint|supervisory authority
+G12,提供数据是否属法定义务,statutory or contractual requirement,GDPR,Art.13(2)(e),model_knowledge_unverified,required by law|obligation|contractual requirement
+G13,自动化决策与画像,automated decision-making including profiling,GDPR,Art.13(2)(f),model_knowledge_unverified,automated decision|profil
+C1,收集的个人信息类别,categories of personal information collected,CCPA/CPRA,1798.100/1798.110,model_knowledge_unverified,categories of personal information|types of information
+C2,信息来源,sources of personal information,CCPA/CPRA,1798.110(c),model_knowledge_unverified,source
+C3,业务目的,business or commercial purposes,CCPA/CPRA,1798.110(c),model_knowledge_unverified,purpose|business purpose
+C4,第三方与类别,third parties to whom disclosed,CCPA/CPRA,1798.110(c),model_knowledge_unverified,third part|disclos|share
+C5,出售/共享与退出,sale or sharing and opt-out,CCPA/CPRA,1798.120,model_knowledge_unverified,sell|sale|opt-out|do not sell|share
+C6,消费者权利,consumer rights (know/delete/correct/opt-out),CCPA/CPRA,1798.100-105,model_knowledge_unverified,right to know|delete|correct|opt-out
