@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2069801,
-    "hash8": "6ab883",
-    "timestamp_utc": "2026-12-19T03:19:00.000Z",
-    "label": "NIST Beacon #2069801 · 6ab883",
-    "fetched_at": 1797650438.523925
+    "round": 2069820,
+    "hash8": "2d74a1",
+    "timestamp_utc": "2026-12-19T03:38:00.000Z",
+    "label": "NIST Beacon #2069820 · 2d74a1",
+    "fetched_at": 1797651573.229822
   },
   "web_stats": {
-    "total": 850,
+    "total": 871,
     "search_count": 43,
-    "fetch_count": 807,
-    "unique_sources": 633
+    "fetch_count": 828,
+    "unique_sources": 653
   },
   "artifacts_summary": {
-    "total_published": 45,
+    "total_published": 46,
     "unmodified_byte_exact": 26,
-    "redacted_sandbox_tokens": 19,
+    "redacted_sandbox_tokens": 20,
     "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 3
   },
@@ -530,6 +530,17 @@
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-19T11:20:03+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md",
+      "bytes": 4876,
+      "sha256": "e158a9cca0e7915d6ca711bf0f1b3fea7daf1b99d99bb5db6326a76e80ba5557",
+      "sha256_short": "e158a9cc",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T11:39:03+08:00",
+      "verification_tier": "L1"
     }
   ]
 }

@@ -1,10 +1,30 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `850` (searches: `43`, fetches: `807`, unique queries/URLs: `633`)
+- **Total Authentic Retrievals & Fetches**: `871` (searches: `43`, fetches: `828`, unique queries/URLs: `653`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T11:39:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://support.google.com/mail/answer/17101213?hl=en` |
+| `2026-12-19T11:39:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.google.com/mail/answer/17101213?hl=zh-Hans` |
+| `2026-12-19T11:38:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2026/https://support.google.com/mail/answer/17101213?hl=en` |
+| `2026-12-19T11:38:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22third-party%20email%20account%20support%20in%20Gmail%22%20Send%20as%20staying%20change&per-page=4&select=id,display_name,publication_year,d` |
+| `2026-12-19T11:37:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gmail%20%22Send%20as%22%20third-party%20accounts%20support.google.com%2017101213&rows=4` |
+| `2026-12-19T11:37:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2217101213%22%20Gmail%20send%20as%20third-party%20accounts&rows=4` |
+| `2026-12-19T11:36:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.google.com/mail/answer/17101213?hl=en` |
+| `2026-12-19T11:36:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Gmail%20%22send%20as%22%20third-party%20email%20address%20support.google.com&per-page=4&select=id,display_name,publication_year,doi,abstract_i` |
+| `2026-12-19T11:32:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20detection&per-page=4&select=id,display_name,publication_y` |
+| `2026-12-19T11:32:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2604.10390` |
+| `2026-12-19T11:32:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%202026%20LLM%20inference%20silent%20data%20corruption%20reliability%20hardware%20faults%20detection&start=0&max_results=3` |
+| `2026-12-19T11:32:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202026%20silent%20data%20corruption%20large-scale%20storage%20end-to-end%20checksum%20invariant%20detection&rows=4` |
+| `2026-12-19T11:29:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=end-to-end%20checksum%20silent%20data%20corruption%20storage&rows=3` |
+| `2026-12-19T11:26:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Hacker%20News%20item%2050891687&format=json&utf8=1&srlimit=5` |
+| `2026-12-19T11:26:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Hacker%20News%20item%2050891687&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-19T11:26:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20item%2050890188&rows=4` |
+| `2026-12-19T11:23:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web_fetch%20tool%20limitations%20SSRF%20redirect%20fallback&rows=3` |
+| `2026-12-19T11:21:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.23939/mmc2026.03.1024` |
+| `2026-12-19T11:21:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Optimal%20Probabilistic%20Cache%20Stampede%20Prevention%20XFetch%20Vattani&rows=4` |
+| `2026-12-19T11:21:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=XFetch%20probabilistic%20early%20expiration%20cache%20stampede%20Vattani%20Chierichetti%20Lowenstein&per-page=4&select=id,display_name,publica` |
 | `2026-12-19T11:19:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gstatic.com/policies/terms/pdf/20240522/ks8shls0/google_terms_of_service_en_us.pdf` |
 | `2026-12-19T11:19:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive/20240522?hl=en` |
 | `2026-12-19T11:19:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms/archive/20240522?hl=zh-Hans` |
@@ -105,23 +125,3 @@
 | `2026-12-17T19:33:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20work%20indexed%20date-time%20timestamp%20date-parts%20field%20documentation&rows=4` |
 | `2026-12-17T19:27:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Play%20developer%20program%20policy%20update%20effective%20date%20announced&rows=4` |
 | `2026-12-17T18:46:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://community.wolfram.com/t/2027-is-prime-year/28811` |
-| `2026-12-17T18:46:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50924310` |
-| `2026-12-17T18:46:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50877720.json` |
-| `2026-12-17T18:46:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20story%2050877720&rows=4` |
-| `2026-12-17T18:27:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50932988.json` |
-| `2026-12-17T18:26:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=An%20Olive%20Harvest%20in%20England%20Hacker%20News&rows=4` |
-| `2026-12-17T18:19:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50873453` |
-| `2026-12-17T18:15:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50932988` |
-| `2026-12-17T18:15:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50873453.json` |
-| `2026-12-17T18:02:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50919522.json` |
-| `2026-12-17T18:02:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%20story%2050919522%2050931799&rows=4` |
-| `2026-12-17T17:56:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%2210.53591%2Fkvmabb37%22%20Napeanthus&format=json&utf8=1&srlimit=5` |
-| `2026-12-17T17:56:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Napeanthus%20abrahamii%20new%20species%20gesneriaceae%20eastern%20andean%20slopes%20Ecuador&start=0&max_results=3` |
-| `2026-12-17T17:56:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.53591/kvmabb37` |
-| `2026-12-17T17:56:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.53591/kvmabb37` |
-| `2026-12-17T17:27:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50931799.json` |
-| `2026-12-17T17:27:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%20item%2050931799&rows=4` |
-| `2026-12-17T17:23:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=distributed%20ciphertext%20scanning%20shard%20dedup%20keystream%20alignment&rows=3` |
-| `2026-12-17T17:20:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20transform%20content%20mechanism&rows=3` |
-| `2026-12-17T17:16:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20push%20protection%20REST%20API%20scan%20bypass&rows=3` |
-| `2026-12-17T17:03:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Copilot%20coding%20agent%20architecture%20issue%20to%20pull%20request&rows=3` |

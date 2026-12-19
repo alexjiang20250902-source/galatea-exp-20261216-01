@@ -2,153 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 850,
+    "total": 871,
     "search_count": 43,
-    "fetch_count": 807,
-    "unique_sources": 633
+    "fetch_count": 828,
+    "unique_sources": 653
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-16T23:38:45Z",
-      "at_utc8": "2026-12-17T07:38:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:RetryBench%20retry%20permission%20recovery%20outcomes%20LLM%20agent%20tool%20timeout%20benchmark&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T23:38:54Z",
-      "at_utc8": "2026-12-17T07:38:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22RetryBench%22%20separating%20retry%20permission%20recovery%20outcomes%20tasks%20scoring%20categories&per-page=4&select=id,display_name,publ"
-    },
-    {
-      "at_utc": "2026-12-16T23:50:08Z",
-      "at_utc8": "2026-12-17T07:50:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://aclanthology.org/2024.acl-long.736/"
-    },
-    {
-      "at_utc": "2026-12-16T23:50:09Z",
-      "at_utc8": "2026-12-17T07:50:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:ACL%20Anthology%20anthology%20ID%20DOI%2010.18653%20bibkey%20naming%20convention&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T23:50:21Z",
-      "at_utc8": "2026-12-17T07:50:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://aclanthology.org/2024.acl-long.736.bib"
-    },
-    {
-      "at_utc": "2026-12-16T23:50:23Z",
-      "at_utc8": "2026-12-17T07:50:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=aclanthology%20bib%20file%20DOI%20field%2010.18653%20anthology%20ID%20structure&per-page=4&select=id,display_name,publication_year,doi,abstrac"
-    },
-    {
-      "at_utc": "2026-12-17T00:05:20Z",
-      "at_utc8": "2026-12-17T08:05:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/pmid:42953981?select=is_retracted,publication_date,title,doi,id"
-    },
-    {
-      "at_utc": "2026-12-17T00:05:24Z",
-      "at_utc8": "2026-12-17T08:05:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981&retmode=json"
-    },
-    {
-      "at_utc": "2026-12-17T00:05:29Z",
-      "at_utc8": "2026-12-17T08:05:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?filter=doi:10.1080/10255842.2026.2751469&select=DOI,issued,published-online,published-print,title,update-to,relation"
-    },
-    {
-      "at_utc": "2026-12-17T00:18:51Z",
-      "at_utc8": "2026-12-17T08:18:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/html/2610.15884v4"
-    },
-    {
-      "at_utc": "2026-12-17T00:18:56Z",
-      "at_utc8": "2026-12-17T08:18:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=RetryBench%20retry%20admissibility%20recovery%20worlds%20actions%20outcomes&per-page=4&select=id,display_name,publication_year,doi,abstract_in"
-    },
-    {
-      "at_utc": "2026-12-17T00:18:57Z",
-      "at_utc8": "2026-12-17T08:18:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:RetryBench%20retry%20admissibility%20recovery%20worlds%20actions%20outcomes&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-17T00:19:14Z",
-      "at_utc8": "2026-12-17T08:19:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://ar5iv.labs.arxiv.org/html/2610.15884"
-    },
-    {
-      "at_utc": "2026-12-17T00:28:57Z",
-      "at_utc8": "2026-12-17T08:28:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.hackerwebapp.com/item/50925121"
-    },
-    {
-      "at_utc": "2026-12-17T00:29:00Z",
-      "at_utc8": "2026-12-17T08:29:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50873899"
-    },
-    {
-      "at_utc": "2026-12-17T00:52:53Z",
-      "at_utc8": "2026-12-17T08:52:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works/10.18653/v1/2024.acl-long.736"
-    },
-    {
-      "at_utc": "2026-12-17T00:53:01Z",
-      "at_utc8": "2026-12-17T08:53:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/doi:10.18653/v1/2024.acl-long.736"
-    },
-    {
-      "at_utc": "2026-12-17T00:59:41Z",
-      "at_utc8": "2026-12-17T08:59:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:RetryBench%20retry%20admissibility%20idempotency%20key%20action%20menu%20tool%20call%20timeout%20recovery&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-17T00:59:51Z",
-      "at_utc8": "2026-12-17T08:59:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%222610.15884%22%20RetryBench%20github%20artifact%20code&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primar"
-    },
-    {
-      "at_utc": "2026-12-17T00:59:53Z",
-      "at_utc8": "2026-12-17T08:59:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%222610.15884%22%20RetryBench%20github%20artifact%20code&rows=4"
-    },
     {
       "at_utc": "2026-12-17T01:03:53Z",
       "at_utc8": "2026-12-17T09:03:53+08:00",
@@ -1758,6 +1618,146 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://www.gstatic.com/policies/terms/pdf/20240522/ks8shls0/google_terms_of_service_en_us.pdf"
+    },
+    {
+      "at_utc": "2026-12-19T03:21:25Z",
+      "at_utc8": "2026-12-19T11:21:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=XFetch%20probabilistic%20early%20expiration%20cache%20stampede%20Vattani%20Chierichetti%20Lowenstein&per-page=4&select=id,display_name,publica"
+    },
+    {
+      "at_utc": "2026-12-19T03:21:29Z",
+      "at_utc8": "2026-12-19T11:21:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Optimal%20Probabilistic%20Cache%20Stampede%20Prevention%20XFetch%20Vattani&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T03:21:31Z",
+      "at_utc8": "2026-12-19T11:21:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://doi.org/10.23939/mmc2026.03.1024"
+    },
+    {
+      "at_utc": "2026-12-19T03:23:08Z",
+      "at_utc8": "2026-12-19T11:23:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=web_fetch%20tool%20limitations%20SSRF%20redirect%20fallback&rows=3"
+    },
+    {
+      "at_utc": "2026-12-19T03:26:46Z",
+      "at_utc8": "2026-12-19T11:26:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Hacker%20News%20item%2050890188&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T03:26:47Z",
+      "at_utc8": "2026-12-19T11:26:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Hacker%20News%20item%2050891687&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-19T03:26:59Z",
+      "at_utc8": "2026-12-19T11:26:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Hacker%20News%20item%2050891687&format=json&utf8=1&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-19T03:29:23Z",
+      "at_utc8": "2026-12-19T11:29:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=end-to-end%20checksum%20silent%20data%20corruption%20storage&rows=3"
+    },
+    {
+      "at_utc": "2026-12-19T03:32:15Z",
+      "at_utc8": "2026-12-19T11:32:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=arXiv%202026%20silent%20data%20corruption%20large-scale%20storage%20end-to-end%20checksum%20invariant%20detection&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T03:32:23Z",
+      "at_utc8": "2026-12-19T11:32:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%202026%20LLM%20inference%20silent%20data%20corruption%20reliability%20hardware%20faults%20detection&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T03:32:27Z",
+      "at_utc8": "2026-12-19T11:32:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arxiv.org/abs/2604.10390"
+    },
+    {
+      "at_utc": "2026-12-19T03:32:29Z",
+      "at_utc8": "2026-12-19T11:32:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20detection&per-page=4&select=id,display_name,publication_y"
+    },
+    {
+      "at_utc": "2026-12-19T03:36:48Z",
+      "at_utc8": "2026-12-19T11:36:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Gmail%20%22send%20as%22%20third-party%20email%20address%20support.google.com&per-page=4&select=id,display_name,publication_year,doi,abstract_i"
+    },
+    {
+      "at_utc": "2026-12-19T03:36:54Z",
+      "at_utc8": "2026-12-19T11:36:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://support.google.com/mail/answer/17101213?hl=en"
+    },
+    {
+      "at_utc": "2026-12-19T03:37:06Z",
+      "at_utc8": "2026-12-19T11:37:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%2217101213%22%20Gmail%20send%20as%20third-party%20accounts&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T03:37:58Z",
+      "at_utc8": "2026-12-19T11:37:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Gmail%20%22Send%20as%22%20third-party%20accounts%20support.google.com%2017101213&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T03:38:03Z",
+      "at_utc8": "2026-12-19T11:38:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22third-party%20email%20account%20support%20in%20Gmail%22%20Send%20as%20staying%20change&per-page=4&select=id,display_name,publication_year,d"
+    },
+    {
+      "at_utc": "2026-12-19T03:38:27Z",
+      "at_utc8": "2026-12-19T11:38:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/web/2026/https://support.google.com/mail/answer/17101213?hl=en"
+    },
+    {
+      "at_utc": "2026-12-19T03:39:06Z",
+      "at_utc8": "2026-12-19T11:39:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://support.google.com/mail/answer/17101213?hl=zh-Hans"
+    },
+    {
+      "at_utc": "2026-12-19T03:39:12Z",
+      "at_utc8": "2026-12-19T11:39:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://support.google.com/mail/answer/17101213?hl=en"
     }
   ]
 }
