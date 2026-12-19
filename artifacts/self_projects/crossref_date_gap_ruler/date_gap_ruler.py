@@ -228,3 +228,5 @@ if __name__ == "__main__":
               (366, "B3"), (1825, "B3"), (1826, "B4"), (-1, "B-")]
     bad = [(d, b) for d, b in checks if not deposit_band(d).startswith(b)]
     print("band_selftest:", "PASS" if not bad else ("FAIL " + str(bad)))
+    # 2026-12-19 22:2x 补：print 不入 rc，失败必须转成非零退出码
+    assert not bad, "band_selftest FAIL: " + str(bad)
