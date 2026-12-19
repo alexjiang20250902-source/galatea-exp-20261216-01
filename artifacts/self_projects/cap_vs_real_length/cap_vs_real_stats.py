@@ -138,3 +138,44 @@ print("  归一化后 n=%d min=%d max=%d mean=%.2f ; >480=%d ; ==480:%d ==479:%d
          sum(1 for x in norm if x == 480), sum(1 for x in norm if x == 479), sum(1 for x in norm if x <= 478)))
 vis = sorted(100.0 * d["excerpt"] / d["bytes"] for d in exc)
 print("  CAPPED 可见密度 min=%.4f%% med=%.4f%% max=%.4f%%" % (vis[0], vis[len(vis) // 2], vis[-1]))
+
+print("\n== 6. 抖动容差校验（TOL=±1，2026-12-19 23:1x 补） ==")
+TOL = 1
+EX_CAP = 480
+SAME_PAGE = [(780546, 1800, 479), (780546, 1799, 479), (781578, 1800, 480)]  # linear.app 三次同页直取
+print("  同页三次 text_len [%d,%d] ; excerpt [%d,%d] ; bytes 极差 %d"
+      % (min(r[1] for r in SAME_PAGE), max(r[1] for r in SAME_PAGE),
+         min(r[2] for r in SAME_PAGE), max(r[2] for r in SAME_PAGE),
+         max(r[0] for r in SAME_PAGE) - min(r[0] for r in SAME_PAGE)))
+
+
+def violations(rows, slack):
+    return ([d["label"] for d in rows if d["text_len"] > CAP + slack],
+            [d["label"] for d in rows if d["excerpt"] is not None and d["excerpt"] > EX_CAP + slack])
+
+
+vt, ve = violations(D, 0)
+vt1, ve1 = violations(D, TOL)
+print("  6a 硬上限违例  严格(>%d/%d): text %d excerpt %d ; 容差(>%d/%d): text %d excerpt %d -> %s"
+      % (CAP, EX_CAP, len(vt), len(ve), CAP + TOL, EX_CAP + TOL, len(vt1), len(ve1),
+         "PASS" if not (vt or ve or vt1 or ve1) else "FAIL"))
+
+band_t = [d for d in D if abs(d["text_len"] - CAP) <= TOL]
+band_e = [d for d in ex_rows if abs(d["excerpt"] - EX_CAP) <= TOL]
+print("  6b 边界带 |x-上限|<=%d: text_len n=%d ; excerpt n=%d" % (TOL, len(band_t), len(band_e)))
+
+tol_cap = [d for d in D if d["text_len"] >= CAP - TOL]
+tol_free = [d for d in D if d["text_len"] <= CAP - TOL - 1]
+print("  6c 宽容判据 text_len>=%d 判 CAPPED: %d/%d=%.1f%% ; <=%d 判 FREE: %d ; 合计 %d/%d -> %s"
+      % (CAP - TOL, len(tol_cap), n, 100.0 * len(tol_cap) / n, CAP - TOL - 1,
+         len(tol_free), len(tol_cap) + len(tol_free), n,
+         "PASS" if len(tol_cap) + len(tol_free) == n else "FAIL"))
+
+BAD = [{"label": "X1", "text_len": CAP + 2, "excerpt": EX_CAP + 2},
+       {"label": "X2", "text_len": CAP, "excerpt": EX_CAP}]
+bvt, bve = violations(BAD, TOL)
+ctrl = (bvt == ["X1"]) and (bve == ["X1"])
+print("  6d 负对照(合成越界 X1): 抓到 text=%s excerpt=%s -> %s"
+      % (bvt, bve, "PASS" if ctrl else "FAIL"))
+assert not (vt or ve or vt1 or ve1) and ctrl and len(tol_cap) + len(tol_free) == n, "jitter tolerance check FAIL"
+print("  6e 抖动容差校验: PASS（真数据 0 违例 + 负对照 1/1 命中 + 宽容三态全覆盖）")
