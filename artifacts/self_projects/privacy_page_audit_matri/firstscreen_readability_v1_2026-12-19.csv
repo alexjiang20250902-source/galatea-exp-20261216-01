@@ -1,0 +1,5 @@
+page,channel,excerpt_chars,boiler_chars,body_chars,body_share_pct,probe_hits_after_deboiler,note
+Google Privacy Policy,jina_mirror,480,120,360,75.0,1(C1)+2partial(G3|C3),R1/R8 16:22 复算
+gdpr-info Art.13,jina_mirror,479,258,221,46.1,1(G1),R6
+Mozilla Privacy,jina_mirror,480,74,406,84.6,0,R8 证伪「首窗=收集类别」
+privacy-regulation.eu Art.13,direct,479,407,72,15.0,0,R13 本轮直连

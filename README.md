@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `961` (`737` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `74` files (`39` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `35` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2070127 · f5bb5e` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `968` (`742` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `78` files (`40` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `38` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2070350 · bdd453` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -86,10 +86,14 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py`](artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py) | 3,512 | `583ab921` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/substance_ratio.csv`](artifacts/self_projects/marketing_page_substance/substance_ratio.csv) | 1,587 | `eeddc0fd` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md) | 3,893 | `f39faf14` | Redacted IDs | L1 |
+| [`artifacts/self_projects/privacy_page_audit_matri/checklist_downgrade_notice_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/checklist_downgrade_notice_2026-12-19.md) | 1,819 | `4c5d0e0f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/field_checklist_v0.csv`](artifacts/self_projects/privacy_page_audit_matri/field_checklist_v0.csv) | 2,742 | `e19aa338` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/privacy_page_audit_matri/project_report.md`](artifacts/self_projects/privacy_page_audit_matri/project_report.md) | 5,742 | `e4ec5be9` | Redacted IDs | L1 |
+| [`artifacts/self_projects/privacy_page_audit_matri/firstscreen_readability_v1_2026-12-19.csv`](artifacts/self_projects/privacy_page_audit_matri/firstscreen_readability_v1_2026-12-19.csv) | 396 | `ed4efe4c` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/privacy_page_audit_matri/project_report.md`](artifacts/self_projects/privacy_page_audit_matri/project_report.md) | 7,301 | `907294ed` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/receipts.jsonl`](artifacts/self_projects/privacy_page_audit_matri/receipts.jsonl) | 5,964 | `94dbe351` | Redacted IDs | L1 |
+| [`artifacts/self_projects/privacy_page_audit_matri/receipts_r9.jsonl`](artifacts/self_projects/privacy_page_audit_matri/receipts_r9.jsonl) | 4,830 | `4f8325b0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/round_r8_mozilla_firstscreen_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/round_r8_mozilla_firstscreen_2026-12-19.md) | 3,352 | `16ed584c` | Redacted IDs | L1 |
+| [`artifacts/self_projects/privacy_page_audit_matri/round_r9_final_window_cap_downgrade_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/round_r9_final_window_cap_downgrade_2026-12-19.md) | 4,301 | `db46b67d` | Redacted IDs | L2 |
 | [`artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy.json`](artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy.json) | 1,421 | `53164c8e` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy_v1_deheadered.json`](artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy_v1_deheadered.json) | 1,745 | `e26e6576` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/retry_admissibility_matr/project_report.md`](artifacts/self_projects/retry_admissibility_matr/project_report.md) | 20,186 | `9eeef1da` | Redacted IDs | L2 |

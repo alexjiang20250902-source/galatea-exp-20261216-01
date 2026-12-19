@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `961` (searches: `43`, fetches: `918`, unique queries/URLs: `737`)
+- **Total Authentic Retrievals & Fetches**: `968` (searches: `43`, fetches: `925`, unique queries/URLs: `742`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T20:28:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679` |
+| `2026-12-19T20:27:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.legislation.gov.uk/eur/2016/679/article/13/data.xml` |
+| `2026-12-19T20:27:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.legislation.gov.uk/eur/2016/679/article/13/data.xml` |
+| `2026-12-19T20:26:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GDPR%20Article%2013%20%22the%20identity%20and%20contact%20details%20of%20the%20controller%22%20%22contact%20details%20of%20the%20data%20protec` |
+| `2026-12-19T20:26:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.legislation.gov.uk/eur/2016/679/article/13` |
 | `2026-12-19T16:42:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.mozilla.org/en-US/privacy/` |
 | `2026-12-19T16:22:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2105.10117` |
 | `2026-12-19T16:21:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=short-lived%20certificates%20expiration%20verifier%20clock%20skew%20freshness%20proof&per-page=4&select=id,display_name,publication_year,doi,a` |
@@ -120,8 +125,3 @@
 | `2026-12-18T08:28:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Australia%20social%20media%20minimum%20age%2016%20obligation%20start%2010%20December%202025&rows=4` |
 | `2026-12-18T08:12:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://dblp.org/search/publ/api?q=Optimal%20probabilistic%20cache%20stampede%20prevention&format=json&h=3` |
 | `2026-12-18T08:12:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22cache%20stampede%22&max_results=5` |
-| `2026-12-18T08:12:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.14778/2757807.2757813?fields=title,year,publicationDate,externalIds,venue` |
-| `2026-12-18T08:12:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.14778/2757807.2757813?select=id,doi,title,publication_year,type,related_works,referenced_works_count` |
-| `2026-12-18T08:09:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024&action=raw&section=5` |
-| `2026-12-18T08:08:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Social%20Media%20Minimum%20Age%20Act%20commencement%20date&rows=4` |
-| `2026-12-18T08:08:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024&action=raw` |
