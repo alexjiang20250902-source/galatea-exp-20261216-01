@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1008` (searches: `43`, fetches: `965`, unique queries/URLs: `776`)
+- **Total Authentic Retrievals & Fetches**: `1016` (searches: `43`, fetches: `973`, unique queries/URLs: `784`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T23:32:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20pageview%20statistics%20monthly%20pageviews%202025%20less%20than%202024&start=0&max_results=3` |
+| `2026-12-19T23:32:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia%20pageviews%20by%20language%20edition%20statistics&rows=4` |
+| `2026-12-19T23:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20fundraising&format=json&utf8=1&srlimit=5` |
+| `2026-12-19T23:31:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20%22don%27t%20scroll%20past%20this%22%20readers%20donation&start=0&max_results=3` |
+| `2026-12-19T23:30:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025060100/2025110100` |
+| `2026-12-19T23:30:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025040100/2025050100` |
+| `2026-12-19T23:27:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50931295` |
+| `2026-12-19T23:27:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50931295.json` |
 | `2026-12-19T23:03:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://linear.app` |
 | `2026-12-19T23:00:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.figma.com` |
 | `2026-12-19T22:50:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20%22readers%22%20donate%20%222%25%22%20donation%20appeal%20text&start=0&max_results=3` |
@@ -117,11 +125,3 @@
 | `2026-12-19T13:20:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://antigravity.google/` |
 | `2026-12-19T13:20:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Antigravity%20automated%20testing%20mocking%20QA%20verification&rows=4` |
 | `2026-12-19T12:47:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50935628` |
-| `2026-12-19T12:47:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50935628.json` |
-| `2026-12-19T12:37:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%AD%98%E5%82%A8%E7%B3%BB%E7%BB%9F%20%E9%9D%99%E9%BB%98%E6%95%B0%E6%8D%AE%E8%85%90%E5%8C%96%20%E6%A3%80%E6%B5%8B%` |
-| `2026-12-19T12:37:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works/10.1007%2F978-981-95-9450-4_15/transform` |
-| `2026-12-19T12:21:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50931799` |
-| `2026-12-19T11:54:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.23939/mmc2026.03.1024?select=title,publication_year,abstract_inverted_index` |
-| `2026-12-19T11:53:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.23939/mmc2026.03.1024` |
-| `2026-12-19T11:53:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://zenodo.org/records/21130183` |
-| `2026-12-19T11:53:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cache%20stampede%20thundering%20herd%20single%20flight%20probabilistic%20early%20expiration&rows=4` |

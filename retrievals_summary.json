@@ -2,69 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1008,
+    "total": 1016,
     "search_count": 43,
-    "fetch_count": 965,
-    "unique_sources": 776
+    "fetch_count": 973,
+    "unique_sources": 784
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-17T10:15:17Z",
-      "at_utc8": "2026-12-17T18:15:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50932988"
-    },
-    {
-      "at_utc": "2026-12-17T10:19:53Z",
-      "at_utc8": "2026-12-17T18:19:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50873453"
-    },
-    {
-      "at_utc": "2026-12-17T10:26:47Z",
-      "at_utc8": "2026-12-17T18:26:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=An%20Olive%20Harvest%20in%20England%20Hacker%20News&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T10:27:22Z",
-      "at_utc8": "2026-12-17T18:27:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50932988.json"
-    },
-    {
-      "at_utc": "2026-12-17T10:46:25Z",
-      "at_utc8": "2026-12-17T18:46:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Hacker%20News%20story%2050877720&rows=4"
-    },
-    {
-      "at_utc": "2026-12-17T10:46:29Z",
-      "at_utc8": "2026-12-17T18:46:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50877720.json"
-    },
-    {
-      "at_utc": "2026-12-17T10:46:32Z",
-      "at_utc8": "2026-12-17T18:46:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50924310"
-    },
-    {
-      "at_utc": "2026-12-17T10:46:42Z",
-      "at_utc8": "2026-12-17T18:46:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://community.wolfram.com/t/2027-is-prime-year/28811"
-    },
     {
       "at_utc": "2026-12-17T11:27:34Z",
       "at_utc8": "2026-12-17T19:27:34+08:00",
@@ -1758,6 +1702,62 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://linear.app"
+    },
+    {
+      "at_utc": "2026-12-19T15:27:08Z",
+      "at_utc8": "2026-12-19T23:27:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50931295.json"
+    },
+    {
+      "at_utc": "2026-12-19T15:27:09Z",
+      "at_utc8": "2026-12-19T23:27:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/items/50931295"
+    },
+    {
+      "at_utc": "2026-12-19T15:30:30Z",
+      "at_utc8": "2026-12-19T23:30:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025040100/2025050100"
+    },
+    {
+      "at_utc": "2026-12-19T15:30:39Z",
+      "at_utc8": "2026-12-19T23:30:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025060100/2025110100"
+    },
+    {
+      "at_utc": "2026-12-19T15:31:50Z",
+      "at_utc8": "2026-12-19T23:31:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20%22don%27t%20scroll%20past%20this%22%20readers%20donation&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-19T15:32:12Z",
+      "at_utc8": "2026-12-19T23:32:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20fundraising&format=json&utf8=1&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-19T15:32:15Z",
+      "at_utc8": "2026-12-19T23:32:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikipedia%20pageviews%20by%20language%20edition%20statistics&rows=4"
+    },
+    {
+      "at_utc": "2026-12-19T15:32:41Z",
+      "at_utc8": "2026-12-19T23:32:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikipedia%20pageview%20statistics%20monthly%20pageviews%202025%20less%20than%202024&start=0&max_results=3"
     }
   ]
 }
