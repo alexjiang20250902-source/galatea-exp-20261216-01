@@ -1,10 +1,31 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `828` (searches: `43`, fetches: `785`, unique queries/URLs: `612`)
+- **Total Authentic Retrievals & Fetches**: `850` (searches: `43`, fetches: `807`, unique queries/URLs: `633`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T11:19:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gstatic.com/policies/terms/pdf/20240522/ks8shls0/google_terms_of_service_en_us.pdf` |
+| `2026-12-19T11:19:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive/20240522?hl=en` |
+| `2026-12-19T11:19:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms/archive/20240522?hl=zh-Hans` |
+| `2026-12-18T08:36:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.14778%2F2757807.2757813&select=DOI,relation&rows=1` |
+| `2026-12-18T08:35:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Optimal%20probabilistic%20cache%20stampede%20prevention%22%20Vattani%20VLDB%202015&start=0&max_results=3` |
+| `2026-12-18T08:28:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Online%20Safety%20Amendment%20Social%20Media%20Minimum%20Age%20commencement%2010%20December%202025%20eSafety&per-page=4&select=id,display_name` |
+| `2026-12-18T08:28:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:eSafety%20social%20media%20minimum%20age%20obligations%20begin%2010%20December%202025&start=0&max_results=3` |
+| `2026-12-18T08:28:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Online%20Safety%20Amendment%20(Social%20Media%20Minimum%20Age)%20Act%202024&format=json` |
+| `2026-12-18T08:28:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Australia%20social%20media%20minimum%20age%2016%20obligation%20start%2010%20December%202025&rows=4` |
+| `2026-12-18T08:12:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://dblp.org/search/publ/api?q=Optimal%20probabilistic%20cache%20stampede%20prevention&format=json&h=3` |
+| `2026-12-18T08:12:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22cache%20stampede%22&max_results=5` |
+| `2026-12-18T08:12:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.14778/2757807.2757813?fields=title,year,publicationDate,externalIds,venue` |
+| `2026-12-18T08:12:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.14778/2757807.2757813?select=id,doi,title,publication_year,type,related_works,referenced_works_count` |
+| `2026-12-18T08:09:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024&action=raw&section=5` |
+| `2026-12-18T08:08:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Social%20Media%20Minimum%20Age%20Act%20commencement%20date&rows=4` |
+| `2026-12-18T08:08:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024&action=raw` |
+| `2026-12-18T08:08:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.m.wikipedia.org/wiki/Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024` |
+| `2026-12-18T08:08:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Australia%20social%20media%20age%20restriction%2016%20eSafety%20obligations%20platforms&start=0&max_results=3` |
+| `2026-12-18T08:07:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024` |
+| `2026-12-18T08:07:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:UK%20Online%20Safety%20Act%20age%20assurance%20duties%20effective%2025%20July%202025%20Ofcom&start=0&max_results=3` |
+| `2026-12-18T08:07:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Australia%20social%20media%20minimum%20age%2016%20law%20effective%2010%20December%202025&rows=4` |
 | `2026-12-18T08:05:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms?hl=zh-Hans` |
 | `2026-12-18T08:05:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive?hl=zh-Hans` |
 | `2026-12-18T08:04:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22Google+Terms+of+Service%22+archive+%22July+30%2C+2026%22+%22May+22%2C+2024%22` |
@@ -104,24 +125,3 @@
 | `2026-12-17T17:20:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20transform%20content%20mechanism&rows=3` |
 | `2026-12-17T17:16:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20push%20protection%20REST%20API%20scan%20bypass&rows=3` |
 | `2026-12-17T17:03:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Copilot%20coding%20agent%20architecture%20issue%20to%20pull%20request&rows=3` |
-| `2026-12-17T16:55:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=idle%20mechanism%20digital%20early%20warning%20paper%20introduction&rows=3` |
-| `2026-12-17T16:54:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Bach%20and%20the%20Musical%20M%C3%B6bius%20Strip%22%20plus.maths.org&rows=4` |
-| `2026-12-17T16:53:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50901811.json` |
-| `2026-12-17T16:52:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:verifiable%20agent%20trace%20git%20commit%20provenance&start=0&max_results=3` |
-| `2026-12-17T16:52:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=verifiable%20agent%20trace%20git%20commit%20provenance&rows=3` |
-| `2026-12-17T16:28:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Napeanthus%20abrahamii%22%20Ecuador%20Andes%20Gesneriaceae&format=json&utf8=1&srlimit=5` |
-| `2026-12-17T16:28:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Napeanthus%20abrahamii%20Gesneriaceae%20new%20species&rows=4` |
-| `2026-12-17T16:27:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1186%2Fs12911-026-04038-3%20Don%27t%20set%20and%20forget%20early%20warning%20tools&start=0&max_results=3` |
-| `2026-12-17T16:22:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20HTML%20papers%20submit%20mechanism%20LaTeXML&start=0&max_results=3` |
-| `2026-12-17T16:19:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:crossref%20API%20work%20type%20field%20mechanism&start=0&max_results=3` |
-| `2026-12-17T16:16:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:published-print%20indexed%20date%20semantics%20Crossref%20metadata%20citation%20verification&start=0&max_results=3` |
-| `2026-12-17T16:12:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.1186%2Fs12911-026-04038-3%20early%20warning%20tools%20digitial%20upgrade%20evaluation%20BMC%20Medical%20Info` |
-| `2026-12-17T16:12:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1186%2Fs12911-026-04038-3%20early%20warning%20tools%20digitial%20upgrade%20evaluation%20BMC%20Medical%20Informatics&start=0&m` |
-| `2026-12-17T16:12:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Don%27t%20set%20and%20forget%22%20optimising%20digital%20early%20warning&rows=4` |
-| `2026-12-17T16:03:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20DOI%20book%20chapter%20published-print%20indexed%20created%20date%20lag&rows=3` |
-| `2026-12-17T15:59:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works/10.1002/ange.3611565` |
-| `2026-12-17T15:58:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.1002/ange.3611565` |
-| `2026-12-17T15:55:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20copilot%20hallucination%20self-verification%20code%20assistant&rows=3` |
-| `2026-12-17T15:52:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=runtime%20concurrency%20verification%20tools%20Rust%20Go&rows=3` |
-| `2026-12-17T15:30:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.21203%2Frs.3.rs-4840802&format=json&utf8=1&srlimit=5` |
-| `2026-12-17T15:30:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.21203%2Frs.3.rs-4840802&start=0&max_results=3` |

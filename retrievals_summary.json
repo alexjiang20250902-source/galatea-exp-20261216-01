@@ -2,160 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 828,
+    "total": 850,
     "search_count": 43,
-    "fetch_count": 785,
-    "unique_sources": 612
+    "fetch_count": 807,
+    "unique_sources": 633
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-16T22:48:30Z",
-      "at_utc8": "2026-12-17T06:48:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:web%20fetch%20tool%20failure%20modes%20retry%20strategy%20HTTP%20errors&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T22:49:31Z",
-      "at_utc8": "2026-12-17T06:49:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=42953981[uid]+AND+retracted+publication[pt]&retmode=json"
-    },
-    {
-      "at_utc": "2026-12-16T22:51:40Z",
-      "at_utc8": "2026-12-17T06:51:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:web%20scraping%20retry%20idempotency%20failure%20classification&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T22:54:50Z",
-      "at_utc8": "2026-12-17T06:54:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:retry%20policy%20classification%20failure%20modes%20idempotency%20HTTP%20429&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T22:54:57Z",
-      "at_utc8": "2026-12-17T06:54:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22United%20States%20Holidays%20and%20Observances%22%20review%20%22Reference%20Reviews%22%20Emerald%202003&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T22:58:10Z",
-      "at_utc8": "2026-12-17T06:58:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:RetryBench%20Evaluating%20Retry%20Decisions%20Idempotent%20Recovery%20LLM%20Agents%20Tool%20Calls&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T22:58:12Z",
-      "at_utc8": "2026-12-17T06:58:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/2610.15884v4"
-    },
-    {
-      "at_utc": "2026-12-16T22:58:15Z",
-      "at_utc8": "2026-12-17T06:58:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22RetryBench%22%20retry%20permission%20recovery%20outcomes%20GPT%20tool%20use%20idempotent&per-page=4&select=id,display_name,publication_year"
-    },
-    {
-      "at_utc": "2026-12-16T22:58:21Z",
-      "at_utc8": "2026-12-17T06:58:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=RetryBench%20retry%20permission%20recovery%20outcomes%20taxonomy%20categories%20idempotent%20timeouts%20benchmark%20design&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T23:14:55Z",
-      "at_utc8": "2026-12-17T07:14:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://hacker-news.firebaseio.com/v0/item/50872453.json"
-    },
-    {
-      "at_utc": "2026-12-16T23:14:59Z",
-      "at_utc8": "2026-12-17T07:14:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50927091"
-    },
-    {
-      "at_utc": "2026-12-16T23:15:02Z",
-      "at_utc8": "2026-12-17T07:15:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:hacker%20news%2050927091%20armcat&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T23:15:07Z",
-      "at_utc8": "2026-12-17T07:15:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.hackerwebapp.com/item/50927091"
-    },
-    {
-      "at_utc": "2026-12-16T23:29:40Z",
-      "at_utc8": "2026-12-17T07:29:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:ReSight%20agentic%20tracking%20referring%20video%20object%20segmentation&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-16T23:29:43Z",
-      "at_utc8": "2026-12-17T07:29:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=referring%20video%20object%20segmentation%202026%20reliability%20benchmark&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T23:29:46Z",
-      "at_utc8": "2026-12-17T07:29:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/2612.25148"
-    },
-    {
-      "at_utc": "2026-12-16T23:36:08Z",
-      "at_utc8": "2026-12-17T07:36:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=ReSight%20Agentic%20Tracking%20Referring%20Video%20Object%20Segmentation%20arXiv%202612.25148&per-page=4&select=id,display_name,publication_ye"
-    },
-    {
-      "at_utc": "2026-12-16T23:36:11Z",
-      "at_utc8": "2026-12-17T07:36:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=ReSight%20Agentic%20Tracking%20Referring%20Video%20Object%20Segmentation%20arXiv%202612.25148&rows=4"
-    },
-    {
-      "at_utc": "2026-12-16T23:36:22Z",
-      "at_utc8": "2026-12-17T07:36:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/html/2612.25148v1"
-    },
-    {
-      "at_utc": "2026-12-16T23:36:56Z",
-      "at_utc8": "2026-12-17T07:36:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://arxiv.org/html/2612.25148v1"
-    },
-    {
-      "at_utc": "2026-12-16T23:37:26Z",
-      "at_utc8": "2026-12-17T07:37:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/2612.25148v1"
-    },
     {
       "at_utc": "2026-12-16T23:38:45Z",
       "at_utc8": "2026-12-17T07:38:45+08:00",
@@ -1758,6 +1611,153 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://policies.google.com/terms?hl=zh-Hans"
+    },
+    {
+      "at_utc": "2026-12-18T00:07:16Z",
+      "at_utc8": "2026-12-18T08:07:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Australia%20social%20media%20minimum%20age%2016%20law%20effective%2010%20December%202025&rows=4"
+    },
+    {
+      "at_utc": "2026-12-18T00:07:18Z",
+      "at_utc8": "2026-12-18T08:07:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:UK%20Online%20Safety%20Act%20age%20assurance%20duties%20effective%2025%20July%202025%20Ofcom&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-18T00:07:26Z",
+      "at_utc8": "2026-12-18T08:07:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/wiki/Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024"
+    },
+    {
+      "at_utc": "2026-12-18T00:08:16Z",
+      "at_utc8": "2026-12-18T08:08:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Australia%20social%20media%20age%20restriction%2016%20eSafety%20obligations%20platforms&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-18T00:08:25Z",
+      "at_utc8": "2026-12-18T08:08:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.m.wikipedia.org/wiki/Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024"
+    },
+    {
+      "at_utc": "2026-12-18T00:08:30Z",
+      "at_utc8": "2026-12-18T08:08:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/index.php?title=Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024&action=raw"
+    },
+    {
+      "at_utc": "2026-12-18T00:08:38Z",
+      "at_utc8": "2026-12-18T08:08:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Social%20Media%20Minimum%20Age%20Act%20commencement%20date&rows=4"
+    },
+    {
+      "at_utc": "2026-12-18T00:09:20Z",
+      "at_utc8": "2026-12-18T08:09:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/index.php?title=Online_Safety_Amendment_(Social_Media_Minimum_Age)_Act_2024&action=raw&section=5"
+    },
+    {
+      "at_utc": "2026-12-18T00:12:32Z",
+      "at_utc8": "2026-12-18T08:12:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works/doi:10.14778/2757807.2757813?select=id,doi,title,publication_year,type,related_works,referenced_works_count"
+    },
+    {
+      "at_utc": "2026-12-18T00:12:43Z",
+      "at_utc8": "2026-12-18T08:12:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.14778/2757807.2757813?fields=title,year,publicationDate,externalIds,venue"
+    },
+    {
+      "at_utc": "2026-12-18T00:12:49Z",
+      "at_utc8": "2026-12-18T08:12:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22cache%20stampede%22&max_results=5"
+    },
+    {
+      "at_utc": "2026-12-18T00:12:58Z",
+      "at_utc8": "2026-12-18T08:12:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://dblp.org/search/publ/api?q=Optimal%20probabilistic%20cache%20stampede%20prevention&format=json&h=3"
+    },
+    {
+      "at_utc": "2026-12-18T00:28:30Z",
+      "at_utc8": "2026-12-18T08:28:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Australia%20social%20media%20minimum%20age%2016%20obligation%20start%2010%20December%202025&rows=4"
+    },
+    {
+      "at_utc": "2026-12-18T00:28:35Z",
+      "at_utc8": "2026-12-18T08:28:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Online%20Safety%20Amendment%20(Social%20Media%20Minimum%20Age)%20Act%202024&format=json"
+    },
+    {
+      "at_utc": "2026-12-18T00:28:51Z",
+      "at_utc8": "2026-12-18T08:28:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:eSafety%20social%20media%20minimum%20age%20obligations%20begin%2010%20December%202025&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-18T00:28:57Z",
+      "at_utc8": "2026-12-18T08:28:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Online%20Safety%20Amendment%20Social%20Media%20Minimum%20Age%20commencement%2010%20December%202025%20eSafety&per-page=4&select=id,display_name"
+    },
+    {
+      "at_utc": "2026-12-18T00:35:52Z",
+      "at_utc8": "2026-12-18T08:35:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Optimal%20probabilistic%20cache%20stampede%20prevention%22%20Vattani%20VLDB%202015&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-18T00:36:19Z",
+      "at_utc8": "2026-12-18T08:36:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=doi:10.14778%2F2757807.2757813&select=DOI,relation&rows=1"
+    },
+    {
+      "at_utc": "2026-12-19T03:19:39Z",
+      "at_utc8": "2026-12-19T11:19:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://policies.google.com/terms/archive/20240522?hl=zh-Hans"
+    },
+    {
+      "at_utc": "2026-12-19T03:19:44Z",
+      "at_utc8": "2026-12-19T11:19:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://policies.google.com/terms/archive/20240522?hl=en"
+    },
+    {
+      "at_utc": "2026-12-19T03:19:49Z",
+      "at_utc8": "2026-12-19T11:19:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.gstatic.com/policies/terms/pdf/20240522/ks8shls0/google_terms_of_service_en_us.pdf"
     }
   ]
 }

@@ -99,3 +99,21 @@ Privacy & Terms / Overview / Privacy Policy / Terms of Service / Technologies / 
 - 残余不确定：旧版正文页 `terms/archive/20240522` 未读到（cooldown），不能断言历史版本从未出现 "Last modified"。下一轮单次读该 URL 头部即可终判；若旧版双日期 → 改判「旧版双日期、2026 版单日期」。
 
 **项目标题建议**：由《Google ToS 的生效日与修订日语义对照》改述为《Google ToS 采用单日期制：版本以生效日命名，另有一份早 50 天的 PDF 生成时间戳》。
+
+## 八、2026-12-19 11:2x 终判（phase_2_verification → 结案）
+
+本轮笔录：`notes/tos_final_verdict_single_date_2026-12-19.md`（4802B，sha dddd58c4f82f）。上一轮残余的未证伪项（旧版历史版本是否出现过 "Last modified"）已补上：
+
+| # | URL | 关键读数 | intent_id | sha 前 12 |
+|---|---|---|---|---|
+| 1 | `policies.google.com/terms/archive/20240522?hl=zh-Hans` | `生效日期：2024年5月22日 ｜ 归档版本 ｜ 下载 PDF 文件` | TI-3ffb850780640001 | `bc4b405d4e69` |
+| 2 | `r.jina.ai/…/terms/archive/20240522?hl=en` | `Effective May 22, 2024 ｜ Archived versions ｜ Download PDF` | TI-0dd8a04cf07e4edc | `9f64ea626dae` |
+| 3 | `gstatic.com/…/pdf/20240522/ks8shls0/…en_us.pdf` | `/Creator (Chromium) /Producer (Skia/PDF m124) /CreationDate (D:20240514105501+00'00')` | TI-04e0b6c5ae08a1a4 | `673538685362` |
+
+**终判**：
+- J1（坐实）：Google ToS 单日期制。2024 旧版与 2026 现行版、中英各一双源，头部仅「生效日期 / Effective」一个日期字段；归档清单按生效日序列命名（比较链接 `archive/20240522-20260730` = 前一生效日 → 本生效日）。
+- J2（两例对照）：PDF `/CreationDate` 为 Chromium 渲染时刻——2024 版 2024-05-14 10:55:01Z，早 8 天；2026 版 2026-06-10 15:19:51Z，早 50 天。提前量不一致 → 是构建时间戳，非官方「修订日」。
+- J3（延伸、未读 updates 页，不影响结案）：「最后改动」只以更新公告条目形式出现，无版本级修订日字段。
+- 证伪条件：任一版本页头部出现第二个日期字段即推翻 J1；本轮中英四页首屏均无。
+
+**结案**：项目原问题「生效日与修订日语义对照」已有实证答案 → 「修订日不存在；页面日期 = 生效日；PDF 时间戳是渲染时刻」。后续不扩展。
