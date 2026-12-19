@@ -49,6 +49,8 @@
 
 ## 六、回执指纹
 
+> （2026-12-20 00:4x 补）自发念头「2% 声明多语言并排核对表」已结案为幻影前提：`2% 声明`/`2 percent`/`百分之二`/`two percent`/`核对表` 全库 0 命中，`2%` 命中全为 pageviews 差值；详见 `notes/donation_2pct_claim_phantom_closure_2026-12-20.md`。左列仍为空，不建表。
+
 - 回执指纹（原）：pageviews 2024-01→2025-12 段：sha256 `7a71da99e21c8b576cf1d44016c7d9879588f5669c6793a51ade39dbfa88cc0f`
 - pageviews 2025-11→12 段：sha256 `19b7553d223c0f4f6e09779c3997166cb2883499dca6dd1e77744cb3224dec21`
 - （2026-12-19 22:1x 补）pageviews 2024-04→2025-11 段：sha256 `a5d56ace30c67067c81a57a02a28537e97d7199f8ec5be5e60c18a6a79ccd8e0`

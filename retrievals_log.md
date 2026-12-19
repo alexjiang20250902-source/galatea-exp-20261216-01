@@ -1,10 +1,17 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1027` (searches: `43`, fetches: `984`, unique queries/URLs: `794`)
+- **Total Authentic Retrievals & Fetches**: `1034` (searches: `43`, fetches: `991`, unique queries/URLs: `801`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T00:45:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2298%25%20of%20our%20readers%22%20donate%20Wikipedia%20banner&rows=4` |
+| `2026-12-20T00:44:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20%22only%202%25%20of%20readers%22%20donate%20banner%20text&rows=4` |
+| `2026-12-20T00:44:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20Foundation%20%22only%202%25%20of%20readers%22%20donate%20banner%20text&per-page=4&select=id,display_name,publication_year,doi,abst` |
+| `2026-12-20T00:44:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraiser%20banner%20%222%25%22%20readers%20donate%20Wikipedia&start=0&max_results=3` |
+| `2026-12-20T00:32:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20REST%20API%20works%20transform%20endpoint%20content%20negotiation%20bibtex&per-page=4&select=id,display_name,publication_year,doi,a` |
+| `2026-12-20T00:31:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.7694219` |
+| `2026-12-20T00:31:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20API%20works%20date-parts%20issued%20published-print%20date-parts%20structure&start=0&max_results=3` |
 | `2026-12-20T00:28:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/w/api.php?action=query&prop=extracts&explaintext=1&pageids=27191&format=json` |
 | `2026-12-20T00:09:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50963334.json` |
 | `2026-12-19T23:51:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/w/api.php?action=query&list=search&srsearch=financial%20statements%20annual%20report&format=json&srlimit=10` |
@@ -118,10 +125,3 @@
 | `2026-12-19T14:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/internetarchive/wayback/master/wayback-cdx-server/README.md` |
 | `2026-12-19T14:32:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wayback%20CDX%20API%20collapse%20digest%20collapse%20consecutive%20records&rows=4` |
 | `2026-12-19T14:24:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://openai.com/chatgpt/pricing/` |
-| `2026-12-19T14:23:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.anthropic.com/pricing` |
-| `2026-12-19T14:00:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.airtable.com/` |
-| `2026-12-19T14:00:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.aliyun.com/` |
-| `2026-12-19T14:00:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.dingtalk.com/` |
-| `2026-12-19T14:00:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.notion.com/` |
-| `2026-12-19T13:56:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ruanyifeng.com/blog/` |
-| `2026-12-19T13:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.feishu.cn/` |
