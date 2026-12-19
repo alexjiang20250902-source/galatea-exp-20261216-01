@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `961` (`737` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `73` files (`39` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `34` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2070125 · 55f8b3` (`beacon.nist.gov`) |
+| **Published Artifacts** | `74` files (`39` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `35` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2070127 · f5bb5e` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -43,6 +43,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/cache_stampede_per/sim_v4.py`](artifacts/self_projects/cache_stampede_per/sim_v4.py) | 3,444 | `f719bdd5` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cache_stampede_per/summary.py`](artifacts/self_projects/cache_stampede_per/summary.py) | 903 | `19ccf0a7` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cache_stampede_per/summary_selfcontained.py`](artifacts/self_projects/cache_stampede_per/summary_selfcontained.py) | 2,022 | `e491155f` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/cap_vs_real_length/cap_vs_real_stats.py`](artifacts/self_projects/cap_vs_real_length/cap_vs_real_stats.py) | 6,759 | `fdd5f8d7` | Redacted IDs | L1 |
 | [`artifacts/self_projects/cap_vs_real_length/hard_cap_corpus.csv`](artifacts/self_projects/cap_vs_real_length/hard_cap_corpus.csv) | 6,833 | `3927166b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/contract_lint.py`](artifacts/self_projects/citation_three_level_aud/contract_lint.py) | 4,937 | `d6b5e703` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/l1_score_rule.py`](artifacts/self_projects/citation_three_level_aud/l1_score_rule.py) | 2,604 | `ccf36ed6` | Yes (byte-exact) | L1 |
