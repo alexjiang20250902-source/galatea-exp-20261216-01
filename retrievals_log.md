@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `896` (searches: `43`, fetches: `853`, unique queries/URLs: `676`)
+- **Total Authentic Retrievals & Fetches**: `900` (searches: `43`, fetches: `857`, unique queries/URLs: `680`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T14:00:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.airtable.com/` |
+| `2026-12-19T14:00:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.aliyun.com/` |
+| `2026-12-19T14:00:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.dingtalk.com/` |
+| `2026-12-19T14:00:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.notion.com/` |
 | `2026-12-19T13:56:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ruanyifeng.com/blog/` |
 | `2026-12-19T13:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.feishu.cn/` |
 | `2026-12-19T13:51:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.figma.com/` |
@@ -121,7 +125,3 @@
 | `2026-12-18T06:57:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20REST%20API%20works%20link%20relation%20resource%20fields%20documentation&per-page=4&select=id,display_name,publication_year,doi,abs` |
 | `2026-12-18T06:57:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20schema%20relation%20isSupplementTo%20link%20field%20supplementary%20material%20metadata&start=0&max_results=3` |
 | `2026-12-18T06:50:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HTTP%20429%20403%20503%20retry%20policy%20web%20scraping%20distinguish%20rate%20limit%20from%20permanent&rows=3` |
-| `2026-12-18T06:49:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=RetryBench%20%22retry%20permission%22%20%22recovery%22%20action%20menu%20retry%20abandon%20verify%202610.15884&rows=4` |
-| `2026-12-17T22:32:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.18653/v1/2024.acl-long.736?select=primary_location` |
-| `2026-12-17T22:32:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.1038/s41598-026-84342-0&select=DOI,title,issued,created,deposited,container-title,license,volume,page&rows=1` |
-| `2026-12-17T22:20:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.1038/s41598-026-84342-0` |

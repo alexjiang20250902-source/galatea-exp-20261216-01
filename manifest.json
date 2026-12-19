@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2069961,
-    "hash8": "014a3b",
-    "timestamp_utc": "2026-12-19T05:59:00.000Z",
-    "label": "NIST Beacon #2069961 · 014a3b",
-    "fetched_at": 1797660015.534538
+    "round": 2069962,
+    "hash8": "2911b1",
+    "timestamp_utc": "2026-12-19T06:00:00.000Z",
+    "label": "NIST Beacon #2069962 · 2911b1",
+    "fetched_at": 1797660113.719983
   },
   "web_stats": {
-    "total": 896,
+    "total": 900,
     "search_count": 43,
-    "fetch_count": 853,
-    "unique_sources": 676
+    "fetch_count": 857,
+    "unique_sources": 680
   },
   "artifacts_summary": {
-    "total_published": 54,
+    "total_published": 55,
     "unmodified_byte_exact": 28,
-    "redacted_sandbox_tokens": 26,
+    "redacted_sandbox_tokens": 27,
     "exact_broadcast_l2_matches": 7,
     "excluded_internal_files_count": 4
   },
@@ -419,6 +419,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-19T13:51:52+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/marketing_page_substance/measure_phase2_batch.py",
+      "bytes": 10591,
+      "sha256": "8fd1922703dba306a27591920ca526fbd7d2d454b14dca9fb7d6a49eed543c49",
+      "sha256_short": "8fd19227",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-19T14:01:29+08:00",
       "verification_tier": "L1"
     },
     {
