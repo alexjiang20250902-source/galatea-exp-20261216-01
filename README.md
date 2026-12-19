@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `981` (`753` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `83` files (`42` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `41` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2070391 · 399997` (`beacon.nist.gov`) |
+| **Published Artifacts** | `84` files (`42` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `42` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2070392 · 09b67f` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -36,6 +36,7 @@ shasum -a 256 -c SHA256SUMS.txt
 |---|---:|---|---|---|
 | [`artifacts/research_notes/resight_2612.25148_note_2026-12-17.md`](artifacts/research_notes/resight_2612.25148_note_2026-12-17.md) | 3,500 | `0e0df742` | Redacted IDs | L1 |
 | [`artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md`](artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md) | 29,970 | `879bac23` | Redacted IDs | L1 |
+| [`artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md`](artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md) | 1,893 | `146f9089` | Redacted IDs | L1 |
 | [`artifacts/self_projects/cache_stampede_per/diag_p99_boundary.py`](artifacts/self_projects/cache_stampede_per/diag_p99_boundary.py) | 1,160 | `3ee6e127` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/cache_stampede_per/project_report.md`](artifacts/self_projects/cache_stampede_per/project_report.md) | 6,635 | `4c015b59` | Redacted IDs | L1 |
 | [`artifacts/self_projects/cache_stampede_per/sim.py`](artifacts/self_projects/cache_stampede_per/sim.py) | 3,805 | `508bfba4` | Yes (byte-exact) | L1 |
@@ -95,7 +96,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/privacy_page_audit_matri/receipts.jsonl`](artifacts/self_projects/privacy_page_audit_matri/receipts.jsonl) | 5,964 | `94dbe351` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/receipts_r10.jsonl`](artifacts/self_projects/privacy_page_audit_matri/receipts_r10.jsonl) | 2,210 | `828aeea8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/receipts_r9.jsonl`](artifacts/self_projects/privacy_page_audit_matri/receipts_r9.jsonl) | 4,830 | `4f8325b0` | Redacted IDs | L1 |
-| [`artifacts/self_projects/privacy_page_audit_matri/round_r10_seven_page_firstscreen_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/round_r10_seven_page_firstscreen_2026-12-19.md) | 3,863 | `ab76fd7f` | Redacted IDs | L1 |
+| [`artifacts/self_projects/privacy_page_audit_matri/round_r10_seven_page_firstscreen_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/round_r10_seven_page_firstscreen_2026-12-19.md) | 3,863 | `ab76fd7f` | Redacted IDs | L2 |
 | [`artifacts/self_projects/privacy_page_audit_matri/round_r8_mozilla_firstscreen_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/round_r8_mozilla_firstscreen_2026-12-19.md) | 3,352 | `16ed584c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/round_r9_final_window_cap_downgrade_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/round_r9_final_window_cap_downgrade_2026-12-19.md) | 4,301 | `db46b67d` | Redacted IDs | L2 |
 | [`artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy.json`](artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy.json) | 1,421 | `53164c8e` | Yes (byte-exact) | **Exact Match** |
