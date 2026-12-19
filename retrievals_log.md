@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `920` (searches: `43`, fetches: `877`, unique queries/URLs: `698`)
+- **Total Authentic Retrievals & Fetches**: `924` (searches: `43`, fetches: `881`, unique queries/URLs: `702`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T15:14:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://calendly.com/` |
+| `2026-12-19T15:14:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.intercom.com/` |
+| `2026-12-19T15:14:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://miro.com/` |
+| `2026-12-19T15:13:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.canva.com/` |
 | `2026-12-19T14:54:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.dropbox.com/` |
 | `2026-12-19T14:54:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://monday.com/` |
 | `2026-12-19T14:54:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.atlassian.com/` |
@@ -121,7 +125,3 @@
 | `2026-12-18T07:17:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=terms%20of%20service&rows=4` |
 | `2026-12-18T07:16:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Terms%20of%20Service%20update%202026%20changes%20archived%20versions&rows=4` |
 | `2026-12-18T07:16:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22July%2030%2C%202026%22%20Google%20Terms%20of%20Service&start=0&max_results=3` |
-| `2026-12-18T07:16:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://policies.google.com/terms/archive?hl=en` |
-| `2026-12-18T07:15:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://policies.google.com/terms/archive` |
-| `2026-12-18T07:15:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:policies.google.com%20terms%20archive%20%22Effective%22%20versions%20list&start=0&max_results=3` |
-| `2026-12-18T07:15:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gstatic.com/policies/terms/pdf/20260730/4te5pybt/google_terms_of_service_en_us.pdf` |
