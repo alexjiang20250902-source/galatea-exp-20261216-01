@@ -15,22 +15,23 @@
     "live_chat_input": false
   },
   "snapshot_anchor": {
-    "source": "drand",
-    "round": 6742029,
-    "hash8": "8b0629",
-    "label": "drand #6742029 · 8b0629",
-    "fetched_at": 1797691895.718601
+    "source": "nist",
+    "round": 2070504,
+    "hash8": "b12391",
+    "timestamp_utc": "2026-12-19T15:02:00.000Z",
+    "label": "NIST Beacon #2070504 · b12391",
+    "fetched_at": 1797692609.873054
   },
   "web_stats": {
-    "total": 1005,
+    "total": 1007,
     "search_count": 43,
-    "fetch_count": 962,
-    "unique_sources": 774
+    "fetch_count": 964,
+    "unique_sources": 775
   },
   "artifacts_summary": {
     "total_published": 88,
-    "unmodified_byte_exact": 42,
-    "redacted_sandbox_tokens": 46,
+    "unmodified_byte_exact": 43,
+    "redacted_sandbox_tokens": 45,
     "exact_broadcast_l2_matches": 10,
     "excluded_internal_files_count": 6
   },
@@ -158,13 +159,13 @@
     },
     {
       "path": "artifacts/self_projects/cap_vs_real_length/cap_vs_real_stats.py",
-      "bytes": 8160,
-      "sha256": "19e30a60ad55ef2469f2b055a3c9ddab723a61d52a463b7fff0d0f416556bab0",
-      "sha256_short": "19e30a60",
-      "unmodified_exact_match": false,
+      "bytes": 7616,
+      "sha256": "538c311808748428173ecad2adfd6b4c5c593e1730e3bd22d11dafd4b5ee917a",
+      "sha256_short": "538c3118",
+      "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
-      "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-19T22:07:55+08:00",
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-19T23:03:03+08:00",
       "verification_tier": "L1"
     },
     {

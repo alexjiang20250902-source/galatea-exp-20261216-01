@@ -1,12 +1,5 @@
 """硬上限 vs 真实长度 · 复算脚本（2026-12-19 16:4x）
-数据来源：self_projects/cap_vs_real_length/hard_cap_corpus.csv（60 条真实 public_web_fetch 回执，
-全部抄自工作区已有笔记，逐条可回溯 id/来源文件）。
-本脚本为纯 Python（仅 math），内嵌与 CSV 一致的行，不依赖 open()/import 文件系统。
-
-口径（先写清，未按结果调'):
-- CAPPED   : text_len == 1800  → 撞到硬天花板，text_len 只是下界
-- NEAR     : text_len == 1799  → 天花板贴边（1799 不是 1800，说明上限是「截到 1800」而非整数取整）
-- FREE     : text_len < 1799   → 未触顶，可当近似真实文本长度
+src: hard_cap_corpus.csv (68 rows). CAPPED=1800, NEAR=1799, FREE<1799.
 """
 
 import math
