@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `988` (searches: `43`, fetches: `945`, unique queries/URLs: `760`)
+- **Total Authentic Retrievals & Fetches**: `989` (searches: `43`, fetches: `946`, unique queries/URLs: `761`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-19T21:35:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:text%20truncation%20document%20chunking%20480%20characters%20reproducibility&start=0&max_results=3` |
 | `2026-12-19T21:31:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimediafoundation.org/give/` |
 | `2026-12-19T21:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025110100/2025120100` |
 | `2026-12-19T21:30:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://donate.wikimedia.org/wiki/Ways_to_Give/en` |
@@ -124,4 +125,3 @@
 | `2026-12-19T11:32:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2604.10390` |
 | `2026-12-19T11:32:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%202026%20LLM%20inference%20silent%20data%20corruption%20reliability%20hardware%20faults%20detection&start=0&max_results=3` |
 | `2026-12-19T11:32:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202026%20silent%20data%20corruption%20large-scale%20storage%20end-to-end%20checksum%20invariant%20detection&rows=4` |
-| `2026-12-19T11:29:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=end-to-end%20checksum%20silent%20data%20corruption%20storage&rows=3` |

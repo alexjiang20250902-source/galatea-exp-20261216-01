@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2070415,
-    "hash8": "3e7b70",
-    "timestamp_utc": "2026-12-19T13:33:00.000Z",
-    "label": "NIST Beacon #2070415 · 3e7b70",
-    "fetched_at": 1797687287.8662379
+    "round": 2070417,
+    "hash8": "720eb4",
+    "timestamp_utc": "2026-12-19T13:35:00.000Z",
+    "label": "NIST Beacon #2070417 · 720eb4",
+    "fetched_at": 1797687395.9025202
   },
   "web_stats": {
-    "total": 988,
+    "total": 989,
     "search_count": 43,
-    "fetch_count": 945,
-    "unique_sources": 760
+    "fetch_count": 946,
+    "unique_sources": 761
   },
   "artifacts_summary": {
     "total_published": 85,
@@ -148,24 +148,24 @@
     },
     {
       "path": "artifacts/self_projects/cap_vs_real_length/cap_vs_real_stats.py",
-      "bytes": 7861,
-      "sha256": "e92f232c51e757313a298e9c5da3e4d7bd6d4727a8db178d23f5b9927a460990",
-      "sha256_short": "e92f232c",
+      "bytes": 7865,
+      "sha256": "8fbe284fc994572f620d0916928b5f8ee67ed165b3409e10a54c07d61427506e",
+      "sha256_short": "8fbe284f",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-19T21:28:33+08:00",
+      "last_modified_utc8": "2026-12-19T21:36:10+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/cap_vs_real_length/hard_cap_corpus.csv",
-      "bytes": 7159,
-      "sha256": "b5b9e8c17de2590d39c6552946201ed79965f99dfb96724bf5610b3ca2cb02c2",
-      "sha256_short": "b5b9e8c1",
+      "bytes": 7165,
+      "sha256": "915cd49162fff28ce996e0642104511205f5dc61ce5b9c691e29793aaa761f7d",
+      "sha256_short": "915cd491",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-19T21:23:28+08:00",
+      "last_modified_utc8": "2026-12-19T21:36:10+08:00",
       "verification_tier": "L1"
     },
     {
