@@ -1,10 +1,28 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1327` (searches: `43`, fetches: `1284`, unique queries/URLs: `1069`)
+- **Total Authentic Retrievals & Fetches**: `1345` (searches: `43`, fetches: `1302`, unique queries/URLs: `1087`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T18:31:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://aisolutionfinder.withgoogle.com/catalog/?solution_type=Plugin` |
+| `2026-12-20T18:31:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gemini%20Enterprise%20AI%20Solution%20Finder%20catalog%20partners%20100%20solutions&rows=4` |
+| `2026-12-20T18:30:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22AI%20Solution%20Finder%22%20Google%20Cloud%20Gemini%20Enterprise%20connectors%20plugins%20agents&per-page=4&select=id,display_name,publicat` |
+| `2026-12-20T18:30:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Cloud%20%22AI%20Solution%20Finder%22%20catalog%20launch%20blog%20partners%20connectors%20agents%20plugins&rows=4` |
+| `2026-12-20T18:30:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:aisolutionfinder.withgoogle.com%20AI%20Solution%20Finder%20catalog%20integrations%20list&start=0&max_results=3` |
+| `2026-12-20T18:30:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://aisolutionfinder.withgoogle.com/` |
+| `2026-12-20T18:25:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.47197%2Fretos.v63.120361&format=json&utf8=1&srlimit=4` |
+| `2026-12-20T18:25:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.47197%2Fretos.v63.120361&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-20T18:25:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.47197%2Fretos.v63.120361&start=0&max_results=3` |
+| `2026-12-20T18:25:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.47197/retos.v63.120361` |
+| `2026-12-20T18:21:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=RETRACTION%20Tabla%20De%20Retorno%20De%20Eficacia%20Para%20Mejorar%20El%20Tenis%20De%20Mesa&per-page=4&select=id,display_name,publication_year` |
+| `2026-12-20T18:21:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.47197/retos.v63.120361` |
+| `2026-12-20T18:21:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.47197%2Fretos.v63.120361%20retraction&start=0&max_results=3` |
+| `2026-12-20T18:21:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=RETRACTION%20Santosa%20Pratama%20Imron&rows=4` |
+| `2026-12-20T18:04:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:aisolutionfinder.withgoogle.com%20catalog%20plugin%20connector%20agent%20integration&start=0&max_results=3` |
+| `2026-12-20T18:04:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=aisolutionfinder.withgoogle.com%20catalog%20plugin%20connector%20agent%20integration&per-page=4&select=id,display_name,publication_year,doi,ab` |
+| `2026-12-20T18:03:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20%22AI%20Solution%20Finder%22%20catalog%20plugin%20solution%20type&rows=4` |
+| `2026-12-20T18:03:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://aisolutionfinder.withgoogle.com/catalog/` |
 | `2026-12-20T17:51:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://datasets-server.huggingface.co/first-rows?dataset=Ambrosio1994%2Fwikipedia_structured_contents&config=default&split=train` |
 | `2026-12-20T17:50:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://hf.co/datasets/Ambrosio1994/wikipedia_structured_contents/raw/main/README.md` |
 | `2026-12-20T17:50:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/info?dataset=Ambrosio1994/wikipedia_structured_contents` |
@@ -107,21 +125,3 @@
 | `2026-12-20T14:02:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/sitemap-0.xml` |
 | `2026-12-20T14:00:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50967414.json` |
 | `2026-12-20T13:58:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=read_file%20tool%20failure%20modes%20path%20traversal%20encoding%20timeout%20benchmark&rows=3` |
-| `2026-12-20T13:48:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22AGENTS.md%22+nearest+file+precedence+nested+monorepo` |
-| `2026-12-20T13:48:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/agentsmd/agents.md@main/AGENTS.md` |
-| `2026-12-20T13:48:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AGENTS.md%20nested%20closest%20precedence%20closest%20AGENTS.md%20takes%20precedence%20monorepo&rows=4` |
-| `2026-12-20T13:48:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/agentsmd/agents.md@main?structure=flat` |
-| `2026-12-20T13:29:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://enterprise.wikimedia.com/sitemap-0.xml` |
-| `2026-12-20T13:25:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=enterprise.wikimedia.com/docs/data-model-dictionary/` |
-| `2026-12-20T13:25:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=parse&page=Wikimedia_Enterprise/Updates&prop=wikitext&format=json&formatversion=2&section=1` |
-| `2026-12-20T13:25:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=enterprise.wikimedia.com/docs/changelog/` |
-| `2026-12-20T13:24:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/sitemap.xml` |
-| `2026-12-20T13:24:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://enterprise.wikimedia.com/docs/changelog/` |
-| `2026-12-20T13:23:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=query&list=search&srsearch=insource%3A%22structured%20contents%22&srlimit=5&srprop=title&format=json&formatversion=2` |
-| `2026-12-20T13:23:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Wikimedia_Enterprise/FAQ&prop=sections&format=json&formatversion=2` |
-| `2026-12-20T13:22:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/docs/changelog/` |
-| `2026-12-20T13:22:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Wikimedia_Enterprise/FAQ&prop=wikitext&format=json&formatversion=2` |
-| `2026-12-20T13:22:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=parse&page=Wikimedia_Enterprise&prop=wikitext&format=json&formatversion=2` |
-| `2026-12-20T13:21:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20structured%20contents%20fields%20article%20images%20lists%20API&rows=4` |
-| `2026-12-20T13:20:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/agentsmd/agents.md/contents/` |
-| `2026-12-20T13:19:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AGENTS.md%20nested%20AGENTS.md%20precedence%20closest%20file%20monorepo&rows=4` |
