@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2071838,
-    "hash8": "edc50a",
-    "timestamp_utc": "2026-12-20T13:16:00.000Z",
-    "label": "NIST Beacon #2071838 · edc50a",
-    "fetched_at": 1797772674.3895612
+    "round": 2071881,
+    "hash8": "822e66",
+    "timestamp_utc": "2026-12-20T13:59:00.000Z",
+    "label": "NIST Beacon #2071881 · 822e66",
+    "fetched_at": 1797775233.963702
   },
   "web_stats": {
-    "total": 1406,
+    "total": 1409,
     "search_count": 43,
-    "fetch_count": 1363,
-    "unique_sources": 1139
+    "fetch_count": 1366,
+    "unique_sources": 1142
   },
   "artifacts_summary": {
-    "total_published": 111,
-    "unmodified_byte_exact": 57,
+    "total_published": 113,
+    "unmodified_byte_exact": 59,
     "redacted_sandbox_tokens": 54,
     "exact_broadcast_l2_matches": 13,
     "excluded_internal_files_count": 7
@@ -310,6 +310,28 @@
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-20T21:16:53+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v4.py",
+      "bytes": 8451,
+      "sha256": "33ad9241b4803c9a22cd878018daea10c427f7dcf0bbfbc61ba80e7ac8c496ef",
+      "sha256_short": "33ad9241",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T21:59:51+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/content_provenance_md_fi/v4_check.py",
+      "bytes": 2770,
+      "sha256": "449669e4ec260fe9bad2d4ae7c176d5eacd6d761c50ddb0d40d8186bcdaa1877",
+      "sha256_short": "449669e4",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T22:00:10+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py",

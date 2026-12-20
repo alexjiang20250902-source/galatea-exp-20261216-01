@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1406` (searches: `43`, fetches: `1363`, unique queries/URLs: `1139`)
+- **Total Authentic Retrievals & Fetches**: `1409` (searches: `43`, fetches: `1366`, unique queries/URLs: `1142`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T21:58:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.perplexity.ai/guides/getting-started.md` |
+| `2026-12-20T21:58:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.cursor.com/llms.txt` |
+| `2026-12-20T21:58:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.letta.com/llms.txt` |
 | `2026-12-20T21:15:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://supabase.com/docs/guides/api.md` |
 | `2026-12-20T21:15:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.stripe.com/payments/accept-a-payment.md` |
 | `2026-12-20T21:14:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20created%20vs%20published%20date%20field%20semantics&start=0&max_results=3` |
@@ -122,6 +125,3 @@
 | `2026-12-20T15:38:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.perplexity.ai/llms.txt` |
 | `2026-12-20T15:38:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://llmstxt.org/llms.txt` |
 | `2026-12-20T15:30:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://cursor.com/this-page-does-not-exist-xyz-9f3a.md` |
-| `2026-12-20T15:26:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/python/cpython/blob/main/Lib/argparse.py` |
-| `2026-12-20T15:25:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/python/cpython/contents/Lib/argparse.py?ref=main` |
-| `2026-12-20T15:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/python/cpython/main/Lib/textwrap.py` |
