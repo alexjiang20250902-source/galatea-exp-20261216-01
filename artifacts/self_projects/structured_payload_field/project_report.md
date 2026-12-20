@@ -17,6 +17,8 @@
 3. A 桶有差 → `POLLUTION_CANDIDATE`；只有 B 桶差 → `LIVE_DATA_DRIFT`；只有幻影 → `PHANTOM_FIELD_ONLY`；全同 → `IDENTICAL`。
 
 > 设计要点：**「键缺省」与「值为空数组」是两件事**，不得互替；这是本地 12-16 判据卡 + 12-20 三态补丁（`notes/missing_key_vs_empty_value_criterion_2026-12-20.md`）的直接代码化。
+>
+> 12:0x 交叉引用：`notes/missing_field_attribution_matrix_2026-12-20.md`（4.8KB, sha `6a4aa21a242e…`）把「缺失」拆成 4 种归因（条件省略 / 声明式空 / 未承诺字段 / 未观测）并挂锚点；结论：现观到的 8 键↔9 键**是 kids 有无驱动的条件省略，不是「字段集版本」证据**（无任何回执出现 `version` 字段）。
 
 ## 二、本轮外部取证：拿到了什么 / 没拿到什么（如实记账）
 

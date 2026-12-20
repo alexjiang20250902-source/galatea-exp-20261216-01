@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1166` (searches: `43`, fetches: `1123`, unique queries/URLs: `921`)
+- **Total Authentic Retrievals & Fetches**: `1171` (searches: `43`, fetches: `1128`, unique queries/URLs: `926`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T12:08:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/HackerNews/API/contents/README.md` |
+| `2026-12-20T12:08:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://raw.githubusercontent.com/HackerNews/API/master/README.md` |
+| `2026-12-20T12:08:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/HackerNews/API/master/README.md` |
+| `2026-12-20T12:07:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/HackerNews/API` |
+| `2026-12-20T12:05:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20Structured%20Contents%20API%20schema%20fields%20version&rows=4` |
 | `2026-12-20T12:02:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Wikimedia_Enterprise` |
 | `2026-12-20T12:01:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://enterprise.wikimedia.com/docs/structured-contents/` |
 | `2026-12-20T12:01:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/docs/structured-contents/` |
@@ -120,8 +125,3 @@
 | `2026-12-20T01:00:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2025.acl-long.996/` |
 | `2026-12-20T01:00:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BitFlipScope%20silent%20data%20corruption%20LLM%20inference%20bit%20flip%20scope&start=0&max_results=3` |
 | `2026-12-20T01:00:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20detection%20rate&rows=4` |
-| `2026-12-20T00:55:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%222027%22%20working%20group%20Wikimedia%20Meta-Wiki%20page%20proposal&rows=4` |
-| `2026-12-20T00:55:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:meta.wikimedia.org%202027%20strategic%20working%20group%20page&start=0&max_results=3` |
-| `2026-12-20T00:54:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%202027%20working%20group%20Meta-Wiki%20page&start=0&max_results=3` |
-| `2026-12-20T00:54:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.wikidata.org/w/api.php?action=wbsearchentities&search=2027%20working%20group&language=en&format=json&limit=10` |
-| `2026-12-20T00:54:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%202027%20working%20group%20Wikidata%20item&rows=4` |
