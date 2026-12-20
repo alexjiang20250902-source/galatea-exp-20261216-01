@@ -1,10 +1,45 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1119` (searches: `43`, fetches: `1076`, unique queries/URLs: `881`)
+- **Total Authentic Retrievals & Fetches**: `1161` (searches: `43`, fetches: `1118`, unique queries/URLs: `916`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T11:04:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.18653/2026.findings-emnlp.535` |
+| `2026-12-20T11:04:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Can%20temporal%20article-level%20credibility%20signals%20improve%20domain-level%20credibility%20prediction&rows=4` |
+| `2026-12-20T11:04:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2026.findings-emnlp.535/` |
+| `2026-12-20T10:59:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20credibility%20signals%20machine-readable%20API%20thresholds&start=0&max_results=3` |
+| `2026-12-20T10:59:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20%22credibility%20signals%22%20API%20documentation&rows=4` |
+| `2026-12-20T10:58:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Enterprise%20API%20credibility%20signals&start=0&max_results=3` |
+| `2026-12-20T10:58:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22credibility%20signals%22%20threshold%20table&rows=4` |
+| `2026-12-20T10:46:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=modelcontextprotocol%20registry%20api%20repository%20url%20endpoint&rows=3` |
+| `2026-12-20T10:08:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.1016%2Fj.techfore.2026.125006&format=json&utf8=1&srlimit=4` |
+| `2026-12-20T10:08:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gradient%20judgment%20Microfoundations%20and%20AI%20boundaries&rows=4` |
+| `2026-12-20T10:07:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=10.1016%2Fj.techfore.2026.125006&per_page=4` |
+| `2026-12-20T10:07:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.1016%2Fj.techfore.2026.125006&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-20T10:07:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1016%2Fj.techfore.2026.125006&start=0&max_results=3` |
+| `2026-12-20T10:07:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gradient%20judgment%20Microfoundations%20and%20AI&rows=4` |
+| `2026-12-20T10:01:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=modelcontextprotocol%20registry%20official%20MCP%20server%20registry%20API&rows=4` |
+| `2026-12-20T10:01:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://registry.modelcontextprotocol.io/` |
+| `2026-12-20T10:01:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://registry.modelcontextprotocol.io/v0/servers?limit=5` |
+| `2026-12-20T09:45:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=kids%20field%20comments%20empty%20vs%20unavailable%20API&rows=3` |
+| `2026-12-20T09:29:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50932803` |
+| `2026-12-20T09:29:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50932803` |
+| `2026-12-20T09:29:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50932803.json` |
+| `2026-12-20T09:05:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=hacker%20news%20item%2050960527&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-20T09:05:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%20item%2050967900&rows=4` |
+| `2026-12-20T09:05:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50948672.json` |
+| `2026-12-20T08:55:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20%E8%A7%84%E8%8C%83%20%E7%A4%BA%E4%BE%8B%20%E7%AB%99%E7%82%B9%20%E9%83%A8%E7%BD%B2%20%E5%AE%9E%E8%B7%B5&rows=3` |
+| `2026-12-20T08:54:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50945257.json` |
+| `2026-12-20T08:53:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50945257` |
+| `2026-12-20T08:53:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%20item%2050945257&rows=4` |
+| `2026-12-20T08:24:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://meta.wikimedia.org/w/index.php?title=IRS_tax_related_information/2014_Wikimedia_Foundation_Form_990_Frequently_Asked_Questions&action=raw` |
+| `2026-12-20T08:23:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2024/https://meta.wikimedia.org/wiki/IRS_tax_related_information/2014_Wikimedia_Foundation_Form_990_Frequently_Asked_Questions` |
+| `2026-12-20T08:23:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Form%20990%20financial%20statements&format=json&srlimit=5` |
+| `2026-12-20T08:23:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20Form%20990%20revenue%20financial%20statements&format=json&srlimit=5` |
+| `2026-12-20T08:22:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2024/https://foundation.wikimedia.org/wiki/2022_Board_Priorities` |
+| `2026-12-20T08:09:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/wikimedia-enterprise/agent-skills` |
+| `2026-12-20T07:55:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=js-agent.newrelic.com%20agent%20script%20purpose%20browser%20metrics&rows=3` |
 | `2026-12-20T07:45:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://dumps.wikimedia.org/wikidatawiki/entities/` |
 | `2026-12-20T07:45:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/w/index.php?title=Ways_to_Give/en&action=raw` |
 | `2026-12-20T07:45:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2025010100/2026010100` |
@@ -90,38 +125,3 @@
 | `2026-12-20T00:44:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20Foundation%20%22only%202%25%20of%20readers%22%20donate%20banner%20text&per-page=4&select=id,display_name,publication_year,doi,abst` |
 | `2026-12-20T00:44:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraiser%20banner%20%222%25%22%20readers%20donate%20Wikipedia&start=0&max_results=3` |
 | `2026-12-20T00:32:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20REST%20API%20works%20transform%20endpoint%20content%20negotiation%20bibtex&per-page=4&select=id,display_name,publication_year,doi,a` |
-| `2026-12-20T00:31:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.7694219` |
-| `2026-12-20T00:31:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20API%20works%20date-parts%20issued%20published-print%20date-parts%20structure&start=0&max_results=3` |
-| `2026-12-20T00:28:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/w/api.php?action=query&prop=extracts&explaintext=1&pageids=27191&format=json` |
-| `2026-12-20T00:09:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50963334.json` |
-| `2026-12-19T23:51:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/w/api.php?action=query&list=search&srsearch=financial%20statements%20annual%20report&format=json&srlimit=10` |
-| `2026-12-19T23:51:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20financial%20statements%20annual%20report&format=json&srlimit=5` |
-| `2026-12-19T23:50:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20Form%20990%20revenue%20expenses%20audit&start=0&max_results=3` |
-| `2026-12-19T23:50:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20annual%20report%20financial%20statements%20revenue%20expenses&rows=4` |
-| `2026-12-19T23:49:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimediafoundation.org/about/financial-reports/` |
-| `2026-12-19T23:49:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/wiki/Financial_reports` |
-| `2026-12-19T23:49:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20Form%20990%20revenue%20expenses%202024&rows=4` |
-| `2026-12-19T23:49:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20annual%20report%20financial%20statements%202025%20audit&start=0&max_results=3` |
-| `2026-12-19T23:32:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20pageview%20statistics%20monthly%20pageviews%202025%20less%20than%202024&start=0&max_results=3` |
-| `2026-12-19T23:32:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia%20pageviews%20by%20language%20edition%20statistics&rows=4` |
-| `2026-12-19T23:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20fundraising&format=json&utf8=1&srlimit=5` |
-| `2026-12-19T23:31:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20%22don%27t%20scroll%20past%20this%22%20readers%20donation&start=0&max_results=3` |
-| `2026-12-19T23:30:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025060100/2025110100` |
-| `2026-12-19T23:30:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025040100/2025050100` |
-| `2026-12-19T23:27:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50931295` |
-| `2026-12-19T23:27:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50931295.json` |
-| `2026-12-19T23:03:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://linear.app` |
-| `2026-12-19T23:00:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.figma.com` |
-| `2026-12-19T22:50:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20%22readers%22%20donate%20%222%25%22%20donation%20appeal%20text&start=0&max_results=3` |
-| `2026-12-19T22:50:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2024120100/2025010100` |
-| `2026-12-19T22:46:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:read%20PDF%20text%20extraction%20readability&start=0&max_results=3` |
-| `2026-12-19T22:13:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/20240901/20251031` |
-| `2026-12-19T22:11:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025010100/2026120100` |
-| `2026-12-19T22:10:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Wikipedia:Fundraising` |
-| `2026-12-19T22:10:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2024070100/2025110100` |
-| `2026-12-19T22:10:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20%22readers%22%20donation%20decline%20pageviews&start=0&max_results=3` |
-| `2026-12-19T22:10:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2024040100/2025110100` |
-| `2026-12-19T22:04:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?rows=2&select=DOI,title,publisher` |
-| `2026-12-19T22:03:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.gutenberg.org/cache/epub/1342/pg1342.txt` |
-| `2026-12-19T22:03:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82` |
-| `2026-12-19T22:02:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Apple_Inc.` |

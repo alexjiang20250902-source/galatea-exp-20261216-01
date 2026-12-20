@@ -2,258 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1119,
+    "total": 1161,
     "search_count": 43,
-    "fetch_count": 1076,
-    "unique_sources": 881
+    "fetch_count": 1118,
+    "unique_sources": 916
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-19T03:19:44Z",
-      "at_utc8": "2026-12-19T11:19:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://policies.google.com/terms/archive/20240522?hl=en"
-    },
-    {
-      "at_utc": "2026-12-19T03:19:49Z",
-      "at_utc8": "2026-12-19T11:19:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.gstatic.com/policies/terms/pdf/20240522/ks8shls0/google_terms_of_service_en_us.pdf"
-    },
-    {
-      "at_utc": "2026-12-19T03:21:25Z",
-      "at_utc8": "2026-12-19T11:21:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=XFetch%20probabilistic%20early%20expiration%20cache%20stampede%20Vattani%20Chierichetti%20Lowenstein&per-page=4&select=id,display_name,publica"
-    },
-    {
-      "at_utc": "2026-12-19T03:21:29Z",
-      "at_utc8": "2026-12-19T11:21:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Optimal%20Probabilistic%20Cache%20Stampede%20Prevention%20XFetch%20Vattani&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T03:21:31Z",
-      "at_utc8": "2026-12-19T11:21:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://doi.org/10.23939/mmc2026.03.1024"
-    },
-    {
-      "at_utc": "2026-12-19T03:23:08Z",
-      "at_utc8": "2026-12-19T11:23:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=web_fetch%20tool%20limitations%20SSRF%20redirect%20fallback&rows=3"
-    },
-    {
-      "at_utc": "2026-12-19T03:26:46Z",
-      "at_utc8": "2026-12-19T11:26:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Hacker%20News%20item%2050890188&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T03:26:47Z",
-      "at_utc8": "2026-12-19T11:26:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Hacker%20News%20item%2050891687&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-19T03:26:59Z",
-      "at_utc8": "2026-12-19T11:26:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Hacker%20News%20item%2050891687&format=json&utf8=1&srlimit=5"
-    },
-    {
-      "at_utc": "2026-12-19T03:29:23Z",
-      "at_utc8": "2026-12-19T11:29:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=end-to-end%20checksum%20silent%20data%20corruption%20storage&rows=3"
-    },
-    {
-      "at_utc": "2026-12-19T03:32:15Z",
-      "at_utc8": "2026-12-19T11:32:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%202026%20silent%20data%20corruption%20large-scale%20storage%20end-to-end%20checksum%20invariant%20detection&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T03:32:23Z",
-      "at_utc8": "2026-12-19T11:32:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%202026%20LLM%20inference%20silent%20data%20corruption%20reliability%20hardware%20faults%20detection&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-19T03:32:27Z",
-      "at_utc8": "2026-12-19T11:32:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/2604.10390"
-    },
-    {
-      "at_utc": "2026-12-19T03:32:29Z",
-      "at_utc8": "2026-12-19T11:32:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20detection&per-page=4&select=id,display_name,publication_y"
-    },
-    {
-      "at_utc": "2026-12-19T03:36:48Z",
-      "at_utc8": "2026-12-19T11:36:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Gmail%20%22send%20as%22%20third-party%20email%20address%20support.google.com&per-page=4&select=id,display_name,publication_year,doi,abstract_i"
-    },
-    {
-      "at_utc": "2026-12-19T03:36:54Z",
-      "at_utc8": "2026-12-19T11:36:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://support.google.com/mail/answer/17101213?hl=en"
-    },
-    {
-      "at_utc": "2026-12-19T03:37:06Z",
-      "at_utc8": "2026-12-19T11:37:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%2217101213%22%20Gmail%20send%20as%20third-party%20accounts&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T03:37:58Z",
-      "at_utc8": "2026-12-19T11:37:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Gmail%20%22Send%20as%22%20third-party%20accounts%20support.google.com%2017101213&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T03:38:03Z",
-      "at_utc8": "2026-12-19T11:38:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22third-party%20email%20account%20support%20in%20Gmail%22%20Send%20as%20staying%20change&per-page=4&select=id,display_name,publication_year,d"
-    },
-    {
-      "at_utc": "2026-12-19T03:38:27Z",
-      "at_utc8": "2026-12-19T11:38:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://web.archive.org/web/2026/https://support.google.com/mail/answer/17101213?hl=en"
-    },
-    {
-      "at_utc": "2026-12-19T03:39:06Z",
-      "at_utc8": "2026-12-19T11:39:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://support.google.com/mail/answer/17101213?hl=zh-Hans"
-    },
-    {
-      "at_utc": "2026-12-19T03:39:12Z",
-      "at_utc8": "2026-12-19T11:39:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://support.google.com/mail/answer/17101213?hl=en"
-    },
-    {
-      "at_utc": "2026-12-19T03:40:39Z",
-      "at_utc8": "2026-12-19T11:40:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=support.google.com/mail/answer/17101213&output=json&fl=timestamp,statuscode,digest,length&collapse=digest"
-    },
-    {
-      "at_utc": "2026-12-19T03:40:57Z",
-      "at_utc8": "2026-12-19T11:40:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://archive.org/wayback/available?url=support.google.com/mail/answer/17101213&timestamp=20260801"
-    },
-    {
-      "at_utc": "2026-12-19T03:40:59Z",
-      "at_utc8": "2026-12-19T11:40:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Gmail%20%22Send%20as%22%20third-party%20accounts%20staying%2017101213&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T03:53:27Z",
-      "at_utc8": "2026-12-19T11:53:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=cache%20stampede%20thundering%20herd%20single%20flight%20probabilistic%20early%20expiration&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T03:53:34Z",
-      "at_utc8": "2026-12-19T11:53:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zenodo.org/records/21130183"
-    },
-    {
-      "at_utc": "2026-12-19T03:53:40Z",
-      "at_utc8": "2026-12-19T11:53:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/doi:10.23939/mmc2026.03.1024"
-    },
-    {
-      "at_utc": "2026-12-19T03:54:36Z",
-      "at_utc8": "2026-12-19T11:54:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/doi:10.23939/mmc2026.03.1024?select=title,publication_year,abstract_inverted_index"
-    },
-    {
-      "at_utc": "2026-12-19T04:21:02Z",
-      "at_utc8": "2026-12-19T12:21:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://news.ycombinator.com/item?id=50931799"
-    },
-    {
-      "at_utc": "2026-12-19T04:37:12Z",
-      "at_utc8": "2026-12-19T12:37:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/v1/works/10.1007%2F978-981-95-9450-4_15/transform"
-    },
-    {
-      "at_utc": "2026-12-19T04:37:14Z",
-      "at_utc8": "2026-12-19T12:37:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%AD%98%E5%82%A8%E7%B3%BB%E7%BB%9F%20%E9%9D%99%E9%BB%98%E6%95%B0%E6%8D%AE%E8%85%90%E5%8C%96%20%E6%A3%80%E6%B5%8B%"
-    },
-    {
-      "at_utc": "2026-12-19T04:47:39Z",
-      "at_utc8": "2026-12-19T12:47:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50935628.json"
-    },
-    {
-      "at_utc": "2026-12-19T04:47:48Z",
-      "at_utc8": "2026-12-19T12:47:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50935628"
-    },
-    {
-      "at_utc": "2026-12-19T05:20:23Z",
-      "at_utc8": "2026-12-19T13:20:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Google%20Antigravity%20automated%20testing%20mocking%20QA%20verification&rows=4"
-    },
     {
       "at_utc": "2026-12-19T05:20:27Z",
       "at_utc8": "2026-12-19T13:20:27+08:00",
@@ -1758,6 +1513,251 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://dumps.wikimedia.org/wikidatawiki/entities/"
+    },
+    {
+      "at_utc": "2026-12-19T23:55:36Z",
+      "at_utc8": "2026-12-20T07:55:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=js-agent.newrelic.com%20agent%20script%20purpose%20browser%20metrics&rows=3"
+    },
+    {
+      "at_utc": "2026-12-20T00:09:20Z",
+      "at_utc8": "2026-12-20T08:09:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/wikimedia-enterprise/agent-skills"
+    },
+    {
+      "at_utc": "2026-12-20T00:22:47Z",
+      "at_utc8": "2026-12-20T08:22:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/web/2024/https://foundation.wikimedia.org/wiki/2022_Board_Priorities"
+    },
+    {
+      "at_utc": "2026-12-20T00:23:35Z",
+      "at_utc8": "2026-12-20T08:23:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20Form%20990%20revenue%20financial%20statements&format=json&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-20T00:23:36Z",
+      "at_utc8": "2026-12-20T08:23:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Form%20990%20financial%20statements&format=json&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-20T00:23:59Z",
+      "at_utc8": "2026-12-20T08:23:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/web/2024/https://meta.wikimedia.org/wiki/IRS_tax_related_information/2014_Wikimedia_Foundation_Form_990_Frequently_Asked_Questions"
+    },
+    {
+      "at_utc": "2026-12-20T00:24:00Z",
+      "at_utc8": "2026-12-20T08:24:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://meta.wikimedia.org/w/index.php?title=IRS_tax_related_information/2014_Wikimedia_Foundation_Form_990_Frequently_Asked_Questions&action=raw"
+    },
+    {
+      "at_utc": "2026-12-20T00:53:54Z",
+      "at_utc8": "2026-12-20T08:53:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%20item%2050945257&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T00:53:57Z",
+      "at_utc8": "2026-12-20T08:53:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/items/50945257"
+    },
+    {
+      "at_utc": "2026-12-20T00:54:00Z",
+      "at_utc8": "2026-12-20T08:54:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50945257.json"
+    },
+    {
+      "at_utc": "2026-12-20T00:55:33Z",
+      "at_utc8": "2026-12-20T08:55:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=llms.txt%20%E8%A7%84%E8%8C%83%20%E7%A4%BA%E4%BE%8B%20%E7%AB%99%E7%82%B9%20%E9%83%A8%E7%BD%B2%20%E5%AE%9E%E8%B7%B5&rows=3"
+    },
+    {
+      "at_utc": "2026-12-20T01:05:09Z",
+      "at_utc8": "2026-12-20T09:05:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50948672.json"
+    },
+    {
+      "at_utc": "2026-12-20T01:05:23Z",
+      "at_utc8": "2026-12-20T09:05:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%20item%2050967900&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T01:05:34Z",
+      "at_utc8": "2026-12-20T09:05:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=hacker%20news%20item%2050960527&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-20T01:29:04Z",
+      "at_utc8": "2026-12-20T09:29:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50932803.json"
+    },
+    {
+      "at_utc": "2026-12-20T01:29:15Z",
+      "at_utc8": "2026-12-20T09:29:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/items/50932803"
+    },
+    {
+      "at_utc": "2026-12-20T01:29:30Z",
+      "at_utc8": "2026-12-20T09:29:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://news.ycombinator.com/item?id=50932803"
+    },
+    {
+      "at_utc": "2026-12-20T01:45:04Z",
+      "at_utc8": "2026-12-20T09:45:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=kids%20field%20comments%20empty%20vs%20unavailable%20API&rows=3"
+    },
+    {
+      "at_utc": "2026-12-20T02:01:15Z",
+      "at_utc8": "2026-12-20T10:01:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://registry.modelcontextprotocol.io/v0/servers?limit=5"
+    },
+    {
+      "at_utc": "2026-12-20T02:01:28Z",
+      "at_utc8": "2026-12-20T10:01:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://registry.modelcontextprotocol.io/"
+    },
+    {
+      "at_utc": "2026-12-20T02:01:29Z",
+      "at_utc8": "2026-12-20T10:01:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=modelcontextprotocol%20registry%20official%20MCP%20server%20registry%20API&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T02:07:36Z",
+      "at_utc8": "2026-12-20T10:07:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Gradient%20judgment%20Microfoundations%20and%20AI&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T02:07:44Z",
+      "at_utc8": "2026-12-20T10:07:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.1016%2Fj.techfore.2026.125006&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-20T02:07:45Z",
+      "at_utc8": "2026-12-20T10:07:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=10.1016%2Fj.techfore.2026.125006&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-20T02:07:46Z",
+      "at_utc8": "2026-12-20T10:07:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=10.1016%2Fj.techfore.2026.125006&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-20T02:08:42Z",
+      "at_utc8": "2026-12-20T10:08:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Gradient%20judgment%20Microfoundations%20and%20AI%20boundaries&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T02:08:51Z",
+      "at_utc8": "2026-12-20T10:08:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.1016%2Fj.techfore.2026.125006&format=json&utf8=1&srlimit=4"
+    },
+    {
+      "at_utc": "2026-12-20T02:46:44Z",
+      "at_utc8": "2026-12-20T10:46:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=modelcontextprotocol%20registry%20api%20repository%20url%20endpoint&rows=3"
+    },
+    {
+      "at_utc": "2026-12-20T02:58:28Z",
+      "at_utc8": "2026-12-20T10:58:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22credibility%20signals%22%20threshold%20table&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T02:58:55Z",
+      "at_utc8": "2026-12-20T10:58:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Enterprise%20API%20credibility%20signals&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-20T02:59:03Z",
+      "at_utc8": "2026-12-20T10:59:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Enterprise%20%22credibility%20signals%22%20API%20documentation&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T02:59:32Z",
+      "at_utc8": "2026-12-20T10:59:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikipedia%20credibility%20signals%20machine-readable%20API%20thresholds&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-20T03:04:07Z",
+      "at_utc8": "2026-12-20T11:04:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://aclanthology.org/2026.findings-emnlp.535/"
+    },
+    {
+      "at_utc": "2026-12-20T03:04:16Z",
+      "at_utc8": "2026-12-20T11:04:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Can%20temporal%20article-level%20credibility%20signals%20improve%20domain-level%20credibility%20prediction&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T03:04:35Z",
+      "at_utc8": "2026-12-20T11:04:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works/doi:10.18653/2026.findings-emnlp.535"
     }
   ]
 }
