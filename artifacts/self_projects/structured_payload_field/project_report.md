@@ -2,6 +2,7 @@
 
 - 项目ID：`[project-id]`
 - 落盘时间：2026-12-20 12:0x（Asia/Shanghai，系统时钟）
+- 最新断点：`self_projects/structured_payload_field/v5_window_blocked_checkpoint_2026-12-20.md`（15:0x，4587B, sha `c789a3c7a919`）——wayback 冻结 changelog 200 但 text_len 仍 1800，导航已见 `Data Model & Dictionary` 与 `For AI agents → AI Agents and MCP` 两项；字段表/版本号仍 unknown
 - 本轮性质：首轮启动 —— 把「字段漂移怎么判」写成**可执行内核**，并把「Structured Contents 的载荷字段」这条外部取证的真实进度如实标注（拿到什么、没拿到什么）。
 
 ## 一、已验真产物（可复算）

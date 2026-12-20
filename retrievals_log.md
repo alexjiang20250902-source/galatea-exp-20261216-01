@@ -1,10 +1,33 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1228` (searches: `43`, fetches: `1185`, unique queries/URLs: `980`)
+- **Total Authentic Retrievals & Fetches**: `1252` (searches: `43`, fetches: `1209`, unique queries/URLs: `1003`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T15:00:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20Structured%20Contents%20data%20model%20dictionary%20fields%20schema&rows=4` |
+| `2026-12-20T15:00:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261213213123id_/https://enterprise.wikimedia.com/docs/changelog/` |
+| `2026-12-20T14:58:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/docs/2024-11-05/sdk.md` |
+| `2026-12-20T14:58:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.openai.com/api/docs/quickstart.md` |
+| `2026-12-20T14:51:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22llms.txt%22%20%22append%20.md%22%20documentation%20index%20markdown&start=0&max_results=3` |
+| `2026-12-20T14:51:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22llms.txt%22%20%22append%20.md%22%20documentation%20index%20markdown&per-page=4&select=id,display_name,publication_year,doi,abstract_inverte` |
+| `2026-12-20T14:51:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Adevelopers.openai.com%20llms.txt%20quickstart.md&rows=4` |
+| `2026-12-20T14:51:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.openai.com/llms.txt` |
+| `2026-12-20T14:43:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20blob%20page%20HTML%20react-app.embeddedData%20rawLines%20file%20content%20embedded&rows=4` |
+| `2026-12-20T14:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/python/cpython@main/README.rst` |
+| `2026-12-20T14:29:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/python/cpython/blob/main/README.rst` |
+| `2026-12-20T14:27:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/agentsmd/agents.md/blob/main/README.md` |
+| `2026-12-20T14:27:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/python/cpython/main/Objects/listobject.c` |
+| `2026-12-20T14:27:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/python/cpython/blob/main/Objects/listobject.c` |
+| `2026-12-20T14:26:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20blob%20page%20html%20embedded%20JSON%20rawLines%20file%20content&rows=4` |
+| `2026-12-20T14:26:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=github%20blob%20rawLines%20embeddedData` |
+| `2026-12-20T14:25:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20blob%20page%20HTML%20embedded%20JSON%20rawLines%20react-app.embeddedData%20blob%20rawLines&rows=4` |
+| `2026-12-20T14:20:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/agentsmd/agents.md/blob/main/AGENTS.md` |
+| `2026-12-20T14:20:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/agentsmd/agents.md/main/AGENTS.md` |
+| `2026-12-20T14:18:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/.well-known/search?q=getting-started` |
+| `2026-12-20T14:18:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://platform.claude.com/docs/en/api/overview.md` |
+| `2026-12-20T14:18:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.expo.dev/llms-full.txt` |
+| `2026-12-20T14:17:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro.md` |
 | `2026-12-20T14:07:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Data%20Model%20%26%20Dictionary%22%20Wikimedia%20Enterprise%20structured%20contents&rows=4` |
 | `2026-12-20T14:06:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=site%3Aenterprise.wikimedia.com+%22Data+Model%22+dictionary` |
 | `2026-12-20T14:06:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/blog/structured-contents-article-images-and-lists/` |
@@ -102,26 +125,3 @@
 | `2026-12-20T08:23:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Form%20990%20financial%20statements&format=json&srlimit=5` |
 | `2026-12-20T08:23:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Foundation%20Form%20990%20revenue%20financial%20statements&format=json&srlimit=5` |
 | `2026-12-20T08:22:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2024/https://foundation.wikimedia.org/wiki/2022_Board_Priorities` |
-| `2026-12-20T08:09:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/wikimedia-enterprise/agent-skills` |
-| `2026-12-20T07:55:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=js-agent.newrelic.com%20agent%20script%20purpose%20browser%20metrics&rows=3` |
-| `2026-12-20T07:45:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://dumps.wikimedia.org/wikidatawiki/entities/` |
-| `2026-12-20T07:45:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/w/index.php?title=Ways_to_Give/en&action=raw` |
-| `2026-12-20T07:45:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2025010100/2026010100` |
-| `2026-12-20T07:45:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikidata%20Main%20Graph%20snapshot%20split%20items%20attributes%20monthly%20dump&rows=4` |
-| `2026-12-20T07:44:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Fundraising/Translation` |
-| `2026-12-20T07:44:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22only%202%25%20do%22%20Wikipedia%20donation%20banner%20readers%20donate&rows=4` |
-| `2026-12-20T07:43:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage` |
-| `2026-12-20T07:43:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://donate.wikimedia.org/` |
-| `2026-12-20T05:57:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20Structured%20Contents%20Snapshots%20free%20account&rows=4` |
-| `2026-12-20T05:57:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/` |
-| `2026-12-20T05:43:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50968418.json` |
-| `2026-12-20T05:43:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50968089` |
-| `2026-12-20T05:42:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50968089.json` |
-| `2026-12-20T05:34:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Non-Suicidal%20Self-Injury%20Among%20Latency%20Age%22%20and%20adolescents&format=json&utf8=1&srlimit=5` |
-| `2026-12-20T05:34:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Non-Suicidal%20Self-Injury%20Among%20Latency%20Age%22%20and%20adolescents&per-page=4&select=id,display_name,publication_year,doi,abstract_i` |
-| `2026-12-20T05:34:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Non-Suicidal%20Self-Injury%20Among%20Latency%20Age%20children%20crossref&start=0&max_results=3` |
-| `2026-12-20T05:34:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Non-Suicidal%20Self-Injury%20Among%20Latency%20Age&rows=4` |
-| `2026-12-20T05:03:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50966629` |
-| `2026-12-20T05:03:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%2050966178%2050966629&rows=4` |
-| `2026-12-20T05:03:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50966178` |
-| `2026-12-20T04:54:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://simple.wikipedia.org/wiki/Wikipedia:GlobalBlocking` |
