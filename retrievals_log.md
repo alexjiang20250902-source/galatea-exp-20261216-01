@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1414` (searches: `43`, fetches: `1371`, unique queries/URLs: `1147`)
+- **Total Authentic Retrievals & Fetches**: `1418` (searches: `43`, fetches: `1375`, unique queries/URLs: `1151`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T06:47:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/history.atom` |
+| `2026-12-21T06:47:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/history` |
+| `2026-12-21T06:47:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20Status%20incident%20history%20status.openai.com&start=0&max_results=3` |
+| `2026-12-21T06:46:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/` |
 | `2026-12-21T06:43:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.wandb.ai/quickstart.md` |
 | `2026-12-21T06:43:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.sentry.io/platforms/javascript.md` |
 | `2026-12-21T06:42:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.anthropic.com/en/docs/overview.md` |
@@ -121,7 +125,3 @@
 | `2026-12-20T16:12:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.pydantic.dev/llms.txt` |
 | `2026-12-20T16:11:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.astral.sh/ruff/` |
 | `2026-12-20T16:00:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=SafeBase%20Trust%20Center%20trust%20portal%20vendor%20security%20questionnaire&format=json&utf8=1&srlimit=5` |
-| `2026-12-20T16:00:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=SafeBase%20Trust%20Center%20trust%20portal%20vendor%20security%20questionnaire&per-page=4&select=id,display_name,publication_year,doi,abstract` |
-| `2026-12-20T16:00:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SafeBase%20trust%20portal%20SOC%202%20ISO%2027001%20compliance%20portal%20product&rows=4` |
-| `2026-12-20T15:44:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.langchain.com/_llms/agent-runtime.txt` |
-| `2026-12-20T15:43:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://llmstxt.org/index.md` |
