@@ -1,12 +1,11 @@
-"""field_drift_classifier.py — 结构化载荷字段版本漂移对照: 最小可复算判据内核
+"""field_drift_classifier.py — 字段版本漂移对照: 最小可复算判据内核 (v3, 2026-12-20 13:2x)
 
-依据 notes/identity_drift_criterion_2026-12-16.md 的三桶判据改写为可执行版：
-  A 桶 不可变(身份骨架)  -> 任一差异 = 立案(POLLUTION_CANDIDATE)
-  B 桶 活数据(单调累积)  -> 只有 B 差异 = 活数据漂移(LIVE_DATA_DRIFT)
-  C 桶 幻影(样本里不存在的字段) -> 排除，不参与漂移
-  D 键存在性三态: 缺省(D1) / 显式 null(D2) / 空数组(D3) 不得互替
-
-运行: hand.run_sandbox(rel_path="self_projects/structured_payload_field/field_drift_classifier.py")
+A 桶 不可变(身份骨架)  -> 任一差异 = POLLUTION_CANDIDATE
+B 桶 活数据(单调累积)  -> 只有 B 差异 = LIVE_DATA_DRIFT
+C 桶 幻影(样本里不存在的字段) -> 排除
+D 键存在性五态 D1 缺省 / D2 null / D3 空数组 / D4 空串 / D5 空对象，互不替代
+v3 收紧: (a) 重命名候选须「同值且同型」(True==1 不算同型)
+         (b) 同桶 V/V 比对也查类型 (1 vs True 不再算 IDENTICAL)
 """
 
 TRIAL_BUCKETS = {
@@ -20,12 +19,10 @@ def bucket_of(key):
     for name, keys in TRIAL_BUCKETS.items():
         if key in keys:
             return name
-    return "U"  # 未分类: 不拿它当判据
+    return "U"
 
 
 def kind_of(v):
-    """JSON 值类型名（纯 isinstance 写法，避免 type() 触发 AST 禁用）。
-    bool 必须先于 int 判：True == 1 但类型不同，不得当同型。"""
     if isinstance(v, bool):
         return "bool"
     if isinstance(v, int):
@@ -44,8 +41,6 @@ def kind_of(v):
 
 
 def presence_state(rec, key):
-    """五态: D1=键缺省, D2=显式 null/None, D3=空数组, D4=空字符串, D5=空对象{}, V=非空值
-    五态互不替代：D3≠D4≠D5（"声明集合为空" / "声明文本为空" / "声明结构为空" 不是一回事）"""
     if key not in rec:
         return "D1"
     v = rec[key]
@@ -75,15 +70,12 @@ def compare(rec1, rec2):
             continue
         if b == "U":
             out["unclassified"].append(k)
-            # U 桶不作判据，但两者值不同时也不得静默当 IDENTICAL → 单列
-            if rec1.get(k, "<D1>") != rec2.get(k, "<D1>"):
+            if rec1.get(k, "<D1>") != rec2.get(k, "<D1>") or (
+                    k in rec1 and k in rec2 and kind_of(rec1[k]) != kind_of(rec2[k])):
                 out["U_diff"].append((k, rec1.get(k, "<D1>"), rec2.get(k, "<D1>")))
             continue
         s1, s2 = presence_state(rec1, k), presence_state(rec2, k)
-        # 2026-12-20 12:5x 补: 字段重命名候选 —— 该桶键在一边缺省(D1) 且另一边末分类键与之同值
-        # 这是"字段版本漂移"的最典型形态 (title -> headline), 不得被 states 吞掉
         if s1 == "D1" or s2 == "D1":
-            # "缺键的一侧是否长出了一个带同值的新字段(且另一侧没有它)" → 字段重命名候选
             if s1 == "D1" and s2 == "V":
                 miss, have = rec1, rec2
             elif s2 == "D1" and s1 == "V":
@@ -100,7 +92,7 @@ def compare(rec1, rec2):
         if s1 != "V" or s2 != "V":
             out["states"].append((k, s1, s2))
             continue
-        if rec1[k] != rec2[k]:
+        if rec1[k] != rec2[k] or kind_of(rec1[k]) != kind_of(rec2[k]):
             out[b + "_diff"].append((k, rec1[k], rec2[k]))
     if out["A_diff"]:
         verdict = "POLLUTION_CANDIDATE"
@@ -128,48 +120,38 @@ def run_tests():
     t3["topic"] = "nlp"
     t4 = dict(t1)
     t4["kids"] = None
-
-    results = []
-    results.append(("T1 live_data", compare(t1, t2)[0], "LIVE_DATA_DRIFT"))
-    results.append(("T2 url_changed", compare(t1, t3)[0], "POLLUTION_CANDIDATE"))
-    results.append(("T3 kids_null(D2)", presence_state(t4, "kids"), "D2"))
-    results.append(("T4 kids_missing(D1)", presence_state(t3, "kids"), "D1"))
-    results.append(("T5 kids_empty(D3)", presence_state({"kids": []}, "kids"), "D3"))
-    results.append(("T6 self_compare", compare(t1, dict(t1))[0], "IDENTICAL"))
-    results.append(("T7 phantom_only", compare(t1, dict(t1, topic="x"))[0], "PHANTOM_FIELD_ONLY"))
-    # --- 2026-12-20 12:4x 补丁回归: D4 空串 / D5 空对象 / U 桶差异不得静默 IDENTICAL ---
-    results.append(("T8 str_empty(D4)", presence_state({"title": ""}, "title"), "D4"))
-    results.append(("T9 dict_empty(D5)", presence_state({"sections": {}}, "sections"), "D5"))
-    results.append(("T10 D4_vs_D1_undecided",
-                    compare({"title": "T"}, {"title": ""})[0], "UNDECIDED_PRESENCE_DIFF"))
-    results.append(("T11 U_diff_undecided",
-                    compare({"id": 1, "sections": [1]}, {"id": 1, "sections": [1, 2]})[0],
-                    "UNDECIDED_UNCLASSIFIED_DIFF"))
-    results.append(("T12 U_same_but_identity_differs",
-                    compare({"id": 1, "sections": [1]}, {"id": 2, "sections": [1]})[0],
-                    "POLLUTION_CANDIDATE"))
-    # T13 跨版本锚定: 同 id, 字段集 8→9 键但差的是 title->headline (与 kids 无关) → 应为 A 桶变化
+    r = []
+    r.append(("T1 live_data", compare(t1, t2)[0], "LIVE_DATA_DRIFT"))
+    r.append(("T2 url_changed", compare(t1, t3)[0], "POLLUTION_CANDIDATE"))
+    r.append(("T3 D2", presence_state(t4, "kids"), "D2"))
+    r.append(("T4 D1", presence_state(t3, "kids"), "D1"))
+    r.append(("T5 D3", presence_state({"kids": []}, "kids"), "D3"))
+    r.append(("T6 self", compare(t1, dict(t1))[0], "IDENTICAL"))
+    r.append(("T7 phantom", compare(t1, dict(t1, topic="x"))[0], "PHANTOM_FIELD_ONLY"))
+    r.append(("T8 D4", presence_state({"title": ""}, "title"), "D4"))
+    r.append(("T9 D5", presence_state({"sections": {}}, "sections"), "D5"))
+    r.append(("T10 D4_vs_V", compare({"title": "T"}, {"title": ""})[0], "UNDECIDED_PRESENCE_DIFF"))
+    r.append(("T11 U_diff", compare({"id": 1, "sections": [1]}, {"id": 1, "sections": [1, 2]})[0],
+              "UNDECIDED_UNCLASSIFIED_DIFF"))
+    r.append(("T12 U_same_A_diff", compare({"id": 1, "sections": [1]}, {"id": 2, "sections": [1]})[0],
+              "POLLUTION_CANDIDATE"))
     v8 = {"id": 9, "title": "T", "by": "a", "time": 1}
     v9 = {"id": 9, "headline": "T", "by": "a", "time": 1}
-    results.append(("T13 cross_version_rename", compare(v8, v9)[0], "SCHEMA_RENAME_CANDIDATE"))
-    # T14 2026-12-20 13:2x: 同值异型 —— True == 1 若只比 == 会误判重命名, 现须同型才收候选
-    t14a = {"id": 9, "title": "T", "by": "a", "time": 1}
-    t14b = {"id": 9, "headline": 1, "by": "a", "time": 1}
-    results.append(("T14 rename_type_clash", compare(t14a, t14b)[0], "UNDECIDED_PRESENCE_DIFF"))
-    # T15 同值同型 int (time 1 -> 未分类 ts 1) → 才允许 SCHEMA_RENAME_CANDIDATE
-    t15a = {"id": 9, "title": "T", "by": "a", "time": 1}
-    t15b = {"id": 9, "headline": "T", "by": "a", "ts": 1}
-    results.append(("T15 rename_same_type", compare(t15a, t15b)[0], "SCHEMA_RENAME_CANDIDATE"))
-
+    r.append(("T13 rename", compare(v8, v9)[0], "SCHEMA_RENAME_CANDIDATE"))
+    a14 = {"id": 9, "by": "a", "time": 1, "headline": 1}
+    b14 = {"id": 9, "by": "a", "time": 1, "title": True}
+    r.append(("T14 type_clash", compare(a14, b14)[0], "UNDECIDED_PRESENCE_DIFF"))
+    a15 = {"id": 9, "title": "T", "by": "a", "time": 1}
+    b15 = {"id": 9, "headline": "T", "by": "a", "ts": 1}
+    r.append(("T15 same_type_rename", compare(a15, b15)[0], "SCHEMA_RENAME_CANDIDATE"))
+    r.append(("T16 int_vs_bool_A", compare({"id": 1, "title": 1}, {"id": 1, "title": True})[0],
+              "POLLUTION_CANDIDATE"))
     fails = 0
-    for name, got, want in results:
+    for name, got, want in r:
         ok = got == want
-        if not ok:
-            fails += 1
+        fails += 0 if ok else 1
         print(("PASS " if ok else "FAIL ") + name + " -> " + str(got) + " (want " + str(want) + ")")
-    v, detail = compare(t1, t3)
-    print("detail_T2:", str(detail))
-    print("summary: " + str(len(results) - fails) + "/" + str(len(results)) + " passed")
+    print("summary: " + str(len(r) - fails) + "/" + str(len(r)) + " passed")
     return fails
 
 
