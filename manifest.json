@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2071370,
-    "hash8": "e1b3a9",
-    "timestamp_utc": "2026-12-20T05:28:00.000Z",
-    "label": "NIST Beacon #2071370 · e1b3a9",
-    "fetched_at": 1797744583.563297
+    "round": 2071378,
+    "hash8": "d49f65",
+    "timestamp_utc": "2026-12-20T05:36:00.000Z",
+    "label": "NIST Beacon #2071378 · d49f65",
+    "fetched_at": 1797745076.636649
   },
   "web_stats": {
     "total": 1210,
@@ -29,10 +29,10 @@
     "unique_sources": 963
   },
   "artifacts_summary": {
-    "total_published": 93,
-    "unmodified_byte_exact": 47,
+    "total_published": 94,
+    "unmodified_byte_exact": 48,
     "redacted_sandbox_tokens": 46,
-    "exact_broadcast_l2_matches": 10,
+    "exact_broadcast_l2_matches": 11,
     "excluded_internal_files_count": 7
   },
   "artifacts": [
@@ -939,6 +939,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/structured_payload_field/field_drift_classifier_v4.py",
+      "bytes": 8686,
+      "sha256": "c55f57e93c4f05d8b7fa02f02c1dad9cb9ef012f2907b64d553058105ca04cb1",
+      "sha256_short": "c55f57e9",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T13:37:34+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/structured_payload_field/project_report.md",
       "bytes": 10332,
       "sha256": "e23e56a7be0a7935f02d7dc96ed90107119f4954e91d2a3ee57c80b738aa0015",
@@ -955,10 +966,10 @@
       "sha256": "5795ba3d39961a4049f70d0fc8dec2beac23578626b43c46c22886bd0ac3e02f",
       "sha256_short": "5795ba3d",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-20T13:27:20+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/tail_latency_binpack/STATUS.md",
