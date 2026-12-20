@@ -1,10 +1,17 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1171` (searches: `43`, fetches: `1128`, unique queries/URLs: `926`)
+- **Total Authentic Retrievals & Fetches**: `1179` (searches: `43`, fetches: `1136`, unique queries/URLs: `933`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T12:42:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikitech.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Structured%20Contents%22&srlimit=1&format=json` |
+| `2026-12-20T12:42:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=query&list=search&srsearch=%22Structured%20Contents%22%20enterprise&srlimit=1&format=json` |
+| `2026-12-20T12:42:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Structured%20Contents%22%20Wikimedia%20Enterprise&srlimit=10&format=json` |
+| `2026-12-20T12:16:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Gradient%20judgment%20Microfoundations%20AI&per-page=5&select=display_name,doi,publication_year` |
+| `2026-12-20T12:11:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikiversity%20language%20editions%20article%20counts%20English%20German%20French%20Russian%20table%20statistics&per-page=4&select=id,display_n` |
+| `2026-12-20T12:11:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Wikiversity` |
+| `2026-12-20T12:11:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20projects%20by%20number%20of%20articles%20Wikiversity%20language%20editions%20table&rows=4` |
 | `2026-12-20T12:08:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/HackerNews/API/contents/README.md` |
 | `2026-12-20T12:08:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://raw.githubusercontent.com/HackerNews/API/master/README.md` |
 | `2026-12-20T12:08:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/HackerNews/API/master/README.md` |
@@ -118,10 +125,3 @@
 | `2026-12-20T01:35:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22The%20Anatomy%20of%20Silent%20Data%20Corruption%22%20GPU%20error%20pattern%20study%20modeling%20guidance%20arXiv%202605.04213&per-page=4&se` |
 | `2026-12-20T01:35:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=silent%20data%20corruption%20LLM%20training%20permanent%20GPU%20fault%20detection%20rate%20percentage&rows=4` |
 | `2026-12-20T01:35:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20injection%20rate%20per%20GPU-hour&start=0&max_results=3` |
-| `2026-12-20T01:29:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LLM-PRISM%202604.10390%20permanent%20GPU%20faults%20hypothetical%20prevalence%20percentage&start=0&max_results=3` |
-| `2026-12-20T01:29:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20injection%20rate&rows=4` |
-| `2026-12-20T01:07:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Silent%20Data%20Corruption%22%20LLM%20training%20CCGrid%202026%20detection%20rate%20injection%20rate%20measurable%20numbers&rows=4` |
-| `2026-12-20T01:07:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20training%20detection%20rate%20percentage&start=0&max_results` |
-| `2026-12-20T01:00:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2025.acl-long.996/` |
-| `2026-12-20T01:00:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BitFlipScope%20silent%20data%20corruption%20LLM%20inference%20bit%20flip%20scope&start=0&max_results=3` |
-| `2026-12-20T01:00:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20detection%20rate&rows=4` |

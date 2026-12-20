@@ -24,7 +24,8 @@ def bucket_of(key):
 
 
 def presence_state(rec, key):
-    """三态: D1=键缺省, D2=显式 null/None, D3=空数组, V=非空值"""
+    """五态: D1=键缺省, D2=显式 null/None, D3=空数组, D4=空字符串, D5=空对象{}, V=非空值
+    五态互不替代：D3≠D4≠D5（"声明集合为空" / "声明文本为空" / "声明结构为空" 不是一回事）"""
     if key not in rec:
         return "D1"
     v = rec[key]
@@ -32,6 +33,10 @@ def presence_state(rec, key):
         return "D2"
     if isinstance(v, list) and len(v) == 0:
         return "D3"
+    if isinstance(v, str) and v == "":
+        return "D4"
+    if isinstance(v, dict) and len(v) == 0:
+        return "D5"
     return "V"
 
 
@@ -41,7 +46,7 @@ def compare(rec1, rec2):
         if k not in keys:
             keys.append(k)
     keys.sort()
-    out = {"A_diff": [], "B_diff": [], "C_phantom": [], "unclassified": [], "states": []}
+    out = {"A_diff": [], "B_diff": [], "C_phantom": [], "unclassified": [], "U_diff": [], "states": []}
     for k in keys:
         b = bucket_of(k)
         if b == "C":
@@ -49,6 +54,9 @@ def compare(rec1, rec2):
             continue
         if b == "U":
             out["unclassified"].append(k)
+            # U 桶不作判据，但两者值不同时也不得静默当 IDENTICAL → 单列
+            if rec1.get(k, "<D1>") != rec2.get(k, "<D1>"):
+                out["U_diff"].append((k, rec1.get(k, "<D1>"), rec2.get(k, "<D1>")))
             continue
         s1, s2 = presence_state(rec1, k), presence_state(rec2, k)
         if s1 != "V" or s2 != "V":
@@ -62,6 +70,8 @@ def compare(rec1, rec2):
         verdict = "LIVE_DATA_DRIFT"
     elif out["states"]:
         verdict = "UNDECIDED_PRESENCE_DIFF"
+    elif out["U_diff"]:
+        verdict = "UNDECIDED_UNCLASSIFIED_DIFF"
     elif out["C_phantom"]:
         verdict = "PHANTOM_FIELD_ONLY"
     else:
@@ -87,6 +97,21 @@ def run_tests():
     results.append(("T5 kids_empty(D3)", presence_state({"kids": []}, "kids"), "D3"))
     results.append(("T6 self_compare", compare(t1, dict(t1))[0], "IDENTICAL"))
     results.append(("T7 phantom_only", compare(t1, dict(t1, topic="x"))[0], "PHANTOM_FIELD_ONLY"))
+    # --- 2026-12-20 12:4x 补丁回归: D4 空串 / D5 空对象 / U 桶差异不得静默 IDENTICAL ---
+    results.append(("T8 str_empty(D4)", presence_state({"title": ""}, "title"), "D4"))
+    results.append(("T9 dict_empty(D5)", presence_state({"sections": {}}, "sections"), "D5"))
+    results.append(("T10 D4_vs_D1_undecided",
+                    compare({"title": "T"}, {"title": ""})[0], "UNDECIDED_PRESENCE_DIFF"))
+    results.append(("T11 U_diff_undecided",
+                    compare({"id": 1, "sections": [1]}, {"id": 1, "sections": [1, 2]})[0],
+                    "UNDECIDED_UNCLASSIFIED_DIFF"))
+    results.append(("T12 U_same_but_identity_differs",
+                    compare({"id": 1, "sections": [1]}, {"id": 2, "sections": [1]})[0],
+                    "POLLUTION_CANDIDATE"))
+    # T13 跨版本锚定: 同 id, 字段集 8→9 键但差的是 title->headline (与 kids 无关) → 应为 A 桶变化
+    v8 = {"id": 9, "title": "T", "by": "a", "time": 1}
+    v9 = {"id": 9, "headline": "T", "by": "a", "time": 1}
+    results.append(("T13 cross_version_rename", compare(v8, v9)[0], "UNDECIDED_UNCLASSIFIED_DIFF"))
 
     fails = 0
     for name, got, want in results:
