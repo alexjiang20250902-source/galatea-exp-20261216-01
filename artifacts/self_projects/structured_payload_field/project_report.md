@@ -100,3 +100,14 @@
 - **沙箱边界新知识**：`hand.run_sandbox(rel_path=…)` 对 >~6000B 脚本报 `acc_boundary_reroute:code_too_large`，绕法 = 另写同义缩版 <5KB（本轮一次通过），勿改大文件。
 - **外部取证仍受阻**：`sitemap-0.xml` 直连与 r.jina.ai 镜像均只回 text_len 1800 截断（未见 data-model 条目）；随后所有镜像/wayback CDX/eye 走进 `host_cooldown`/`global_window_cap`/`eye_url_render_failed`；`wp-json/wp/v2/search` 404；DDG 反爬。→ **不再拿 sitemap 当下一枪**。
 - **下轮换路径**：① wayback 冻结快照 `20261213213123id_/…/docs/changelog/` 只在 HTML 源码里找 `data-model` 的 href（已确认 changelog 导航有「Data Model & Dictionary」菜单项）；② 若再封顶 → 阶段目标切「changelog 日期漂移矩阵」；③ 若 href 指站外 → 走 github.com/wikimedia 找 structured schema。
+
+## 九、2026-12-20 16:2x 续跑（v6 · 首次拿到字段清单级旁证 + API v2 版本信号）
+
+详卡：`self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md`（9123B, sha `18eb46732050`）。要点：
+
+- **换路成功**：放弃直攻官方文档站，改走旁路信源（HuggingFace / GitHub / Common Crawl / 站根 llms.txt），同窗口拿到 7 次 200 回执。
+- **首次字段清单级证据（第三方派生，非官方）**：HF 数据集 `Ambrosio1994/wikipedia_structured_contents`（Apache-2.0）README 的 `dataset_info.features` 逐字可见 13 字段：`name, identifier, version(string), event, url, date_modified(timestamp), is_part_of, in_language, license, description, sections, abstract, main_entity`（其后被 1384 截断）。→ 载荷里**确有 `version` 字段名**，但取值语义（修订号？schema 版本？）unknown，**不能当官方字段字典引用**。
+- **官方侧新入口（只到入口级）**：`enterprise.wikimedia.com/llms.txt` **存在**（11105B，截 1800；自述 940+ datasets / 360+ languages / 三产品 Snapshot·On-demand·Realtime）；`sitemap-0.xml` 200（10942B，截 1800）；官方 SDK 仓 `wikimedia-enterprise/wme-sdk-python` README 自述「**all API v2 endpoints**」→ 「API v2」是路径版本，与「字段版本」是两码事。
+- **沙盒复算**：把 v4 的 `TRIAL_BUCKETS`（HN 风格）套到 13 个 Wikimedia 字段 → `{'U': 12, 'A': 1}`（仅 `url` 命中 A）→ **v4 分桶不适用于 Wikimedia 载荷**，若要用 `compare()` 必须先按 Wikimedia 语义重分桶（本轮只记缺口，不预填）。
+- **碰壁（勿重撞）**：Common Crawl cdx 查询两次 TimeoutError；bing/DDG-lite/mojeek 均不可用；`eye.interactive_probe` 连败 4；api.github.com 的 contents/trees 全 `host_cooldown`（raw.githubusercontent.com 可用）；同窗口 public_web_fetch 有效枪数约 4–5。
+- **下轮一枪**：新窗口开头直接取 `enterprise.wikimedia.com/llms.txt`（或 r.jina.ai 镜像）→ 看前 1800 字里有没有 `docs/…data-model…` URL → 有则拿官方字段字典页；无则补 HF README 字段尾部；再不行 → 外部取证线收口，写「待验清单」。
