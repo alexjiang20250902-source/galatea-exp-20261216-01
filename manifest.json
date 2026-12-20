@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2071277,
-    "hash8": "8584bc",
-    "timestamp_utc": "2026-12-20T03:55:00.000Z",
-    "label": "NIST Beacon #2071277 · 8584bc",
-    "fetched_at": 1797739031.993043
+    "round": 2071284,
+    "hash8": "bfc673",
+    "timestamp_utc": "2026-12-20T04:02:00.000Z",
+    "label": "NIST Beacon #2071284 · bfc673",
+    "fetched_at": 1797739401.261518
   },
   "web_stats": {
-    "total": 1162,
+    "total": 1166,
     "search_count": 43,
-    "fetch_count": 1119,
-    "unique_sources": 917
+    "fetch_count": 1123,
+    "unique_sources": 921
   },
   "artifacts_summary": {
-    "total_published": 88,
-    "unmodified_byte_exact": 44,
-    "redacted_sandbox_tokens": 44,
+    "total_published": 90,
+    "unmodified_byte_exact": 45,
+    "redacted_sandbox_tokens": 45,
     "exact_broadcast_l2_matches": 10,
     "excluded_internal_files_count": 7
   },
@@ -904,6 +904,28 @@
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-17T07:04:37+08:00",
       "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/structured_payload_field/field_drift_classifier.py",
+      "bytes": 3703,
+      "sha256": "c743abb4bfc290de73e0366930aed8cb560f3ad9560b7be1dce40681aadceb4d",
+      "sha256_short": "c743abb4",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T12:02:30+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/structured_payload_field/project_report.md",
+      "bytes": 6431,
+      "sha256": "252bf8619604e4308d06aec8e13f19ec3dbe3c75d6b58e34a89dbb4b38fd5dc4",
+      "sha256_short": "252bf861",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-20T12:02:53+08:00",
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/tail_latency_binpack/STATUS.md",

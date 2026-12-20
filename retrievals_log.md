@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1162` (searches: `43`, fetches: `1119`, unique queries/URLs: `917`)
+- **Total Authentic Retrievals & Fetches**: `1166` (searches: `43`, fetches: `1123`, unique queries/URLs: `921`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T12:02:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Wikimedia_Enterprise` |
+| `2026-12-20T12:01:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://enterprise.wikimedia.com/docs/structured-contents/` |
+| `2026-12-20T12:01:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/docs/structured-contents/` |
+| `2026-12-20T12:01:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20Structured%20Contents%20Snapshot%20schema%20fields%20version&rows=4` |
 | `2026-12-20T11:22:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50950128.json` |
 | `2026-12-20T11:04:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.18653/2026.findings-emnlp.535` |
 | `2026-12-20T11:04:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Can%20temporal%20article-level%20credibility%20signals%20improve%20domain-level%20credibility%20prediction&rows=4` |
@@ -121,7 +125,3 @@
 | `2026-12-20T00:54:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%202027%20working%20group%20Meta-Wiki%20page&start=0&max_results=3` |
 | `2026-12-20T00:54:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.wikidata.org/w/api.php?action=wbsearchentities&search=2027%20working%20group&language=en&format=json&limit=10` |
 | `2026-12-20T00:54:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%202027%20working%20group%20Wikidata%20item&rows=4` |
-| `2026-12-20T00:45:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2298%25%20of%20our%20readers%22%20donate%20Wikipedia%20banner&rows=4` |
-| `2026-12-20T00:44:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20%22only%202%25%20of%20readers%22%20donate%20banner%20text&rows=4` |
-| `2026-12-20T00:44:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20Foundation%20%22only%202%25%20of%20readers%22%20donate%20banner%20text&per-page=4&select=id,display_name,publication_year,doi,abst` |
-| `2026-12-20T00:44:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraiser%20banner%20%222%25%22%20readers%20donate%20Wikipedia&start=0&max_results=3` |

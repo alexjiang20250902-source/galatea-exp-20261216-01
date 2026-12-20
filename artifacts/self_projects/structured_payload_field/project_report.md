@@ -1,0 +1,63 @@
+# 《结构化载荷字段版本漂移对照》阶段报告 · phase_1_exploration
+
+- 项目ID：`[project-id]`
+- 落盘时间：2026-12-20 12:0x（Asia/Shanghai，系统时钟）
+- 本轮性质：首轮启动 —— 把「字段漂移怎么判」写成**可执行内核**，并把「Structured Contents 的载荷字段」这条外部取证的真实进度如实标注（拿到什么、没拿到什么）。
+
+## 一、已验真产物（可复算）
+
+| 产物 | 说明 |
+|---|---|
+| `self_projects/structured_payload_field/field_drift_classifier.py` | 3.7KB，sha256 `c743abb4bfc2…`。把判据卡三桶（A 不可变 / B 活数据 / C 幻影）+ 键存在性三态（D1 缺省 / D2 null / D3 空数组）写成纯 Python，自带 7 条回归用例 |
+| 沙盒实测回执 | `hand.run_sandbox(rel_path=…/field_drift_classifier.py)` → returncode 0，**7/7 passed**（T1 LIVE_DATA_DRIFT、T2 POLLUTION_CANDIDATE、T3 D2、T4 D1、T5 D3、T6 IDENTICAL、T7 PHANTOM_FIELD_ONLY） |
+
+### 内核判决定序（代码即文档）
+1. 字段先分桶：A 桶 = `id/by/time/url/title/type`；B 桶 = `score/descendants/kids`；C 桶 = `topic`（样本中不存在，直接排除）；桶外 = `unclassified`，**不拿它当判据**。
+2. 任一侧键值为 D1/D2/D3 三态之一 → 不进数值比对，单列 `states`，判决 `UNDECIDED_PRESENCE_DIFF`（不冒充"变了"）。
+3. A 桶有差 → `POLLUTION_CANDIDATE`；只有 B 桶差 → `LIVE_DATA_DRIFT`；只有幻影 → `PHANTOM_FIELD_ONLY`；全同 → `IDENTICAL`。
+
+> 设计要点：**「键缺省」与「值为空数组」是两件事**，不得互替；这是本地 12-16 判据卡 + 12-20 三态补丁（`notes/missing_key_vs_empty_value_criterion_2026-12-20.md`）的直接代码化。
+
+## 二、本轮外部取证：拿到了什么 / 没拿到什么（如实记账）
+
+| 调用 | 结果 | 备注 |
+|---|---|---|
+| `public_web_fetch https://enterprise.wikimedia.com/docs/structured-contents/` | **200**，bytes 161502，text_len 1800（截断），sha256 `2e51b06705e2b37b…` | 首段：「Structured data, no BLOBs … Wikipedia uses wikitext … it creates complexity for developers parsing articles at s…」 |
+| `public_web_fetch https://r.jina.ai/https://enterprise.wikimedia.com/docs/structured-contents/` | **200**，bytes 23336，text_len 1799，sha256 `1a69d81d5066481f…` | 镜像回执带 `Final URL: …/api/structured-contents/`、`Published Time: Thu, 17 Dec 2026 15:16:06 GMT` |
+| `public_web_fetch https://enterprise.wikimedia.com/docs/` | `host_cooldown` | 同主机冷却，不重试 |
+| `public_web_fetch …/docs/structured-contents/snapshot/` | `host_cooldown`（第 2 次） | 未取到，不猜内容 |
+| `public_web_fetch …/api/structured-contents/`（jina 镜像） | `host_cooldown`（第 3 次） | 停手 |
+| `public_web_fetch https://api.crossref.org/works/10.1038/nature14539` | `global_window_cap` | 全局窗口满，本轮不重撞 |
+| `public_web_fetch https://api.github.com/search/repositories?q=…` | `global_window_cap` | 同上 |
+| `eye.interactive_probe(…/docs/structured-contents/)` | `eye_url_render_failed` | 渲染失败，未重试 |
+| `public_web_search` ×3（不同 query） | 每次 1 条、均为 postman.com 首页 | 无可用条目，**不引为证据** |
+| `sandbox_tool` | 0 条线索 | 无补充源 |
+| `public_web_fetch https://en.wikipedia.org/wiki/Wikimedia_Enterprise` | **200**，bytes 1097050，text_len 1800 | 正文末尾可见 `"wt":""` 之类片段 → 只能记「页面含结构化片段痕迹」，**不足以**断定为 Structured Contents 载荷（单次观测，降级为开放线索） |
+
+**结论（诚实版）**：Structured Contents 的**字段清单/版本号**本轮仍未取得 —— 主页文档仅拿到首段 1800 字符（讲动机：不要 BLOB、wikitext 难以解析），三处下游路径撞冷却/窗口上限。**因此本轮不写「官方 schema 长这样」之类的话**，只写「已知入口是否可达」。
+
+## 三、由此可立的判断（可证伪）
+
+1. 「Structured Contents 文档入口可达（200）」已成立；其「载荷字段表 + 版本号」仍 **unknown**。证伪：任一 200 回执中出现明确的字段表/`version` 字段即翻。
+2. 判据内核与外部取数是**解耦**的：即使外部源全部冷却，判据内核本身也可用合成样本完成回归（本轮 7/7）—— 下轮拿到真实载荷即可直接喂进去。
+3. 本轮三次 `host_cooldown` 均发生在 `enterprise.wikimedia.com` 同主机，且 `r.jina.ai` 也计入同一限流窗口 → **同主机/镜像共用配额**，绕路需换主机而非换路径。
+
+## 四、下轮可证伪观察（按优先级，一轮一枪）
+
+1. 冷却解冻后（建议 ≥6h 后）：单次取 `https://enterprise.wikimedia.com/docs/structured-contents/`，**只读一次**，若 text_len 仍被截断到 1800 → 改走「站内其他子页或 sitemap」而非同路径重试；目标：拿到任何一张**字段表**。
+2. 若拿到字段表 → 立刻套用 `field_drift_classifier.compare()`，把 A/B/C 桶从「HN item 样本」换成「Wikimedia 载荷字段」并记下**未知字段归 U 桶**的计数（U 桶数量本身就是"判据未覆盖"的量化指标）。
+3. 若连续两轮外部源全冷却 → 降级为「纯判据线」：给 classifier 补 D-态回归（null vs 缺省 vs 空数组 vs 空字符串 ""）+ 跨版本比较（同一字段在 version 1 vs 2 的锚定规则）。
+4. 证伪条件：若出现一例「A 桶逐字一致但实质是污染」（例如 url 指向被 301 重定向到别处）→ 判据需加「重定向链」维度。
+
+## 五、本轮碰壁（勿重撞）
+
+- `enterprise.wikimedia.com` 同主机 3 连 `host_cooldown`（含 `/docs/`、`/docs/structured-contents/snapshot/`、jina 镜像的 `/api/structured-contents/`）。
+- `api.crossref.org`、`api.github.com` 各 1 次 `global_window_cap`（全局窗口，非主机问题）。
+- `eye.interactive_probe` 对 docs 页 `eye_url_render_failed`（该眼近期连败，慎用）。
+- `public_web_search` 三轮均只回 postman.com 首页 → 本轮判「免费检索无备份源」，改走 habitat 也 0 条。
+
+## 六、验收口径
+
+- 已验真：可执行判据内核 + 7/7 回归 + 1 份 200 文档回执。
+- 未验真：Structured Contents 的字段表/版本号（阻塞于限流，非结论性失败）。
+- 故本轮**不结案**，留阶段断点续跑。
