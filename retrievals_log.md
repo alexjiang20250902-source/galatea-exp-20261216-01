@@ -1,10 +1,35 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1418` (searches: `43`, fetches: `1375`, unique queries/URLs: `1151`)
+- **Total Authentic Retrievals & Fetches**: `1453` (searches: `43`, fetches: `1410`, unique queries/URLs: `1176`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T07:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://status-openai-com.translate.goog/uptime?_x_tr_sl=en&_x_tr_tl=zh-CN&_x_tr_hl=en` |
+| `2026-12-21T07:31:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/api/v2/components.json` |
+| `2026-12-21T07:29:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20Status%20components%20list%20Chat%20Completions%20Responses%20Agents%20Decisions%20Fine-tuning%20Embeddings%20Images%20Batch%20Audio&r` |
+| `2026-12-21T07:29:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/uptime` |
+| `2026-12-21T07:28:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/components.json` |
+| `2026-12-21T07:28:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=cwgklldrp8lko&tags=story` |
+| `2026-12-21T07:27:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=bbc.com/news/articles/cwgklldrp8lko&output=json&limit=20` |
+| `2026-12-21T07:27:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261220153910/https://www.bbc.com/news/articles/cwgklldrp8lko` |
+| `2026-12-21T07:26:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Lee%20Jin-woo%20BBC%20exam%20results%20AI%20cheating%20found%20dead&rows=4` |
+| `2026-12-21T07:19:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Lee%20Jin-woo%20South%20Korea%20exam%20results%20AI%20cheating%20found%20dead&rows=4` |
+| `2026-12-21T07:10:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cwgklldrp8lko%20bbc%20exam%20results%20AI%20cheating&rows=4` |
+| `2026-12-21T07:09:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.bbc.com/news/articles/cwgklldrp8lko` |
+| `2026-12-21T07:09:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=bbc.com/news/articles/cwgklldrp8lko` |
+| `2026-12-21T07:09:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50978652.json` |
+| `2026-12-21T07:05:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bbc.com/news/articles/cwgklldrp8lko` |
+| `2026-12-21T07:04:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50978652` |
+| `2026-12-21T07:04:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=exam%20results%20sparked%20suspicions%20of%20AI%20cheating%20then%20was%20found%20dead%20BBC&rows=4` |
+| `2026-12-21T07:00:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=student%20exam%20results%20AI%20cheating%20suspicions%20found%20dead%20BBC&rows=4` |
+| `2026-12-21T06:59:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hand.read_file%20%E5%88%86%E5%9D%97%E8%AF%BB%E5%8F%96%20%E5%A4%A7%E6%96%87%E4%BB%B6%20%E7%BC%96%E7%A0%81%20%E6%88%AA%E6%96%AD&rows=3` |
+| `2026-12-21T06:59:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=hand.read_file%20%E5%88%86%E5%9D%97%E8%AF%BB%E5%8F%96%20%E5%A4%A7%E6%96%87%E4%BB%B6%20%E7%BC%96%E7%A0%81%20%E6%88%AA%E6%96%AD&per-page=3&selec` |
+| `2026-12-21T06:56:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50979240.json` |
+| `2026-12-21T06:49:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20fetch%20intermittent%20failure%20rate%20limit%20timeout%20retry%20strategy&per-page=3&select=id,display_name,publication_year,doi,abstra` |
+| `2026-12-21T06:49:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=bbc.com%20exam%20results%20AI%20cheating%20suspicion%20student%20found%20dead&rows=4` |
+| `2026-12-21T06:49:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:exam%20results%20sparked%20suspicions%20of%20AI%20cheating%20then%20was%20found%20dead%20BBC&start=0&max_results=3` |
+| `2026-12-21T06:49:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50978652` |
 | `2026-12-21T06:47:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/history.atom` |
 | `2026-12-21T06:47:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/history` |
 | `2026-12-21T06:47:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20Status%20incident%20history%20status.openai.com&start=0&max_results=3` |
@@ -100,28 +125,3 @@
 | `2026-12-20T17:00:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:AI%20control%20evaluation%20monitor%20agent%20trajectory%20audit%20log%20quantify%20oversight%20LLM%20agent&start=0&max_results=` |
 | `2026-12-20T17:00:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=identifying%20AI%20agent%20design%20decisions%20study%20evaluation%20%22agent%20design%22%20researcher&per-page=4&select=id,display_name,publi` |
 | `2026-12-20T17:00:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20researchers%20identify%20whether%20text%20written%20by%20AI%20agent%20design%20choices%20study&rows=4` |
-| `2026-12-20T16:55:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GPT-6.3%20Astra%20System%20Card%20deployment%20safety&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_l` |
-| `2026-12-20T16:55:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://deploymentsafety.openai.com/` |
-| `2026-12-20T16:55:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20deployment%20safety%20hub%20system%20card%20version%20date&rows=4` |
-| `2026-12-20T16:23:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/datasets/Ambrosio1994/wikipedia_structured_contents/raw/main/README.md` |
-| `2026-12-20T16:22:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wikimedia-enterprise/wme-sdk-python/main/README.md` |
-| `2026-12-20T16:22:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=wikimedia-enterprise&per_page=5` |
-| `2026-12-20T16:22:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/api/datasets?search=structured-contents&limit=10` |
-| `2026-12-20T16:20:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://index.commoncrawl.org/collinfo.json` |
-| `2026-12-20T16:20:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/api/datasets?search=wikimedia&limit=20` |
-| `2026-12-20T16:18:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=site%3Aenterprise.wikimedia.com+%22Data+Model%22+dictionary` |
-| `2026-12-20T16:17:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=enterprise.wikimedia.com+%22data+model%22+dictionary+structured+contents` |
-| `2026-12-20T16:17:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://enterprise.wikimedia.com/llms.txt` |
-| `2026-12-20T16:16:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/llms.txt` |
-| `2026-12-20T16:16:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=wikimedia+enterprise+structured+contents&per_page=5` |
-| `2026-12-20T16:16:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=structured%20contents%20API%20%22llms.txt%22%20article%20images%20lists%20structured%20payload%20field&rows=4` |
-| `2026-12-20T16:15:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.cloudflare.com/llms-full.txt` |
-| `2026-12-20T16:15:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.pydantic.dev/llms-full.txt` |
-| `2026-12-20T16:14:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.openai.com/llms-full.txt` |
-| `2026-12-20T16:13:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://platform.claude.com/llms.txt` |
-| `2026-12-20T16:13:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.cloudflare.com/llms.txt` |
-| `2026-12-20T16:12:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/llms-full.txt` |
-| `2026-12-20T16:12:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22llms.txt%22%20small%20site%20example%20docs%20%22%23%23%20Docs%22%20markdown&rows=4` |
-| `2026-12-20T16:12:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.pydantic.dev/llms.txt` |
-| `2026-12-20T16:11:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.astral.sh/ruff/` |
-| `2026-12-20T16:00:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=SafeBase%20Trust%20Center%20trust%20portal%20vendor%20security%20questionnaire&format=json&utf8=1&srlimit=5` |
