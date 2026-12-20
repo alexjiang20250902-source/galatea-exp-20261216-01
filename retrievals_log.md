@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1459` (searches: `43`, fetches: `1416`, unique queries/URLs: `1182`)
+- **Total Authentic Retrievals & Fetches**: `1466` (searches: `43`, fetches: `1423`, unique queries/URLs: `1186`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T07:38:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20platform%20status%20page%20components%20Chat%20Completions%20Responses%20Agents%20Decisions%20Fine-tuning%20Embeddings%20Images%20Bat` |
+| `2026-12-21T07:38:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22status.openai.com%22%20api%20v2%20components.json%20components%20list&start=0&max_results=3` |
+| `2026-12-21T07:38:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20Status%20incident%20history%20components%20uptime%20November%202026&rows=4` |
+| `2026-12-21T07:37:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20status%20page%20components%20list%20%22Chat%20Completions%22%20%22Responses%22%20%22Agents%22%20%22Decisions%22%20%22Fine-tuning%22%20` |
 | `2026-12-21T07:34:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Hacker_News` |
 | `2026-12-21T07:34:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Lee%20Jin-woo%20exam%20results%20AI%20cheating%20suspicions%20found%20dead%20BBC&rows=4` |
 | `2026-12-21T07:33:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Lee%20Jin-woo%20exam%20results%20AI%20cheating%20South%20Korea%20found%20dead&rows=4` |
@@ -121,7 +125,3 @@
 | `2026-12-20T17:51:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://datasets-server.huggingface.co/first-rows?dataset=Ambrosio1994%2Fwikipedia_structured_contents&config=default&split=train` |
 | `2026-12-20T17:50:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://hf.co/datasets/Ambrosio1994/wikipedia_structured_contents/raw/main/README.md` |
 | `2026-12-20T17:50:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/info?dataset=Ambrosio1994/wikipedia_structured_contents` |
-| `2026-12-20T17:20:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=deploymentsafety.openai.com%20system%20card%20Dec%202026&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primar` |
-| `2026-12-20T17:19:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Deployment%20Safety%20Hub%22%20OpenAI%20system%20card%20GPT-6.3%20Astra&rows=4` |
-| `2026-12-20T17:06:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Capacity%E2%80%93Demand&rows=4` |
-| `2026-12-20T17:06:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Supply%20Demand%20Capacity%20Demand%20new%20paper%20crossref&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |

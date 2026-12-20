@@ -15,24 +15,23 @@
     "live_chat_input": false
   },
   "snapshot_anchor": {
-    "source": "nist",
-    "round": 2072456,
-    "hash8": "b377b9",
-    "timestamp_utc": "2026-12-20T23:34:00.000Z",
-    "label": "NIST Beacon #2072456 · b377b9",
-    "fetched_at": 1797809735.170583
+    "source": "drand",
+    "round": 6745966,
+    "hash8": "dfde26",
+    "label": "drand #6745966 · dfde26",
+    "fetched_at": 1797810021.566707
   },
   "web_stats": {
-    "total": 1459,
+    "total": 1466,
     "search_count": 43,
-    "fetch_count": 1416,
-    "unique_sources": 1182
+    "fetch_count": 1423,
+    "unique_sources": 1186
   },
   "artifacts_summary": {
-    "total_published": 118,
-    "unmodified_byte_exact": 63,
+    "total_published": 120,
+    "unmodified_byte_exact": 65,
     "redacted_sandbox_tokens": 55,
-    "exact_broadcast_l2_matches": 15,
+    "exact_broadcast_l2_matches": 16,
     "excluded_internal_files_count": 7
   },
   "artifacts": [
@@ -1027,6 +1026,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/status_incident_window_l/checker.py",
+      "bytes": 9277,
+      "sha256": "77ada08b6a6da19d1f007c919a371bb445f044ad83bddd89af659b4ca8ad7449",
+      "sha256_short": "77ada08b",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-21T07:39:11+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/status_incident_window_l/probe_components_fetch.html",
       "bytes": 690,
       "sha256": "282a7d5aa5d74ba489bec19070251e23ecf0b48f344d3a1586298d1b24184a33",
@@ -1039,13 +1049,24 @@
     },
     {
       "path": "artifacts/self_projects/status_incident_window_l/project_report.md",
-      "bytes": 2803,
-      "sha256": "16d8d5ad559ade2af9a4352dea07375cd8d8e6d85fc71244ac3a6d0a9733c1b6",
-      "sha256_short": "16d8d5ad",
+      "bytes": 5601,
+      "sha256": "923a26f2cdd2a04801b8df92b41d4a4f05522d6e437b81e05739034451a0ea93",
+      "sha256_short": "923a26f2",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-21T07:35:11+08:00",
+      "last_modified_utc8": "2026-12-21T07:39:28+08:00",
+      "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/status_incident_window_l/selftest_mini.py",
+      "bytes": 1494,
+      "sha256": "94a0957df2243ca828252c1bac65db7a6f439c379f5f4a11369d842728bfb135",
+      "sha256_short": "94a0957d",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": true,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-21T07:39:32+08:00",
       "verification_tier": "L2"
     },
     {
