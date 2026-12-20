@@ -98,3 +98,27 @@
 
 - 首轮：`self_projects/content_provenance_md_fi/provenance_layer_counter.py`（n=7，returncode 0）
 - 第二轮：`self_projects/content_provenance_md_fi/provenance_layer_counter_v2.py`（n=9 + 2 补样，returncode 0，stdout 见第六节）
+
+## 八、第三轮补样（2026-12-20 21:1x 窗口，n 9 → 11）——**第三种头部形态：引用块 agent note**
+
+| # | URL | 结果 | bytes | text_len | sha256 前 12 | 头部实际形态 |
+|---|-----|------|-------|----------|--------------|--------------|
+| S10 | docs.stripe.com/payments/accept-a-payment.md | ok | 854 | 839（未截断） | ba731e36c7f9 | **无 YAML 头、无 agent 块**：正文首字即 `# Accept a payment`（极短 stub，正文指向 3 个变体 URL） |
+| S11 | supabase.com/docs/guides/api.md | ok | 3003 | 1800（截断） | 5ac456ec8a57 | 头部为 `> Note for AI agents: …` **引用块**（含 agent-feedback.md 链接，并把「请把报告发给 Supabase？」这句话写进正文），**不是 YAML `agent:` 块**，也不是文档 front-matter |
+| — | docs.sentry.io/platforms/javascript.md | `global_window_cap` | — | — | — | 全局窗满，未测 |
+| — | docs.astro.build/en/getting-started.md | `proxy_http_error:404` | — | — | — | 该站 `.md` 派生路径不存在（404 与冷却可区分） |
+
+**v3 复算（`provenance_layer_counter_v3.py`，returncode 0 逐字 stdout）**：
+`n = 11 layer_dist = {'L0': 7, 'L1': 2, 'L2': 1, 'L3': 1} | max = L3`；`fm_with_doc_meta = 4/11`；`time_keys 1/4 | author_keys 1/4 | upstream_keys 1/4`；`yaml_agent_block = 3/11 | blockquote_agent_note = 1/11 | llms_pointer_true = 6 | unknown 2`；`license/sha256/signature/c2pa in fm = 0`。
+- **v2 → v3 的第一条修订（口径统一）**：v3 初稿自写了一套「time+author 同时出现判 L3」的新规则，一跑就把 S1 升成 L3（分布变 L3=2），与 v2 不可比；已回改为 v2 同一套键表/规则（上游指针→L3，任一 time/author→L2），重跑后 n=11 与 n=9 同口径：**L0 5→7，其余不变**，L4 仍 0。教训：跨轮复算必须复用同一判层函数，不能各写各的。
+- **新增观察（第三种非溯源头部）**：`.md` 头部除了（a）文档 front-matter、（b）YAML `agent:` 指令块，还出现（c）**Markdown 引用块式的「给 AI agent 的便条」**（S11）。它与（b）同属「站级机器交互指引、不含任何时间/作者/许可」，已在 v3 里单独记 `blockquote_agent_note`，**同样不计入溯源**。至此非溯源头部共 **6 个 host**：YAML 模板 5 个（modelcontextprotocol.io / mintlify.com / docs.pinecone.io / resend.com / developers.cloudflare.com）+ 引用块 1 个（supabase.com）。
+- **另一观察（stub 化）**：Stripe 的 `.md` 是 854B 的「分流页」（列出 checkout / embedded-page 等变体 URL），正文比 1800 窗还短；说明「拉 .md」拿到的内容长度与是否带溯源字段无相关性——短 stub 同样 0 元数据。
+- **未变的三条硬结论**：带文档 front-matter 的仍是 4/11（S1–S4）；时间/作者字段仍 1/4、仍稀有；license/sha256/signature/c2pa 在窗口内仍 0 次，L4=0。
+- **1800 字截断证据**：S11 的 text_len 恰好=1800 且尾部在 `[ll…` 处被切断（疑为 llms.txt 链接）→ 再次证明回执文本有硬窗口，正文尾部字段一律 unknown。
+
+## 九、下一步（第四轮，仅 3 件可证伪动作）
+
+1. 等全局窗复位后，每 host 只打 1 枪，专门找「头部含 date + author 同时出现」的 .md → 若出现，L3 从 1 翻 2、L2 稀有性叙事须改（目前是 1/4，样本仍太小）。
+2. 找一个「同一站既有 YAML `agent:` 块又有文档 front-matter」的 .md → 若存在，证明两者可共存，第六节的二分模型升级为三维（fm 层 / agent 层 可叠加）。
+3. 找任意一个头部出现 license/sha256/signature/c2pa 的 .md → L4 从 0 翻 ≥1，本报告第三、八节须改。
+- 不再重撞 `docs.sentry.io`（本轮 global_window_cap）、`docs.astro.build`（404，该站无此路径）。
