@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `1409` (`1142` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `113` files (`59` byte-for-byte unmodified, `13` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `54` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2071881 · 822e66` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2071882 · ab6db2` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -55,7 +55,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md`](artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md) | 5,897 | `967b2929` | Redacted IDs | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/project_report.md`](artifacts/self_projects/citation_three_level_aud/project_report.md) | 15,942 | `8520f869` | Redacted IDs | L2 |
 | [`artifacts/self_projects/citation_three_level_aud/three_level_card.html`](artifacts/self_projects/citation_three_level_aud/three_level_card.html) | 13,204 | `3dff8c41` | Yes (byte-exact) | **Exact Match** |
-| [`artifacts/self_projects/content_provenance_md_fi/project_report.md`](artifacts/self_projects/content_provenance_md_fi/project_report.md) | 14,465 | `4d68c7ba` | Redacted IDs | L1 |
+| [`artifacts/self_projects/content_provenance_md_fi/project_report.md`](artifacts/self_projects/content_provenance_md_fi/project_report.md) | 19,125 | `4c625cf1` | Redacted IDs | L1 |
 | [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter.py) | 4,266 | `24c96b22` | Redacted IDs | L2 |
 | [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v2.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v2.py) | 5,857 | `102b91b1` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v3.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v3.py) | 6,235 | `64082861` | Yes (byte-exact) | **Exact Match** |

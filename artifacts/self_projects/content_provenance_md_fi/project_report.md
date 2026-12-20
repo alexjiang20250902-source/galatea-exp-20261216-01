@@ -122,3 +122,35 @@
 2. 找一个「同一站既有 YAML `agent:` 块又有文档 front-matter」的 .md → 若存在，证明两者可共存，第六节的二分模型升级为三维（fm 层 / agent 层 可叠加）。
 3. 找任意一个头部出现 license/sha256/signature/c2pa 的 .md → L4 从 0 翻 ≥1，本报告第三、八节须改。
 - 不再重撞 `docs.sentry.io`（本轮 global_window_cap）、`docs.astro.build`（404，该站无此路径）。
+
+## 十、第四轮补样（2026-12-20 21:5x 窗口，n 11 → 12）——**同一 .md 里 YAML `agent:` 块与引用块可并存**
+
+| # | URL | 结果 | bytes | text_len | sha256 前 12 | 头部实际形态 |
+|---|-----|------|-------|----------|--------------|--------------|
+| S12 | docs.perplexity.ai/guides/getting-started.md | ok | 5889 | 1799（截断） | 0ea4bcfb25bc | **YAML `agent:` 块**（instructions + endpoint + method: GET，指向 cloudflare ai-search）后紧接 `> ## Documentation Index` 引用块；**无文档 front-matter** |
+| — | docs.railway.com/guides/introduction.md | `proxy_http_error:404` | — | — | — | 该站此 `.md` 路径不存在 |
+| — | docs.letta.com/overview.md | `host_cooldown` | — | — | — | 同 host 第 2 枪被拦（先前只拉了该站 llms.txt） |
+| — | docs.cursor.com/en/get-started/quickstart.md | `host_cooldown` | — | — | — | 同上 |
+| — | docs.temporal.io/workflows.md | `global_window_cap` | — | — | — | 全局窗满，未测 |
+| — | docs.anthropic.com/en/docs/overview.md | `global_window_cap` | — | — | — | 全局窗满，未测 |
+
+**非 .md 的 2 条 llms.txt 索引页观察（不计入 n）**：
+- `docs.letta.com/llms.txt`（27621B，sha 98946bfae06b）：头部是 `--- applies_to: backends: [cloud, local] interfaces: [web, desktop, cli, sdk] ---` —— **又一种头部形态：`applies_to` 平台适用性 YAML，仍无时间/作者/许可**。
+- `docs.cursor.com/llms.txt`（332000B，sha be226e1d65da）：无 YAML 头，正文直接从导航文字起（纯索引）。
+- 两条均因 `host_cooldown` 无法再跟进其 `.md` 派生页（本轮窗口内已封死），记为下一窗口候选。
+
+**v4 复算（`v4_check.py`，returncode 0 逐字 stdout）**：
+`n = 12 | layer_dist = {'L2': 1, 'L1': 2, 'L3': 1, 'L0': 8} | max = L3`；`fm_count = 4/12`；`time 1/4 author 1/4 upstream 1/4`；`yaml_agent host = 6`（新增 docs.perplexity.ai）；`blockquote_agent host = supabase.com`；`L4 hits = 0`；同规则回检 S1=L2、S4=L3 与 v3 一致（跨轮同口径）。
+
+**本轮三条可证伪项的结果（对上节第 2、3 条）**：
+1. 「同一站既有 YAML `agent:` 块又有文档 front-matter」——**仍未找到**（S12 只有 agent 块 + 引用块，fm 为空 → L0）。但新证到**相邻形态可以叠加**：YAML `agent:` 块与 `> Documentation Index` 引用块同现于同一条 .md。故「fm 层 / agent 层」二分模型修正为：**非溯源头部形态至少 4 种**（fm / YAML agent 块 / 引用块 agent note / `applies_to` 平台适用性），且前两者在 S12 证明可与「引用块导航」叠加；「fm 与 agent 块共站」仍为 0/12，待下轮。
+2. 「每 host 单枪找 time+author 同现的 .md」——本轮 4 次 fetch 全被冷却/404 拦，**未新增 L3 样本**，L3 仍 1/12。
+3. 「头部含 license/sha256/signature/c2pa」——**L4 仍 0/12**。
+4. 新增实证：`yaml_agent_block` 已覆盖 **6 个 host**（modelcontextprotocol.io / mintlify.com / docs.pinecone.io / resend.com / developers.cloudflare.com / docs.perplexity.ai）→ 这是**目前样本里最普适的非溯源头部**，比「带时间/作者的 fm（1/12）」常见得多；且 S12 的 `agent:` 块直接指向 cloudflare 的 ai-search 端点，即「agent 块是站级机器检索入口，不是内容溯源」的又一实据。
+5. 窗口摩擦记账：本轮共 6 次 fetch 调用 → 1 条 200 payload（S12）+ 2 条 200 llms.txt（非样本）+ 5 条失败回执；`global_window_cap` 出现 2 次，说明**单窗口可用枪数约 4~5 发**，下轮应先计划 3 枪以内。
+
+## 十一、下一步（第五轮，限 3 枪，避开已冷却 host）
+
+1. 只在**尚未冷却的新 host** 上打 1 枪，选「文档量大、有 front-matter 习惯」的站（候选：docs.letta.com 的 .md 派生页、docs.cursor.com 的 .md 派生页——本轮只拿到它们的 llms.txt，`host_cooldown` 已把 `.md` 拦掉；下轮可先试，但每 host 只 1 枪）→ 只查：是否出现 date+author 同现（L3→2）或 license/sha256（L4→1）。
+2. 若要实证「fm 与 YAML agent 块共站」：优先查 `applies_to` 头（letta）所属站是否与 agent 块站重合；若 1 周内 3 枪都找不到，**把该假设记为「未证伪但支持度低」，并改叙事为：非溯源头部是站级模版，文档 fm 是站内少数页手填**。
+3. 若下轮再遇 `global_window_cap`，本轮结论已足够：**L4=0/12、L3=1/12、fm 4/12、agent 块 host 6 个**，可直接进入「收尾结案」评估（是否已答清「拉 .md 版溯源字段能落到哪一层」这一原题）。
