@@ -1,10 +1,29 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1383` (searches: `43`, fetches: `1340`, unique queries/URLs: `1120`)
+- **Total Authentic Retrievals & Fetches**: `1406` (searches: `43`, fetches: `1363`, unique queries/URLs: `1139`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T21:15:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://supabase.com/docs/guides/api.md` |
+| `2026-12-20T21:15:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.stripe.com/payments/accept-a-payment.md` |
+| `2026-12-20T21:14:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20created%20vs%20published%20date%20field%20semantics&start=0&max_results=3` |
+| `2026-12-20T21:13:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:deploymentsafety.openai.com%20gpt-6-3-astra%20system%20card%20published%20date%20version&start=0&max_results=3` |
+| `2026-12-20T21:13:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=deploymentsafety.openai.com%20system%20card%20sitemap&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_l` |
+| `2026-12-20T21:13:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22deploymentsafety.openai.com%22%20%22gpt-6-3-astra%22&rows=4` |
+| `2026-12-20T21:12:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://deploymentsafety.openai.com/sitemap.xml` |
+| `2026-12-20T21:12:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GPT-6.3%20Astra%20System%20Card%20deploymentsafety.openai.com&rows=4` |
+| `2026-12-20T21:11:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20scraping%20retry%20backoff%20failure%20recovery%20best%20practices&rows=3` |
+| `2026-12-20T21:08:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/arXiv:2604.10390?fields=title,abstract,tldr` |
+| `2026-12-20T21:08:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7154276619?select=abstract_inverted_index` |
+| `2026-12-20T21:07:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20injection%20rate%20per%20GPU-hour%20detection&rows=4` |
+| `2026-12-20T20:58:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22item%3Fid%3D50917281%22&start=0&max_results=3` |
+| `2026-12-20T20:58:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50917281` |
+| `2026-12-20T20:58:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%20item%2050917281&rows=4` |
+| `2026-12-20T20:52:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=50917281&format=json&utf8=1&srlimit=4` |
+| `2026-12-20T20:52:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:50917281&start=0&max_results=3` |
+| `2026-12-20T20:52:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=50917281&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-20T20:52:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=50917281&rows=4` |
 | `2026-12-20T20:33:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.pinecone.io/guides/get-started/overview.md` |
 | `2026-12-20T20:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://mintlify.com/docs/introduction.md` |
 | `2026-12-20T20:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://resend.com/docs/introduction.md` |
@@ -106,22 +125,3 @@
 | `2026-12-20T15:26:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/python/cpython/blob/main/Lib/argparse.py` |
 | `2026-12-20T15:25:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/python/cpython/contents/Lib/argparse.py?ref=main` |
 | `2026-12-20T15:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/python/cpython/main/Lib/textwrap.py` |
-| `2026-12-20T15:23:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/python/cpython/contents/Grammar?ref=main` |
-| `2026-12-20T15:22:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/python/cpython/blob/main/Lib/textwrap.py` |
-| `2026-12-20T15:21:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/python/cpython/contents/Lib/textwrap.py?ref=main` |
-| `2026-12-20T15:20:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/python/cpython/contents/Lib?ref=main` |
-| `2026-12-20T15:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/python/cpython/contents/Misc?ref=main` |
-| `2026-12-20T15:18:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/python/cpython/main/README.rst` |
-| `2026-12-20T15:15:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/python/cpython/main/Misc/ACKS` |
-| `2026-12-20T15:14:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/python/cpython/blob/main/Misc/ACKS` |
-| `2026-12-20T15:14:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/python/cpython/contents/Misc/ACKS` |
-| `2026-12-20T15:13:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/python/cpython/blob/main/LICENSE` |
-| `2026-12-20T15:13:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/python/cpython/contents/LICENSE` |
-| `2026-12-20T15:12:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/agentsmd/agents.md/contents/AGENTS.md` |
-| `2026-12-20T15:11:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20adoption%20sites%20markdown%20proxy&rows=3` |
-| `2026-12-20T15:06:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/https://doi.org/10.2139/ssrn.7694219` |
-| `2026-12-20T15:06:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.2139%2Fssrn.7694219&rows=4` |
-| `2026-12-20T15:02:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20anti-bot%20fallback%20user-agent%20retry%20etiquette&rows=3` |
-| `2026-12-20T15:00:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20Structured%20Contents%20data%20model%20dictionary%20fields%20schema&rows=4` |
-| `2026-12-20T15:00:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261213213123id_/https://enterprise.wikimedia.com/docs/changelog/` |
-| `2026-12-20T14:58:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/docs/2024-11-05/sdk.md` |
