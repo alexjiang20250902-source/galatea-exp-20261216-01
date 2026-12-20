@@ -1,10 +1,37 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1181` (searches: `43`, fetches: `1138`, unique queries/URLs: `935`)
+- **Total Authentic Retrievals & Fetches**: `1209` (searches: `43`, fetches: `1166`, unique queries/URLs: `962`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T13:25:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=enterprise.wikimedia.com/docs/data-model-dictionary/` |
+| `2026-12-20T13:25:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=parse&page=Wikimedia_Enterprise/Updates&prop=wikitext&format=json&formatversion=2&section=1` |
+| `2026-12-20T13:25:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=enterprise.wikimedia.com/docs/changelog/` |
+| `2026-12-20T13:24:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/sitemap.xml` |
+| `2026-12-20T13:24:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://enterprise.wikimedia.com/docs/changelog/` |
+| `2026-12-20T13:23:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=query&list=search&srsearch=insource%3A%22structured%20contents%22&srlimit=5&srprop=title&format=json&formatversion=2` |
+| `2026-12-20T13:23:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Wikimedia_Enterprise/FAQ&prop=sections&format=json&formatversion=2` |
+| `2026-12-20T13:22:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/docs/changelog/` |
+| `2026-12-20T13:22:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Wikimedia_Enterprise/FAQ&prop=wikitext&format=json&formatversion=2` |
+| `2026-12-20T13:22:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=parse&page=Wikimedia_Enterprise&prop=wikitext&format=json&formatversion=2` |
+| `2026-12-20T13:21:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20structured%20contents%20fields%20article%20images%20lists%20API&rows=4` |
+| `2026-12-20T13:20:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/agentsmd/agents.md/contents/` |
+| `2026-12-20T13:19:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AGENTS.md%20nested%20AGENTS.md%20precedence%20closest%20file%20monorepo&rows=4` |
+| `2026-12-20T13:14:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=codex%20agents%20md%20monorepo%20nearest%20file%20takes%20precedence%20merge%20layers&rows=4` |
+| `2026-12-20T13:14:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/agentsmd/agents.md@main/README.md` |
+| `2026-12-20T13:13:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/agentsmd/agents.md/main/README.md` |
+| `2026-12-20T13:13:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://agents.md/` |
+| `2026-12-20T13:13:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:AGENTS.md%20standard%20open%20format%20coding%20agents%20instructions%20file&start=0&max_results=3` |
+| `2026-12-20T13:13:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AGENTS.md%20nested%20precedence%20override%20root%20directory%20agents.md%20spec&rows=4` |
+| `2026-12-20T13:04:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.stripe.com/llms.txt` |
+| `2026-12-20T13:03:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://cursor.com/llms.txt` |
+| `2026-12-20T13:03:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/llms.txt` |
+| `2026-12-20T13:02:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20documentation%20site%20markdown%20.md%20endpoint&rows=4` |
+| `2026-12-20T13:02:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.expo.dev/llms.txt` |
+| `2026-12-20T12:58:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://platform.claude.com/docs/mcp.md` |
+| `2026-12-20T12:58:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.anthropic.com/llms.txt` |
+| `2026-12-20T12:58:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20spec%20markdown%20for%20LLM%20friendly%20documentation&rows=4` |
 | `2026-12-20T12:44:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Wikimedia%20Enterprise&format=json&exsectionformat=plain` |
 | `2026-12-20T12:44:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22structured%20contents%22%20Wikimedia%20Enterprise%20API%20payload%20fields%20sections%20infobox&rows=4` |
 | `2026-12-20T12:42:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikitech.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Structured%20Contents%22&srlimit=1&format=json` |
@@ -98,30 +125,3 @@
 | `2026-12-20T03:13:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults&per-page=3` |
 | `2026-12-20T03:07:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22LLM-PRISM%22%20silent%20data%20corruption%20abstract&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary` |
 | `2026-12-20T03:07:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20injection%20rate%20percentage%20training&rows=4` |
-| `2026-12-20T02:55:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=LLM-PRISM%20permanent%20GPU%20faults%20SDC%20rate%20per%20mille%20training%20loss%20divergence%20percentage%20r` |
-| `2026-12-20T02:55:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%202604.10390%20LLM-PRISM%20abstract%20fault%20injection%20rate&start=0&max_results=3` |
-| `2026-12-20T02:55:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.48550/arXiv.2604.10390` |
-| `2026-12-20T02:55:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22LLM-PRISM%22%20silent%20data%20corruption%20permanent%20GPU%20faults%20injection%20rate&rows=4` |
-| `2026-12-20T02:54:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2604.10390` |
-| `2026-12-20T02:53:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20permanent%20GPU%20faults%20silent%20data%20corruption%20injection%20rate%20percentage&rows=4` |
-| `2026-12-20T02:53:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2604.10390` |
-| `2026-12-20T02:53:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2604.10390v2` |
-| `2026-12-20T02:36:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E6%85%88%E5%96%84%E5%8B%9F%E6%8D%90%E9%A1%B5%E9%9D%A2%20%E7%A4%BE%E4%BC%9A%E8%AF%81%E6%98%8E%E6%95%B0%E5%AD%97%20%E6%95%B0%E6%8D%AE%E6%9D%A5%E` |
-| `2026-12-20T02:33:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20injection%20rate%20prompt%20injection%20benchmark&rows=3` |
-| `2026-12-20T02:32:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20fault%20injection%20rate%20percentage&rows=4` |
-| `2026-12-20T02:21:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Exploring%20Silent%20Data%20Corruption%20as%20a%20Reliability%20Challenge%20in%20LLM%20Training%20CCGrid%202026%20abstract%20detection%20rate&r` |
-| `2026-12-20T02:21:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Exploring%20Silent%20Data%20Corruption%20as%20a%20Reliability%20Challenge%20in%20LLM%20Training%20CCGrid%202026%20abstract%20det` |
-| `2026-12-20T02:21:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Exploring%20Silent%20Data%20Corruption%20as%20a%20Reliability%20Challenge%20in%20LLM%20Training%20CCGrid%202026%20abstract%20detection%20rate&` |
-| `2026-12-20T02:14:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22LLM-PRISM%22%20silent%20data%20corruption%20permanent%20GPU%20fault%20injection%20rate%20percentage%20results&per-page=4&select=id,display_` |
-| `2026-12-20T02:14:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2025.acl-long.996.pdf` |
-| `2026-12-20T02:00:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://bo.wikipedia.org/w/api.php?action=query&list=recentchanges&rcnamespace=0&rclimit=20&rcprop=title%7Csizes%7Ctimestamp%7Cuser&format=json` |
-| `2026-12-20T02:00:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=recentchanges&rcnamespace=0&rclimit=5&format=json` |
-| `2026-12-20T01:59:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20Incubator%20minority%20language%20community%20portal%20active%20editors%202026&per-page=4&select=id,display_name,publication_year,` |
-| `2026-12-20T01:59:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:minority%20language%20Wikimedia%20community%20portal%20recent%20changes%20edits&start=0&max_results=3` |
-| `2026-12-20T01:54:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=LLM-PRISM%20GPU%20fault%20SDC%20injection%20rate%20results%20summary%20blog%20hacker%20news&format=json&utf8=1&` |
-| `2026-12-20T01:54:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LLM-PRISM%20Characterizing%20Silent%20Data%20Corruption%20Permanent%20GPU%20Faults%20LLM%20Training%20Tyagi&per-page=4&select=id,display_name,` |
-| `2026-12-20T01:53:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22LLM-PRISM%22%20arXiv%202604.10390%20abstract&start=0&max_results=3` |
-| `2026-12-20T01:53:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20LLM%20training%20injection%20rate%20percentage&rows=4` |
-| `2026-12-20T01:46:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20fundraising%20banner%20%222%25%22%20of%20readers%20donate%20English%20Wikipedia&rows=4` |
-| `2026-12-20T01:44:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025060100/2025070100` |
-| `2026-12-20T01:35:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22The%20Anatomy%20of%20Silent%20Data%20Corruption%22%20GPU%20error%20pattern%20study%20modeling%20guidance%20arXiv%202605.04213&per-page=4&se` |

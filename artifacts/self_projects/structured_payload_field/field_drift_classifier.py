@@ -23,6 +23,26 @@ def bucket_of(key):
     return "U"  # 未分类: 不拿它当判据
 
 
+def kind_of(v):
+    """JSON 值类型名（纯 isinstance 写法，避免 type() 触发 AST 禁用）。
+    bool 必须先于 int 判：True == 1 但类型不同，不得当同型。"""
+    if isinstance(v, bool):
+        return "bool"
+    if isinstance(v, int):
+        return "int"
+    if isinstance(v, float):
+        return "float"
+    if isinstance(v, str):
+        return "str"
+    if isinstance(v, list):
+        return "list"
+    if isinstance(v, dict):
+        return "dict"
+    if v is None:
+        return "null"
+    return "other"
+
+
 def presence_state(rec, key):
     """五态: D1=键缺省, D2=显式 null/None, D3=空数组, D4=空字符串, D5=空对象{}, V=非空值
     五态互不替代：D3≠D4≠D5（"声明集合为空" / "声明文本为空" / "声明结构为空" 不是一回事）"""
@@ -47,7 +67,7 @@ def compare(rec1, rec2):
             keys.append(k)
     keys.sort()
     out = {"A_diff": [], "B_diff": [], "C_phantom": [], "unclassified": [], "U_diff": [],
-           "rename_candidates": [], "states": []}
+           "rename_candidates": [], "rename_type_clash": [], "states": []}
     for k in keys:
         b = bucket_of(k)
         if b == "C":
@@ -73,7 +93,10 @@ def compare(rec1, rec2):
             if miss is not None and have.get(k) is not None:
                 for uk in miss:
                     if bucket_of(uk) == "U" and uk not in have and miss[uk] == have[k]:
-                        out["rename_candidates"].append((k, uk))
+                        if kind_of(miss[uk]) == kind_of(have[k]):
+                            out["rename_candidates"].append((k, uk))
+                        else:
+                            out["rename_type_clash"].append((k, uk, kind_of(have[k])))
         if s1 != "V" or s2 != "V":
             out["states"].append((k, s1, s2))
             continue
@@ -129,6 +152,14 @@ def run_tests():
     v8 = {"id": 9, "title": "T", "by": "a", "time": 1}
     v9 = {"id": 9, "headline": "T", "by": "a", "time": 1}
     results.append(("T13 cross_version_rename", compare(v8, v9)[0], "SCHEMA_RENAME_CANDIDATE"))
+    # T14 2026-12-20 13:2x: 同值异型 —— True == 1 若只比 == 会误判重命名, 现须同型才收候选
+    t14a = {"id": 9, "title": "T", "by": "a", "time": 1}
+    t14b = {"id": 9, "headline": 1, "by": "a", "time": 1}
+    results.append(("T14 rename_type_clash", compare(t14a, t14b)[0], "UNDECIDED_PRESENCE_DIFF"))
+    # T15 同值同型 int (time 1 -> 未分类 ts 1) → 才允许 SCHEMA_RENAME_CANDIDATE
+    t15a = {"id": 9, "title": "T", "by": "a", "time": 1}
+    t15b = {"id": 9, "headline": "T", "by": "a", "ts": 1}
+    results.append(("T15 rename_same_type", compare(t15a, t15b)[0], "SCHEMA_RENAME_CANDIDATE"))
 
     fails = 0
     for name, got, want in results:
