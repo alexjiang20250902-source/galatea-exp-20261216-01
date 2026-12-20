@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1357` (searches: `43`, fetches: `1314`, unique queries/URLs: `1098`)
+- **Total Authentic Retrievals & Fetches**: `1361` (searches: `43`, fetches: `1318`, unique queries/URLs: `1102`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T19:13:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22v14i3sep%22&format=json&utf8=1&srlimit=5` |
+| `2026-12-20T19:13:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22v14i3sep%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-20T19:13:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22v14i3sep%22&start=0&max_results=3` |
+| `2026-12-20T19:13:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22v14i3sep%22&rows=4` |
 | `2026-12-20T19:11:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=sejpgsd.v14i3sep.60865&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2026-12-20T19:11:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:sejpgsd.v14i3sep.60865&start=0&max_results=3` |
 | `2026-12-20T19:11:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gemini%20Enterprise%20%22100%2B%22%20connectors%20plugins%20agents%20partners&rows=4` |
@@ -121,7 +125,3 @@
 | `2026-12-20T14:20:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/agentsmd/agents.md/main/AGENTS.md` |
 | `2026-12-20T14:18:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/.well-known/search?q=getting-started` |
 | `2026-12-20T14:18:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://platform.claude.com/docs/en/api/overview.md` |
-| `2026-12-20T14:18:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.expo.dev/llms-full.txt` |
-| `2026-12-20T14:17:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro.md` |
-| `2026-12-20T14:07:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Data%20Model%20%26%20Dictionary%22%20Wikimedia%20Enterprise%20structured%20contents&rows=4` |
-| `2026-12-20T14:06:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=site%3Aenterprise.wikimedia.com+%22Data+Model%22+dictionary` |

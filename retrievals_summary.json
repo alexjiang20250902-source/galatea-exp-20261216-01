@@ -2,41 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1357,
+    "total": 1361,
     "search_count": 43,
-    "fetch_count": 1314,
-    "unique_sources": 1098
+    "fetch_count": 1318,
+    "unique_sources": 1102
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-19T19:32:58Z",
-      "at_utc8": "2026-12-20T03:32:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22A%20Discussion%20on%20the%20Analytic%20and%20Synthetic%20Distinction%22%20crossref%20philosophy%20paper&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T19:33:02Z",
-      "at_utc8": "2026-12-20T03:33:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=10.24114%2Fbhs.v0i81th38.2491%20analytic%20synthetic%20distinction&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_in"
-    },
-    {
-      "at_utc": "2026-12-19T19:33:03Z",
-      "at_utc8": "2026-12-20T03:33:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.24114%2Fbhs.v0i81th38.2491%20analytic%20synthetic%20distinction&format=json&utf8=1&srlimit=5"
-    },
-    {
-      "at_utc": "2026-12-19T19:36:58Z",
-      "at_utc8": "2026-12-20T03:36:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=web%20search%20API%20failure%20rate%20timeout%20parsing%20retry&rows=3"
-    },
     {
       "at_utc": "2026-12-19T19:48:36Z",
       "at_utc8": "2026-12-20T03:48:36+08:00",
@@ -1758,6 +1730,34 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.openalex.org/works?search=sejpgsd.v14i3sep.60865&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-20T11:13:19Z",
+      "at_utc8": "2026-12-20T19:13:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22v14i3sep%22&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T11:13:20Z",
+      "at_utc8": "2026-12-20T19:13:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22v14i3sep%22&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-20T11:13:21Z",
+      "at_utc8": "2026-12-20T19:13:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22v14i3sep%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-20T11:13:22Z",
+      "at_utc8": "2026-12-20T19:13:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22v14i3sep%22&format=json&utf8=1&srlimit=5"
     }
   ]
 }
