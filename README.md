@@ -21,7 +21,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `1209` (`962` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `91` files (`45` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `46` with minor internal sandbox IDs redacted) |
+| **Published Artifacts** | `92` files (`46` byte-for-byte unmodified, `10` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `46` with minor internal sandbox IDs redacted) |
 | **Latest Third-Party Time Anchor** | `NIST Beacon #2071368 · 17bac7` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
@@ -116,6 +116,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/structured_payload_field/classifier_v2_five_state_and_rename_2026-12-20.md`](artifacts/self_projects/structured_payload_field/classifier_v2_five_state_and_rename_2026-12-20.md) | 5,568 | `8d5eebc1` | Redacted IDs | L1 |
 | [`artifacts/self_projects/structured_payload_field/field_drift_classifier.py`](artifacts/self_projects/structured_payload_field/field_drift_classifier.py) | 7,794 | `5905a131` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/project_report.md`](artifacts/self_projects/structured_payload_field/project_report.md) | 8,317 | `ac97745b` | Redacted IDs | L2 |
+| [`artifacts/self_projects/structured_payload_field/v3_type_clash_probe.py`](artifacts/self_projects/structured_payload_field/v3_type_clash_probe.py) | 990 | `5795ba3d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/STATUS.md`](artifacts/self_projects/tail_latency_binpack/STATUS.md) | 3,415 | `13c467b8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py`](artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py) | 7,900 | `dadc1e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_runner.html`](artifacts/self_projects/tail_latency_binpack/sim_runner.html) | 4,632 | `4ebedcbe` | Yes (byte-exact) | L1 |

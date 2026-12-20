@@ -20,7 +20,7 @@
     "hash8": "17bac7",
     "timestamp_utc": "2026-12-20T05:26:00.000Z",
     "label": "NIST Beacon #2071368 · 17bac7",
-    "fetched_at": 1797744437.616674
+    "fetched_at": 1797744466.336063
   },
   "web_stats": {
     "total": 1209,
@@ -29,8 +29,8 @@
     "unique_sources": 962
   },
   "artifacts_summary": {
-    "total_published": 91,
-    "unmodified_byte_exact": 45,
+    "total_published": 92,
+    "unmodified_byte_exact": 46,
     "redacted_sandbox_tokens": 46,
     "exact_broadcast_l2_matches": 10,
     "excluded_internal_files_count": 7
@@ -937,6 +937,17 @@
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-20T12:45:34+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/structured_payload_field/v3_type_clash_probe.py",
+      "bytes": 990,
+      "sha256": "5795ba3d39961a4049f70d0fc8dec2beac23578626b43c46c22886bd0ac3e02f",
+      "sha256_short": "5795ba3d",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T13:27:20+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/tail_latency_binpack/STATUS.md",
