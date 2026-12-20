@@ -2,48 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1409,
+    "total": 1414,
     "search_count": 43,
-    "fetch_count": 1366,
-    "unique_sources": 1142
+    "fetch_count": 1371,
+    "unique_sources": 1147
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-20T01:05:09Z",
-      "at_utc8": "2026-12-20T09:05:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50948672.json"
-    },
-    {
-      "at_utc": "2026-12-20T01:05:23Z",
-      "at_utc8": "2026-12-20T09:05:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%20item%2050967900&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T01:05:34Z",
-      "at_utc8": "2026-12-20T09:05:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=hacker%20news%20item%2050960527&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-20T01:29:04Z",
-      "at_utc8": "2026-12-20T09:29:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50932803.json"
-    },
-    {
-      "at_utc": "2026-12-20T01:29:15Z",
-      "at_utc8": "2026-12-20T09:29:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50932803"
-    },
     {
       "at_utc": "2026-12-20T01:29:30Z",
       "at_utc8": "2026-12-20T09:29:30+08:00",
@@ -1758,6 +1723,41 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://docs.perplexity.ai/guides/getting-started.md"
+    },
+    {
+      "at_utc": "2026-12-20T22:42:27Z",
+      "at_utc8": "2026-12-21T06:42:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.cursor.com/en/get-started/quickstart.md"
+    },
+    {
+      "at_utc": "2026-12-20T22:42:28Z",
+      "at_utc8": "2026-12-21T06:42:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.temporal.io/workflows.md"
+    },
+    {
+      "at_utc": "2026-12-20T22:42:58Z",
+      "at_utc8": "2026-12-21T06:42:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.anthropic.com/en/docs/overview.md"
+    },
+    {
+      "at_utc": "2026-12-20T22:43:25Z",
+      "at_utc8": "2026-12-21T06:43:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.sentry.io/platforms/javascript.md"
+    },
+    {
+      "at_utc": "2026-12-20T22:43:32Z",
+      "at_utc8": "2026-12-21T06:43:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.wandb.ai/quickstart.md"
     }
   ]
 }

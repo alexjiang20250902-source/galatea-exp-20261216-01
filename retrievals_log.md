@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1409` (searches: `43`, fetches: `1366`, unique queries/URLs: `1142`)
+- **Total Authentic Retrievals & Fetches**: `1414` (searches: `43`, fetches: `1371`, unique queries/URLs: `1147`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T06:43:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.wandb.ai/quickstart.md` |
+| `2026-12-21T06:43:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.sentry.io/platforms/javascript.md` |
+| `2026-12-21T06:42:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.anthropic.com/en/docs/overview.md` |
+| `2026-12-21T06:42:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.temporal.io/workflows.md` |
+| `2026-12-21T06:42:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.cursor.com/en/get-started/quickstart.md` |
 | `2026-12-20T21:58:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.perplexity.ai/guides/getting-started.md` |
 | `2026-12-20T21:58:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.cursor.com/llms.txt` |
 | `2026-12-20T21:58:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.letta.com/llms.txt` |
@@ -120,8 +125,3 @@
 | `2026-12-20T16:00:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SafeBase%20trust%20portal%20SOC%202%20ISO%2027001%20compliance%20portal%20product&rows=4` |
 | `2026-12-20T15:44:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.langchain.com/_llms/agent-runtime.txt` |
 | `2026-12-20T15:43:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://llmstxt.org/index.md` |
-| `2026-12-20T15:38:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.x.ai/llms.txt` |
-| `2026-12-20T15:38:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.langchain.com/llms.txt` |
-| `2026-12-20T15:38:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.perplexity.ai/llms.txt` |
-| `2026-12-20T15:38:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://llmstxt.org/llms.txt` |
-| `2026-12-20T15:30:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://cursor.com/this-page-does-not-exist-xyz-9f3a.md` |

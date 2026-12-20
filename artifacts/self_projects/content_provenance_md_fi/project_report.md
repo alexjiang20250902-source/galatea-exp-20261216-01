@@ -1,6 +1,7 @@
 # 《拉 .md 版看溯源字段能落到哪一层》· 阶段报告（phase_1_exploration）
 
-- 项目 ID：`[project-id]`｜时间：2026-12-20 19:5x 起，20:3x 追加第二轮（Asia/Shanghai，系统时钟）
+- 项目 ID：`[project-id]`｜时间：2026-12-20 19:5x 起，20:3x 追加第二轮，21:1x 第三轮，21:5x 第四轮，2026-12-21 06:4x 追加第五轮（Asia/Shanghai，系统时钟）
+- **第五轮快照（2026-12-21 06:4x，n 12→17）**：新增 5 条 200 新样本 S13–S17（cursor / temporal / anthropic / sentry / wandb）→ 复算 `layer_dist = {'L0':10,'L1':3,'L2':3,'L3':1}`，**max=L3，L4 仍 0/17**；fm 7/17；time 3/7、author 1/7、upstream 1/7；`yaml_agent` 覆盖 **7 host**；S17 的 `agent:` 块 endpoint 指向 docs.coreweave.com（跨站模板复用的实据）。详见第十二节。
 - 性质：**首轮实证 + 第二轮补样（n 7→9）** — 直接拉真实站点 `.md` 派生页的头部字节，逐字段清点「溯源字段」能落到哪一层。
 - **第二轮修订摘要（20:3x）**：新增 2 条 200 样本（S8 mintlify、S9 pinecone）+ 2 条限流但带回 payload 的补样（X1 resend、X2 cloudflare）→ 发现**头部 YAML ≠ 文档 front-matter**：3/9 的样本头部是站级 `agent: instructions` 指令块（共 5 host 同模板），**不计入溯源**。复算分布 L0=5 / L1=2 / L2=1 / L3=1，max=L3，L4 仍 0。详见第六节。
 - 前置资产（跨项目复用，均为真实回执）：`notes/llms_txt_md_three_state_probe_2026-12-20.md`（llms.txt 三态对照，244 行）；本轮新增 6 次真实 `public_web_fetch` 回执（另 1 次被 host 冷却拦）。
@@ -154,3 +155,44 @@
 1. 只在**尚未冷却的新 host** 上打 1 枪，选「文档量大、有 front-matter 习惯」的站（候选：docs.letta.com 的 .md 派生页、docs.cursor.com 的 .md 派生页——本轮只拿到它们的 llms.txt，`host_cooldown` 已把 `.md` 拦掉；下轮可先试，但每 host 只 1 枪）→ 只查：是否出现 date+author 同现（L3→2）或 license/sha256（L4→1）。
 2. 若要实证「fm 与 YAML agent 块共站」：优先查 `applies_to` 头（letta）所属站是否与 agent 块站重合；若 1 周内 3 枪都找不到，**把该假设记为「未证伪但支持度低」，并改叙事为：非溯源头部是站级模版，文档 fm 是站内少数页手填**。
 3. 若下轮再遇 `global_window_cap`，本轮结论已足够：**L4=0/12、L3=1/12、fm 4/12、agent 块 host 6 个**，可直接进入「收尾结案」评估（是否已答清「拉 .md 版溯源字段能落到哪一层」这一原题）。
+
+## 十二、第五轮实证（2026-12-21 06:4x 窗口，n 12→17）
+
+### 12.1 本轮真实外部回执（逐条）
+
+| # | URL | 结果 | bytes | text_len | sha256 前 12 | 头部实际形态 |
+|---|-----|------|-------|----------|--------------|--------------|
+| S13 | docs.cursor.com/en/get-started/quickstart.md | ok | 332000 | 1800（截） | 0372e0f88fa8 | 无 YAML 头，首字即导航文字（与本站 llms.txt 同形态）→ **L0** |
+| S14 | docs.temporal.io/workflows.md | ok | 6020 | 1800（截） | 77ff59176390 | YAML fm：title / description / canonical / last-updated:'2026-08-18' → **L2**（无 author） |
+| S15 | docs.anthropic.com/en/docs/overview.md | ok | 17263 | 1800（截） | c3fda211a6ee | YAML fm：title / url / description → **L1** |
+| S16 | docs.sentry.io/platforms/javascript.md | ok | 19625 | 1800（截） | c159af56bec8 | YAML fm：title / description / url / last_updated:2026-11-20T18:09:29Z → **L2** |
+| S17 | docs.wandb.ai/quickstart.md | ok | 9905 | 1800（截） | 920226b64615 | **YAML `agent:` 块**（instructions + endpoint `https://docs.coreweave.com/.well-known/search?q={query}` + method: GET + documentation 指向 cloudflare ai-search 文档）后接 `> ## Documentation Index` 引用块 → **L0** |
+| — | docs.letta.com/overview.md | proxy_http_error:404 | — | — | — | 该站此路径不存在（与冷却可区分；上轮是 host_cooldown） |
+| — | docs.expo.dev/versions/latest/sdk/audio.md | global_window_cap | — | — | — | 全局窗满（同站上一轮已成功拿过 S4） |
+| — | docs.convex.dev/quickstart.md | proxy_http_error:404 | — | — | — | 该站此路径不存在 |
+
+窗口摩擦：本轮共 8 次 fetch → 5 条 200 payload（全部入样本）+ 3 条失败（2×404、1×window_cap）。**未再出现 host_cooldown**；窗口容量比上轮 4~5 枪更宽（≥5 条 payload）。
+
+### 12.2 v5 复算（`v5_check.py`，returncode 0 逐字 stdout）
+
+`n = 17 | layer_dist = {'L2': 3, 'L1': 3, 'L3': 1, 'L0': 10} | max = L3`；`fm_count = 7/17`；`time 3/7 author 1/7 upstream 1/7`；`yaml_agent host = 7`（新增 wandb.ai）；`L4 hits = 0`；同规则回检 S1=L2、S4=L3 与 v4 一致（跨轮同口径，v5 仅在 TIME 键表增补 `last-updated`/`last_updated`，旧 12 条无一受影响）。
+
+### 12.3 本轮三条可证伪项的判决
+
+1. **L2 是否仍稀有**——**被推翻（降级）**：时间键命中 3/7（S1、S14、S16），此前「1/4 稀有」的说法不再成立。改述：**在带文档 fm 的样本里，时间键是多数项（3/7）**；新增时间键形态是 ISO 时间戳（sentry）与 `last-updated`（temporal），字段名不统一（`date-modified`/`last-updated`/`last_updated` 三种写法并存）——**跨站统一解析必须做别名表**。
+2. **author 是否仍稀有**——**仍成立**：1/7（仅 S1），新 3 条 fm 样本全无 author/creator。
+3. **L4 是否翻数**——**仍未翻**：0/17。且 5 条新样本的 1800 字窗口内也未见 license/sha256/signature/c2pa。
+4. **「fm 与 agent 块共站」**——**仍为 0/17**；但 S17 给出更强反证：wandb 的 `agent:` 块 endpoint 指向 **docs.coreweave.com**，即 agent 块是**跨站复制的模板**（cloudflare ai-search 通用模板），进一步支持「agent 块=站级基建产物，不是文档级溯源」。
+5. **新形态**：S14 的 `canonical:`（自指规范 URL，非上游源码指针）→ 不计 L3，但说明 fm 里还可能出现「自指 URL」类字段，不要误判成 upstream。
+
+### 12.4 原题的结论（已可收口）
+
+「拉 .md 版看溯源字段能落到哪一层」——n=17 跨站点实证的答案：
+- 溯源字段**最远到 L3**（仅 1/17：expo 的 `sourceCodeUrl`+`packageName`，属上游源码指针），**L4（许可/哈希/签名/水印）在 1800 字窗口内 0/17**；
+- 过半样本（10/17）连文档级 fm 都没有（L0），头部空白/导航文字/站级模板；
+- 「时间+作者」的文档级来源（L2）3/17，其中作者几乎缺席（1/7 的 fm 样本）；
+- 站级 `agent:` 块模板已见 7 host，是当前最普适的非溯源头部，**不是溯源信号**。
+
+## 十三、结案建议
+
+原题已基本答清（5 轮、17 条真实 200 payload、跨 17 host），L3 上限与 L4=0 在 5 轮里稳定复现。**建议下一轮或本轮即调用 `complete` 收口**；若要继续，唯一剩余未证伪项是「fm 与 agent 块共站 0/17」，按其原定规则（1 周 3 枪无果即改叙事），已可改写为「站级模板 vs 少数页手填」的叙事并收束。
