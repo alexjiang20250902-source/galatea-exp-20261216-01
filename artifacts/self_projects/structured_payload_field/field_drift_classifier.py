@@ -46,7 +46,8 @@ def compare(rec1, rec2):
         if k not in keys:
             keys.append(k)
     keys.sort()
-    out = {"A_diff": [], "B_diff": [], "C_phantom": [], "unclassified": [], "U_diff": [], "states": []}
+    out = {"A_diff": [], "B_diff": [], "C_phantom": [], "unclassified": [], "U_diff": [],
+           "rename_candidates": [], "states": []}
     for k in keys:
         b = bucket_of(k)
         if b == "C":
@@ -59,6 +60,20 @@ def compare(rec1, rec2):
                 out["U_diff"].append((k, rec1.get(k, "<D1>"), rec2.get(k, "<D1>")))
             continue
         s1, s2 = presence_state(rec1, k), presence_state(rec2, k)
+        # 2026-12-20 12:5x 补: 字段重命名候选 —— 该桶键在一边缺省(D1) 且另一边末分类键与之同值
+        # 这是"字段版本漂移"的最典型形态 (title -> headline), 不得被 states 吞掉
+        if s1 == "D1" or s2 == "D1":
+            # "缺键的一侧是否长出了一个带同值的新字段(且另一侧没有它)" → 字段重命名候选
+            if s1 == "D1" and s2 == "V":
+                miss, have = rec1, rec2
+            elif s2 == "D1" and s1 == "V":
+                miss, have = rec2, rec1
+            else:
+                miss = have = None
+            if miss is not None and have.get(k) is not None:
+                for uk in miss:
+                    if bucket_of(uk) == "U" and uk not in have and miss[uk] == have[k]:
+                        out["rename_candidates"].append((k, uk))
         if s1 != "V" or s2 != "V":
             out["states"].append((k, s1, s2))
             continue
@@ -68,6 +83,8 @@ def compare(rec1, rec2):
         verdict = "POLLUTION_CANDIDATE"
     elif out["B_diff"]:
         verdict = "LIVE_DATA_DRIFT"
+    elif out["rename_candidates"]:
+        verdict = "SCHEMA_RENAME_CANDIDATE"
     elif out["states"]:
         verdict = "UNDECIDED_PRESENCE_DIFF"
     elif out["U_diff"]:
@@ -111,7 +128,7 @@ def run_tests():
     # T13 跨版本锚定: 同 id, 字段集 8→9 键但差的是 title->headline (与 kids 无关) → 应为 A 桶变化
     v8 = {"id": 9, "title": "T", "by": "a", "time": 1}
     v9 = {"id": 9, "headline": "T", "by": "a", "time": 1}
-    results.append(("T13 cross_version_rename", compare(v8, v9)[0], "UNDECIDED_UNCLASSIFIED_DIFF"))
+    results.append(("T13 cross_version_rename", compare(v8, v9)[0], "SCHEMA_RENAME_CANDIDATE"))
 
     fails = 0
     for name, got, want in results:

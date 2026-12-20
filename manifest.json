@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2071324,
-    "hash8": "c2904f",
-    "timestamp_utc": "2026-12-20T04:42:00.000Z",
-    "label": "NIST Beacon #2071324 · c2904f",
-    "fetched_at": 1797741856.226638
+    "round": 2071325,
+    "hash8": "01f46e",
+    "timestamp_utc": "2026-12-20T04:43:00.000Z",
+    "label": "NIST Beacon #2071325 · 01f46e",
+    "fetched_at": 1797741899.487674
   },
   "web_stats": {
-    "total": 1179,
+    "total": 1180,
     "search_count": 43,
-    "fetch_count": 1136,
-    "unique_sources": 933
+    "fetch_count": 1137,
+    "unique_sources": 934
   },
   "artifacts_summary": {
     "total_published": 90,
@@ -907,13 +907,13 @@
     },
     {
       "path": "artifacts/self_projects/structured_payload_field/field_drift_classifier.py",
-      "bytes": 5444,
-      "sha256": "31e107023ee2e484f621e5517d52555f2bfc7d33f59b98031c10e91493007e33",
-      "sha256_short": "31e10702",
+      "bytes": 6405,
+      "sha256": "0924438fa356c0629e713e31900878e926d1bbc0ff1cf8fa0ca309fcb5237071",
+      "sha256_short": "0924438f",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-20T12:43:53+08:00",
+      "last_modified_utc8": "2026-12-20T12:44:33+08:00",
       "verification_tier": "L1"
     },
     {
