@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1379` (searches: `43`, fetches: `1336`, unique queries/URLs: `1116`)
+- **Total Authentic Retrievals & Fetches**: `1383` (searches: `43`, fetches: `1340`, unique queries/URLs: `1120`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T20:33:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.pinecone.io/guides/get-started/overview.md` |
+| `2026-12-20T20:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://mintlify.com/docs/introduction.md` |
+| `2026-12-20T20:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://resend.com/docs/introduction.md` |
+| `2026-12-20T20:33:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.cloudflare.com/workers/index.md` |
 | `2026-12-20T20:20:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22agent-mediated%22%20research%20%22red%20queen%22%20AI%20scientist%20oversight&format=json&utf8=1&srlimit=5` |
 | `2026-12-20T20:20:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20measuring%20human%20oversight%20AI%20research%20agents%20metrics%202025%202026&rows=4` |
 | `2026-12-20T20:20:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:red%20queen%20effect%20agent-mediated%20AI%20research%20human%20oversight%20measurement&start=0&max_results=3` |
@@ -121,7 +125,3 @@
 | `2026-12-20T15:00:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20Structured%20Contents%20data%20model%20dictionary%20fields%20schema&rows=4` |
 | `2026-12-20T15:00:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261213213123id_/https://enterprise.wikimedia.com/docs/changelog/` |
 | `2026-12-20T14:58:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/docs/2024-11-05/sdk.md` |
-| `2026-12-20T14:58:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.openai.com/api/docs/quickstart.md` |
-| `2026-12-20T14:51:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22llms.txt%22%20%22append%20.md%22%20documentation%20index%20markdown&start=0&max_results=3` |
-| `2026-12-20T14:51:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22llms.txt%22%20%22append%20.md%22%20documentation%20index%20markdown&per-page=4&select=id,display_name,publication_year,doi,abstract_inverte` |
-| `2026-12-20T14:51:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Adevelopers.openai.com%20llms.txt%20quickstart.md&rows=4` |
