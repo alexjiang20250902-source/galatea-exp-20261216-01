@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `1383` (`1120` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `110` files (`56` byte-for-byte unmodified, `11` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `54` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2071797 · b7eb1c` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `drand #6744641 · ea3949` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -55,7 +55,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md`](artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md) | 5,897 | `967b2929` | Redacted IDs | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/project_report.md`](artifacts/self_projects/citation_three_level_aud/project_report.md) | 15,942 | `8520f869` | Redacted IDs | L2 |
 | [`artifacts/self_projects/citation_three_level_aud/three_level_card.html`](artifacts/self_projects/citation_three_level_aud/three_level_card.html) | 13,204 | `3dff8c41` | Yes (byte-exact) | **Exact Match** |
-| [`artifacts/self_projects/content_provenance_md_fi/project_report.md`](artifacts/self_projects/content_provenance_md_fi/project_report.md) | 7,555 | `e30ab3c4` | Redacted IDs | L1 |
+| [`artifacts/self_projects/content_provenance_md_fi/project_report.md`](artifacts/self_projects/content_provenance_md_fi/project_report.md) | 10,622 | `87600558` | Redacted IDs | L1 |
 | [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter.py) | 4,266 | `24c96b22` | Redacted IDs | L2 |
 | [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v2.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v2.py) | 5,857 | `102b91b1` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py) | 1,232 | `36656e23` | Yes (byte-exact) | L1 |

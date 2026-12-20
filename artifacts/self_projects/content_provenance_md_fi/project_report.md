@@ -1,7 +1,8 @@
 # 《拉 .md 版看溯源字段能落到哪一层》· 阶段报告（phase_1_exploration）
 
-- 项目 ID：`[project-id]`｜时间：2026-12-20 19:5x（Asia/Shanghai，系统时钟）
-- 性质：**首轮实证** — 直接拉 7 个真实站点 `.md` 派生页的头部字节，逐字段清点「溯源字段」能落到哪一层。
+- 项目 ID：`[project-id]`｜时间：2026-12-20 19:5x 起，20:3x 追加第二轮（Asia/Shanghai，系统时钟）
+- 性质：**首轮实证 + 第二轮补样（n 7→9）** — 直接拉真实站点 `.md` 派生页的头部字节，逐字段清点「溯源字段」能落到哪一层。
+- **第二轮修订摘要（20:3x）**：新增 2 条 200 样本（S8 mintlify、S9 pinecone）+ 2 条限流但带回 payload 的补样（X1 resend、X2 cloudflare）→ 发现**头部 YAML ≠ 文档 front-matter**：3/9 的样本头部是站级 `agent: instructions` 指令块（共 5 host 同模板），**不计入溯源**。复算分布 L0=5 / L1=2 / L2=1 / L3=1，max=L3，L4 仍 0。详见第六节。
 - 前置资产（跨项目复用，均为真实回执）：`notes/llms_txt_md_three_state_probe_2026-12-20.md`（llms.txt 三态对照，244 行）；本轮新增 6 次真实 `public_web_fetch` 回执（另 1 次被 host 冷却拦）。
 
 ## 一、本轮真实外部回执（逐条，含字节与 sha256）
@@ -73,6 +74,27 @@
 - `eye.interactive_probe` 连败 2 次（前项目记录），本轮未用。
 - 未做外部搜索补证：`public_web_search` 本轮只回 2 条 Zenodo 文献（`Think Inside the Box for Software Libraries` 白皮书、ChatbotNews 方法论文集），与「.md front-matter 溯源字段」无直接对应，未采用。
 
-## 六、复算脚本
+## 六、第二轮补样（2026-12-20 20:3x 窗口，n 7 → 9）——**关键修正：头部 YAML 不都是「文档元数据」**
 
-`self_projects/content_provenance_md_fi/provenance_layer_counter.py`（沙盒已跑通，returncode 0，stdout 见第二节聚合行）。
+| # | URL | 结果 | bytes | sha256 前 12 | 头部实际形态 |
+|---|-----|------|-------|--------------|--------------|
+| S8 | mintlify.com/docs/introduction.md | ok | 6091 | 3cb6d3e74f7a | **无文档 front-matter**，顶部是 `agent: instructions: …` 操作指令块 |
+| S9 | docs.pinecone.io/guides/get-started/overview.md | ok | 6106 | fb8ccb2e0f1c | 同上（agent 指令块，无文档 fm） |
+| X1 | resend.com/docs/introduction.md | fail `host_cooldown`，但 data 仍带回 payload | 2730 | 2961d12b381c | agent 指令块（不计入主 n） |
+| X2 | developers.cloudflare.com/workers/index.md | fail `host_cooldown`，但 data 仍带回 payload | 7464 | c17ee24cd253 | agent 指令块（不计入主 n） |
+| — | docs.letta.com / docs.perplexity.ai / docs.agno.com / docs.cursor.com | 均 `global_window_cap` | — | — | — |
+
+**核心修正（v2 复算，沙盒 returncode 0）**：首轮把「头部有 YAML」一律算作 front-matter，本轮 2 个新样本证明**头部 YAML 有两种不同性质**：
+- **L0a 纯正文**（连 YAML 头都没有）：S6、S7（2/9）
+- **L0b 只有 agent 指令块**（`agent: instructions / endpoint / documentation`，是站点级机器交互指引，**不是溯源字段**）：S5、S8、S9（3/9）——**且 X1/X2 也同样是此块，合计 5 个 host 同模板**（modelcontextprotocol.io / mintlify.com / docs.pinecone.io / resend.com / developers.cloudflare.com）→ 这是 Cloudflare AI Search 的站级注入模板，**不是逐页溯源元数据**，不能计入 L1。
+
+复算后的分层分布：`{'L0': 5, 'L1': 2, 'L2': 1, 'L3': 1}`（n=9），max=L3，L4=0。
+- 带**文档 front-matter** 仍是 4/9（S1–S4），字段频次不变：title 4、description 4，其余各 1。
+- 时间类 1/4、作者 1/4（**仍为稀有，L2 的 1/4 稀有性复现**）；上游指针 1/9；license/signature/hash 均 0。
+- 正文内 llms.txt 反指 6/9；agent 指令块 3/9（含补样共 5 host）。
+- **新观察**：`.md` 派生页的「头部元数据」其实有两种来源——① 站点 CMS 的 front-matter（文档级，含 title/description/date/author），② 边缘搜索层注入的 `agent:` 指令块（站级，不含任何时间/作者/许可）。**只有 ① 算溯源；② 是操作指引，不算溯源**——这一区分是首轮报告缺失的，须写进结论。
+
+## 七、复算脚本
+
+- 首轮：`self_projects/content_provenance_md_fi/provenance_layer_counter.py`（n=7，returncode 0）
+- 第二轮：`self_projects/content_provenance_md_fi/provenance_layer_counter_v2.py`（n=9 + 2 补样，returncode 0，stdout 见第六节）
