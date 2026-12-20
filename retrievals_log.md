@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1369` (searches: `43`, fetches: `1326`, unique queries/URLs: `1106`)
+- **Total Authentic Retrievals & Fetches**: `1373` (searches: `43`, fetches: `1330`, unique queries/URLs: `1110`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T20:00:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=llms.txt%20proposal%20markdown%20page%20YAML%20front%20matter%20metadata%20author%20date&per-page=4&select=id,display_name,publication_year,do` |
+| `2026-12-20T19:58:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.expo.dev/versions/latest/sdk/camera.md` |
+| `2026-12-20T19:57:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.openai.com/api/docs/models.md` |
+| `2026-12-20T19:57:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://llmstxt.org/intro.md` |
 | `2026-12-20T19:31:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=contentcredentials.org%20verify%20C2PA%20content%20credentials%20inspector&format=json&utf8=1&srlimit=5` |
 | `2026-12-20T19:31:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=contentcredentials.org%20verify%20C2PA%20content%20credentials%20inspector&per-page=4&select=id,display_name,publication_year,doi,abstract_inv` |
 | `2026-12-20T19:31:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:SynthID%20detector%20open%20source%20watermark%20check&start=0&max_results=3` |
@@ -121,7 +125,3 @@
 | `2026-12-20T14:29:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/python/cpython/blob/main/README.rst` |
 | `2026-12-20T14:27:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/agentsmd/agents.md/blob/main/README.md` |
 | `2026-12-20T14:27:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/python/cpython/main/Objects/listobject.c` |
-| `2026-12-20T14:27:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/python/cpython/blob/main/Objects/listobject.c` |
-| `2026-12-20T14:26:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20blob%20page%20html%20embedded%20JSON%20rawLines%20file%20content&rows=4` |
-| `2026-12-20T14:26:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=github%20blob%20rawLines%20embeddedData` |
-| `2026-12-20T14:25:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20blob%20page%20HTML%20embedded%20JSON%20rawLines%20react-app.embeddedData%20blob%20rawLines&rows=4` |
