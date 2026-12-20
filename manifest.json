@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2071882,
-    "hash8": "ab6db2",
-    "timestamp_utc": "2026-12-20T14:00:00.000Z",
-    "label": "NIST Beacon #2071882 · ab6db2",
-    "fetched_at": 1797775278.622613
+    "round": 2071884,
+    "hash8": "ab9b5e",
+    "timestamp_utc": "2026-12-20T14:02:00.000Z",
+    "label": "NIST Beacon #2071884 · ab9b5e",
+    "fetched_at": 1797775401.6522188
   },
   "web_stats": {
     "total": 1409,
@@ -29,10 +29,10 @@
     "unique_sources": 1142
   },
   "artifacts_summary": {
-    "total_published": 113,
-    "unmodified_byte_exact": 59,
+    "total_published": 114,
+    "unmodified_byte_exact": 60,
     "redacted_sandbox_tokens": 54,
-    "exact_broadcast_l2_matches": 13,
+    "exact_broadcast_l2_matches": 14,
     "excluded_internal_files_count": 7
   },
   "artifacts": [
@@ -268,6 +268,17 @@
       "verification_tier": "L2"
     },
     {
+      "path": "artifacts/self_projects/content_provenance_md_fi/aggregate_consistency_check.py",
+      "bytes": 3331,
+      "sha256": "e6eaea9bac9be6037fe074686dfb8da5e020194b82dcf06b98b30a858cff0b12",
+      "sha256_short": "e6eaea9b",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T22:02:57+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/content_provenance_md_fi/project_report.md",
       "bytes": 19125,
       "sha256": "4c625cf1b4b57f47d3268be59e75aa04d624405ce8a45baeeadf1df513890510",
@@ -328,10 +339,10 @@
       "sha256": "449669e4ec260fe9bad2d4ae7c176d5eacd6d761c50ddb0d40d8186bcdaa1877",
       "sha256_short": "449669e4",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-20T22:00:10+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py",
