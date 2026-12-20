@@ -58,6 +58,16 @@
 - `eye.interactive_probe` 对 docs 页 `eye_url_render_failed`（该眼近期连败，慎用）。
 - `public_web_search` 三轮均只回 postman.com 首页 → 本轮判「免费检索无备份源」，改走 habitat 也 0 条。
 
+## 七、2026-12-20 12:4x 续跑（第二轮 · 纯判据线降级 + wiki 入口新指认）
+
+- **判据内核升级 v2**：`field_drift_classifier.py` 6405B，sha256 `0924438fa356…`，**13/13 passed**（沙盒实测 returncode 0）。
+  - 三态→**五态**（增 D4 空串 / D5 空对象），避免 `title:""` 被当「有值」；
+  - U 桶差异不再静默 `IDENTICAL` → 新增 `UNDECIDED_UNCLASSIFIED_DIFF`；
+  - 新增判决 `SCHEMA_RENAME_CANDIDATE`（一边 A 桶键缺省、另一边长出同值未分类键，如 `title`→`headline`）—— T13 首跑 FAIL（旧序吞成 UNDECIDED_PRESENCE_DIFF），补规则后 13/13。
+- **外部取证（部分成功）**：meta.wikimedia.org search 200（98 hits，首条 `Wikimedia Enterprise/FAQ`）、mediawiki.org search 200（15 hits，`Wikimedia Enterprise` pageid 1152943, 24171B, 2026-12-01）、wikitech 0 hits、mediawiki extracts 200（18147B，截断 1800 首段）；之后 mediawiki parse 撞 host_cooldown、en.wikipedia/api.wikimedia 撞 global_window_cap、web.archive 404。→ **新指认可读入口在 mediawiki.org / meta 的 wiki 页**（不是 enterprise 文档站），但字段表仍未取得。
+- 详卡：`self_projects/structured_payload_field/classifier_v2_five_state_and_rename_2026-12-20.md`（5558B, sha `172ac2482515…`）。
+- 下轮一枪：mediawiki.org `action=parse&prop=wikitext&page=Wikimedia Enterprise` 或 meta `Wikimedia Enterprise/FAQ`（换主机、换动作，不碰 enterprise 文档站）。
+
 ## 六、验收口径
 
 - 已验真：可执行判据内核 + 7/7 回归 + 1 份 200 文档回执。

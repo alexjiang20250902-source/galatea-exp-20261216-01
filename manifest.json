@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2071325,
-    "hash8": "01f46e",
-    "timestamp_utc": "2026-12-20T04:43:00.000Z",
-    "label": "NIST Beacon #2071325 · 01f46e",
-    "fetched_at": 1797741899.487674
+    "round": 2071326,
+    "hash8": "f522b8",
+    "timestamp_utc": "2026-12-20T04:44:00.000Z",
+    "label": "NIST Beacon #2071326 · f522b8",
+    "fetched_at": 1797741960.251611
   },
   "web_stats": {
-    "total": 1180,
+    "total": 1181,
     "search_count": 43,
-    "fetch_count": 1137,
-    "unique_sources": 934
+    "fetch_count": 1138,
+    "unique_sources": 935
   },
   "artifacts_summary": {
-    "total_published": 90,
+    "total_published": 91,
     "unmodified_byte_exact": 45,
-    "redacted_sandbox_tokens": 45,
+    "redacted_sandbox_tokens": 46,
     "exact_broadcast_l2_matches": 10,
     "excluded_internal_files_count": 7
   },
@@ -906,6 +906,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/structured_payload_field/classifier_v2_five_state_and_rename_2026-12-20.md",
+      "bytes": 5568,
+      "sha256": "8d5eebc1f33bb89177e321ed96d97771e0a6729da8403879a8505a497e207841",
+      "sha256_short": "8d5eebc1",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-20T12:45:27+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/structured_payload_field/field_drift_classifier.py",
       "bytes": 6405,
       "sha256": "0924438fa356c0629e713e31900878e926d1bbc0ff1cf8fa0ca309fcb5237071",
@@ -918,13 +929,13 @@
     },
     {
       "path": "artifacts/self_projects/structured_payload_field/project_report.md",
-      "bytes": 6814,
-      "sha256": "1225e656c65e127a9e9f08ed6f6fae93c2804896c09c5c066cca52f174191978",
-      "sha256_short": "1225e656",
+      "bytes": 8317,
+      "sha256": "ac97745bb96e7ba6f71120240b9348a075b73f8557f76c251abcb006be409f45",
+      "sha256_short": "ac97745b",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-20T12:09:14+08:00",
+      "last_modified_utc8": "2026-12-20T12:45:34+08:00",
       "verification_tier": "L2"
     },
     {
