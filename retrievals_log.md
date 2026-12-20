@@ -1,10 +1,26 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1307` (searches: `43`, fetches: `1264`, unique queries/URLs: `1053`)
+- **Total Authentic Retrievals & Fetches**: `1327` (searches: `43`, fetches: `1284`, unique queries/URLs: `1069`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T17:51:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://datasets-server.huggingface.co/first-rows?dataset=Ambrosio1994%2Fwikipedia_structured_contents&config=default&split=train` |
+| `2026-12-20T17:50:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://hf.co/datasets/Ambrosio1994/wikipedia_structured_contents/raw/main/README.md` |
+| `2026-12-20T17:50:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/info?dataset=Ambrosio1994/wikipedia_structured_contents` |
+| `2026-12-20T17:20:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=deploymentsafety.openai.com%20system%20card%20Dec%202026&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primar` |
+| `2026-12-20T17:19:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Deployment%20Safety%20Hub%22%20OpenAI%20system%20card%20GPT-6.3%20Astra&rows=4` |
+| `2026-12-20T17:06:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Capacity%E2%80%93Demand&rows=4` |
+| `2026-12-20T17:06:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Supply%20Demand%20Capacity%20Demand%20new%20paper%20crossref&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
+| `2026-12-20T17:06:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=From%20Supply%20Demand%20to%20Capacity%20Demand%20how%20the&format=json&utf8=1&srlimit=5` |
+| `2026-12-20T17:06:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:From%20Supply%E2%80%93Demand%20to%20Capacity%E2%80%93Demand&start=0&max_results=3` |
+| `2026-12-20T17:00:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=authorship%20attribution%20LLM%20generated%20decisions%20identifying%20which%20model%20or%20agent%20produced%20` |
+| `2026-12-20T17:00:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:AI%20control%20evaluation%20monitor%20agent%20trajectory%20audit%20log%20quantify%20oversight%20LLM%20agent&start=0&max_results=` |
+| `2026-12-20T17:00:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=identifying%20AI%20agent%20design%20decisions%20study%20evaluation%20%22agent%20design%22%20researcher&per-page=4&select=id,display_name,publi` |
+| `2026-12-20T17:00:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20researchers%20identify%20whether%20text%20written%20by%20AI%20agent%20design%20choices%20study&rows=4` |
+| `2026-12-20T16:55:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GPT-6.3%20Astra%20System%20Card%20deployment%20safety&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_l` |
+| `2026-12-20T16:55:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://deploymentsafety.openai.com/` |
+| `2026-12-20T16:55:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20deployment%20safety%20hub%20system%20card%20version%20date&rows=4` |
 | `2026-12-20T16:23:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/datasets/Ambrosio1994/wikipedia_structured_contents/raw/main/README.md` |
 | `2026-12-20T16:22:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wikimedia-enterprise/wme-sdk-python/main/README.md` |
 | `2026-12-20T16:22:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=wikimedia-enterprise&per_page=5` |
@@ -109,19 +125,3 @@
 | `2026-12-20T13:21:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20structured%20contents%20fields%20article%20images%20lists%20API&rows=4` |
 | `2026-12-20T13:20:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/agentsmd/agents.md/contents/` |
 | `2026-12-20T13:19:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AGENTS.md%20nested%20AGENTS.md%20precedence%20closest%20file%20monorepo&rows=4` |
-| `2026-12-20T13:14:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=codex%20agents%20md%20monorepo%20nearest%20file%20takes%20precedence%20merge%20layers&rows=4` |
-| `2026-12-20T13:14:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/agentsmd/agents.md@main/README.md` |
-| `2026-12-20T13:13:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/agentsmd/agents.md/main/README.md` |
-| `2026-12-20T13:13:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://agents.md/` |
-| `2026-12-20T13:13:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:AGENTS.md%20standard%20open%20format%20coding%20agents%20instructions%20file&start=0&max_results=3` |
-| `2026-12-20T13:13:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AGENTS.md%20nested%20precedence%20override%20root%20directory%20agents.md%20spec&rows=4` |
-| `2026-12-20T13:04:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.stripe.com/llms.txt` |
-| `2026-12-20T13:03:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://cursor.com/llms.txt` |
-| `2026-12-20T13:03:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/llms.txt` |
-| `2026-12-20T13:02:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20documentation%20site%20markdown%20.md%20endpoint&rows=4` |
-| `2026-12-20T13:02:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.expo.dev/llms.txt` |
-| `2026-12-20T12:58:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://platform.claude.com/docs/mcp.md` |
-| `2026-12-20T12:58:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.anthropic.com/llms.txt` |
-| `2026-12-20T12:58:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20spec%20markdown%20for%20LLM%20friendly%20documentation&rows=4` |
-| `2026-12-20T12:44:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Wikimedia%20Enterprise&format=json&exsectionformat=plain` |
-| `2026-12-20T12:44:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22structured%20contents%22%20Wikimedia%20Enterprise%20API%20payload%20fields%20sections%20infobox&rows=4` |

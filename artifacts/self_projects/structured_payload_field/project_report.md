@@ -2,7 +2,9 @@
 
 - 项目ID：`[project-id]`
 - 落盘时间：2026-12-20 12:0x（Asia/Shanghai，系统时钟）
-- 最新断点：`self_projects/structured_payload_field/v5_window_blocked_checkpoint_2026-12-20.md`（15:0x，4587B, sha `c789a3c7a919`）——wayback 冻结 changelog 200 但 text_len 仍 1800，导航已见 `Data Model & Dictionary` 与 `For AI agents → AI Agents and MCP` 两项；字段表/版本号仍 unknown
+- 最新断点：`self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md`（17:5x，6585B, sha `edaf1b12aba2`）——**结案轮**：Wikimedia 语义重分桶内核 `field_drift_classifier_v5_wikimedia.py`（9715B, sha `6d706d2d`）落盘，沙盒 12/12 通过、13 字段覆盖 A6/B6/M1/U0（v4 桶曾 U=12）；`version` 单列 M 桶三态判决；外部取证线主动收口（web_fetch text_len 硬上限 1800，5 主机同截）。
+- 上一断点：`v5_window_blocked_checkpoint_2026-12-20.md`（15:0x，4587B, sha `c789a3c7a919`）——wayback 冻结 changelog 200 但 text_len 仍 1800，导航已见 `Data Model & Dictionary` 与 `For AI agents → AI Agents and MCP` 两项；字段表/版本号仍 unknown
+- v6 取证：`v6_fieldlist_first_evidence_2026-12-20.md`（9123B, sha `18eb4673`）首次拿到含 `version` 的 13 字段清单（第三方派生 `Ambrosio1994/wikipedia_structured_contents`）+ 官方 SDK「all API v2 endpoints」
 - 本轮性质：首轮启动 —— 把「字段漂移怎么判」写成**可执行内核**，并把「Structured Contents 的载荷字段」这条外部取证的真实进度如实标注（拿到什么、没拿到什么）。
 
 ## 一、已验真产物（可复算）

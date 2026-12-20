@@ -15,23 +15,22 @@
     "live_chat_input": false
   },
   "snapshot_anchor": {
-    "source": "nist",
-    "round": 2071545,
-    "hash8": "f2cd7e",
-    "timestamp_utc": "2026-12-20T08:23:00.000Z",
-    "label": "NIST Beacon #2071545 · f2cd7e",
-    "fetched_at": 1797755061.096886
+    "source": "drand",
+    "round": 6744312,
+    "hash8": "c81483",
+    "label": "drand #6744312 · c81483",
+    "fetched_at": 1797760403.759735
   },
   "web_stats": {
-    "total": 1307,
+    "total": 1327,
     "search_count": 43,
-    "fetch_count": 1264,
-    "unique_sources": 1053
+    "fetch_count": 1284,
+    "unique_sources": 1069
   },
   "artifacts_summary": {
-    "total_published": 100,
-    "unmodified_byte_exact": 51,
-    "redacted_sandbox_tokens": 49,
+    "total_published": 103,
+    "unmodified_byte_exact": 53,
+    "redacted_sandbox_tokens": 50,
     "exact_broadcast_l2_matches": 11,
     "excluded_internal_files_count": 7
   },
@@ -950,14 +949,25 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/structured_payload_field/field_drift_classifier_v5_wikimedia.py",
+      "bytes": 9715,
+      "sha256": "6d706d2d52601357849d0eed8112c24423ed82a6c198cc5e06c7f3b59bc47c0f",
+      "sha256_short": "6d706d2d",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T17:52:14+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/structured_payload_field/project_report.md",
-      "bytes": 14262,
-      "sha256": "b4647dbdccf9a789a241242c8dcff2369c7e10ea80b769107015222bc7af48f6",
-      "sha256_short": "b4647dbd",
+      "bytes": 14925,
+      "sha256": "bed96a5c1d6bfba1d3c0a369d6730759cb36127904c71a81a576f1ea62033828",
+      "sha256_short": "bed96a5c",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-20T16:23:57+08:00",
+      "last_modified_utc8": "2026-12-20T17:52:37+08:00",
       "verification_tier": "L2"
     },
     {
@@ -1016,6 +1026,17 @@
       "verification_tier": "L2"
     },
     {
+      "path": "artifacts/self_projects/structured_payload_field/v5_wikimedia_short_probe.py",
+      "bytes": 5281,
+      "sha256": "83de6c2cd0904c2ef90a59ae2d10de2d8fce881b636175e12234b2a89bdb46e7",
+      "sha256_short": "83de6c2c",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T17:52:22+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/structured_payload_field/v5_window_blocked_checkpoint_2026-12-20.md",
       "bytes": 4601,
       "sha256": "42eda06405da0a3d8cced62537fed98bc24f2fcda6a2c64218251ba2ad838d5f",
@@ -1035,7 +1056,18 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-20T16:23:51+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md",
+      "bytes": 6594,
+      "sha256": "763d3caa246d6670327230b7a7e30eae589cb64d02abe2fd1a379b77089c9485",
+      "sha256_short": "763d3caa",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-20T17:52:34+08:00",
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/tail_latency_binpack/STATUS.md",

@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `1307` (`1053` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `100` files (`51` byte-for-byte unmodified, `11` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `49` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2071545 · f2cd7e` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `1327` (`1069` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `103` files (`53` byte-for-byte unmodified, `11` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `50` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `drand #6744312 · c81483` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -117,14 +117,17 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/structured_payload_field/classifier_v3_same_type_2026-12-20.md`](artifacts/self_projects/structured_payload_field/classifier_v3_same_type_2026-12-20.md) | 5,270 | `39c39d85` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/field_drift_classifier.py`](artifacts/self_projects/structured_payload_field/field_drift_classifier.py) | 6,263 | `ce69161f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/field_drift_classifier_v4.py`](artifacts/self_projects/structured_payload_field/field_drift_classifier_v4.py) | 8,686 | `c55f57e9` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/structured_payload_field/project_report.md`](artifacts/self_projects/structured_payload_field/project_report.md) | 14,262 | `b4647dbd` | Redacted IDs | L2 |
+| [`artifacts/self_projects/structured_payload_field/field_drift_classifier_v5_wikimedia.py`](artifacts/self_projects/structured_payload_field/field_drift_classifier_v5_wikimedia.py) | 9,715 | `6d706d2d` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/structured_payload_field/project_report.md`](artifacts/self_projects/structured_payload_field/project_report.md) | 14,925 | `bed96a5c` | Redacted IDs | L2 |
 | [`artifacts/self_projects/structured_payload_field/v3_type_clash_probe.py`](artifacts/self_projects/structured_payload_field/v3_type_clash_probe.py) | 990 | `5795ba3d` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/structured_payload_field/v4_deep_kind_probe.py`](artifacts/self_projects/structured_payload_field/v4_deep_kind_probe.py) | 7,681 | `4e5791fc` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v4_deep_kind_probe_short.py`](artifacts/self_projects/structured_payload_field/v4_deep_kind_probe_short.py) | 4,868 | `9f599382` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v4_v3_regression_probe.py`](artifacts/self_projects/structured_payload_field/v4_v3_regression_probe.py) | 5,344 | `8bbb6165` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v4_verification_closed_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v4_verification_closed_2026-12-20.md) | 4,567 | `90c162da` | Redacted IDs | L2 |
+| [`artifacts/self_projects/structured_payload_field/v5_wikimedia_short_probe.py`](artifacts/self_projects/structured_payload_field/v5_wikimedia_short_probe.py) | 5,281 | `83de6c2c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v5_window_blocked_checkpoint_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v5_window_blocked_checkpoint_2026-12-20.md) | 4,601 | `42eda064` | Redacted IDs | L2 |
-| [`artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md) | 9,151 | `3e70f707` | Redacted IDs | L1 |
+| [`artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md) | 9,151 | `3e70f707` | Redacted IDs | L2 |
+| [`artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md) | 6,594 | `763d3caa` | Redacted IDs | L2 |
 | [`artifacts/self_projects/tail_latency_binpack/STATUS.md`](artifacts/self_projects/tail_latency_binpack/STATUS.md) | 3,415 | `13c467b8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py`](artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py) | 7,900 | `dadc1e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_runner.html`](artifacts/self_projects/tail_latency_binpack/sim_runner.html) | 4,632 | `4ebedcbe` | Yes (byte-exact) | L1 |
