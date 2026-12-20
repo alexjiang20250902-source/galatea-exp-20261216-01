@@ -49,6 +49,7 @@
 | 通道 | 结果 |
 |---|---|
 | public_web_fetch（直连/jina/allorigins 镜像、components.json、incidents.json） | ❌ `public_sandbox_rate_limited:global_window_cap`（近 1h 累计 11 次，全局窗口封顶）招不再重试 |
+| public_web_fetch(status.openai.com/api/v2/components.json，07:4x 冷却间隙) | ⚠️ **成功 1 次即回 1800 字符**（bytes=7318 / text_len=1800 / sha a04cf7c3…）：见 notes/status_components_json_partial_receipt_2026-12-21.md。前 3 条为纯叶形态（7 键，无 group 字段）；紧随的 incidents.json、uptime.json 立刻 `host_cooldown` |
 | eye.interactive_probe（本地 probe_components_fetch.html） | ❌ `playwright_probe_failed: BrowserType.launch Executable doesn't exist`（浏览器内核缺失，非网络问题，**本环境眼通道永久不可用**） |
 | public_web_search | ✅ 可达但只覆盖 Wikipedia/Crossref/arXiv/HN，无 Statuspage 数据 |
 | sandbox_tool | ✅ 可达，线索池 0 条 |
