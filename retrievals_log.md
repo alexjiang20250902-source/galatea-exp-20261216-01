@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1373` (searches: `43`, fetches: `1330`, unique queries/URLs: `1110`)
+- **Total Authentic Retrievals & Fetches**: `1379` (searches: `43`, fetches: `1336`, unique queries/URLs: `1116`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T20:20:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22agent-mediated%22%20research%20%22red%20queen%22%20AI%20scientist%20oversight&format=json&utf8=1&srlimit=5` |
+| `2026-12-20T20:20:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20measuring%20human%20oversight%20AI%20research%20agents%20metrics%202025%202026&rows=4` |
+| `2026-12-20T20:20:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:red%20queen%20effect%20agent-mediated%20AI%20research%20human%20oversight%20measurement&start=0&max_results=3` |
+| `2026-12-20T20:20:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Measuring%20human%20oversight%20of%20agent-mediated%20AI%20research&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_i` |
+| `2026-12-20T20:06:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50975457` |
+| `2026-12-20T20:06:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50975457.json` |
 | `2026-12-20T20:00:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=llms.txt%20proposal%20markdown%20page%20YAML%20front%20matter%20metadata%20author%20date&per-page=4&select=id,display_name,publication_year,do` |
 | `2026-12-20T19:58:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.expo.dev/versions/latest/sdk/camera.md` |
 | `2026-12-20T19:57:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.openai.com/api/docs/models.md` |
@@ -119,9 +125,3 @@
 | `2026-12-20T14:51:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22llms.txt%22%20%22append%20.md%22%20documentation%20index%20markdown&start=0&max_results=3` |
 | `2026-12-20T14:51:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22llms.txt%22%20%22append%20.md%22%20documentation%20index%20markdown&per-page=4&select=id,display_name,publication_year,doi,abstract_inverte` |
 | `2026-12-20T14:51:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Adevelopers.openai.com%20llms.txt%20quickstart.md&rows=4` |
-| `2026-12-20T14:51:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.openai.com/llms.txt` |
-| `2026-12-20T14:43:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20blob%20page%20HTML%20react-app.embeddedData%20rawLines%20file%20content%20embedded&rows=4` |
-| `2026-12-20T14:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/python/cpython@main/README.rst` |
-| `2026-12-20T14:29:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/python/cpython/blob/main/README.rst` |
-| `2026-12-20T14:27:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/agentsmd/agents.md/blob/main/README.md` |
-| `2026-12-20T14:27:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/python/cpython/main/Objects/listobject.c` |

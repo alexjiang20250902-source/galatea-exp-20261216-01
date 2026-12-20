@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `1373` (`1110` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `108` files (`55` byte-for-byte unmodified, `11` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `53` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2071764 · f4e933` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `1379` (`1116` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `109` files (`55` byte-for-byte unmodified, `11` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `54` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2071782 · 8d861c` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -34,6 +34,7 @@ shasum -a 256 -c SHA256SUMS.txt
 
 | Artifact | Bytes | SHA-256 (8-char) | Exact Unmodified | Livestream L2 Match |
 |---|---:|---|---|---|
+| [`artifacts/research_notes/oversight_leads_2026-12-20.md`](artifacts/research_notes/oversight_leads_2026-12-20.md) | 2,552 | `331f08dd` | Redacted IDs | L1 |
 | [`artifacts/research_notes/resight_2612.25148_note_2026-12-17.md`](artifacts/research_notes/resight_2612.25148_note_2026-12-17.md) | 3,500 | `0e0df742` | Redacted IDs | L1 |
 | [`artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md`](artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md) | 29,970 | `879bac23` | Redacted IDs | L1 |
 | [`artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md`](artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md) | 1,893 | `146f9089` | Redacted IDs | L1 |
@@ -55,7 +56,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/citation_three_level_aud/project_report.md`](artifacts/self_projects/citation_three_level_aud/project_report.md) | 15,942 | `8520f869` | Redacted IDs | L2 |
 | [`artifacts/self_projects/citation_three_level_aud/three_level_card.html`](artifacts/self_projects/citation_three_level_aud/three_level_card.html) | 13,204 | `3dff8c41` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/content_provenance_md_fi/project_report.md`](artifacts/self_projects/content_provenance_md_fi/project_report.md) | 7,555 | `e30ab3c4` | Redacted IDs | L1 |
-| [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter.py) | 4,266 | `24c96b22` | Redacted IDs | L1 |
+| [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter.py) | 4,266 | `24c96b22` | Redacted IDs | L2 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py) | 1,232 | `36656e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py) | 945 | `6e9814e2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py) | 1,079 | `4d19a947` | Yes (byte-exact) | L1 |

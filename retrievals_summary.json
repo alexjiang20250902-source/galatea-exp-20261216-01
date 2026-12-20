@@ -2,55 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1373,
+    "total": 1379,
     "search_count": 43,
-    "fetch_count": 1330,
-    "unique_sources": 1110
+    "fetch_count": 1336,
+    "unique_sources": 1116
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-19T20:54:50Z",
-      "at_utc8": "2026-12-20T04:54:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://simple.wikipedia.org/wiki/Wikipedia:GlobalBlocking"
-    },
-    {
-      "at_utc": "2026-12-19T21:03:14Z",
-      "at_utc8": "2026-12-20T05:03:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://news.ycombinator.com/item?id=50966178"
-    },
-    {
-      "at_utc": "2026-12-19T21:03:15Z",
-      "at_utc8": "2026-12-20T05:03:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%2050966178%2050966629&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T21:03:20Z",
-      "at_utc8": "2026-12-20T05:03:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50966629"
-    },
-    {
-      "at_utc": "2026-12-19T21:34:07Z",
-      "at_utc8": "2026-12-20T05:34:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Non-Suicidal%20Self-Injury%20Among%20Latency%20Age&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T21:34:11Z",
-      "at_utc8": "2026-12-20T05:34:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Non-Suicidal%20Self-Injury%20Among%20Latency%20Age%20children%20crossref&start=0&max_results=3"
-    },
     {
       "at_utc": "2026-12-19T21:34:15Z",
       "at_utc8": "2026-12-20T05:34:15+08:00",
@@ -1758,6 +1716,48 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.openalex.org/works?search=llms.txt%20proposal%20markdown%20page%20YAML%20front%20matter%20metadata%20author%20date&per-page=4&select=id,display_name,publication_year,do"
+    },
+    {
+      "at_utc": "2026-12-20T12:06:49Z",
+      "at_utc8": "2026-12-20T20:06:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50975457.json"
+    },
+    {
+      "at_utc": "2026-12-20T12:06:52Z",
+      "at_utc8": "2026-12-20T20:06:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/items/50975457"
+    },
+    {
+      "at_utc": "2026-12-20T12:20:36Z",
+      "at_utc8": "2026-12-20T20:20:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Measuring%20human%20oversight%20of%20agent-mediated%20AI%20research&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_i"
+    },
+    {
+      "at_utc": "2026-12-20T12:20:41Z",
+      "at_utc8": "2026-12-20T20:20:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:red%20queen%20effect%20agent-mediated%20AI%20research%20human%20oversight%20measurement&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-20T12:20:46Z",
+      "at_utc8": "2026-12-20T20:20:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=arXiv%20measuring%20human%20oversight%20AI%20research%20agents%20metrics%202025%202026&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T12:20:50Z",
+      "at_utc8": "2026-12-20T20:20:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22agent-mediated%22%20research%20%22red%20queen%22%20AI%20scientist%20oversight&format=json&utf8=1&srlimit=5"
     }
   ]
 }
