@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1225` (searches: `43`, fetches: `1182`, unique queries/URLs: `977`)
+- **Total Authentic Retrievals & Fetches**: `1228` (searches: `43`, fetches: `1185`, unique queries/URLs: `980`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T14:07:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Data%20Model%20%26%20Dictionary%22%20Wikimedia%20Enterprise%20structured%20contents&rows=4` |
+| `2026-12-20T14:06:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=site%3Aenterprise.wikimedia.com+%22Data+Model%22+dictionary` |
+| `2026-12-20T14:06:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/blog/structured-contents-article-images-and-lists/` |
 | `2026-12-20T14:05:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20structured%20contents%20payload%20fields%20%22wikitext%22%20%22sections%22%20%22infobox%22%20JSON%20schema%20docs&rows` |
 | `2026-12-20T14:04:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=site%3Aenterprise.wikimedia.com%20%22Data%20Model%22%20dictionary&hitsPerPage=5` |
 | `2026-12-20T14:04:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=site%3Aenterprise.wikimedia.com%20%22Data%20Model%22%20dictionary&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_ind` |
@@ -122,6 +125,3 @@
 | `2026-12-20T05:03:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%2050966178%2050966629&rows=4` |
 | `2026-12-20T05:03:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50966178` |
 | `2026-12-20T04:54:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://simple.wikipedia.org/wiki/Wikipedia:GlobalBlocking` |
-| `2026-12-20T03:56:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Global_blocks&action=raw` |
-| `2026-12-20T03:56:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Wikipedia:Appealing_a_block&action=raw` |
-| `2026-12-20T03:56:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Meta%20Wikimedia%20global%20blocks%20stewards%20open%20proxy%20appeal&start=0&max_results=3` |

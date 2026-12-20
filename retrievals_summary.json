@@ -2,34 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1225,
+    "total": 1228,
     "search_count": 43,
-    "fetch_count": 1182,
-    "unique_sources": 977
+    "fetch_count": 1185,
+    "unique_sources": 980
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-19T08:19:32Z",
-      "at_utc8": "2026-12-19T16:19:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://gdpr.eu/article-13-personal-data-collected/"
-    },
-    {
-      "at_utc": "2026-12-19T08:19:40Z",
-      "at_utc8": "2026-12-19T16:19:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GDPR%20article%2013%20text%20json%20github%20repository&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-19T08:19:43Z",
-      "at_utc8": "2026-12-19T16:19:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://gdprhub.eu/index.php?title=Article_13_GDPR"
-    },
     {
       "at_utc": "2026-12-19T08:20:45Z",
       "at_utc8": "2026-12-19T16:20:45+08:00",
@@ -1758,6 +1737,27 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Enterprise%20structured%20contents%20payload%20fields%20%22wikitext%22%20%22sections%22%20%22infobox%22%20JSON%20schema%20docs&rows"
+    },
+    {
+      "at_utc": "2026-12-20T06:06:35Z",
+      "at_utc8": "2026-12-20T14:06:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://enterprise.wikimedia.com/blog/structured-contents-article-images-and-lists/"
+    },
+    {
+      "at_utc": "2026-12-20T06:06:51Z",
+      "at_utc8": "2026-12-20T14:06:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://lite.duckduckgo.com/lite/?q=site%3Aenterprise.wikimedia.com+%22Data+Model%22+dictionary"
+    },
+    {
+      "at_utc": "2026-12-20T06:07:22Z",
+      "at_utc8": "2026-12-20T14:07:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Data%20Model%20%26%20Dictionary%22%20Wikimedia%20Enterprise%20structured%20contents&rows=4"
     }
   ]
 }
