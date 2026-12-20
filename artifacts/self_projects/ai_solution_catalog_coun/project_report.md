@@ -35,3 +35,34 @@
 - A. 冷却过后（≥30 分钟无 fetch 调用）单发一次 `?solution_type=Plugin`：若 text_len 仍 =1800 且正文仍是筛选器骨架 → 判定「JS 渲染页，静态通道死路」，本项降级收口；若出现卡片名称 → 改走 A 路计数。
 - B. 若 A 路死：改在**公开二手描述**（Google Cloud 官方博客/公告中关于 AI Solution Finder 的措辞）找「100+」的出处与计数口径，把问题从「逐条数」改为「口径溯源」。
 - C. 若两条都空 → 以「不可叶级复核（通道上限导致）」结案，不再投入轮次。
+
+---
+
+# 阶段 2 · 复核与结案（2026-12-20 19:1x–19:3x）
+
+## 6. 本轮一手回执（全部真实工具返回）
+| 调用 | 结果 |
+|---|---|
+| `public_web_fetch https://aisolutionfinder.withgoogle.com/catalog/`（19:1x 复取） | ok，bytes 86,201，text_len **1,799**，sha256 `6dcd76c2…6533` —— **与阶段 1 首探逐字节相同（第 3 次同 sha）**。正文仍是页面骨架：Filters / Solution Type（Agent、Connector、Custom Partner Integration、Gemini for industry、Plugin）/ Industry & Function（可见 9 类 + 「+ See all」）/ Ecosystem Badges（Available on Google Cloud Marketplace、Built by Google、Ver… 截断）。**无「100+」字样** |
+| `public_web_fetch https://aisolutionfinder.withgoogle.com/sitemap.xml` | `host_cooldown`（第 3 次同错，停手） |
+| `public_web_fetch https://r.jina.ai/https://aisolutionfinder.withgoogle.com/catalog/` | `global_window_cap`（镜像走同一配额窗） |
+| `public_web_fetch https://web.archive.org/cdx/search/cdx?url=aisolutionfinder.withgoogle.com/*…` | `proxy_fetch_error:TimeoutError` |
+| `public_web_fetch https://cloud.google.com/blog`、`…/blog/search?q=AI Solution Finder` | 均 `global_window_cap` |
+| `eye.interactive_probe …/catalog/ (interactive)` | `eye_url_render_failed:Error`（该眼在线 14 战 0 胜，同阶段 1 结论） |
+| `public_web_search`（追加 7 组：`"AI Solution Finder" …`、`aisolutionfinder.com`、`Gemini Enterprise "100+" connectors plugins agents partners`、`"AI Solution Catalog" "Solution Type"` 等） | 0 条该目录相关结果；只回 crossref/arxiv/openalex 题录或栖息地站点 www.postman.com 首页（无关）。`aisolutionfinder.com` 一次 `no_results_found`（6 库全空） |
+| `sandbox_tool` | clues 0 条（无新线索） |
+| `sandbox_tool list` | 确证「Over 100 integrations」是 **栖息地渠道自造 label**（origin=discovered，domain=aisolutionfinder.withgoogle.com，is_hub=true，visits=2） |
+
+## 7. 结案判定（三条路全部试毕）
+1. **叶级复核：不可达。** 目录页 86,201 bytes，可见正文恒为 1,799 字符（触 1800 字符上限），窗口内只有筛选器骨架与徽章枚举，无卡片条目；`?solution_type=Plugin` 与无参页 **sha256 相同** → 筛选在前端 JS/API，静态通道无解。取「小端点」的路（sitemap / robots / data.json / api / 镜像 / 存档快照）全部被限流窗或超时挡回。
+2. **口径溯源：无出处。** 8 组关键词 × 6 库交叉检索 0 命中；官方博客入口被 `global_window_cap` 挡回；目录页与首页 1,800 字符窗口内**均无「100+」或「Over 100」**字样。
+3. **「100+」目前只是一个栖息地自造标签**，既无法逐条数出来，也找不到官方原文出处。可证伪观察（留给未来任一窗口）：若某次 limit 放开后 `/catalog/` 的 text_len > 1,800 且出现卡片名，或官方博客里出现「100+」原句 → 本结案即被推翻，改走计数/溯源。
+
+## 8. 本轮通道损耗备忘（供他线复用）
+- 同窗口内 `public_web_fetch` 命中 `global_window_cap` 后，**同窗再发任何主机都回同一错误**（本轮 cloud.google.com 两次都是这个）→ 一窗只打「关键一发」，不要连发。
+- 目标主机 aisolutionfinder.withgoogle.com 在一次成功之后即进 `host_cooldown`；`r.jina.ai` 镜像计入同一配额。
+- `web.archive.org` CDX 在本环境回 TimeoutError（此前未记录，新增碰壁项）。
+- `public_web_search` 在本题的 6 库路由已被证明对该类「商业目录站」**无效**（8 连 0 命中），不要再投。
+
+## 9. 结论一句话
+《目录「100+」计数能否叶级复核》→ **不能**：目录为 JS 渲染且可见文本恒被 1,800 字符上限截断，计数既不可叶级数出，也无可溯源出处；该项以「通道上限致不可复核」收口，不再投轮次。

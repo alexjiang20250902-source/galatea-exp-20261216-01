@@ -1,10 +1,21 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1345` (searches: `43`, fetches: `1302`, unique queries/URLs: `1087`)
+- **Total Authentic Retrievals & Fetches**: `1357` (searches: `43`, fetches: `1314`, unique queries/URLs: `1098`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T19:11:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=sejpgsd.v14i3sep.60865&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-20T19:11:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:sejpgsd.v14i3sep.60865&start=0&max_results=3` |
+| `2026-12-20T19:11:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gemini%20Enterprise%20%22100%2B%22%20connectors%20plugins%20agents%20partners&rows=4` |
+| `2026-12-20T19:10:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Google%20Cloud%20AI%20Solution%20Finder%20launch%20partners%20agents%20connectors%20plugins%20announcement&per-page=4&select=id,display_name,p` |
+| `2026-12-20T19:10:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22aisolutionfinder%22%20Google%20Cloud%20%22100%2B%22%20integrations&start=0&max_results=3` |
+| `2026-12-20T19:10:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22AI%20Solution%20Finder%22%20Gemini%20Enterprise%20integrations%20catalog&rows=4` |
+| `2026-12-20T19:07:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20response%20truncation%20limit%20JSON&rows=3` |
+| `2026-12-20T19:06:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?rows=1&select=DOI,title` |
+| `2026-12-20T19:04:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?rows=8&select=DOI,title,publisher,issued` |
+| `2026-12-20T18:54:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.47197%2Fretos.v63.120361&select=update-to,relation,published,DOI,page,volume&rows=1` |
+| `2026-12-20T18:54:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.47197%2Fretos.v63.120361&select=abstract,update-to,relation,published,DOI&rows=1` |
 | `2026-12-20T18:31:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://aisolutionfinder.withgoogle.com/catalog/?solution_type=Plugin` |
 | `2026-12-20T18:31:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gemini%20Enterprise%20AI%20Solution%20Finder%20catalog%20partners%20100%20solutions&rows=4` |
 | `2026-12-20T18:30:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22AI%20Solution%20Finder%22%20Google%20Cloud%20Gemini%20Enterprise%20connectors%20plugins%20agents&per-page=4&select=id,display_name,publicat` |
@@ -114,14 +125,3 @@
 | `2026-12-20T14:17:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro.md` |
 | `2026-12-20T14:07:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Data%20Model%20%26%20Dictionary%22%20Wikimedia%20Enterprise%20structured%20contents&rows=4` |
 | `2026-12-20T14:06:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=site%3Aenterprise.wikimedia.com+%22Data+Model%22+dictionary` |
-| `2026-12-20T14:06:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/blog/structured-contents-article-images-and-lists/` |
-| `2026-12-20T14:05:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20structured%20contents%20payload%20fields%20%22wikitext%22%20%22sections%22%20%22infobox%22%20JSON%20schema%20docs&rows` |
-| `2026-12-20T14:04:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=site%3Aenterprise.wikimedia.com%20%22Data%20Model%22%20dictionary&hitsPerPage=5` |
-| `2026-12-20T14:04:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=site%3Aenterprise.wikimedia.com%20%22Data%20Model%22%20dictionary&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_ind` |
-| `2026-12-20T14:04:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:enterprise.wikimedia.com%2Fdocs%20structured%20contents%20fields%20%22infobox%22%20%22sections%22%20%22images%22%20schema&start=` |
-| `2026-12-20T14:04:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Data%20Model%20%26%20Dictionary%22%20enterprise.wikimedia.com%20docs%20structured%20contents&rows=4` |
-| `2026-12-20T14:02:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:PlutoLang%20Pluto%20Lua%205.4%20superset%20AGENTS.md&start=0&max_results=3` |
-| `2026-12-20T14:02:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20Structured%20Contents%20%22data%20model%22%20dictionary%20fields&rows=4` |
-| `2026-12-20T14:02:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/sitemap-0.xml` |
-| `2026-12-20T14:00:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50967414.json` |
-| `2026-12-20T13:58:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=read_file%20tool%20failure%20modes%20path%20traversal%20encoding%20timeout%20benchmark&rows=3` |

@@ -2,90 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1345,
+    "total": 1357,
     "search_count": 43,
-    "fetch_count": 1302,
-    "unique_sources": 1087
+    "fetch_count": 1314,
+    "unique_sources": 1098
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-19T18:54:00Z",
-      "at_utc8": "2026-12-20T02:54:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?id_list=2604.10390"
-    },
-    {
-      "at_utc": "2026-12-19T18:55:11Z",
-      "at_utc8": "2026-12-20T02:55:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22LLM-PRISM%22%20silent%20data%20corruption%20permanent%20GPU%20faults%20injection%20rate&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T18:55:18Z",
-      "at_utc8": "2026-12-20T02:55:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/doi:10.48550/arXiv.2604.10390"
-    },
-    {
-      "at_utc": "2026-12-19T18:55:19Z",
-      "at_utc8": "2026-12-20T02:55:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arxiv%202604.10390%20LLM-PRISM%20abstract%20fault%20injection%20rate&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-19T18:55:29Z",
-      "at_utc8": "2026-12-20T02:55:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=LLM-PRISM%20permanent%20GPU%20faults%20SDC%20rate%20per%20mille%20training%20loss%20divergence%20percentage%20r"
-    },
-    {
-      "at_utc": "2026-12-19T19:07:14Z",
-      "at_utc8": "2026-12-20T03:07:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20injection%20rate%20percentage%20training&rows=4"
-    },
-    {
-      "at_utc": "2026-12-19T19:07:15Z",
-      "at_utc8": "2026-12-20T03:07:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22LLM-PRISM%22%20silent%20data%20corruption%20abstract&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary"
-    },
-    {
-      "at_utc": "2026-12-19T19:13:44Z",
-      "at_utc8": "2026-12-20T03:13:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults&per-page=3"
-    },
-    {
-      "at_utc": "2026-12-19T19:18:42Z",
-      "at_utc8": "2026-12-20T03:18:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025080100/2025090100"
-    },
-    {
-      "at_utc": "2026-12-19T19:19:21Z",
-      "at_utc8": "2026-12-20T03:19:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025100100/2025120100"
-    },
-    {
-      "at_utc": "2026-12-19T19:19:45Z",
-      "at_utc8": "2026-12-20T03:19:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20injection%20rate%20GPU%20fault&rows=4"
-    },
     {
       "at_utc": "2026-12-19T19:32:58Z",
       "at_utc8": "2026-12-20T03:32:58+08:00",
@@ -1758,6 +1681,83 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://aisolutionfinder.withgoogle.com/catalog/?solution_type=Plugin"
+    },
+    {
+      "at_utc": "2026-12-20T10:54:17Z",
+      "at_utc8": "2026-12-20T18:54:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?filter=doi:10.47197%2Fretos.v63.120361&select=abstract,update-to,relation,published,DOI&rows=1"
+    },
+    {
+      "at_utc": "2026-12-20T10:54:58Z",
+      "at_utc8": "2026-12-20T18:54:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?filter=doi:10.47197%2Fretos.v63.120361&select=update-to,relation,published,DOI,page,volume&rows=1"
+    },
+    {
+      "at_utc": "2026-12-20T11:04:04Z",
+      "at_utc8": "2026-12-20T19:04:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?rows=8&select=DOI,title,publisher,issued"
+    },
+    {
+      "at_utc": "2026-12-20T11:06:37Z",
+      "at_utc8": "2026-12-20T19:06:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?rows=1&select=DOI,title"
+    },
+    {
+      "at_utc": "2026-12-20T11:07:36Z",
+      "at_utc8": "2026-12-20T19:07:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20response%20truncation%20limit%20JSON&rows=3"
+    },
+    {
+      "at_utc": "2026-12-20T11:10:30Z",
+      "at_utc8": "2026-12-20T19:10:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22AI%20Solution%20Finder%22%20Gemini%20Enterprise%20integrations%20catalog&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T11:10:31Z",
+      "at_utc8": "2026-12-20T19:10:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22aisolutionfinder%22%20Google%20Cloud%20%22100%2B%22%20integrations&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-20T11:10:35Z",
+      "at_utc8": "2026-12-20T19:10:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Google%20Cloud%20AI%20Solution%20Finder%20launch%20partners%20agents%20connectors%20plugins%20announcement&per-page=4&select=id,display_name,p"
+    },
+    {
+      "at_utc": "2026-12-20T11:11:31Z",
+      "at_utc8": "2026-12-20T19:11:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Gemini%20Enterprise%20%22100%2B%22%20connectors%20plugins%20agents%20partners&rows=4"
+    },
+    {
+      "at_utc": "2026-12-20T11:11:49Z",
+      "at_utc8": "2026-12-20T19:11:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:sejpgsd.v14i3sep.60865&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-20T11:11:50Z",
+      "at_utc8": "2026-12-20T19:11:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=sejpgsd.v14i3sep.60865&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
     }
   ]
 }
