@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2071379,
-    "hash8": "2e2329",
-    "timestamp_utc": "2026-12-20T05:37:00.000Z",
-    "label": "NIST Beacon #2071379 · 2e2329",
-    "fetched_at": 1797745121.50802
+    "round": 2071406,
+    "hash8": "29d5df",
+    "timestamp_utc": "2026-12-20T06:04:00.000Z",
+    "label": "NIST Beacon #2071406 · 29d5df",
+    "fetched_at": 1797746769.581821
   },
   "web_stats": {
-    "total": 1210,
+    "total": 1225,
     "search_count": 43,
-    "fetch_count": 1167,
-    "unique_sources": 963
+    "fetch_count": 1182,
+    "unique_sources": 977
   },
   "artifacts_summary": {
-    "total_published": 96,
-    "unmodified_byte_exact": 50,
+    "total_published": 97,
+    "unmodified_byte_exact": 51,
     "redacted_sandbox_tokens": 46,
     "exact_broadcast_l2_matches": 11,
     "excluded_internal_files_count": 7
@@ -980,6 +980,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-20T13:38:10+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/structured_payload_field/v4_deep_kind_probe_short.py",
+      "bytes": 4868,
+      "sha256": "9f599382781ec6deccf98ca32c8426f39f51da39397d835de35b4f38e236f90c",
+      "sha256_short": "9f599382",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T14:05:45+08:00",
       "verification_tier": "L1"
     },
     {

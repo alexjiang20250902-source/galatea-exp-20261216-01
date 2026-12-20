@@ -1,10 +1,24 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1210` (searches: `43`, fetches: `1167`, unique queries/URLs: `963`)
+- **Total Authentic Retrievals & Fetches**: `1225` (searches: `43`, fetches: `1182`, unique queries/URLs: `977`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T14:05:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20structured%20contents%20payload%20fields%20%22wikitext%22%20%22sections%22%20%22infobox%22%20JSON%20schema%20docs&rows` |
+| `2026-12-20T14:04:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=site%3Aenterprise.wikimedia.com%20%22Data%20Model%22%20dictionary&hitsPerPage=5` |
+| `2026-12-20T14:04:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=site%3Aenterprise.wikimedia.com%20%22Data%20Model%22%20dictionary&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_ind` |
+| `2026-12-20T14:04:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:enterprise.wikimedia.com%2Fdocs%20structured%20contents%20fields%20%22infobox%22%20%22sections%22%20%22images%22%20schema&start=` |
+| `2026-12-20T14:04:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Data%20Model%20%26%20Dictionary%22%20enterprise.wikimedia.com%20docs%20structured%20contents&rows=4` |
+| `2026-12-20T14:02:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:PlutoLang%20Pluto%20Lua%205.4%20superset%20AGENTS.md&start=0&max_results=3` |
+| `2026-12-20T14:02:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Enterprise%20Structured%20Contents%20%22data%20model%22%20dictionary%20fields&rows=4` |
+| `2026-12-20T14:02:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://enterprise.wikimedia.com/sitemap-0.xml` |
+| `2026-12-20T14:00:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50967414.json` |
+| `2026-12-20T13:58:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=read_file%20tool%20failure%20modes%20path%20traversal%20encoding%20timeout%20benchmark&rows=3` |
+| `2026-12-20T13:48:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22AGENTS.md%22+nearest+file+precedence+nested+monorepo` |
+| `2026-12-20T13:48:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/agentsmd/agents.md@main/AGENTS.md` |
+| `2026-12-20T13:48:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AGENTS.md%20nested%20closest%20precedence%20closest%20AGENTS.md%20takes%20precedence%20monorepo&rows=4` |
+| `2026-12-20T13:48:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/agentsmd/agents.md@main?structure=flat` |
 | `2026-12-20T13:29:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://enterprise.wikimedia.com/sitemap-0.xml` |
 | `2026-12-20T13:25:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=enterprise.wikimedia.com/docs/data-model-dictionary/` |
 | `2026-12-20T13:25:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=parse&page=Wikimedia_Enterprise/Updates&prop=wikitext&format=json&formatversion=2&section=1` |
@@ -111,17 +125,3 @@
 | `2026-12-20T03:56:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Global_blocks&action=raw` |
 | `2026-12-20T03:56:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Wikipedia:Appealing_a_block&action=raw` |
 | `2026-12-20T03:56:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Meta%20Wikimedia%20global%20blocks%20stewards%20open%20proxy%20appeal&start=0&max_results=3` |
-| `2026-12-20T03:56:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia%20appealing%20a%20block%20UTRS%20unblock%20request&rows=4` |
-| `2026-12-20T03:48:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GlobalBlocking%20extension%20MediaWiki%20global%20block%20IP%20address%20anonymous%20users&per-page=4&select=id,display_name,publication_year,` |
-| `2026-12-20T03:48:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/wiki/Extension:GlobalBlocking` |
-| `2026-12-20T03:48:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GlobalBlocking%20MediaWiki%20extension%20global%20block%20open%20proxy%20stewards&rows=4` |
-| `2026-12-20T03:48:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Global_blocks` |
-| `2026-12-20T03:36:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20search%20API%20failure%20rate%20timeout%20parsing%20retry&rows=3` |
-| `2026-12-20T03:33:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.24114%2Fbhs.v0i81th38.2491%20analytic%20synthetic%20distinction&format=json&utf8=1&srlimit=5` |
-| `2026-12-20T03:33:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.24114%2Fbhs.v0i81th38.2491%20analytic%20synthetic%20distinction&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_in` |
-| `2026-12-20T03:32:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22A%20Discussion%20on%20the%20Analytic%20and%20Synthetic%20Distinction%22%20crossref%20philosophy%20paper&rows=4` |
-| `2026-12-20T03:19:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20injection%20rate%20GPU%20fault&rows=4` |
-| `2026-12-20T03:19:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025100100/2025120100` |
-| `2026-12-20T03:18:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025080100/2025090100` |
-| `2026-12-20T03:13:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults&per-page=3` |
-| `2026-12-20T03:07:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22LLM-PRISM%22%20silent%20data%20corruption%20abstract&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary` |
