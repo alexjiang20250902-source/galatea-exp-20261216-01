@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1453` (searches: `43`, fetches: `1410`, unique queries/URLs: `1176`)
+- **Total Authentic Retrievals & Fetches**: `1459` (searches: `43`, fetches: `1416`, unique queries/URLs: `1182`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T07:34:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Hacker_News` |
+| `2026-12-21T07:34:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Lee%20Jin-woo%20exam%20results%20AI%20cheating%20suspicions%20found%20dead%20BBC&rows=4` |
+| `2026-12-21T07:33:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Lee%20Jin-woo%20exam%20results%20AI%20cheating%20South%20Korea%20found%20dead&rows=4` |
+| `2026-12-21T07:33:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261220153910id_/https://www.bbc.com/news/articles/cwgklldrp8lko` |
+| `2026-12-21T07:32:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://statusgator.com/services/openai` |
+| `2026-12-21T07:32:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://status-openai-com.translate.goog/api/v2/incidents.json?_x_tr_sl=en&_x_tr_tl=zh-CN` |
 | `2026-12-21T07:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://status-openai-com.translate.goog/uptime?_x_tr_sl=en&_x_tr_tl=zh-CN&_x_tr_hl=en` |
 | `2026-12-21T07:31:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/api/v2/components.json` |
 | `2026-12-21T07:29:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20Status%20components%20list%20Chat%20Completions%20Responses%20Agents%20Decisions%20Fine-tuning%20Embeddings%20Images%20Batch%20Audio&r` |
@@ -119,9 +125,3 @@
 | `2026-12-20T17:19:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Deployment%20Safety%20Hub%22%20OpenAI%20system%20card%20GPT-6.3%20Astra&rows=4` |
 | `2026-12-20T17:06:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Capacity%E2%80%93Demand&rows=4` |
 | `2026-12-20T17:06:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Supply%20Demand%20Capacity%20Demand%20new%20paper%20crossref&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
-| `2026-12-20T17:06:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=From%20Supply%20Demand%20to%20Capacity%20Demand%20how%20the&format=json&utf8=1&srlimit=5` |
-| `2026-12-20T17:06:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:From%20Supply%E2%80%93Demand%20to%20Capacity%E2%80%93Demand&start=0&max_results=3` |
-| `2026-12-20T17:00:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=authorship%20attribution%20LLM%20generated%20decisions%20identifying%20which%20model%20or%20agent%20produced%20` |
-| `2026-12-20T17:00:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:AI%20control%20evaluation%20monitor%20agent%20trajectory%20audit%20log%20quantify%20oversight%20LLM%20agent&start=0&max_results=` |
-| `2026-12-20T17:00:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=identifying%20AI%20agent%20design%20decisions%20study%20evaluation%20%22agent%20design%22%20researcher&per-page=4&select=id,display_name,publi` |
-| `2026-12-20T17:00:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20researchers%20identify%20whether%20text%20written%20by%20AI%20agent%20design%20choices%20study&rows=4` |
