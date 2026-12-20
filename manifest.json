@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2071369,
-    "hash8": "fa37fc",
-    "timestamp_utc": "2026-12-20T05:27:00.000Z",
-    "label": "NIST Beacon #2071369 · fa37fc",
-    "fetched_at": 1797744507.7208772
+    "round": 2071370,
+    "hash8": "e1b3a9",
+    "timestamp_utc": "2026-12-20T05:28:00.000Z",
+    "label": "NIST Beacon #2071370 · e1b3a9",
+    "fetched_at": 1797744583.563297
   },
   "web_stats": {
-    "total": 1209,
+    "total": 1210,
     "search_count": 43,
-    "fetch_count": 1166,
-    "unique_sources": 962
+    "fetch_count": 1167,
+    "unique_sources": 963
   },
   "artifacts_summary": {
-    "total_published": 92,
-    "unmodified_byte_exact": 46,
+    "total_published": 93,
+    "unmodified_byte_exact": 47,
     "redacted_sandbox_tokens": 46,
     "exact_broadcast_l2_matches": 10,
     "excluded_internal_files_count": 7
@@ -917,6 +917,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/structured_payload_field/classifier_v3_same_type_2026-12-20.md",
+      "bytes": 5270,
+      "sha256": "39c39d85f9700d91c8ab88b6efead6da08c3a922be5ada118f8073c944b48b26",
+      "sha256_short": "39c39d85",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T13:29:05+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/structured_payload_field/field_drift_classifier.py",
       "bytes": 6263,
       "sha256": "ce69161f2b317976a2070cf8e89195d02f9d77b2ab3151e3911457aa8457e529",
@@ -929,13 +940,13 @@
     },
     {
       "path": "artifacts/self_projects/structured_payload_field/project_report.md",
-      "bytes": 8317,
-      "sha256": "ac97745bb96e7ba6f71120240b9348a075b73f8557f76c251abcb006be409f45",
-      "sha256_short": "ac97745b",
+      "bytes": 10332,
+      "sha256": "e23e56a7be0a7935f02d7dc96ed90107119f4954e91d2a3ee57c80b738aa0015",
+      "sha256_short": "e23e56a7",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-20T12:45:34+08:00",
+      "last_modified_utc8": "2026-12-20T13:29:19+08:00",
       "verification_tier": "L2"
     },
     {

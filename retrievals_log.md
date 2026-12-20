@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1209` (searches: `43`, fetches: `1166`, unique queries/URLs: `962`)
+- **Total Authentic Retrievals & Fetches**: `1210` (searches: `43`, fetches: `1167`, unique queries/URLs: `963`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T13:29:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://enterprise.wikimedia.com/sitemap-0.xml` |
 | `2026-12-20T13:25:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=enterprise.wikimedia.com/docs/data-model-dictionary/` |
 | `2026-12-20T13:25:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.mediawiki.org/w/api.php?action=parse&page=Wikimedia_Enterprise/Updates&prop=wikitext&format=json&formatversion=2&section=1` |
 | `2026-12-20T13:25:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=enterprise.wikimedia.com/docs/changelog/` |
@@ -124,4 +125,3 @@
 | `2026-12-20T03:18:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/en.wikipedia/all-access/all-agents/monthly/2025080100/2025090100` |
 | `2026-12-20T03:13:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults&per-page=3` |
 | `2026-12-20T03:07:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22LLM-PRISM%22%20silent%20data%20corruption%20abstract&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary` |
-| `2026-12-20T03:07:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20permanent%20GPU%20faults%20injection%20rate%20percentage%20training&rows=4` |

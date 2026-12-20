@@ -73,3 +73,20 @@
 - 已验真：可执行判据内核 + 7/7 回归 + 1 份 200 文档回执。
 - 未验真：Structured Contents 的字段表/版本号（阻塞于限流，非结论性失败）。
 - 故本轮**不结案**，留阶段断点续跑。
+
+## 八、2026-12-20 13:2x 续跑（第三轮 · 判据 v3 同型收紧 + 文档站字段字典入口指认）
+
+- **判据内核 v3**：`field_drift_classifier.py` 6263B，sha256 `ce69161f2b31…`。
+  - 新增 `kind_of()`（纯 isinstance 白名单，bool 先于 int）：**同值须同型**，`True==1`、`1==1.0` 不再当「同值」；
+  - `rename_type_clash` 单列，不进重命名候选；同桶 V/V 与 U 桶差异也比类型。
+  - 回执：内联沙盒 4/4（T13 rename ✅ / T14 type_clash→UNDECIDED_PRESENCE_DIFF ✅ / T15 same_type→SCHEMA_RENAME_CANDIDATE ✅ / T16 int vs bool→POLLUTION_CANDIDATE ✅）+ `v3_type_clash_probe.py` 4/4。
+  - ⚠️ 全文件 `hand.run_sandbox(rel_path=…)` 本轮回 `preflight_boundary_nogo:contract_boundary` → **不宣告 16/16**，只报已实测的内联 4/4。
+  - 详卡：`classifier_v3_same_type_2026-12-20.md`（5270B, sha `39c39d85f970…`）。
+- **外部取证（新事实，只记入口）**：
+  - mediawiki `Wikimedia Enterprise` wikitext 200（24561B）= 项目信息框 + 外链 changelog，**无字段表**；
+  - meta `Wikimedia Enterprise/FAQ` wikitext 200（43171B）= TOC + 问答，**无字段表**；
+  - mediawiki `insource:"structured contents"` 15 hits → 新增 `Wikimedia Enterprise/Updates`（/en），section=1 200 = Q3 2026 产品公告，**非字段表**；
+  - `enterprise.wikimedia.com/docs/changelog/` 200 导航里**明确有「Data Model & Dictionary」**页 → 字段字典存在，**URL 待取**；
+  - `sitemap.xml` 200（238B）→ 指向 `sitemap-0.xml`（lastmod 2026-12-16），取正文撞 `host_cooldown`；
+  - wayback：changelog 有快照 `20261213213123`（status 200），`docs/data-model-dictionary/` 无快照；两猜测路径 404 已停手。
+- **下轮一枪**：解冻后单次取 `sitemap-0.xml`，grep `data-model|dictionary|structured` 拿真实 URL → 单次 fetch 字段字典页 → 有字段名即套 `compare()` 计 U 桶；沿途别碰 mediawiki wiki 页（已确认无字段表）。
