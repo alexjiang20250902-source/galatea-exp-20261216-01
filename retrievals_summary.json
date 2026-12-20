@@ -2,20 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1161,
+    "total": 1162,
     "search_count": 43,
-    "fetch_count": 1118,
-    "unique_sources": 916
+    "fetch_count": 1119,
+    "unique_sources": 917
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-19T05:20:27Z",
-      "at_utc8": "2026-12-19T13:20:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://antigravity.google/"
-    },
     {
       "at_utc": "2026-12-19T05:20:29Z",
       "at_utc8": "2026-12-19T13:20:29+08:00",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.openalex.org/works/doi:10.18653/2026.findings-emnlp.535"
+    },
+    {
+      "at_utc": "2026-12-20T03:22:23Z",
+      "at_utc8": "2026-12-20T11:22:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50950128.json"
     }
   ]
 }

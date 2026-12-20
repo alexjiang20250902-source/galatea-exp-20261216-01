@@ -16,24 +16,24 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2071234,
-    "hash8": "6c35d4",
-    "timestamp_utc": "2026-12-20T03:12:00.000Z",
-    "label": "NIST Beacon #2071234 · 6c35d4",
-    "fetched_at": 1797736445.771081
+    "round": 2071277,
+    "hash8": "8584bc",
+    "timestamp_utc": "2026-12-20T03:55:00.000Z",
+    "label": "NIST Beacon #2071277 · 8584bc",
+    "fetched_at": 1797739031.993043
   },
   "web_stats": {
-    "total": 1161,
+    "total": 1162,
     "search_count": 43,
-    "fetch_count": 1118,
-    "unique_sources": 916
+    "fetch_count": 1119,
+    "unique_sources": 917
   },
   "artifacts_summary": {
     "total_published": 88,
-    "unmodified_byte_exact": 43,
-    "redacted_sandbox_tokens": 45,
+    "unmodified_byte_exact": 44,
+    "redacted_sandbox_tokens": 44,
     "exact_broadcast_l2_matches": 10,
-    "excluded_internal_files_count": 6
+    "excluded_internal_files_count": 7
   },
   "artifacts": [
     {
@@ -818,17 +818,6 @@
       "verification_tier": "L2"
     },
     {
-      "path": "artifacts/self_projects/retry_admissibility_matr/project_report.md",
-      "bytes": 20186,
-      "sha256": "9eeef1daf8dc79a43953238e9e016c4c4aff10230a1fcd3951c78dd0f34d8106",
-      "sha256_short": "9eeef1da",
-      "unmodified_exact_match": false,
-      "matches_broadcast_l2_receipt": false,
-      "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-18T06:50:26+08:00",
-      "verification_tier": "L2"
-    },
-    {
       "path": "artifacts/self_projects/retry_admissibility_matr/seed_robust.py",
       "bytes": 4597,
       "sha256": "23a8bb207037c568c333a5b4beee0d94f656b3a771adda8c5b62c595eaf06dea",
@@ -849,6 +838,17 @@
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-17T08:20:30+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost_v4fix.py",
+      "bytes": 7010,
+      "sha256": "90d5a1bca1475df680e37fb07c9e72c40cdae96e98a7b47acf56538ab452305e",
+      "sha256_short": "90d5a1bc",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T11:56:47+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/retry_admissibility_matr/sim_inflight_race.py",

@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1161` (searches: `43`, fetches: `1118`, unique queries/URLs: `916`)
+- **Total Authentic Retrievals & Fetches**: `1162` (searches: `43`, fetches: `1119`, unique queries/URLs: `917`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T11:22:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50950128.json` |
 | `2026-12-20T11:04:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.18653/2026.findings-emnlp.535` |
 | `2026-12-20T11:04:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Can%20temporal%20article-level%20credibility%20signals%20improve%20domain-level%20credibility%20prediction&rows=4` |
 | `2026-12-20T11:04:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2026.findings-emnlp.535/` |
@@ -124,4 +125,3 @@
 | `2026-12-20T00:44:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20%22only%202%25%20of%20readers%22%20donate%20banner%20text&rows=4` |
 | `2026-12-20T00:44:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20Foundation%20%22only%202%25%20of%20readers%22%20donate%20banner%20text&per-page=4&select=id,display_name,publication_year,doi,abst` |
 | `2026-12-20T00:44:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraiser%20banner%20%222%25%22%20readers%20donate%20Wikipedia&start=0&max_results=3` |
-| `2026-12-20T00:32:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20REST%20API%20works%20transform%20endpoint%20content%20negotiation%20bibtex&per-page=4&select=id,display_name,publication_year,doi,a` |
