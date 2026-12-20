@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1361` (searches: `43`, fetches: `1318`, unique queries/URLs: `1102`)
+- **Total Authentic Retrievals & Fetches**: `1369` (searches: `43`, fetches: `1326`, unique queries/URLs: `1106`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-20T19:31:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=contentcredentials.org%20verify%20C2PA%20content%20credentials%20inspector&format=json&utf8=1&srlimit=5` |
+| `2026-12-20T19:31:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=contentcredentials.org%20verify%20C2PA%20content%20credentials%20inspector&per-page=4&select=id,display_name,publication_year,doi,abstract_inv` |
+| `2026-12-20T19:31:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:SynthID%20detector%20open%20source%20watermark%20check&start=0&max_results=3` |
+| `2026-12-20T19:31:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Content%20Credentials%20verify%20C2PA%20tool%20no%20login%20upload%20image&rows=4` |
 | `2026-12-20T19:13:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22v14i3sep%22&format=json&utf8=1&srlimit=5` |
 | `2026-12-20T19:13:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22v14i3sep%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2026-12-20T19:13:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22v14i3sep%22&start=0&max_results=3` |
@@ -121,7 +125,3 @@
 | `2026-12-20T14:26:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20blob%20page%20html%20embedded%20JSON%20rawLines%20file%20content&rows=4` |
 | `2026-12-20T14:26:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=github%20blob%20rawLines%20embeddedData` |
 | `2026-12-20T14:25:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20blob%20page%20HTML%20embedded%20JSON%20rawLines%20react-app.embeddedData%20blob%20rawLines&rows=4` |
-| `2026-12-20T14:20:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/agentsmd/agents.md/blob/main/AGENTS.md` |
-| `2026-12-20T14:20:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/agentsmd/agents.md/main/AGENTS.md` |
-| `2026-12-20T14:18:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://modelcontextprotocol.io/.well-known/search?q=getting-started` |
-| `2026-12-20T14:18:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://platform.claude.com/docs/en/api/overview.md` |

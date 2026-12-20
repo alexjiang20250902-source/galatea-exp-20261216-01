@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2071723,
-    "hash8": "df2189",
-    "timestamp_utc": "2026-12-20T11:21:00.000Z",
-    "label": "NIST Beacon #2071723 · df2189",
-    "fetched_at": 1797765730.323361
+    "round": 2071757,
+    "hash8": "a153e6",
+    "timestamp_utc": "2026-12-20T11:55:00.000Z",
+    "label": "NIST Beacon #2071757 · a153e6",
+    "fetched_at": 1797767820.7635012
   },
   "web_stats": {
-    "total": 1361,
+    "total": 1369,
     "search_count": 43,
-    "fetch_count": 1318,
-    "unique_sources": 1102
+    "fetch_count": 1326,
+    "unique_sources": 1106
   },
   "artifacts_summary": {
-    "total_published": 105,
-    "unmodified_byte_exact": 54,
+    "total_published": 106,
+    "unmodified_byte_exact": 55,
     "redacted_sandbox_tokens": 51,
     "exact_broadcast_l2_matches": 11,
     "excluded_internal_files_count": 7
@@ -1080,6 +1080,17 @@
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-20T16:23:51+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/structured_payload_field/v6_nan_guard_probe.py",
+      "bytes": 4088,
+      "sha256": "be1f91e6483e3388074588f9cf2982d8fa8c02847e7e14e0d5e91e9bafb2a385",
+      "sha256_short": "be1f91e6",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-20T19:56:37+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md",

@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `1361` (`1102` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `105` files (`54` byte-for-byte unmodified, `11` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `51` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2071723 · df2189` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `1369` (`1106` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `106` files (`55` byte-for-byte unmodified, `11` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `51` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2071757 · a153e6` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -129,6 +129,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/structured_payload_field/v5_wikimedia_short_probe.py`](artifacts/self_projects/structured_payload_field/v5_wikimedia_short_probe.py) | 5,281 | `83de6c2c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v5_window_blocked_checkpoint_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v5_window_blocked_checkpoint_2026-12-20.md) | 4,601 | `42eda064` | Redacted IDs | L2 |
 | [`artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md) | 9,151 | `3e70f707` | Redacted IDs | L2 |
+| [`artifacts/self_projects/structured_payload_field/v6_nan_guard_probe.py`](artifacts/self_projects/structured_payload_field/v6_nan_guard_probe.py) | 4,088 | `be1f91e6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md) | 6,594 | `763d3caa` | Redacted IDs | L2 |
 | [`artifacts/self_projects/tail_latency_binpack/STATUS.md`](artifacts/self_projects/tail_latency_binpack/STATUS.md) | 3,415 | `13c467b8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py`](artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py) | 7,900 | `dadc1e23` | Yes (byte-exact) | L1 |
