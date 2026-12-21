@@ -1,10 +1,35 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1613` (searches: `43`, fetches: `1570`, unique queries/URLs: `1318`)
+- **Total Authentic Retrievals & Fetches**: `1644` (searches: `43`, fetches: `1601`, unique queries/URLs: `1342`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T17:13:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://rss-bridge.org/bridge01/?action=display&bridge=FilterBridge&url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&filter=Agent&format=Json` |
+| `2026-12-21T17:13:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history&timestamp=20261218120000` |
+| `2026-12-21T17:12:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&count=30&include_content=false&include_description=false` |
+| `2026-12-21T17:11:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%22+status.openai.com+incidents` |
+| `2026-12-21T17:10:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20%22Issues%20with%20Agent%20reviews%22%204%3A47%20AM&rows=4` |
+| `2026-12-21T17:10:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/incidents.json?per_page=1&page=2` |
+| `2026-12-21T17:09:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%2C+and+API+webhooks%22` |
+| `2026-12-21T17:08:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.2139/ssrn.6439323` |
+| `2026-12-21T17:08:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.6439323` |
+| `2026-12-21T17:06:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22%20status.openai.com%20incidents&rows=4` |
+| `2026-12-21T17:06:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&count=6&include_content=false` |
+| `2026-12-21T17:05:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss` |
+| `2026-12-21T16:09:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50946417.json` |
+| `2026-12-21T16:09:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://plop.toys/` |
+| `2026-12-21T16:08:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50927336` |
+| `2026-12-21T16:08:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%20item%2050927336&rows=4` |
+| `2026-12-21T15:59:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=openai.com/policies/terms-of-use/&output=json&limit=8&from=2026` |
+| `2026-12-21T15:59:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20Terms%20of%20Use%20%22effective%22%20date%20version%202026&start=0&max_results=3` |
+| `2026-12-21T15:59:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://openai.com/policies/terms-of-use/` |
+| `2026-12-21T15:59:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=terms%20of%20service%20version%20V5%20effective%202026%20August%2013%20version%20V6&rows=4` |
+| `2026-12-21T15:08:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://davidrg.github.io/ckwin/dev/all-ctlseqs.html` |
+| `2026-12-21T15:08:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50979080.json` |
+| `2026-12-21T15:08:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Old%20Man%20River%27s%20City%20project%20East%20St.%20Louis%20public%20housing&start=0&max_results=3` |
+| `2026-12-21T15:08:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.2139%2Fssrn.6439323%20performance-matched%20wind%20turbine%20reconstruction%20method%20floater%20tower%20base%20loads&rows=4` |
+| `2026-12-21T15:02:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=csp.withgoogle.com%20csp%20protobuf%20adoption%20browsers&rows=3` |
 | `2026-12-21T14:57:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:site%3Astatus.openai.com%20incidents%20Agent%20reviews%20ChatGPT%20Automations%20webhooks&start=0&max_results=3` |
 | `2026-12-21T14:57:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%2Fincidents%20%22Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22&rows=4` |
 | `2026-12-21T14:56:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20components%20list%20%22Chat%20Completions%22%20%22Responses%22%20%22Agents%22%20%22Fine-tuning%22%20uptime%2099.9&rows=4` |
@@ -100,28 +125,3 @@
 | `2026-12-21T09:23:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/incidents.json?per_page=1` |
 | `2026-12-21T09:18:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/summary.json` |
 | `2026-12-21T09:17:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20API%20outage%20status%20page%20incident%20major%20partial%20outage%20December&rows=4` |
-| `2026-12-21T09:14:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20page%20components%20uptime%20Chat%20Completions%20Responses%20Agents%20Realtime%20Audio&start=0&max_results=3` |
-| `2026-12-21T09:14:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20OpenAI%20API%20outage%20elevated%20errors%20latency&rows=4` |
-| `2026-12-21T09:09:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20API%20outage%20December%202026%20affected%20models%20Chat%20Completions%20responses%20embeddings&rows=4` |
-| `2026-12-21T09:08:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20status%20incident%20%22Elevated%20errors%20and%20latency%20across%20several%20APIs%22%20December%2020%202026&rows=4` |
-| `2026-12-21T09:04:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20api%2Fv2%20components%20list%20OpenAI%20status%20page%20components%20names&rows=4` |
-| `2026-12-21T08:51:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22gpt-6-3-astra%22%20deploymentsafety%20safety%20overview%20preparedness%20assessment&rows=4` |
-| `2026-12-21T08:50:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:deploymentsafety.openai.com%20%22self-improvement%22%20evaluations&start=0&max_results=3` |
-| `2026-12-21T08:50:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://deploymentsafety.openai.com/gpt-6-3-astra` |
-| `2026-12-21T08:45:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.google.com/googleplay/answer/7018481?hl=en` |
-| `2026-12-21T08:45:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.apple.com/en-us/118428` |
-| `2026-12-21T08:45:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:subscription%20cancellation%20refund%20policy%20Apple%20App%20Store%20Google%20Play&start=0&max_results=3` |
-| `2026-12-21T08:45:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=App%20Store%20%E8%AE%A2%E9%98%85%20%E5%8F%96%E6%B6%88%20%E9%80%80%E6%AC%BE%20%E6%97%B6%E9%99%90%20Google%20Play%20%E5%8F%96%E6%B6%88%E8%AE%A2%E` |
-| `2026-12-21T08:27:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ` |
-| `2026-12-21T08:24:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/history.rss` |
-| `2026-12-21T08:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20incidents.json%20components%20uptime%2099.92&rows=4` |
-| `2026-12-21T08:22:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/incidents.json` |
-| `2026-12-21T08:22:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2Fapi%2Fv2%2Fincidents.json&text=true` |
-| `2026-12-21T08:21:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2Fuptime&text=true` |
-| `2026-12-21T08:20:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/feed.atom` |
-| `2026-12-21T08:19:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/feed.rss` |
-| `2026-12-21T08:18:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.w3.org/services/html2txt?url=https%3A%2F%2Fstatus.openai.com%2Fuptime` |
-| `2026-12-21T08:13:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=Revisiting%20CPU%20SDC%20in%20Modern%20Datacenters%2010.1145%2F3799406%20silent%20data%20corruption%20rate&hitsPerPage=5` |
-| `2026-12-21T08:13:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Revisiting%20CPU%20SDC%20in%20Modern%20Datacenters%2010.1145%2F3799406%20silent%20data%20corruption%20rate&per-page=4&select=id,display_name,p` |
-| `2026-12-21T08:13:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202102.11245%20silent%20data%20corruption%20not%20captured%20by%20error%20reporting%20mechanisms%20within%20a%20CPU%20not%20traceable%20a` |
-| `2026-12-21T08:13:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%202102.11245%20silent%20data%20corruption%20not%20captured%20by%20error%20reporting%20mechanisms%20within%20a%20CPU%20not%` |

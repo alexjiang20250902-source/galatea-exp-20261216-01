@@ -2,188 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1613,
+    "total": 1644,
     "search_count": 43,
-    "fetch_count": 1570,
-    "unique_sources": 1318
+    "fetch_count": 1601,
+    "unique_sources": 1342
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-20T09:51:49Z",
-      "at_utc8": "2026-12-20T17:51:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://datasets-server.huggingface.co/first-rows?dataset=Ambrosio1994%2Fwikipedia_structured_contents&config=default&split=train"
-    },
-    {
-      "at_utc": "2026-12-20T10:03:46Z",
-      "at_utc8": "2026-12-20T18:03:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://aisolutionfinder.withgoogle.com/catalog/"
-    },
-    {
-      "at_utc": "2026-12-20T10:03:59Z",
-      "at_utc8": "2026-12-20T18:03:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Google%20%22AI%20Solution%20Finder%22%20catalog%20plugin%20solution%20type&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T10:04:07Z",
-      "at_utc8": "2026-12-20T18:04:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=aisolutionfinder.withgoogle.com%20catalog%20plugin%20connector%20agent%20integration&per-page=4&select=id,display_name,publication_year,doi,ab"
-    },
-    {
-      "at_utc": "2026-12-20T10:04:08Z",
-      "at_utc8": "2026-12-20T18:04:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:aisolutionfinder.withgoogle.com%20catalog%20plugin%20connector%20agent%20integration&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-20T10:21:10Z",
-      "at_utc8": "2026-12-20T18:21:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=RETRACTION%20Santosa%20Pratama%20Imron&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T10:21:16Z",
-      "at_utc8": "2026-12-20T18:21:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.47197%2Fretos.v63.120361%20retraction&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-20T10:21:26Z",
-      "at_utc8": "2026-12-20T18:21:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://doi.org/10.47197/retos.v63.120361"
-    },
-    {
-      "at_utc": "2026-12-20T10:21:28Z",
-      "at_utc8": "2026-12-20T18:21:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=RETRACTION%20Tabla%20De%20Retorno%20De%20Eficacia%20Para%20Mejorar%20El%20Tenis%20De%20Mesa&per-page=4&select=id,display_name,publication_year"
-    },
-    {
-      "at_utc": "2026-12-20T10:25:44Z",
-      "at_utc8": "2026-12-20T18:25:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works/10.47197/retos.v63.120361"
-    },
-    {
-      "at_utc": "2026-12-20T10:25:45Z",
-      "at_utc8": "2026-12-20T18:25:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.47197%2Fretos.v63.120361&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-20T10:25:46Z",
-      "at_utc8": "2026-12-20T18:25:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=10.47197%2Fretos.v63.120361&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-20T10:25:47Z",
-      "at_utc8": "2026-12-20T18:25:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.47197%2Fretos.v63.120361&format=json&utf8=1&srlimit=4"
-    },
-    {
-      "at_utc": "2026-12-20T10:30:21Z",
-      "at_utc8": "2026-12-20T18:30:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://aisolutionfinder.withgoogle.com/"
-    },
-    {
-      "at_utc": "2026-12-20T10:30:22Z",
-      "at_utc8": "2026-12-20T18:30:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:aisolutionfinder.withgoogle.com%20AI%20Solution%20Finder%20catalog%20integrations%20list&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-20T10:30:34Z",
-      "at_utc8": "2026-12-20T18:30:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Google%20Cloud%20%22AI%20Solution%20Finder%22%20catalog%20launch%20blog%20partners%20connectors%20agents%20plugins&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T10:30:49Z",
-      "at_utc8": "2026-12-20T18:30:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22AI%20Solution%20Finder%22%20Google%20Cloud%20Gemini%20Enterprise%20connectors%20plugins%20agents&per-page=4&select=id,display_name,publicat"
-    },
-    {
-      "at_utc": "2026-12-20T10:31:32Z",
-      "at_utc8": "2026-12-20T18:31:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Gemini%20Enterprise%20AI%20Solution%20Finder%20catalog%20partners%20100%20solutions&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T10:31:35Z",
-      "at_utc8": "2026-12-20T18:31:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://aisolutionfinder.withgoogle.com/catalog/?solution_type=Plugin"
-    },
-    {
-      "at_utc": "2026-12-20T10:54:17Z",
-      "at_utc8": "2026-12-20T18:54:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?filter=doi:10.47197%2Fretos.v63.120361&select=abstract,update-to,relation,published,DOI&rows=1"
-    },
-    {
-      "at_utc": "2026-12-20T10:54:58Z",
-      "at_utc8": "2026-12-20T18:54:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?filter=doi:10.47197%2Fretos.v63.120361&select=update-to,relation,published,DOI,page,volume&rows=1"
-    },
-    {
-      "at_utc": "2026-12-20T11:04:04Z",
-      "at_utc8": "2026-12-20T19:04:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?rows=8&select=DOI,title,publisher,issued"
-    },
-    {
-      "at_utc": "2026-12-20T11:06:37Z",
-      "at_utc8": "2026-12-20T19:06:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?rows=1&select=DOI,title"
-    },
-    {
-      "at_utc": "2026-12-20T11:07:36Z",
-      "at_utc8": "2026-12-20T19:07:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20response%20truncation%20limit%20JSON&rows=3"
-    },
-    {
-      "at_utc": "2026-12-20T11:10:30Z",
-      "at_utc8": "2026-12-20T19:10:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22AI%20Solution%20Finder%22%20Gemini%20Enterprise%20integrations%20catalog&rows=4"
-    },
     {
       "at_utc": "2026-12-20T11:10:31Z",
       "at_utc8": "2026-12-20T19:10:31+08:00",
@@ -1758,6 +1583,181 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:site%3Astatus.openai.com%20incidents%20Agent%20reviews%20ChatGPT%20Automations%20webhooks&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-21T07:02:27Z",
+      "at_utc8": "2026-12-21T15:02:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=csp.withgoogle.com%20csp%20protobuf%20adoption%20browsers&rows=3"
+    },
+    {
+      "at_utc": "2026-12-21T07:08:13Z",
+      "at_utc8": "2026-12-21T15:08:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=10.2139%2Fssrn.6439323%20performance-matched%20wind%20turbine%20reconstruction%20method%20floater%20tower%20base%20loads&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T07:08:15Z",
+      "at_utc8": "2026-12-21T15:08:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Old%20Man%20River%27s%20City%20project%20East%20St.%20Louis%20public%20housing&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-21T07:08:22Z",
+      "at_utc8": "2026-12-21T15:08:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50979080.json"
+    },
+    {
+      "at_utc": "2026-12-21T07:08:27Z",
+      "at_utc8": "2026-12-21T15:08:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://davidrg.github.io/ckwin/dev/all-ctlseqs.html"
+    },
+    {
+      "at_utc": "2026-12-21T07:59:44Z",
+      "at_utc8": "2026-12-21T15:59:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=terms%20of%20service%20version%20V5%20effective%202026%20August%2013%20version%20V6&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T07:59:45Z",
+      "at_utc8": "2026-12-21T15:59:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://openai.com/policies/terms-of-use/"
+    },
+    {
+      "at_utc": "2026-12-21T07:59:52Z",
+      "at_utc8": "2026-12-21T15:59:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:OpenAI%20Terms%20of%20Use%20%22effective%22%20date%20version%202026&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-21T07:59:53Z",
+      "at_utc8": "2026-12-21T15:59:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=openai.com/policies/terms-of-use/&output=json&limit=8&from=2026"
+    },
+    {
+      "at_utc": "2026-12-21T08:08:39Z",
+      "at_utc8": "2026-12-21T16:08:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=hacker%20news%20item%2050927336&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T08:08:48Z",
+      "at_utc8": "2026-12-21T16:08:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/items/50927336"
+    },
+    {
+      "at_utc": "2026-12-21T08:09:06Z",
+      "at_utc8": "2026-12-21T16:09:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://plop.toys/"
+    },
+    {
+      "at_utc": "2026-12-21T08:09:11Z",
+      "at_utc8": "2026-12-21T16:09:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50946417.json"
+    },
+    {
+      "at_utc": "2026-12-21T09:05:24Z",
+      "at_utc8": "2026-12-21T17:05:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss"
+    },
+    {
+      "at_utc": "2026-12-21T09:06:15Z",
+      "at_utc8": "2026-12-21T17:06:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&count=6&include_content=false"
+    },
+    {
+      "at_utc": "2026-12-21T09:06:28Z",
+      "at_utc8": "2026-12-21T17:06:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22%20status.openai.com%20incidents&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T09:08:20Z",
+      "at_utc8": "2026-12-21T17:08:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works/10.2139/ssrn.6439323"
+    },
+    {
+      "at_utc": "2026-12-21T09:08:25Z",
+      "at_utc8": "2026-12-21T17:08:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works/doi:10.2139/ssrn.6439323"
+    },
+    {
+      "at_utc": "2026-12-21T09:09:25Z",
+      "at_utc8": "2026-12-21T17:09:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://html.duckduckgo.com/html/?q=%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%2C+and+API+webhooks%22"
+    },
+    {
+      "at_utc": "2026-12-21T09:10:24Z",
+      "at_utc8": "2026-12-21T17:10:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://status.openai.com/api/v2/incidents.json?per_page=1&page=2"
+    },
+    {
+      "at_utc": "2026-12-21T09:10:58Z",
+      "at_utc8": "2026-12-21T17:10:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=status.openai.com%20%22Issues%20with%20Agent%20reviews%22%204%3A47%20AM&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T09:11:30Z",
+      "at_utc8": "2026-12-21T17:11:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%22+status.openai.com+incidents"
+    },
+    {
+      "at_utc": "2026-12-21T09:12:45Z",
+      "at_utc8": "2026-12-21T17:12:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&count=30&include_content=false&include_description=false"
+    },
+    {
+      "at_utc": "2026-12-21T09:13:03Z",
+      "at_utc8": "2026-12-21T17:13:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://archive.org/wayback/available?url=status.openai.com/history&timestamp=20261218120000"
+    },
+    {
+      "at_utc": "2026-12-21T09:13:05Z",
+      "at_utc8": "2026-12-21T17:13:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://rss-bridge.org/bridge01/?action=display&bridge=FilterBridge&url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&filter=Agent&format=Json"
     }
   ]
 }
