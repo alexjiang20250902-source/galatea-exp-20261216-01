@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1648` (searches: `43`, fetches: `1605`, unique queries/URLs: `1346`)
+- **Total Authentic Retrievals & Fetches**: `1655` (searches: `43`, fetches: `1612`, unique queries/URLs: `1352`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T17:20:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD` |
+| `2026-12-21T17:20:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Agent+reviews%22+Automations` |
+| `2026-12-21T17:19:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.openai.com%20incidents%20%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22&start` |
+| `2026-12-21T17:19:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=statusgator%20OpenAI%20status%20history%20%22Agent%20reviews%22%20ChatGPT%20Automations%20API%20webhooks%20December%202026&rows=4` |
+| `2026-12-21T17:18:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=status.openai.com+%22incidents%22+%22Agent+reviews%22` |
+| `2026-12-21T17:16:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://rss-bridge.org/bridge01/?action=display&bridge=FilterBridge&url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&filter=Elevated&format=Json` |
 | `2026-12-21T17:14:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Colorado%20money%20transmitter%20license%20lookup%20banking.colorado.gov&rows=3` |
 | `2026-12-21T17:14:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://rss-bridge.org/bridge01/?action=display&bridge=FilterBridge&url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&filter=Agent&filter_type=permit&format=Json` |
 | `2026-12-21T17:14:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://feed2json.org/convert?url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss` |
@@ -119,9 +125,3 @@
 | `2026-12-21T09:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%2C+and+API+webhooks%22+status.openai.com` |
 | `2026-12-21T09:31:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20%22Issues%20with%20Agent%20reviews%22%20%22ChatGPT%20Automations%22%20%22API%20webhooks%22%20December%2019&rows=4` |
 | `2026-12-21T09:31:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/api/v2/incidents.json` |
-| `2026-12-21T09:30:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/history` |
-| `2026-12-21T09:28:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://status-openai-com.translate.goog/?_x_tr_sl=auto&_x_tr_tl=zh-CN&_x_tr_hl=zh-CN&_x_tr_pto=wapp` |
-| `2026-12-21T09:28:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://status-openai-com.translate.goog/?_x_tr_sl=en&_x_tr_tl=zh-CN&_x_tr_hl=en` |
-| `2026-12-21T09:27:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.li.selector=li` |
-| `2026-12-21T09:27:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.up.selector=%5Bclass*%3Duptime%5D` |
-| `2026-12-21T09:26:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.text.selector=body` |
