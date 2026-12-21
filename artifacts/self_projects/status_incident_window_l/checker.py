@@ -156,7 +156,20 @@ def _selftest():
     # 闭环反推：给定叶值 → 隐含停摆分钟
     imp = 0.005 / 100.0 * win
     assert abs(imp - 6.48) < 1e-6, imp
-    return {"selftest": "PASS", "cases": 10}
+    # 2026-12-21 实测形状：只有 created_at、无 started_at、时间戳带秒（后缀 Z）
+    real = [{"id": "01MA8FJ", "name": "Elevated errors and latency across several APIs",
+             "status": "resolved", "created_at": "2026-12-20T01:03:17Z",
+             "updated_at": "2026-12-20T03:45:50Z", "resolved_at": "2026-12-20T03:45:50Z",
+             "impact": "major", "components": [{"id": "c1", "name": "Chat Completions"}]}]
+    rd = downtime_minutes(real, "c1", W0, W1)
+    assert abs(rd - 162.55) < 0.01, rd
+    assert round(100.0 * (1.0 - rd / win), 5) == 99.87458
+    try:
+        _onset({"id": "no_ts"})
+        raise AssertionError("missing timestamp must raise")
+    except KeyError:
+        pass
+    return {"selftest": "PASS", "cases": 13}
 
 
 # ============================ 已验真叶值的算术核对 ============================
