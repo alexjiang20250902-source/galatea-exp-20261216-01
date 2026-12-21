@@ -1,10 +1,20 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1676` (searches: `43`, fetches: `1633`, unique queries/URLs: `1373`)
+- **Total Authentic Retrievals & Fetches**: `1687` (searches: `43`, fetches: `1644`, unique queries/URLs: `1383`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T19:48:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261216090000id_/https://status.openai.com/history` |
+| `2026-12-21T19:47:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261214100000id_/https://status.openai.com/history` |
+| `2026-12-21T19:46:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261214120000id_/https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R` |
+| `2026-12-21T19:45:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Elevated+error+rates%22+ChatGPT+Agent` |
+| `2026-12-21T19:45:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.openai.com%20incidents%2001M9RNR3B60N%20OR%2001M765MJQK7F&start=0&max_results=3` |
+| `2026-12-21T19:45:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20status%20%22Elevated%20error%20rates%22%20ChatGPT%20incident%20December%2013%202026%20resolved&rows=4` |
+| `2026-12-21T19:23:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/extendr/b32` |
+| `2026-12-21T19:23:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.32614/cran.package.b32` |
+| `2026-12-21T19:23:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://cran.r-project.org/web/packages/b32/index.html` |
+| `2026-12-21T19:23:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CRAN%20R%20package%20base32%20Crockford%20encoding%20decoding&rows=4` |
 | `2026-12-21T19:17:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ULID%20Crockford%20Base32%20decoder%20invalid%20character%20I%20L%20O%20handling&rows=3` |
 | `2026-12-21T19:08:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cross-cultural%20measurement%20invariance%20configural%20metric%20scalar%20equivalence&rows=3` |
 | `2026-12-21T18:53:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cross-cultural%20measurement%20invariance%20factorial%20validation%20guidelines&rows=3` |
@@ -115,13 +125,3 @@
 | `2026-12-21T10:19:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261221000000` |
 | `2026-12-21T10:18:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261221120000id_/https://status.openai.com/` |
 | `2026-12-21T10:17:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261219120000` |
-| `2026-12-21T10:14:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22%20OpenAI%20status&rows=4` |
-| `2026-12-21T10:14:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261101000000id_/https://status.openai.com/` |
-| `2026-12-21T10:13:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261217000000id_/https://status.openai.com/` |
-| `2026-12-21T10:12:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22%20status.openai.com&rows=4` |
-| `2026-12-21T10:12:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history.rss&timestamp=20261219000000` |
-| `2026-12-21T10:12:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219120000id_/https://status.openai.com/` |
-| `2026-12-21T10:11:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219120000id_/https://status.openai.com/history.rss` |
-| `2026-12-21T10:11:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261218141548id_/https://status.openai.com/` |
-| `2026-12-21T10:10:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261218120000` |
-| `2026-12-21T10:02:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Political_advertising` |
