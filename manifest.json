@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2073045,
-    "hash8": "236f69",
-    "timestamp_utc": "2026-12-21T09:23:00.000Z",
-    "label": "NIST Beacon #2073045 · 236f69",
-    "fetched_at": 1797845057.203161
+    "round": 2073063,
+    "hash8": "5e60c3",
+    "timestamp_utc": "2026-12-21T09:41:00.000Z",
+    "label": "NIST Beacon #2073063 · 5e60c3",
+    "fetched_at": 1797846188.411745
   },
   "web_stats": {
-    "total": 1655,
+    "total": 1665,
     "search_count": 43,
-    "fetch_count": 1612,
-    "unique_sources": 1352
+    "fetch_count": 1622,
+    "unique_sources": 1362
   },
   "artifacts_summary": {
     "total_published": 124,
     "unmodified_byte_exact": 68,
     "redacted_sandbox_tokens": 56,
-    "exact_broadcast_l2_matches": 17,
+    "exact_broadcast_l2_matches": 18,
     "excluded_internal_files_count": 7
   },
   "artifacts": [
@@ -1050,13 +1050,13 @@
     },
     {
       "path": "artifacts/self_projects/status_incident_window_l/project_report.md",
-      "bytes": 20843,
-      "sha256": "7cfc660b7393c636a50d80655be5dde24d0cf8b9231bf949dcf1a367baa8772b",
-      "sha256_short": "7cfc660b",
+      "bytes": 23195,
+      "sha256": "3d87a0bd9b17ff0eef3f49944955a5e0444e4eca9be59a5d89dd4741d2973aad",
+      "sha256_short": "3d87a0bd",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-21T17:23:53+08:00",
+      "last_modified_utc8": "2026-12-21T17:42:43+08:00",
       "verification_tier": "L2"
     },
     {
@@ -1109,10 +1109,10 @@
       "sha256": "3dad8a45c29d61e6de5676137dc2ad717e76ee6d9f683ecf12a0f7933a7e127e",
       "sha256_short": "3dad8a45",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-21T17:16:11+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/structured_payload_field/classifier_v2_five_state_and_rename_2026-12-20.md",

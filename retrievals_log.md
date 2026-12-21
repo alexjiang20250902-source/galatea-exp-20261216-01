@@ -1,10 +1,20 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1655` (searches: `43`, fetches: `1612`, unique queries/URLs: `1352`)
+- **Total Authentic Retrievals & Fetches**: `1665` (searches: `43`, fetches: `1622`, unique queries/URLs: `1362`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T17:40:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R` |
+| `2026-12-21T17:39:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Elevated+errors%22+December+2026` |
+| `2026-12-21T17:39:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01M765MJQK7F85SC82RMTYN0V3` |
+| `2026-12-21T17:39:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Degraded+performance%22+November+2026` |
+| `2026-12-21T17:38:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01KPNN2V2SMP3TAN3MCJK87W50` |
+| `2026-12-21T17:38:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Partial+outage%22+2026` |
+| `2026-12-21T17:36:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01M5E4G39TD1BW1QWHZG6RFA5H` |
+| `2026-12-21T17:36:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Degraded+performance%22` |
+| `2026-12-21T17:34:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q` |
+| `2026-12-21T17:33:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Degraded+performance%22+December+2026` |
 | `2026-12-21T17:20:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD` |
 | `2026-12-21T17:20:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Agent+reviews%22+Automations` |
 | `2026-12-21T17:19:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.openai.com%20incidents%20%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22&start` |
@@ -115,13 +125,3 @@
 | `2026-12-21T09:36:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219172238id_/https://status.openai.com/history` |
 | `2026-12-21T09:34:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261217083412id_/https://status.openai.com/api/v2/incidents.json` |
 | `2026-12-21T09:34:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/api/v2/incidents.json&timestamp=20261219100000` |
-| `2026-12-21T09:34:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/history?component=01JMXBRMFE6N2NNT7DG6XZQ6PW` |
-| `2026-12-21T09:33:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/history?page=2` |
-| `2026-12-21T09:33:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Issues+with+Agent+reviews%22+%22ChatGPT+Automations%22+OpenAI+status+December+19+resolved+time` |
-| `2026-12-21T09:32:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=status.openai.com+%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%2C+and+API+webhooks%22` |
-| `2026-12-21T09:32:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=status.openai.com+%22Issues+with+Agent+reviews%22+incidents` |
-| `2026-12-21T09:32:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history&timestamp=20261220000000` |
-| `2026-12-21T09:31:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%2C+and+API+webhooks%22+status.openai.com+incidents` |
-| `2026-12-21T09:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%2C+and+API+webhooks%22+status.openai.com` |
-| `2026-12-21T09:31:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20%22Issues%20with%20Agent%20reviews%22%20%22ChatGPT%20Automations%22%20%22API%20webhooks%22%20December%2019&rows=4` |
-| `2026-12-21T09:31:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/api/v2/incidents.json` |

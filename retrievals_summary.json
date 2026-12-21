@@ -2,83 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1655,
+    "total": 1665,
     "search_count": 43,
-    "fetch_count": 1612,
-    "unique_sources": 1352
+    "fetch_count": 1622,
+    "unique_sources": 1362
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-20T11:31:30Z",
-      "at_utc8": "2026-12-20T19:31:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:SynthID%20detector%20open%20source%20watermark%20check&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-20T11:31:39Z",
-      "at_utc8": "2026-12-20T19:31:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=contentcredentials.org%20verify%20C2PA%20content%20credentials%20inspector&per-page=4&select=id,display_name,publication_year,doi,abstract_inv"
-    },
-    {
-      "at_utc": "2026-12-20T11:31:42Z",
-      "at_utc8": "2026-12-20T19:31:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=contentcredentials.org%20verify%20C2PA%20content%20credentials%20inspector&format=json&utf8=1&srlimit=5"
-    },
-    {
-      "at_utc": "2026-12-20T11:57:23Z",
-      "at_utc8": "2026-12-20T19:57:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://llmstxt.org/intro.md"
-    },
-    {
-      "at_utc": "2026-12-20T11:57:41Z",
-      "at_utc8": "2026-12-20T19:57:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://developers.openai.com/api/docs/models.md"
-    },
-    {
-      "at_utc": "2026-12-20T11:58:44Z",
-      "at_utc8": "2026-12-20T19:58:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.expo.dev/versions/latest/sdk/camera.md"
-    },
-    {
-      "at_utc": "2026-12-20T12:00:17Z",
-      "at_utc8": "2026-12-20T20:00:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=llms.txt%20proposal%20markdown%20page%20YAML%20front%20matter%20metadata%20author%20date&per-page=4&select=id,display_name,publication_year,do"
-    },
-    {
-      "at_utc": "2026-12-20T12:06:49Z",
-      "at_utc8": "2026-12-20T20:06:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50975457.json"
-    },
-    {
-      "at_utc": "2026-12-20T12:06:52Z",
-      "at_utc8": "2026-12-20T20:06:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50975457"
-    },
-    {
-      "at_utc": "2026-12-20T12:20:36Z",
-      "at_utc8": "2026-12-20T20:20:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Measuring%20human%20oversight%20of%20agent-mediated%20AI%20research&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_i"
-    },
     {
       "at_utc": "2026-12-20T12:20:41Z",
       "at_utc8": "2026-12-20T20:20:41+08:00",
@@ -1758,6 +1688,76 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD"
+    },
+    {
+      "at_utc": "2026-12-21T09:33:21Z",
+      "at_utc8": "2026-12-21T17:33:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Degraded+performance%22+December+2026"
+    },
+    {
+      "at_utc": "2026-12-21T09:34:17Z",
+      "at_utc8": "2026-12-21T17:34:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://status.openai.com/incidents/01M8SCPQM8AA90GBT7FDYV7M0Q"
+    },
+    {
+      "at_utc": "2026-12-21T09:36:40Z",
+      "at_utc8": "2026-12-21T17:36:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Degraded+performance%22"
+    },
+    {
+      "at_utc": "2026-12-21T09:36:52Z",
+      "at_utc8": "2026-12-21T17:36:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://status.openai.com/incidents/01M5E4G39TD1BW1QWHZG6RFA5H"
+    },
+    {
+      "at_utc": "2026-12-21T09:38:15Z",
+      "at_utc8": "2026-12-21T17:38:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Partial+outage%22+2026"
+    },
+    {
+      "at_utc": "2026-12-21T09:38:42Z",
+      "at_utc8": "2026-12-21T17:38:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://status.openai.com/incidents/01KPNN2V2SMP3TAN3MCJK87W50"
+    },
+    {
+      "at_utc": "2026-12-21T09:39:21Z",
+      "at_utc8": "2026-12-21T17:39:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Degraded+performance%22+November+2026"
+    },
+    {
+      "at_utc": "2026-12-21T09:39:29Z",
+      "at_utc8": "2026-12-21T17:39:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://status.openai.com/incidents/01M765MJQK7F85SC82RMTYN0V3"
+    },
+    {
+      "at_utc": "2026-12-21T09:39:57Z",
+      "at_utc8": "2026-12-21T17:39:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Elevated+errors%22+December+2026"
+    },
+    {
+      "at_utc": "2026-12-21T09:40:09Z",
+      "at_utc8": "2026-12-21T17:40:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R"
     }
   ]
 }

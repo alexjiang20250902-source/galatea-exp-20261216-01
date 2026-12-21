@@ -263,3 +263,35 @@
 **下一步**：同一 brave `site:` 手法（每次只 1 URL）搜 `Compliance`/`uptime` 看能否吐出 components 索引页；
 无法则维持 v9 的「回贴即判」姿态（`resolve_when_inputs_arrive.py` 输入 t18=49.74 即可判）。
 
+---
+
+## §13 v11（2026-12-21 17:3x）：窗口内不止两起事故 —— 再捞 4 个 incident id（ULID 解码）
+
+回执 `notes/status_multi_incident_window_receipt_2026-12-21.md`（4646B, sha `49668ad800cc`）。
+
+**方法**：同一 brave `site:status.openai.com/incidents` 算子连打 5 个 query（换月份/严重度修饰词），
+**本轮 5 次成功、第 6 次 429** —— 比 v10 记录的「第 2 次即 cap」宽，是**新通道账**。
+
+| incident id | created_at（ULID 解码） | 状态文案 | 时长 |
+|---|---|---|---|
+| `01M5E4G39TD1BW1QWHZG6RFA5H` | 2026-10-21T02:26:28.282Z | Degraded performance | **61.53 min** |
+| `01M765MJQK7F85SC82RMTYN0V3` | 2026-11-11T20:43:51.923Z | Degraded performance | 未解（窗截断） |
+| `01M8SCPQM8AA90GBT7FDYV7M0Q` | 2026-12-01T18:08:38.536Z | Degraded performance (Dots, Chat) | **54.36 min** |
+| `01M9RNR3B60NGC52DM88NQ673R` | 2026-12-13T21:43:07.878Z | Elevated error rates (ChatGPT, Agent) | 未解（窗截断） |
+| `01KPNN2V2SMP3TAN3MCJK87W50` | 2026-04-20T14:35:33.337Z | Partial outage | **窗口外** |
+
+**三条推论**
+
+1. **前提作废**：v10 判别式默认「窗口内只有 Dec 18 / Dec 20 两起」→ 实为 **≥6 起**。
+   14 叶简单均值的「两起事故合计解释 0.28~0.56pp 增量」不再是对全量事故的约束。
+2. **v10 的「12-09 缺口 = 事故无关基线」被削弱**：Oct21 + Dec01 若都命中 5 条未知叶 = 0.237+0.210 = 0.447pp，
+   距 0.71~0.85 还差 0.263~0.403pp ≈ 再一起 68~104 分钟(W=90) 打中 5 叶的事故 → 很可能正是 11-11 那起。
+   12-09 缺口**可能全部由事故造成**。
+3. **新判别式（可被 Dec 13 恢复时刻直接证伪）**：Dec 13 事故夹在 12-09 与 12-18 14:15 之间，而头条从 99.94 **升**到 99.95
+   ⇒ 简单均值下它对头条的可见冲击必须 <0.005pp ⇒ W=90 时若命中 5 条未知叶，**T_dec13 必须 <36.3 分钟**（命中 1 叶 <181 分钟）。
+
+**仍未闭合**：11-11 / 12-13 的恢复时刻；各事故 `components[]` 明细；14 叶 9/14。
+**通道账**：❌ `history.rss` → `host_cooldown`（第 10 次重复）；brave 第 6 次 429。
+**下一步**：继续用 brave `site:` 换修饰词补窗口内其余事故（9月内、11月其余、12月上中旬），
+优先打「12-13 恢复时刻」以判上面第 3 条判别式。
+
