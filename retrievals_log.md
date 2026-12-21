@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1562` (searches: `43`, fetches: `1519`, unique queries/URLs: `1271`)
+- **Total Authentic Retrievals & Fetches**: `1565` (searches: `43`, fetches: `1522`, unique queries/URLs: `1274`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T11:27:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20status%20incident%20December%2020%202026%20ChatGPT%20API%20degraded&per-page=4&select=id,display_name,publication_year,doi,abstract_i` |
+| `2026-12-21T11:27:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20ChatGPT%20outage%20December%2018%202026%20status&rows=4` |
+| `2026-12-21T11:26:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/incidents.json&output=json&from=20261101&limit=40` |
 | `2026-12-21T10:20:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261209190139id_/https://status.openai.com/` |
 | `2026-12-21T10:20:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261210000000` |
 | `2026-12-21T10:20:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261221020000id_/https://status.openai.com/history` |
@@ -122,6 +125,3 @@
 | `2026-12-21T06:59:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=hand.read_file%20%E5%88%86%E5%9D%97%E8%AF%BB%E5%8F%96%20%E5%A4%A7%E6%96%87%E4%BB%B6%20%E7%BC%96%E7%A0%81%20%E6%88%AA%E6%96%AD&per-page=3&selec` |
 | `2026-12-21T06:56:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50979240.json` |
 | `2026-12-21T06:49:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20fetch%20intermittent%20failure%20rate%20limit%20timeout%20retry%20strategy&per-page=3&select=id,display_name,publication_year,doi,abstra` |
-| `2026-12-21T06:49:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=bbc.com%20exam%20results%20AI%20cheating%20suspicion%20student%20found%20dead&rows=4` |
-| `2026-12-21T06:49:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:exam%20results%20sparked%20suspicions%20of%20AI%20cheating%20then%20was%20found%20dead%20BBC&start=0&max_results=3` |
-| `2026-12-21T06:49:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50978652` |

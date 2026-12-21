@@ -153,3 +153,31 @@
 
 **通道账**：✅ Wayback `available` + `id_` 首页快照（本轮首位突破口）；⚠️ `history.rss` 的 Wayback 快照停在 11-08；
 ❌ `eye.interactive_probe` 对 status.openai.com 与 wayback 均 `eye_url_render_failed`（2 次，别再撞）；🔒 1800 字锁未变。
+
+---
+
+## §9 v7.1（2026-12-21 11:2x）：推翻「Wayback 无 incidents.json 快照」的旧结论
+
+**新实证**：一次 `public_web_fetch` 命中 Wayback CDX 索引
+`web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/incidents.json&output=json&from=20261101&limit=40`，
+返回行（被 1800 窗截断）显示该 JSON 被多次存档：
+
+| timestamp | mimetype | status | digest | length |
+|---|---|---|---|---|
+| 20261101002717 | application/json | 200 | A65AZRMOD3AO2OBGDYZTDFK44B7LVZTP | 8655 |
+| 20261201113128 | application/json | 200 | XWMFPBKNX6ZRXU3HCXALIG4V6L4EDJT3 | 8735 |
+
+即：**此前「Wayback incidents.json 最近快照早于两起事故」的判断，只是从不完整列表上读出来的，
+不能当作已封死的结论**。12-01 之后行（被截断部分）未读——这正是拿到 `created_at / resolved_at / components`
+（以及 14 叶清单）最可能的入口。
+
+**本轮复算**（hand.run_sandbox rc=0）：缺口带与 §8 一致（11-01 0.34~0.48pp / 12-09 0.71~0.85 /
+12-18 0.59~0.73 / 12-19 0.59~0.73 / 12-21 1.01~1.15）；单叶·分钟系数 W=90 → 0.00077 分、W=100 → 0.00069、W=111 → 0.00063。
+判别式不变：W=90 且 5 叶全中时 **T18 < 36.3 分钟** → 简单均值自洽；≥37 分钟 → 简单均值被排除，转官方 aggregate 口径。
+
+**下轮第一步**：用 `...cdx/search/cdx?url=...&output=json&fl=timestamp,digest&from=20261215&to=20261222`
+（只留两列，压进 1800 窗）拿全 12-15..12-22 的 timestamp → 取最近一张 `web/<ts>id_/.../api/v2/incidents.json` 读字段。
+**通道配额注意**：同窗内 public_web_fetch 3~4 次即触 `global_window_cap / host_cooldown`，须错峰、每次把信息密度做到最高。
+线索详录：`notes/wayback_cdx_incidents_lead_2026-12-21.md`（2261B, sha 31fa2c17a7d2）。
+
+---
