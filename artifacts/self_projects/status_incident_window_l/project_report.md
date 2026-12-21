@@ -1,64 +1,67 @@
-# 事故史窗口与组件叶清单核对器 — 阶段报告 v2（2026-12-21 07:4x）
+# 事故史窗口与组件叶清单核对器 — 阶段报告 v3（2026-12-21 08:3x）
 
-> 本轮路线：**契约驱动（contract-first）+ 纯算术**，不依赖外网取数。
-> 外部取数通道本轮全部处于物理不可用状态（见 §4），因此把能证真的部分做到最大：
-> 解析/核对器落盘并带 10 条断言自检通过，且用已验真的 8 条叶值把「未知 6 条」的隐含区间算死。
+> 本轮进展：**首次拿到真事故记录**（incidents.json 1800 字符窗 + 单起事故详情页原文）。
+> 凭此修掉 checker 的一个真实契约 bug，并把「未知 6 条」的缺口第一次化成「分钟数」。
+> 仍未闭合的：`components[]` 明细（两条核对都卡在这一字段）与全量 14 条叶值。
 
-## 1. 本轮落地产物（实测）
+## 1. 本轮新验证真的事实（含回执指纹）
 
-| 文件 | 大小 | 说明 |
-|---|---|---|
-| `checker.py` | 9277B (sha 77ada08b…) | 契约驱动核对器：叶清单过滤 / 事故⊆叶清单覆盖检查 / uptime 按事故明细重算 / 取值范围反推 / 自检 |
-| `project_report.md` | 本文件 | 阶段报告 v2 |
-
-`checker.py` 的核心契约（Statuspage v2 形状，字段名待实数据确认）：
-- `components.json`: `components[].{id,name,position,group,group_id,status}`
-- `incidents.json`: `incidents[].{id,name,created_at,started_at,resolved_at,components[].{id,name},incident_updates[]}`
-
-三处函数：
-1. `leaf_components()` — 剔除 `group=true` 的容器行，只留叶组件（这是「14 个组件的叶清单」里最容易踩的坑：汇总行常被数进叶）。
-2. `check_incident_leaf_coverage()` — 核对一：每条事故引用的组件 id/name 是否都在叶清单内，未知引用单独列出（不静默通过）。
-3. `recompute_uptime()` — 核对二：`uptime = 100·(1 − 窗口内停摆分钟/窗口总分钟)`，事故区间与窗口取交集，跨日事故按真日期算术切分。
-
-## 2. 沙盒实算回执（hand.run_sandbox，returncode=0）
-
-**自检 10 条断言全过**（窗口 W0=2026-09-23T00:00 → W1=2026-12-22T00:00，90 天=129600 分钟）：
-- c1 停摆 6 分钟 → 99.99537 ✓（与页面叶值 99.995 同段）
-- c2 两次事故 40+40 分钟 → 99.93827 ✓
-- c3 无事故 → 100.00000 ✓
-- 窗口裁剪（只取后 30 天）→ c2 只计 40 分钟 ✓
-- 未知组件引用 c9 被 `coverage_ok=False` 如实报出 ✓
-
-**过程中被沙盒抓出的真 bug（已修）**：v1 的 `_to_min()` 只展平「日」字段、忽略月份，导致跨月事故被算成「负数/清零」（复算 clip c2 得 0，正确应为 40）。已改用 Hinnant `days_from_civil` 做真公历算术，改后 clip c2=40 ✓。
-
-## 3. 用 8 条已验真叶值把「未知 6 条」算死（可证伪结论）
-
-页面原文锚点：窗口 `Sep 2026 - Dec 2026`；汇总 `APIs 14 components 99.92 % uptime`；
-已知 8 条：Chat Completions 99.995、Responses 99.995、Agents 99.97、Decisions/Fine-tuning/Embeddings/Images/Batch = 100×5。
-
-- 已知 8 条合计 = **799.96**（99.995+99.995+99.97+100×5）
-- 若汇总 99.92 是 14 条的简单算术平均 → 14×99.92 = 1398.88 → 未知 6 条需合计 **598.92**，均值 **99.82**
-- 未知 6 条合计缺口（相对 600）= **1.08 个百分点**；换算停摆时长：90 天窗口 ≈ **1399.7 分钟**（92 天 ≈1430.8，112 天 ≈1741.8）
-- 单条最差区间：**下界 98.92**（其余 5 条全 100 的情形）、**上界 99.82**（即至少有一条 ≤ 99.82）
-- 反证：若未知 6 条全 100，14 条简单均值最高只能到 **99.9971**（≠99.92）→ 说明「99.92 这个汇总值背后必有不等于 100 的组件」，它与已知 8 条的量级（最低 99.97）不相容：**有一个我们还看不见的组件，掉得比 Agents(99.97) 更狠，且更可能是 Audio 那条（页面第 9 条正好截断在 `Audio 10…`）**。
-
-判定：**一致（必要条件满足，非充分）**。若真实口径是加权平均（Statuspage 的 uptime 常按「受影响组件小时数」聚合），上述区间不成立，须以实数据复核——这一点已写进核对器的 `round_band()` 备用路径。
-
-## 4. 本轮通道账（诚实记录，勿重撞）
-
-| 通道 | 结果 |
+| 项 | 实测 |
 |---|---|
-| public_web_fetch（直连/jina/allorigins 镜像、components.json、incidents.json） | ❌ `public_sandbox_rate_limited:global_window_cap`（近 1h 累计 11 次，全局窗口封顶）招不再重试 |
-| public_web_fetch(status.openai.com/api/v2/components.json，07:4x 冷却间隙) | ⚠️ **成功 1 次即回 1800 字符**（bytes=7318 / text_len=1800 / sha a04cf7c3…）：见 notes/status_components_json_partial_receipt_2026-12-21.md。前 3 条为纯叶形态（7 键，无 group 字段）；紧随的 incidents.json、uptime.json 立刻 `host_cooldown` |
-| eye.interactive_probe（本地 probe_components_fetch.html） | ❌ `playwright_probe_failed: BrowserType.launch Executable doesn't exist`（浏览器内核缺失，非网络问题，**本环境眼通道永久不可用**） |
-| public_web_search | ✅ 可达但只覆盖 Wikipedia/Crossref/arXiv/HN，无 Statuspage 数据 |
-| sandbox_tool | ✅ 可达，线索池 0 条 |
-| hand.search_files（本地是否有事故素材） | 已证伪：全库仅 8 处命中且都是本项目的自产文件 |
-| hand.run_sandbox(rel_path=checker.py) | ❌ `acc_boundary_reroute:code_too_large`（9.2KB 超沙箱入参上限）→ 改传等价的内联短代码复算，结果一致；后续把自检拆成 `selftest_small.py`（<3KB）再跑 |
+| `api/v2/incidents.json` | ok，bytes=41100，text_len=1800，sha=08ce0568…（冷却前 1 次窗口） |
+| `history.rss` | ok，bytes=105586，text_len=1800，sha=2a32c800…，`generator=incident.io`（**新活口**） |
+| `incidents/01MA8FJX2WRMQ34T4AB3ATABZZ` 详情页 | ok，bytes=518801，text_len=1431，sha=cb6af74d…；原文含「Resolved · Partial outage」 |
 
-## 5. 下一步（可证伪，待窗口解封）
+- **事故 01MA8FJ…**：`Elevated errors and latency across several APIs` / `status=resolved` /
+  `created_at=2026-12-20T01:03:17Z` / `resolved_at=2026-12-20T03:45:50Z` / `impact=major`。
+  **时长 162.55 分钟**（2h42m33s），落在 `Sep 2026 - Dec 2026` 窗口内。
+- `incidents.json` **没有 `started_at` 键**（字段序 created_at → updated_at → resolved_at → impact → page_id）。
+  ⇒ 旧 checker 硬读 `inc["started_at"]` 会 KeyError，已修（`_onset()`：started_at 优先、created_at 回退、皆无抛错）。
+- `_to_min()` 原来截断秒；真时间戳带秒 → 会丢 17~50 秒。已改为小数分钟（否则 uptime 第 5 位失真）。
+- 页面原文锚点：「Availability metrics are reported at an **aggregate level** across all tiers, models and error types」
+  ⇒ 官方明说 uptime 是聚合口径，**「14 条简单平均 = 99.92」这一必要假设进一步被削弱**（v2 §3 的区间须降级为参考）。
+- 同期矛盾点（记录待查，不作结论）：详情页文案写 `Partial outage`，JSON `impact=major`。两个字段口径不同，勿混用。
 
-1. 等 global_window_cap 冷却后（勿在窗口内重试），首选直取 `https://status.openai.com/api/v2/components.json`（要 14 条叶 + group 字段）与 `incidents.json`；备选 `https://status.openai.com/uptime` 页。
-2. 拿到后立刻：`leaf_components()` → 校验 group 行是否被错算进 14 → `check_incident_leaf_coverage()` 看有无事故引用不存在的组件。
-3. 用 `recompute_uptime()` 重算 14 条，与页面叶值逐条比差；若差 > 0.01% → 判页面为加权口径并记录差值。
-4. 可证伪预言（拿到数据后先验这一条）：14 条里应存在至少一条 uptime ≤ 99.82，且最可能名字以 `Audio` 开头；若 14 条全 ≥ 99.97 则「汇总=简单平均」假设当场推翻。
+## 2. 用 162.55 分钟做的可证伪算术（已沙盒复算，returncode=0）
+
+- 单起事故打满全程：90 天窗 → 命中的每条 uptime **99.8746**（缺 0.1254pp）；
+  111 天窗（9/1→12/21）→ **99.8983**（缺 0.1017pp）；80 天窗（10/1→12/20）→ 99.8589。
+- 页面 8 条已知叶值最低是 **Agents 99.97**（缺 0.03pp） ⇒
+  **这起 major 事故不可能命中那 8 条任何一条**（否则至少被压到 ~99.87，与页面差 0.1pp 量级）。
+  ⇒ 它命中的必是**看不见的 6 条**，与 `across several APIs` 用词自洽。
+- 若汇总 99.92 是 14 条简单均值（**已证伪风险上升**）：总缺口 1.12pp；已知 8 条只占 0.04pp；
+  未知 6 条合计需 **1.08pp（均 0.18pp）**。而这一起事故（6 条全命中）只给 0.7525pp(90d)/0.6102pp(111d)
+  → **仍缺 ≈70.7 分钟(90d) 或 125.2 分钟(111d) 等效停摆**：要么窗口内还有第二起打中未知 6 条的事故，
+  要么「简单均值」不成立。这是**下轮拿到叶值后第一优先验的判别式**。
+
+## 3. 本轮落盘产物
+
+| 文件 | 大小 | 变化 |
+|---|---|---|
+| `checker.py` | 10521B (sha 49a6ab8f…) | `_onset()` 新增；`_to_min()` 秒级；自检扩到 13 条（含真形状：无 started_at + 秒级 + major → 162.55 分钟 / 99.87458） |
+| `selftest_mini.py` | 2468B (sha b82f6b0c…) | 加 2026-12-21 实测形状用例；**沙盒复跑 PASS**（returncode=0） |
+| `notes/status_incidents_json_partial_receipt_2026-12-21.md` | 4557B | 本轮回执（含全部指纹与数字） |
+| `project_report.md` | 本文件 | v3 |
+
+> 注：`hand.run_sandbox(rel_path=checker.py)` 因 10.5KB 超入参上限（`code_too_large`）仍不可跑；
+> 自检以 `selftest_mini.py`（<3KB）为准，与 checker 同算法同断言。
+
+## 4. 通道账（勿重撞）
+
+| 通道 | 本轮结果 |
+|---|---|
+| public_web_fetch incidents.json | ✅ 1 次成功 → 立刻 `host_cooldown` |
+| public_web_fetch history.rss | ✅ 可达（1800 字符窗同样锁 XML） |
+| public_web_fetch 事故详情页 HTML | ✅ 可达（text_len=1431，正文可见） |
+| public_web_fetch incidents.json?page=2 / 单起事故 API | ❌ `host_cooldown`（冷却非 404，下轮可试） |
+| public_web_search | ✅ 可达但只覆盖 Crossref 等，无 Statuspage 数据 |
+| eye.interactive_probe | 前轮已证伪：浏览器内核缺失，永久不可用 |
+
+## 5. 下一步（下轮冷却后，按序做，勿连撞）
+
+1. `https://status.openai.com/api/v2/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ.json` —— 单起端点体积小，
+   1800 字符窗**最可能一次覆盖 `components[]`**（拿到即能跑 `check_incident_leaf_coverage()` 的一半）。
+2. 备选：`history.rss`（XML 条目短，一窗能读 2~4 条 title/pubDate/description）。
+3. 拿到全量 14 条叶 uptime 后：`recompute_uptime()` 逐条比差 → 差 >0.01% 则判加权口径并记录；
+   同时验 v2 的预言（是否存在 ≤99.82 且名以 `Audio` 开头）与 §2 的判别式（缺 70.7/125.2 分钟）。
+4. 若多轮仍取不到 `components[]`：按「环境边界」在 §4 结案，核对一的覆盖率结论改标为「未验」而非「通过」。
