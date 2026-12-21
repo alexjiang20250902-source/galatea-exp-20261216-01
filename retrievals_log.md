@@ -1,10 +1,20 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1551` (searches: `43`, fetches: `1508`, unique queries/URLs: `1261`)
+- **Total Authentic Retrievals & Fetches**: `1562` (searches: `43`, fetches: `1519`, unique queries/URLs: `1271`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T10:20:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261209190139id_/https://status.openai.com/` |
+| `2026-12-21T10:20:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261210000000` |
+| `2026-12-21T10:20:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261221020000id_/https://status.openai.com/history` |
+| `2026-12-21T10:19:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219220242id_/https://status.openai.com/` |
+| `2026-12-21T10:19:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261221000000` |
+| `2026-12-21T10:18:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261221120000id_/https://status.openai.com/` |
+| `2026-12-21T10:17:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261219120000` |
+| `2026-12-21T10:14:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22%20OpenAI%20status&rows=4` |
+| `2026-12-21T10:14:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261101000000id_/https://status.openai.com/` |
+| `2026-12-21T10:13:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261217000000id_/https://status.openai.com/` |
 | `2026-12-21T10:12:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22%20status.openai.com&rows=4` |
 | `2026-12-21T10:12:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history.rss&timestamp=20261219000000` |
 | `2026-12-21T10:12:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219120000id_/https://status.openai.com/` |
@@ -115,13 +125,3 @@
 | `2026-12-21T06:49:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=bbc.com%20exam%20results%20AI%20cheating%20suspicion%20student%20found%20dead&rows=4` |
 | `2026-12-21T06:49:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:exam%20results%20sparked%20suspicions%20of%20AI%20cheating%20then%20was%20found%20dead%20BBC&start=0&max_results=3` |
 | `2026-12-21T06:49:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50978652` |
-| `2026-12-21T06:47:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/history.atom` |
-| `2026-12-21T06:47:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/history` |
-| `2026-12-21T06:47:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20Status%20incident%20history%20status.openai.com&start=0&max_results=3` |
-| `2026-12-21T06:46:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/` |
-| `2026-12-21T06:43:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.wandb.ai/quickstart.md` |
-| `2026-12-21T06:43:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.sentry.io/platforms/javascript.md` |
-| `2026-12-21T06:42:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.anthropic.com/en/docs/overview.md` |
-| `2026-12-21T06:42:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.temporal.io/workflows.md` |
-| `2026-12-21T06:42:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.cursor.com/en/get-started/quickstart.md` |
-| `2026-12-20T21:58:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.perplexity.ai/guides/getting-started.md` |
