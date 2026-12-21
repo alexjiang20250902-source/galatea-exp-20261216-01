@@ -1,10 +1,39 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1690` (searches: `43`, fetches: `1647`, unique queries/URLs: `1386`)
+- **Total Authentic Retrievals & Fetches**: `1720` (searches: `43`, fetches: `1677`, unique queries/URLs: `1415`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T22:37:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=status.openai.com%20incidents%20%22Some%20private%20plugin%20skills%20may%20not%20load%20in%20ChatGPT%22&per-page=4&select=id,display_name,pub` |
+| `2026-12-21T22:37:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20incidents%20%22Elevated%20errors%20with%20ChatGPT%20conversations%20on%20Business%2C%20Education%20and%20Team%20plans%22&ro` |
+| `2026-12-21T22:31:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/api/v2/incidents.json&timestamp=20261221` |
+| `2026-12-21T22:00:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia%20%E5%8B%9F%E6%8D%90%20%E6%A8%AA%E5%B9%85%20%E8%AF%BB%E8%80%85%20%E6%8D%90%E8%B5%A0%20%E6%AF%94%E4%BE%8B&rows=4` |
+| `2026-12-21T21:59:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20fundraising%202025%20donors%20average%20donation%20banner%20Wikipedia&rows=4` |
+| `2026-12-21T21:59:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Fundraising` |
+| `2026-12-21T21:59:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikipedia%20donation%20banner%20%22readers%22%20%22donate%22%20fundraising%20message%20percentage%20of%20readers%20donate&per-page=4&select=id` |
+| `2026-12-21T21:59:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20donate%20FAQ%20where%20the%20money%20goes%20fundraising%20banner%20text&start=0&max_results=3` |
+| `2026-12-21T21:40:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.apple.com/en-us/108756` |
+| `2026-12-21T21:40:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://petsymposium.org/popets/2022/popets-2022-0029.php` |
+| `2026-12-21T21:40:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/api/rest_v1/page/summary/ICloud` |
+| `2026-12-21T21:40:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:iCloud%20Advanced%20Data%20Protection%20cryptographically%20recoverable%20key%20rotation%20hardware%20security%20module&start=0&` |
+| `2026-12-21T21:36:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Android%20cloud%20backup%20end-to-end%20encryption%20Titan%20chip%20PAKE%20recovery&format=json&utf8=1&srlimit=` |
+| `2026-12-21T21:36:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Android%20cloud%20backup%20end-to-end%20encryption%20Titan%20chip%20PAKE%20recovery&per-page=4&select=id,display_name,publication_year,doi,abs` |
+| `2026-12-21T21:36:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Apple%20Advanced%20Data%20Protection%20iCloud%20end-to-end%20encryption%20recovery%20key%2028-day&start=0&max_results=3` |
+| `2026-12-21T21:36:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=iCloud%20Advanced%20Data%20Protection%20key%20escrow%20vs%20Android%20backup%20end-to-end%20encryption%20threat%20model&rows=4` |
+| `2026-12-21T20:48:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Pasywny%20odzysk%20ciep%C5%82a%20ze%20%C5%9Bciek%C3%B3w%20instalacja&rows=4` |
+| `2026-12-21T20:30:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=D6DT02153K&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-21T20:30:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:D6DT02153K&start=0&max_results=3` |
+| `2026-12-21T20:29:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22A%20comparison%20of%20octahedral%20and%20dendritic%20PtCu%20nanocrystals%22%20photothermal%20chemodynamic%20therapy%20Dalton&rows=4` |
+| `2026-12-21T20:29:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22d6%22%20DOI%20issued%20year&start=0&max_results=3` |
+| `2026-12-21T20:15:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=10.1039%2Fd6dt02153k%5Bdoi%5D&retmode=json` |
+| `2026-12-21T20:15:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.1039/d6dt02153k?mailto=cen-probe@example.org` |
+| `2026-12-21T20:15:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/api/handles/10.1039/d6dt02153k` |
+| `2026-12-21T20:07:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/ra/10.1039/d6dt02153k` |
+| `2026-12-21T20:02:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.1039%2Fd6dt02153k&format=json&utf8=1&srlimit=4` |
+| `2026-12-21T20:02:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.1039%2Fd6dt02153k&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-21T20:02:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1039%2Fd6dt02153k&start=0&max_results=3` |
+| `2026-12-21T20:02:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=octahedral%20dendritic%20PtCu%20nanocrystals%20comparison%20electrocatalysis&rows=4` |
 | `2026-12-21T19:49:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history.rss&timestamp=20261214120000` |
 | `2026-12-21T19:49:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261214211557id_/https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R` |
 | `2026-12-21T19:49:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R&timestamp=20261214` |
@@ -96,32 +125,3 @@
 | `2026-12-21T13:07:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20incident%20Agent%20reviews%20ChatGPT%20Automations%20API%20webhooks&start=0&max_results=3` |
 | `2026-12-21T13:05:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.langchain.com/llms-full.txt` |
 | `2026-12-21T13:05:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com&output=json&fl=timestamp&from=20261218&to=20261220` |
-| `2026-12-21T13:05:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://platform.claude.com/llms-full.txt` |
-| `2026-12-21T13:04:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.openai.com%20components%20%22Codex%22%20%22Chat%20Completions%22%20%22Responses%22%20%22Fine-tuning%22%20%22Embeddings%22` |
-| `2026-12-21T13:03:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/history&output=json&fl=timestamp&from=20261218&to=20261220` |
-| `2026-12-21T13:02:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20incident%20%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20API%20webhooks%20December%2018%202026&start=0` |
-| `2026-12-21T13:01:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/incidents.json&output=json&fl=timestamp,digest&from=20261215&to=20261222` |
-| `2026-12-21T12:59:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=9781628413892%20SPIE%20Press%20book&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-21T12:59:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:SPIE%203.1000639%20chapter%20title&start=0&max_results=3` |
-| `2026-12-21T12:59:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1117/3.1000639.ch6` |
-| `2026-12-21T12:59:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.1117%2F3.1000639.ch6&rows=4` |
-| `2026-12-21T12:52:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=digital%20microfluidics%20parallel%20addressing%20electrode%20calibration%20error&rows=3` |
-| `2026-12-21T12:49:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=parallel-addressed%20digital%20microfluidics%20electrode%20control%20scalability&rows=3` |
-| `2026-12-21T12:35:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://maggieappleton.com/unreasonable-times` |
-| `2026-12-21T12:35:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Speculative%20Design%20in%20Unreasonable%20Times%20Maggie%20Appleton&rows=4` |
-| `2026-12-21T12:35:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50949073.json` |
-| `2026-12-21T12:19:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22Performance-Matched%20Wind%20Turbine%20Design%20Method%22&per_page=4` |
-| `2026-12-21T12:19:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Performance-Matched%20Wind%20Turbine%20Design%20Method%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
-| `2026-12-21T12:19:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Performance-Matched%20Wind%20Turbine%20Design%22%20crossref&rows=4` |
-| `2026-12-21T12:05:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%2250951571%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-21T12:04:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20story%2050951571&rows=4` |
-| `2026-12-21T12:04:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50951571` |
-| `2026-12-21T12:04:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/topstories.json` |
-| `2026-12-21T11:32:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.python.org/` |
-| `2026-12-21T11:27:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20status%20incident%20December%2020%202026%20ChatGPT%20API%20degraded&per-page=4&select=id,display_name,publication_year,doi,abstract_i` |
-| `2026-12-21T11:27:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20ChatGPT%20outage%20December%2018%202026%20status&rows=4` |
-| `2026-12-21T11:26:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/incidents.json&output=json&from=20261101&limit=40` |
-| `2026-12-21T10:20:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261209190139id_/https://status.openai.com/` |
-| `2026-12-21T10:20:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261210000000` |
-| `2026-12-21T10:20:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261221020000id_/https://status.openai.com/history` |
-| `2026-12-21T10:19:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219220242id_/https://status.openai.com/` |
