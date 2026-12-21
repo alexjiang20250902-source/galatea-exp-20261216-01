@@ -265,6 +265,26 @@
 
 ---
 
+## §13 v12（2026-12-21 19:2x）：ULID 解码的字母表边界 + update id 比字段早 7.06 秒
+
+回执 `notes/base32_alphabet_confusion_checker_receipt_2026-12-21.md`（4285B, sha `8811783bbbaa`）；
+产物 `deliverables/base32_alphabet_confusion_checker_2026-12-21.py`（6119B, sha `4d42cc6889ec`）。
+
+- **字母表陷阱**：Crockford 与 rfc4648 / base32hex / zbase32 共享 28~29/32 字符 ⇒ 随机 10 位前缀
+  「字符集也合法」的概率 26.3% / 26.3% / 37.4%。只做 charset 校验的解码器会误收 1/4~1/3。
+  6 个真实前缀里 base32hex 有 2 个合法 → 误解得 `2029-02-21…`（偏 795.4 天，未来日期）。
+  **哨兵**：解码结果晚于当前时刻即拒。
+- **锚点 5/5 吻合**（incident / component 的 `created_at` 全部亚秒对齐，偏差 84~736 ms）。
+- **新观察**：`incident_update` id `01MA8RWAGT…` → 03:45:42.938Z，而 `updated_at`=resolved_at=03:45:50Z，
+  **id 早 7.06 秒** ⇒ 「id 可替代时间字段」只对 incident/component 的 `created_at` 成立，
+  **不要用 update id 推恢复时刻**（会得 162.43 而非 162.55 min）。t20=162.55 不变。
+- **可证伪预测**：`01M3Q6W026`（Agents 组件）→ **2026-09-29T18:29:41.574Z**；
+  若 components.json 里 Agents 的 `created_at` 不吻合（±1s）则作废。
+- ⚠️ 边界：`hand.run_sandbox(rel_path=…)` 对 6119B 返回 `acc_boundary_reroute:code_too_large`，
+  selftest 未整份跑；结论来自内联镜像代码。
+
+---
+
 ## §13 v11（2026-12-21 17:3x）：窗口内不止两起事故 —— 再捞 4 个 incident id（ULID 解码）
 
 回执 `notes/status_multi_incident_window_receipt_2026-12-21.md`（4646B, sha `49668ad800cc`）。

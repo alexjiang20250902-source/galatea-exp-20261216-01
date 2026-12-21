@@ -1,10 +1,21 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1665` (searches: `43`, fetches: `1622`, unique queries/URLs: `1362`)
+- **Total Authentic Retrievals & Fetches**: `1676` (searches: `43`, fetches: `1633`, unique queries/URLs: `1373`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T19:17:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ULID%20Crockford%20Base32%20decoder%20invalid%20character%20I%20L%20O%20handling&rows=3` |
+| `2026-12-21T19:08:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cross-cultural%20measurement%20invariance%20configural%20metric%20scalar%20equivalence&rows=3` |
+| `2026-12-21T18:53:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cross-cultural%20measurement%20invariance%20factorial%20validation%20guidelines&rows=3` |
+| `2026-12-21T18:23:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hermes%20Studio%203D%20DES%20crowd%20fire%20smoke%20simulator%20GitHub%20SouKot&rows=4` |
+| `2026-12-21T18:23:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50988103` |
+| `2026-12-21T18:23:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50986668.json` |
+| `2026-12-21T18:09:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=DOI%20prefix%2010.84116%20Crossref&per_page=4` |
+| `2026-12-21T18:09:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=DOI%20prefix%2010.84116%20Crossref&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-21T18:09:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%2210.13107%2Fjmt%22%202026%20v12%20i01%20280&start=0&max_results=3` |
+| `2026-12-21T18:09:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.84116%2Fijk2638&rows=4` |
+| `2026-12-21T17:56:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Pay%20Balance%20Prepaid%20Visa%20cardholder%20agreement%20fees%20refund&rows=3` |
 | `2026-12-21T17:40:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R` |
 | `2026-12-21T17:39:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Astatus.openai.com%2Fincidents+%22Elevated+errors%22+December+2026` |
 | `2026-12-21T17:39:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01M765MJQK7F85SC82RMTYN0V3` |
@@ -114,14 +125,3 @@
 | `2026-12-21T10:11:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261218141548id_/https://status.openai.com/` |
 | `2026-12-21T10:10:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261218120000` |
 | `2026-12-21T10:02:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Political_advertising` |
-| `2026-12-21T10:02:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:political%20advertising%20regulation%20by%20country%20Wikipedia&start=0&max_results=3` |
-| `2026-12-21T10:02:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=platform%20political%20advertising%20policy%20ban%20Google%20Meta%20TikTok%20requirements%20verification&rows=4` |
-| `2026-12-21T09:42:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20status%20incident%20December%2018%202026%20%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20API%20webhooks&rows=4` |
-| `2026-12-21T09:39:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=status.openai.com%2Fincidents+%22Compliance+API%22+%22Dots%22+%22API+webhooks%22` |
-| `2026-12-21T09:38:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22status.openai.com%2Fincidents%22&numericFilters=created_at_i%3E1797400000` |
-| `2026-12-21T09:37:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=OpenAI%20outage&numericFilters=created_at_i%3E1797000000` |
-| `2026-12-21T09:37:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history.rss&timestamp=20261219172238` |
-| `2026-12-21T09:36:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/api/v2/incidents.json&timestamp=20261221090000` |
-| `2026-12-21T09:36:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219172238id_/https://status.openai.com/history` |
-| `2026-12-21T09:34:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261217083412id_/https://status.openai.com/api/v2/incidents.json` |
-| `2026-12-21T09:34:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/api/v2/incidents.json&timestamp=20261219100000` |
