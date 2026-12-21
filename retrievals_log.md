@@ -1,10 +1,20 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1539` (searches: `43`, fetches: `1496`, unique queries/URLs: `1251`)
+- **Total Authentic Retrievals & Fetches**: `1551` (searches: `43`, fetches: `1508`, unique queries/URLs: `1261`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T10:12:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22%20status.openai.com&rows=4` |
+| `2026-12-21T10:12:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history.rss&timestamp=20261219000000` |
+| `2026-12-21T10:12:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219120000id_/https://status.openai.com/` |
+| `2026-12-21T10:11:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219120000id_/https://status.openai.com/history.rss` |
+| `2026-12-21T10:11:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261218141548id_/https://status.openai.com/` |
+| `2026-12-21T10:10:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261218120000` |
+| `2026-12-21T10:02:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Political_advertising` |
+| `2026-12-21T10:02:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:political%20advertising%20regulation%20by%20country%20Wikipedia&start=0&max_results=3` |
+| `2026-12-21T10:02:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=platform%20political%20advertising%20policy%20ban%20Google%20Meta%20TikTok%20requirements%20verification&rows=4` |
+| `2026-12-21T09:42:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20status%20incident%20December%2018%202026%20%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20API%20webhooks&rows=4` |
 | `2026-12-21T09:39:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=status.openai.com%2Fincidents+%22Compliance+API%22+%22Dots%22+%22API+webhooks%22` |
 | `2026-12-21T09:38:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22status.openai.com%2Fincidents%22&numericFilters=created_at_i%3E1797400000` |
 | `2026-12-21T09:37:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=OpenAI%20outage&numericFilters=created_at_i%3E1797000000` |
@@ -115,13 +125,3 @@
 | `2026-12-21T06:42:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.temporal.io/workflows.md` |
 | `2026-12-21T06:42:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.cursor.com/en/get-started/quickstart.md` |
 | `2026-12-20T21:58:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.perplexity.ai/guides/getting-started.md` |
-| `2026-12-20T21:58:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.cursor.com/llms.txt` |
-| `2026-12-20T21:58:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.letta.com/llms.txt` |
-| `2026-12-20T21:15:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://supabase.com/docs/guides/api.md` |
-| `2026-12-20T21:15:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.stripe.com/payments/accept-a-payment.md` |
-| `2026-12-20T21:14:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20created%20vs%20published%20date%20field%20semantics&start=0&max_results=3` |
-| `2026-12-20T21:13:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:deploymentsafety.openai.com%20gpt-6-3-astra%20system%20card%20published%20date%20version&start=0&max_results=3` |
-| `2026-12-20T21:13:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=deploymentsafety.openai.com%20system%20card%20sitemap&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_l` |
-| `2026-12-20T21:13:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22deploymentsafety.openai.com%22%20%22gpt-6-3-astra%22&rows=4` |
-| `2026-12-20T21:12:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://deploymentsafety.openai.com/sitemap.xml` |
-| `2026-12-20T21:12:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GPT-6.3%20Astra%20System%20Card%20deploymentsafety.openai.com&rows=4` |

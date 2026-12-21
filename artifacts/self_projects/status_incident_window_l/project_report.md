@@ -116,3 +116,11 @@
   `r.jina.ai`、`translate.goog` 也是同一 1800 窗截断点（`Audio 10…`）。**1800 锁不随通道变化**。
 - 结论不变：核对一「未验（环境边界）」；核对二「算术自洽但口径未定（aggregate vs simple mean）」，
   判别式已缩到 Dec 18 的 created_at 一个数。若下轮仍拿不到 → checkpoint 收尾。
+
+## 7. v6 冷却轮（2026-12-21 10:1x，回执 `notes/status_cooldown_round_receipt_2026-12-21.md`）
+
+- `/history` 仍同 1800 窗（sha `99fa30af…`）：**无 created_at、无新增叶值**。
+- `public_web_fetch` 对 archive.org / history.rss / history.atom 全部 `host_cooldown`（重复 5~6 次）→ 已停手。
+- 两次 `public_web_search` 均无 Statuspage 覆盖（crossref / postman 噪声）。
+- 已调 `objective_checkpoint`：`record_blocker`（environment_boundary，decision=pivot_workaround）
+  + `checkpoint_phase`（阶段断点）。结论口径完全不变。
