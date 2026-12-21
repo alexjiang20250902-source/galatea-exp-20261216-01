@@ -2,139 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1594,
+    "total": 1613,
     "search_count": 43,
-    "fetch_count": 1551,
-    "unique_sources": 1300
+    "fetch_count": 1570,
+    "unique_sources": 1318
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-20T08:22:28Z",
-      "at_utc8": "2026-12-20T16:22:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=wikimedia-enterprise&per_page=5"
-    },
-    {
-      "at_utc": "2026-12-20T08:22:34Z",
-      "at_utc8": "2026-12-20T16:22:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/wikimedia-enterprise/wme-sdk-python/main/README.md"
-    },
-    {
-      "at_utc": "2026-12-20T08:23:02Z",
-      "at_utc8": "2026-12-20T16:23:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://huggingface.co/datasets/Ambrosio1994/wikipedia_structured_contents/raw/main/README.md"
-    },
-    {
-      "at_utc": "2026-12-20T08:55:07Z",
-      "at_utc8": "2026-12-20T16:55:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20deployment%20safety%20hub%20system%20card%20version%20date&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T08:55:11Z",
-      "at_utc8": "2026-12-20T16:55:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://deploymentsafety.openai.com/"
-    },
-    {
-      "at_utc": "2026-12-20T08:55:26Z",
-      "at_utc8": "2026-12-20T16:55:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=GPT-6.3%20Astra%20System%20Card%20deployment%20safety&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_l"
-    },
-    {
-      "at_utc": "2026-12-20T09:00:32Z",
-      "at_utc8": "2026-12-20T17:00:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20researchers%20identify%20whether%20text%20written%20by%20AI%20agent%20design%20choices%20study&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T09:00:37Z",
-      "at_utc8": "2026-12-20T17:00:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=identifying%20AI%20agent%20design%20decisions%20study%20evaluation%20%22agent%20design%22%20researcher&per-page=4&select=id,display_name,publi"
-    },
-    {
-      "at_utc": "2026-12-20T09:00:47Z",
-      "at_utc8": "2026-12-20T17:00:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:AI%20control%20evaluation%20monitor%20agent%20trajectory%20audit%20log%20quantify%20oversight%20LLM%20agent&start=0&max_results="
-    },
-    {
-      "at_utc": "2026-12-20T09:00:49Z",
-      "at_utc8": "2026-12-20T17:00:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=authorship%20attribution%20LLM%20generated%20decisions%20identifying%20which%20model%20or%20agent%20produced%20"
-    },
-    {
-      "at_utc": "2026-12-20T09:06:06Z",
-      "at_utc8": "2026-12-20T17:06:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:From%20Supply%E2%80%93Demand%20to%20Capacity%E2%80%93Demand&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-20T09:06:09Z",
-      "at_utc8": "2026-12-20T17:06:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=From%20Supply%20Demand%20to%20Capacity%20Demand%20how%20the&format=json&utf8=1&srlimit=5"
-    },
-    {
-      "at_utc": "2026-12-20T09:06:14Z",
-      "at_utc8": "2026-12-20T17:06:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Supply%20Demand%20Capacity%20Demand%20new%20paper%20crossref&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr"
-    },
-    {
-      "at_utc": "2026-12-20T09:06:18Z",
-      "at_utc8": "2026-12-20T17:06:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Capacity%E2%80%93Demand&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T09:19:58Z",
-      "at_utc8": "2026-12-20T17:19:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Deployment%20Safety%20Hub%22%20OpenAI%20system%20card%20GPT-6.3%20Astra&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T09:20:14Z",
-      "at_utc8": "2026-12-20T17:20:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=deploymentsafety.openai.com%20system%20card%20Dec%202026&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primar"
-    },
-    {
-      "at_utc": "2026-12-20T09:50:51Z",
-      "at_utc8": "2026-12-20T17:50:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://datasets-server.huggingface.co/info?dataset=Ambrosio1994/wikipedia_structured_contents"
-    },
-    {
-      "at_utc": "2026-12-20T09:50:54Z",
-      "at_utc8": "2026-12-20T17:50:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hf.co/datasets/Ambrosio1994/wikipedia_structured_contents/raw/main/README.md"
-    },
     {
       "at_utc": "2026-12-20T09:51:49Z",
       "at_utc8": "2026-12-20T17:51:49+08:00",
@@ -1758,6 +1632,132 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=OpenAI%20API%20outage%20elevated%20errors%20latency%20status%20December%202026&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T05:19:42Z",
+      "at_utc8": "2026-12-21T13:19:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%D0%A0%D0%90%D0%9D%D0%9D%D0%98%D0%95%20%D0%9A%D0%9B%D0%98%D0%9D%D0%98%D0%9A%D0%9E-%D0%9C%D0%95%D0%A2%D0%90%D0%91%D0%9E%D0%9B%D0%98%D0%A7%D0%95%"
+    },
+    {
+      "at_utc": "2026-12-21T05:19:47Z",
+      "at_utc8": "2026-12-21T13:19:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:10.70413%2Fkmi-v01-i01-a14727&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-21T05:19:47Z",
+      "at_utc8": "2026-12-21T13:19:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=10.70413%2Fkmi-v01-i01-a14727&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-21T05:19:49Z",
+      "at_utc8": "2026-12-21T13:19:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.70413%2Fkmi-v01-i01-a14727&format=json&utf8=1&srlimit=4"
+    },
+    {
+      "at_utc": "2026-12-21T05:49:50Z",
+      "at_utc8": "2026-12-21T13:49:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=BM25%20vs%20dense%20retrieval%20reranker%20benchmark%20comparison&rows=3"
+    },
+    {
+      "at_utc": "2026-12-21T06:20:04Z",
+      "at_utc8": "2026-12-21T14:20:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?id_list=2102.11245"
+    },
+    {
+      "at_utc": "2026-12-21T06:20:07Z",
+      "at_utc8": "2026-12-21T14:20:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Silent%20Data%20Corruptions%20at%20Scale%20Dixit%20abstract%20silicon%20errors%20rate&rows=3"
+    },
+    {
+      "at_utc": "2026-12-21T06:53:02Z",
+      "at_utc8": "2026-12-21T14:53:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50951981.json"
+    },
+    {
+      "at_utc": "2026-12-21T06:53:14Z",
+      "at_utc8": "2026-12-21T14:53:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Old%20Man%20River%27s%20City%20project%20East%20St.%20Louis&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T06:53:50Z",
+      "at_utc8": "2026-12-21T14:53:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20status%20incident%20December%2018%202026%20created_at%20resolved_at%20components.json&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T06:53:57Z",
+      "at_utc8": "2026-12-21T14:53:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:status.openai.com%20incident%20history%20RSS%20feed%20December%202026%20outage&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-21T06:54:13Z",
+      "at_utc8": "2026-12-21T14:54:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20%22API%20webhooks%22%20OpenAI%20incident%20December%2018%202026&per-page=4&select=id,dis"
+    },
+    {
+      "at_utc": "2026-12-21T06:54:15Z",
+      "at_utc8": "2026-12-21T14:54:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20%22API%20webhooks%22%20OpenAI%20incident%20December%2018%"
+    },
+    {
+      "at_utc": "2026-12-21T06:54:52Z",
+      "at_utc8": "2026-12-21T14:54:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=statusgator%20OpenAI%20status%20history%20outage%20%22December%2018%2C%202026%22&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T06:55:08Z",
+      "at_utc8": "2026-12-21T14:55:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-21T06:56:15Z",
+      "at_utc8": "2026-12-21T14:56:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=status.openai.com%20components%20list%20%22Chat%20Completions%22%20%22Responses%22%20%22Agents%22%20%22Fine-tuning%22%20uptime%2099.9&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T06:57:15Z",
+      "at_utc8": "2026-12-21T14:57:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=status.openai.com%2Fincidents%20%22Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T06:57:17Z",
+      "at_utc8": "2026-12-21T14:57:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:site%3Astatus.openai.com%20incidents%20Agent%20reviews%20ChatGPT%20Automations%20webhooks&start=0&max_results=3"
     }
   ]
 }

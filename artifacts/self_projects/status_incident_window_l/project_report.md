@@ -208,3 +208,26 @@
 一次即可闭合「14 叶清单」与「两处核对差值」。本机工具在此两路由上的 1800 字符硬窗 + 限流已 6 轮复现，不再重试。
 
 ---
+
+## §11 v9（2026-12-21 14:5x）：停取数，交付「回贴即判」判定器
+
+回执 `notes/status_resolver_ready_receipt_2026-12-21.md`（3387B, sha `f501ef68d4c7`）。
+
+| 调用 | 结果 |
+|---|---|
+| `public_web_fetch(status.openai.com/feed.rss)` | ❌ `global_window_cap`（限流未退，未重试） |
+| `public_web_search` ×8（四组中英 query） | ✅ ok，0 条 Statuspage 时间戳；仅返回 `feed.rss` 的**标题列表**（无时间） |
+| `hand.run_sandbox(selftest_mini.py)` | rc=0 `SELFTEST PASS`，real_dur 162.55，uptime90d 99.87458 |
+| `hand.run_sandbox(timeline_fit.py)` | rc=0，五快照缺口带 / k20∈{3,4} / T18 上限表 与 §8 逐字一致 |
+| `sandbox_tool` | 0 线索 |
+
+**新产物**：`resolve_when_inputs_arrive.py`（2901B, sha `f777084bbe40`）—— 把「拿到 14 叶 uptime、
+两起事故 components[] 与 Dec18 时长后怎么判」写成可执行代码：
+- 空输入 → 打印 `{'status': 'WAITING_INPUTS'}`（沙盒 rc=0 实测，不编造）；自检 `SELFTEST PASS`。
+- 填入后一次给出：check1（affected ⊆ leaves，并列出不属叶的项）、check2（14 条和 → 简单均值能否舍入到 99.92）、T18 的 pp 冲击。
+- 修一处自检 bug：初版用 "Chat Completions" 当「不属叶」反例（它本就在叶内）→ 改 "Compliance API" 后断言通过。
+
+**账本不变**：已证成 4 份可执行产物；未闭合 2 枚字段（14 叶 9/14；两起事故 created_at）；
+公开档案面（Wayback 12-17 唯一快照 / Common Crawl 止 12-14）确认在此两起事故之前。
+**姿态**：不再做无新证据的重试；等伙伴贴回 JSON 原文即 1 步闭环。
+

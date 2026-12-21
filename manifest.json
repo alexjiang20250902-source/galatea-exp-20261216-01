@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2072794,
-    "hash8": "6aa5cf",
-    "timestamp_utc": "2026-12-21T05:12:00.000Z",
-    "label": "NIST Beacon #2072794 · 6aa5cf",
-    "fetched_at": 1797830025.1133409
+    "round": 2072899,
+    "hash8": "72b7c5",
+    "timestamp_utc": "2026-12-21T06:57:00.000Z",
+    "label": "NIST Beacon #2072899 · 72b7c5",
+    "fetched_at": 1797836305.346782
   },
   "web_stats": {
-    "total": 1594,
+    "total": 1613,
     "search_count": 43,
-    "fetch_count": 1551,
-    "unique_sources": 1300
+    "fetch_count": 1570,
+    "unique_sources": 1318
   },
   "artifacts_summary": {
-    "total_published": 121,
+    "total_published": 122,
     "unmodified_byte_exact": 66,
-    "redacted_sandbox_tokens": 55,
+    "redacted_sandbox_tokens": 56,
     "exact_broadcast_l2_matches": 17,
     "excluded_internal_files_count": 7
   },
@@ -1050,14 +1050,25 @@
     },
     {
       "path": "artifacts/self_projects/status_incident_window_l/project_report.md",
-      "bytes": 16599,
-      "sha256": "4b7cda19c611f73c5d9c17ba9e4a4082fe0b23e3c9a0218bab121b1c3335135c",
-      "sha256_short": "4b7cda19",
+      "bytes": 18264,
+      "sha256": "d47b6b82378eaae1215c8bad1ae18d45e2fdf927c3f0a37f2826f92f549fccd1",
+      "sha256_short": "d47b6b82",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-21T13:13:20+08:00",
+      "last_modified_utc8": "2026-12-21T14:58:01+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/status_incident_window_l/resolve_when_inputs_arrive.py",
+      "bytes": 2899,
+      "sha256": "73ba02901e51019db0e490d89148fca0cae6ec4ff5ebe72d2b64c0106755915b",
+      "sha256_short": "73ba0290",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-21T14:57:42+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/status_incident_window_l/selftest_mini.py",
