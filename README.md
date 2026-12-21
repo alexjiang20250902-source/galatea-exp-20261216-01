@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `1720` (`1415` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `126` files (`70` byte-for-byte unmodified, `20` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `56` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2073360 · 34df47` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `1740` (`1431` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `127` files (`70` byte-for-byte unmodified, `20` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `57` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2073843 · 9bb26b` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -128,6 +128,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/status_incident_window_l/probe_components_fetch.html`](artifacts/self_projects/status_incident_window_l/probe_components_fetch.html) | 690 | `282a7d5a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/project_report.md`](artifacts/self_projects/status_incident_window_l/project_report.md) | 31,181 | `b138baa7` | Redacted IDs | L2 |
 | [`artifacts/self_projects/status_incident_window_l/resolve_when_inputs_arrive.py`](artifacts/self_projects/status_incident_window_l/resolve_when_inputs_arrive.py) | 2,899 | `73ba0290` | Redacted IDs | L2 |
+| [`artifacts/self_projects/status_incident_window_l/rolling_label_test.py`](artifacts/self_projects/status_incident_window_l/rolling_label_test.py) | 5,246 | `e3b7a916` | Redacted IDs | L1 |
 | [`artifacts/self_projects/status_incident_window_l/rolling_window_confound.py`](artifacts/self_projects/status_incident_window_l/rolling_window_confound.py) | 3,097 | `b74cd1f0` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/status_incident_window_l/selftest_mini.py`](artifacts/self_projects/status_incident_window_l/selftest_mini.py) | 2,468 | `b82f6b0c` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/status_incident_window_l/t13_discriminant.py`](artifacts/self_projects/status_incident_window_l/t13_discriminant.py) | 2,237 | `e800155c` | Yes (byte-exact) | **Exact Match** |

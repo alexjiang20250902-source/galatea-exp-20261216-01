@@ -1,10 +1,26 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1720` (searches: `43`, fetches: `1677`, unique queries/URLs: `1415`)
+- **Total Authentic Retrievals & Fetches**: `1740` (searches: `43`, fetches: `1697`, unique queries/URLs: `1431`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-22T06:41:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Quantitative%20Science%20Studies%2010.1162%20qss_a_00022%20article&format=json&utf8=1&srlimit=5` |
+| `2026-12-22T06:41:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2210.1162%2Fqss_a_00022%22&rows=4` |
+| `2026-12-22T06:41:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%2210.1162%2Fqss_a_00022%22&start=0&max_results=3` |
+| `2026-12-22T06:41:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20REST%20API%20transform%20endpoint%20text%20and%20data%20mining%20%2Fworks%2F%7BDOI%7D%2Ftransform&per-page=4&select=id,display_name` |
+| `2026-12-22T06:39:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261101002717id_/https://status.openai.com/` |
+| `2026-12-22T06:38:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20created%20date%20published%20date%20lag%20analysis&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
+| `2026-12-22T06:38:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://help.incident.io/articles/6051287306-how-does-uptime-work` |
+| `2026-12-22T06:37:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Amplitude-Aware%20Polarization%20Fusion%20Space-Target%20Semantic%20Sensing%20Integrated%20IoT%20Networks%20polarization&per-page=4&select=id,` |
+| `2026-12-22T06:37:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1109%2Fjiot.2026.3766023%20Amplitude-Aware%20Polarization%20Fusion%20Space-Target%20Semantic%20Sensing&start=0&max_results=3` |
+| `2026-12-22T06:37:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Amplitude-Aware%20Polarization%20Fusion%20space&rows=4` |
+| `2026-12-22T06:37:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/api/v2/incidents.json?page=2` |
+| `2026-12-22T06:36:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20uptime%2014%20components%20Chat%20Completions%20Responses%20Agents%20Audio%20Realtime&rows=4` |
+| `2026-12-22T06:35:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20API%20works%20select%20fields%20filter&rows=3` |
+| `2026-12-22T06:34:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD` |
+| `2026-12-22T06:33:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50927336` |
+| `2026-12-22T01:54:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://security.googleblog.com/2018/10/google-and-android-have-your-back-by.html` |
 | `2026-12-21T22:37:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=status.openai.com%20incidents%20%22Some%20private%20plugin%20skills%20may%20not%20load%20in%20ChatGPT%22&per-page=4&select=id,display_name,pub` |
 | `2026-12-21T22:37:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20incidents%20%22Elevated%20errors%20with%20ChatGPT%20conversations%20on%20Business%2C%20Education%20and%20Team%20plans%22&ro` |
 | `2026-12-21T22:31:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/api/v2/incidents.json&timestamp=20261221` |
@@ -109,19 +125,3 @@
 | `2026-12-21T14:55:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22&start=0&max_results=3` |
 | `2026-12-21T14:54:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=statusgator%20OpenAI%20status%20history%20outage%20%22December%2018%2C%202026%22&rows=4` |
 | `2026-12-21T14:54:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20%22API%20webhooks%22%20OpenAI%20incident%20December%2018%` |
-| `2026-12-21T14:54:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20%22API%20webhooks%22%20OpenAI%20incident%20December%2018%202026&per-page=4&select=id,dis` |
-| `2026-12-21T14:53:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.openai.com%20incident%20history%20RSS%20feed%20December%202026%20outage&start=0&max_results=3` |
-| `2026-12-21T14:53:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20status%20incident%20December%2018%202026%20created_at%20resolved_at%20components.json&rows=4` |
-| `2026-12-21T14:53:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Old%20Man%20River%27s%20City%20project%20East%20St.%20Louis&rows=4` |
-| `2026-12-21T14:53:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50951981.json` |
-| `2026-12-21T14:20:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Silent%20Data%20Corruptions%20at%20Scale%20Dixit%20abstract%20silicon%20errors%20rate&rows=3` |
-| `2026-12-21T14:20:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2102.11245` |
-| `2026-12-21T13:49:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=BM25%20vs%20dense%20retrieval%20reranker%20benchmark%20comparison&rows=3` |
-| `2026-12-21T13:19:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.70413%2Fkmi-v01-i01-a14727&format=json&utf8=1&srlimit=4` |
-| `2026-12-21T13:19:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.70413%2Fkmi-v01-i01-a14727&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-21T13:19:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.70413%2Fkmi-v01-i01-a14727&start=0&max_results=3` |
-| `2026-12-21T13:19:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%D0%A0%D0%90%D0%9D%D0%9D%D0%98%D0%95%20%D0%9A%D0%9B%D0%98%D0%9D%D0%98%D0%9A%D0%9E-%D0%9C%D0%95%D0%A2%D0%90%D0%91%D0%9E%D0%9B%D0%98%D0%A7%D0%95%` |
-| `2026-12-21T13:07:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20API%20outage%20elevated%20errors%20latency%20status%20December%202026&rows=4` |
-| `2026-12-21T13:07:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20incident%20Agent%20reviews%20ChatGPT%20Automations%20API%20webhooks&start=0&max_results=3` |
-| `2026-12-21T13:05:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.langchain.com/llms-full.txt` |
-| `2026-12-21T13:05:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com&output=json&fl=timestamp&from=20261218&to=20261220` |
