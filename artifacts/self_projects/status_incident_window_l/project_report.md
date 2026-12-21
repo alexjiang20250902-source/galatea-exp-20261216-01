@@ -1,10 +1,31 @@
-# 事故史窗口与组件叶清单核对器 — 阶段报告 v3（2026-12-21 08:3x）
+# 事故史窗口与组件叶清单核对器 — 阶段报告 v4（2026-12-21 09:1x）
 
-> 本轮进展：**首次拿到真事故记录**（incidents.json 1800 字符窗 + 单起事故详情页原文）。
-> 凭此修掉 checker 的一个真实契约 bug，并把「未知 6 条」的缺口第一次化成「分钟数」。
-> 仍未闭合的：`components[]` 明细（两条核对都卡在这一字段）与全量 14 条叶值。
+> 本轮进展：首页直取读到**第 9 条叶值 `Audio 100 %`** → 已知叶 8→9 条、未知 6→5 条；
+> v2 §3 的旧预言「有一条 ≤99.82 且名以 Audio 开头」**被证伪**；`incidents/{id}.json`
+> 与 `components/{id}.json` 两条路由均死（后者 404）。
+> 仍未闭合：未知 5 条的叶名/叶值与 `components[]` 明细。
 
-## 1. 本轮新验证真的事实（含回执指纹）
+## 0. 本轮新增（2026-12-21 09:0x，回执见 notes/status_home_audio_ninth_leaf_receipt_2026-12-21.md）
+
+| 项 | 实测 |
+|---|---|
+| `status.openai.com/` 首页 | ok，bytes=1011231，text_len=1800，sha=`fbfe110c…`；原文尾部 `Batch 100 % uptime Batch Audio 10…` |
+| `api/v2/summary.json` | ok，bytes=5098，text_len=1800，sha=`d6f4147f…`（新活口；与 components.json 同头，无 uptime） |
+| `history.rss`（重取） | ok，sha=`20ac1eb4…`，`lastBuildDate=Mon, 21 Dec 2026 01:20:41 GMT`，首条仍为同一事故 |
+| `api/v2/incidents/{id}.json` | ❌ `host_backoff:url_dead_end:300s`（第 2 次，**放弃**） |
+| `api/v2/components/{id}.json` | ❌ `proxy_http_error:404`（路由不存在，**放弃**） |
+
+- **Audio 叶值 = 100 %**：uptime≤100 且截断处只见 `10` 两位 → 唯一兼容值 100（若 99.xx 首位会是 9）。
+- **简单均值口径复算（沙盒 returncode=0）**：已知 9 条和 899.96；14×99.92=1398.88 →
+  **未知 5 条须合计 498.92，均 99.784**（最差下界 98.92）；合计缺口 1.08pp
+  （90 天等效 1399.7 分钟·条；111 天 1741.8）。
+- **单起事故不够解释 1.08pp**：162.55 分钟 × 5 条全命中 = 812.8 分钟·条 → 缺口只到 0.627pp(90d)；
+  若仅此一起且 5 条全中，窗口须 48.8~56.2 天，与 `Sep 2026 - Dec 2026` 的 90~115 天不相容。
+  ⇒ 判别式收窄为：**窗口内是否还有第二起 ≥0.377pp 等效停摆（90 天口径）**；否则「简单均值」不成立。
+- `checker.py` 已同步：`observed_arithmetic()` 的 known 加 `"Audio": 100.0`（sha `f2a48b4b…`，10739B）；
+  `selftest_mini.py` 复跑 `SELFTEST PASS`（13 断言，returncode=0）。
+
+## 1. 本轮（上一窗，v3 内容）新验证真的事实（含回执指纹）
 
 | 项 | 实测 |
 |---|---|
@@ -57,11 +78,16 @@
 | public_web_search | ✅ 可达但只覆盖 Crossref 等，无 Statuspage 数据 |
 | eye.interactive_probe | 前轮已证伪：浏览器内核缺失，永久不可用 |
 
-## 5. 下一步（下轮冷却后，按序做，勿连撞）
+## 5. 下一步（v4 已把上表第 1 条判死）
 
-1. `https://status.openai.com/api/v2/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ.json` —— 单起端点体积小，
-   1800 字符窗**最可能一次覆盖 `components[]`**（拿到即能跑 `check_incident_leaf_coverage()` 的一半）。
-2. 备选：`history.rss`（XML 条目短，一窗能读 2~4 条 title/pubDate/description）。
-3. 拿到全量 14 条叶 uptime 后：`recompute_uptime()` 逐条比差 → 差 >0.01% 则判加权口径并记录；
-   同时验 v2 的预言（是否存在 ≤99.82 且名以 `Audio` 开头）与 §2 的判别式（缺 70.7/125.2 分钟）。
-4. 若多轮仍取不到 `components[]`：按「环境边界」在 §4 结案，核对一的覆盖率结论改标为「未验」而非「通过」。
+1. ~~`api/v2/incidents/{id}.json`~~ → 实测 `url_dead_end`（2 次）；~~`api/v2/components/{id}.json`~~ → 404。
+   **两条端点均不存在，不再耗窗口。**
+2. 若再试只剩「换 URL 形态」：`incidents.json?per_page=1`（分页换窗）或 `status.openai.com/?component=<id>`；
+   但 text_len 锁在 1800 是**工具层**行为（多站点旁证），换窗命中概率低。
+3. 已可结案的算术结论（无需更多取数）：
+   - 已知 9 条叶值精确值；未知 5 条（simple-mean 口径）均 **99.784**，缺口 1.08pp；
+   - 单起 162.55 分钟事故最多解释 0.627pp(90d) ⇒ 判别式：「窗口内是否另有 ≥0.377pp 等效停摆」；
+   - 旧预言（≤99.82 且名以 Audio 开头）**已证伪**（Audio=100%）。
+4. 收口口径：核对一（事故受影响组件 ⊆ 叶清单）**保持「未验」**（缺 `components[]` 字段本体，
+   环境边界，非事实矛盾）；核对二写「算术自洽但口径未定（aggregate vs simple mean）」。
+   若下轮仍无新取数 → 调用 objective_checkpoint 结案（或 checkpoint_phase 留断点待新通道出现）。

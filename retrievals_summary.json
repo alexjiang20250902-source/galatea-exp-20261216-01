@@ -2,20 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1511,
+    "total": 1512,
     "search_count": 43,
-    "fetch_count": 1468,
-    "unique_sources": 1225
+    "fetch_count": 1469,
+    "unique_sources": 1226
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-20T06:04:48Z",
-      "at_utc8": "2026-12-20T14:04:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/search?query=site%3Aenterprise.wikimedia.com%20%22Data%20Model%22%20dictionary&hitsPerPage=5"
-    },
     {
       "at_utc": "2026-12-20T06:05:58Z",
       "at_utc8": "2026-12-20T14:05:58+08:00",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://status.openai.com/api/v2/summary.json"
+    },
+    {
+      "at_utc": "2026-12-21T01:23:02Z",
+      "at_utc8": "2026-12-21T09:23:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://status.openai.com/api/v2/incidents.json?per_page=1"
     }
   ]
 }
