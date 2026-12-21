@@ -2,195 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1565,
+    "total": 1594,
     "search_count": 43,
-    "fetch_count": 1522,
-    "unique_sources": 1274
+    "fetch_count": 1551,
+    "unique_sources": 1300
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-20T07:38:09Z",
-      "at_utc8": "2026-12-20T15:38:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.perplexity.ai/llms.txt"
-    },
-    {
-      "at_utc": "2026-12-20T07:38:19Z",
-      "at_utc8": "2026-12-20T15:38:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.langchain.com/llms.txt"
-    },
-    {
-      "at_utc": "2026-12-20T07:38:29Z",
-      "at_utc8": "2026-12-20T15:38:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.x.ai/llms.txt"
-    },
-    {
-      "at_utc": "2026-12-20T07:43:55Z",
-      "at_utc8": "2026-12-20T15:43:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://llmstxt.org/index.md"
-    },
-    {
-      "at_utc": "2026-12-20T07:44:02Z",
-      "at_utc8": "2026-12-20T15:44:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.langchain.com/_llms/agent-runtime.txt"
-    },
-    {
-      "at_utc": "2026-12-20T08:00:16Z",
-      "at_utc8": "2026-12-20T16:00:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=SafeBase%20trust%20portal%20SOC%202%20ISO%2027001%20compliance%20portal%20product&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T08:00:41Z",
-      "at_utc8": "2026-12-20T16:00:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=SafeBase%20Trust%20Center%20trust%20portal%20vendor%20security%20questionnaire&per-page=4&select=id,display_name,publication_year,doi,abstract"
-    },
-    {
-      "at_utc": "2026-12-20T08:00:43Z",
-      "at_utc8": "2026-12-20T16:00:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=SafeBase%20Trust%20Center%20trust%20portal%20vendor%20security%20questionnaire&format=json&utf8=1&srlimit=5"
-    },
-    {
-      "at_utc": "2026-12-20T08:11:38Z",
-      "at_utc8": "2026-12-20T16:11:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.astral.sh/ruff/"
-    },
-    {
-      "at_utc": "2026-12-20T08:12:02Z",
-      "at_utc8": "2026-12-20T16:12:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.pydantic.dev/llms.txt"
-    },
-    {
-      "at_utc": "2026-12-20T08:12:05Z",
-      "at_utc8": "2026-12-20T16:12:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22llms.txt%22%20small%20site%20example%20docs%20%22%23%23%20Docs%22%20markdown&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T08:12:58Z",
-      "at_utc8": "2026-12-20T16:12:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://modelcontextprotocol.io/llms-full.txt"
-    },
-    {
-      "at_utc": "2026-12-20T08:13:28Z",
-      "at_utc8": "2026-12-20T16:13:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://developers.cloudflare.com/llms.txt"
-    },
-    {
-      "at_utc": "2026-12-20T08:13:29Z",
-      "at_utc8": "2026-12-20T16:13:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://platform.claude.com/llms.txt"
-    },
-    {
-      "at_utc": "2026-12-20T08:14:58Z",
-      "at_utc8": "2026-12-20T16:14:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://developers.openai.com/llms-full.txt"
-    },
-    {
-      "at_utc": "2026-12-20T08:15:05Z",
-      "at_utc8": "2026-12-20T16:15:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.pydantic.dev/llms-full.txt"
-    },
-    {
-      "at_utc": "2026-12-20T08:15:06Z",
-      "at_utc8": "2026-12-20T16:15:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://developers.cloudflare.com/llms-full.txt"
-    },
-    {
-      "at_utc": "2026-12-20T08:16:23Z",
-      "at_utc8": "2026-12-20T16:16:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=structured%20contents%20API%20%22llms.txt%22%20article%20images%20lists%20structured%20payload%20field&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T08:16:48Z",
-      "at_utc8": "2026-12-20T16:16:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=wikimedia+enterprise+structured+contents&per_page=5"
-    },
-    {
-      "at_utc": "2026-12-20T08:16:54Z",
-      "at_utc8": "2026-12-20T16:16:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://enterprise.wikimedia.com/llms.txt"
-    },
-    {
-      "at_utc": "2026-12-20T08:17:16Z",
-      "at_utc8": "2026-12-20T16:17:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://enterprise.wikimedia.com/llms.txt"
-    },
-    {
-      "at_utc": "2026-12-20T08:17:30Z",
-      "at_utc8": "2026-12-20T16:17:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://lite.duckduckgo.com/lite/?q=enterprise.wikimedia.com+%22data+model%22+dictionary+structured+contents"
-    },
-    {
-      "at_utc": "2026-12-20T08:18:03Z",
-      "at_utc8": "2026-12-20T16:18:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.bing.com/search?q=site%3Aenterprise.wikimedia.com+%22Data+Model%22+dictionary"
-    },
-    {
-      "at_utc": "2026-12-20T08:20:28Z",
-      "at_utc8": "2026-12-20T16:20:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://huggingface.co/api/datasets?search=wikimedia&limit=20"
-    },
-    {
-      "at_utc": "2026-12-20T08:20:58Z",
-      "at_utc8": "2026-12-20T16:20:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://index.commoncrawl.org/collinfo.json"
-    },
-    {
-      "at_utc": "2026-12-20T08:22:27Z",
-      "at_utc8": "2026-12-20T16:22:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://huggingface.co/api/datasets?search=structured-contents&limit=10"
-    },
     {
       "at_utc": "2026-12-20T08:22:28Z",
       "at_utc8": "2026-12-20T16:22:28+08:00",
@@ -1758,6 +1576,188 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.openalex.org/works?search=OpenAI%20status%20incident%20December%2020%202026%20ChatGPT%20API%20degraded&per-page=4&select=id,display_name,publication_year,doi,abstract_i"
+    },
+    {
+      "at_utc": "2026-12-21T03:32:35Z",
+      "at_utc8": "2026-12-21T11:32:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.python.org/"
+    },
+    {
+      "at_utc": "2026-12-21T04:04:41Z",
+      "at_utc8": "2026-12-21T12:04:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/topstories.json"
+    },
+    {
+      "at_utc": "2026-12-21T04:04:49Z",
+      "at_utc8": "2026-12-21T12:04:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/items/50951571"
+    },
+    {
+      "at_utc": "2026-12-21T04:04:59Z",
+      "at_utc8": "2026-12-21T12:04:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Hacker%20News%20story%2050951571&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T04:05:08Z",
+      "at_utc8": "2026-12-21T12:05:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%2250951571%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-21T04:19:36Z",
+      "at_utc8": "2026-12-21T12:19:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Performance-Matched%20Wind%20Turbine%20Design%22%20crossref&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T04:19:40Z",
+      "at_utc8": "2026-12-21T12:19:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22Performance-Matched%20Wind%20Turbine%20Design%20Method%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr"
+    },
+    {
+      "at_utc": "2026-12-21T04:19:51Z",
+      "at_utc8": "2026-12-21T12:19:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=%22Performance-Matched%20Wind%20Turbine%20Design%20Method%22&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-21T04:35:12Z",
+      "at_utc8": "2026-12-21T12:35:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50949073.json"
+    },
+    {
+      "at_utc": "2026-12-21T04:35:22Z",
+      "at_utc8": "2026-12-21T12:35:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Speculative%20Design%20in%20Unreasonable%20Times%20Maggie%20Appleton&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T04:35:27Z",
+      "at_utc8": "2026-12-21T12:35:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://maggieappleton.com/unreasonable-times"
+    },
+    {
+      "at_utc": "2026-12-21T04:49:44Z",
+      "at_utc8": "2026-12-21T12:49:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=parallel-addressed%20digital%20microfluidics%20electrode%20control%20scalability&rows=3"
+    },
+    {
+      "at_utc": "2026-12-21T04:52:56Z",
+      "at_utc8": "2026-12-21T12:52:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=digital%20microfluidics%20parallel%20addressing%20electrode%20calibration%20error&rows=3"
+    },
+    {
+      "at_utc": "2026-12-21T04:59:03Z",
+      "at_utc8": "2026-12-21T12:59:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=10.1117%2F3.1000639.ch6&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T04:59:04Z",
+      "at_utc8": "2026-12-21T12:59:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://doi.org/10.1117/3.1000639.ch6"
+    },
+    {
+      "at_utc": "2026-12-21T04:59:20Z",
+      "at_utc8": "2026-12-21T12:59:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:SPIE%203.1000639%20chapter%20title&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-21T04:59:26Z",
+      "at_utc8": "2026-12-21T12:59:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=9781628413892%20SPIE%20Press%20book&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-21T05:01:07Z",
+      "at_utc8": "2026-12-21T13:01:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/incidents.json&output=json&fl=timestamp,digest&from=20261215&to=20261222"
+    },
+    {
+      "at_utc": "2026-12-21T05:02:15Z",
+      "at_utc8": "2026-12-21T13:02:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20incident%20%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20API%20webhooks%20December%2018%202026&start=0"
+    },
+    {
+      "at_utc": "2026-12-21T05:03:49Z",
+      "at_utc8": "2026-12-21T13:03:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=status.openai.com/history&output=json&fl=timestamp&from=20261218&to=20261220"
+    },
+    {
+      "at_utc": "2026-12-21T05:04:30Z",
+      "at_utc8": "2026-12-21T13:04:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:status.openai.com%20components%20%22Codex%22%20%22Chat%20Completions%22%20%22Responses%22%20%22Fine-tuning%22%20%22Embeddings%22"
+    },
+    {
+      "at_utc": "2026-12-21T05:05:31Z",
+      "at_utc8": "2026-12-21T13:05:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://platform.claude.com/llms-full.txt"
+    },
+    {
+      "at_utc": "2026-12-21T05:05:32Z",
+      "at_utc8": "2026-12-21T13:05:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=status.openai.com&output=json&fl=timestamp&from=20261218&to=20261220"
+    },
+    {
+      "at_utc": "2026-12-21T05:05:35Z",
+      "at_utc8": "2026-12-21T13:05:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.langchain.com/llms-full.txt"
+    },
+    {
+      "at_utc": "2026-12-21T05:07:26Z",
+      "at_utc8": "2026-12-21T13:07:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20incident%20Agent%20reviews%20ChatGPT%20Automations%20API%20webhooks&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-21T05:07:29Z",
+      "at_utc8": "2026-12-21T13:07:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20API%20outage%20elevated%20errors%20latency%20status%20December%202026&rows=4"
     }
   ]
 }

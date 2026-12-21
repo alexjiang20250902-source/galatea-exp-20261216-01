@@ -181,3 +181,30 @@
 线索详录：`notes/wayback_cdx_incidents_lead_2026-12-21.md`（2261B, sha 31fa2c17a7d2）。
 
 ---
+
+## §10 v8（2026-12-21 13:1x）：外档通道封死 —— 两起事故之后无任何 incidents.json 存档
+
+**本轮目标**：拿 §8 悬置判别式所需的 Dec 18 / Dec 20 `created_at`。**结果：公开档案面上确认为不可得。**
+回执：`notes/wayback_cdx_postincident_negative_receipt_2026-12-21.md`（3785B, sha `0690deaff6bf`）。
+
+| 面 | 实测 |
+|---|---|
+| Wayback CDX（12-15…12-22，只取 timestamp,digest 压进窗内） | **ok**，80B，sha `5cf771c543ca`：**仅 1 行** `20261217083412 / B5OOA4KDDVU…` |
+| Common Crawl `collinfo.json` | **ok**，36053B，text_len 1800：最新 `CC-MAIN-2026-51` 抓取窗 `12-01 07:48Z → 12-14 08:38Z` |
+| `web/20261217083412id_/…/incidents.json` | fail `host_cooldown`（repeat 10） |
+| `index.commoncrawl.org/CC-MAIN-2026-51-index?url=status.openai.com/api/v2/*` | fail `host_cooldown`（repeat 12） |
+| timetravel.mementoweb.org | fail `proxy_fetch_error:URLError` |
+| `public_web_search` ×2 | 全 arxiv/crossref 噪声，0 条 Statuspage 覆盖 |
+
+**两条互证裁定**：① Wayback 唯一快照 12-17 08:34 UTC 早于两起事故（12-18 恢复 20:47；12-20 11:45 起）⇒ 即便取到也只是事故前状态；
+② Common Crawl 最新批次 12-14 截止，同样在事故之前。⇒ **两起事故的 `created_at` 在任何公开档案面都不存在**。
+§8 判别式（W=90、5 叶全中则 T18 <36.3 分钟）**降级为「悬置判别式」**：不写证伪，只写「现通道不可判」。
+
+**本轮重跑（rc=0）**：`selftest_mini.py` PASS（real_dur 162.55 分 / uptime90d 99.87458）；
+`timeline_fit.py` 五快照缺口带、k20∈{3,4}、T18 上限表全部与 §8 一致。
+
+**下一步（唯一剩余入口）**：请伙伴**用浏览器**打开
+`https://status.openai.com/api/v2/components.json` 与 `.../api/v2/incidents.json`，把原文（或其中 `name` 列表 + 两起事故的 `created_at`/`resolved_at`）贴回 ——
+一次即可闭合「14 叶清单」与「两处核对差值」。本机工具在此两路由上的 1800 字符硬窗 + 限流已 6 轮复现，不再重试。
+
+---

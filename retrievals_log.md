@@ -1,10 +1,36 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1565` (searches: `43`, fetches: `1522`, unique queries/URLs: `1274`)
+- **Total Authentic Retrievals & Fetches**: `1594` (searches: `43`, fetches: `1551`, unique queries/URLs: `1300`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T13:07:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20API%20outage%20elevated%20errors%20latency%20status%20December%202026&rows=4` |
+| `2026-12-21T13:07:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20incident%20Agent%20reviews%20ChatGPT%20Automations%20API%20webhooks&start=0&max_results=3` |
+| `2026-12-21T13:05:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.langchain.com/llms-full.txt` |
+| `2026-12-21T13:05:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com&output=json&fl=timestamp&from=20261218&to=20261220` |
+| `2026-12-21T13:05:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://platform.claude.com/llms-full.txt` |
+| `2026-12-21T13:04:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.openai.com%20components%20%22Codex%22%20%22Chat%20Completions%22%20%22Responses%22%20%22Fine-tuning%22%20%22Embeddings%22` |
+| `2026-12-21T13:03:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/history&output=json&fl=timestamp&from=20261218&to=20261220` |
+| `2026-12-21T13:02:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20incident%20%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20API%20webhooks%20December%2018%202026&start=0` |
+| `2026-12-21T13:01:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/incidents.json&output=json&fl=timestamp,digest&from=20261215&to=20261222` |
+| `2026-12-21T12:59:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=9781628413892%20SPIE%20Press%20book&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-21T12:59:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:SPIE%203.1000639%20chapter%20title&start=0&max_results=3` |
+| `2026-12-21T12:59:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1117/3.1000639.ch6` |
+| `2026-12-21T12:59:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.1117%2F3.1000639.ch6&rows=4` |
+| `2026-12-21T12:52:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=digital%20microfluidics%20parallel%20addressing%20electrode%20calibration%20error&rows=3` |
+| `2026-12-21T12:49:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=parallel-addressed%20digital%20microfluidics%20electrode%20control%20scalability&rows=3` |
+| `2026-12-21T12:35:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://maggieappleton.com/unreasonable-times` |
+| `2026-12-21T12:35:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Speculative%20Design%20in%20Unreasonable%20Times%20Maggie%20Appleton&rows=4` |
+| `2026-12-21T12:35:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50949073.json` |
+| `2026-12-21T12:19:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22Performance-Matched%20Wind%20Turbine%20Design%20Method%22&per_page=4` |
+| `2026-12-21T12:19:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Performance-Matched%20Wind%20Turbine%20Design%20Method%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
+| `2026-12-21T12:19:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Performance-Matched%20Wind%20Turbine%20Design%22%20crossref&rows=4` |
+| `2026-12-21T12:05:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%2250951571%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-21T12:04:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20story%2050951571&rows=4` |
+| `2026-12-21T12:04:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50951571` |
+| `2026-12-21T12:04:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/topstories.json` |
+| `2026-12-21T11:32:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.python.org/` |
 | `2026-12-21T11:27:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20status%20incident%20December%2020%202026%20ChatGPT%20API%20degraded&per-page=4&select=id,display_name,publication_year,doi,abstract_i` |
 | `2026-12-21T11:27:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20ChatGPT%20outage%20December%2018%202026%20status&rows=4` |
 | `2026-12-21T11:26:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/incidents.json&output=json&from=20261101&limit=40` |
@@ -99,29 +125,3 @@
 | `2026-12-21T07:37:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20status%20page%20components%20list%20%22Chat%20Completions%22%20%22Responses%22%20%22Agents%22%20%22Decisions%22%20%22Fine-tuning%22%20` |
 | `2026-12-21T07:34:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Hacker_News` |
 | `2026-12-21T07:34:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Lee%20Jin-woo%20exam%20results%20AI%20cheating%20suspicions%20found%20dead%20BBC&rows=4` |
-| `2026-12-21T07:33:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Lee%20Jin-woo%20exam%20results%20AI%20cheating%20South%20Korea%20found%20dead&rows=4` |
-| `2026-12-21T07:33:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261220153910id_/https://www.bbc.com/news/articles/cwgklldrp8lko` |
-| `2026-12-21T07:32:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://statusgator.com/services/openai` |
-| `2026-12-21T07:32:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://status-openai-com.translate.goog/api/v2/incidents.json?_x_tr_sl=en&_x_tr_tl=zh-CN` |
-| `2026-12-21T07:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://status-openai-com.translate.goog/uptime?_x_tr_sl=en&_x_tr_tl=zh-CN&_x_tr_hl=en` |
-| `2026-12-21T07:31:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/api/v2/components.json` |
-| `2026-12-21T07:29:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20Status%20components%20list%20Chat%20Completions%20Responses%20Agents%20Decisions%20Fine-tuning%20Embeddings%20Images%20Batch%20Audio&r` |
-| `2026-12-21T07:29:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/uptime` |
-| `2026-12-21T07:28:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/components.json` |
-| `2026-12-21T07:28:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=cwgklldrp8lko&tags=story` |
-| `2026-12-21T07:27:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=bbc.com/news/articles/cwgklldrp8lko&output=json&limit=20` |
-| `2026-12-21T07:27:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261220153910/https://www.bbc.com/news/articles/cwgklldrp8lko` |
-| `2026-12-21T07:26:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Lee%20Jin-woo%20BBC%20exam%20results%20AI%20cheating%20found%20dead&rows=4` |
-| `2026-12-21T07:19:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Lee%20Jin-woo%20South%20Korea%20exam%20results%20AI%20cheating%20found%20dead&rows=4` |
-| `2026-12-21T07:10:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cwgklldrp8lko%20bbc%20exam%20results%20AI%20cheating&rows=4` |
-| `2026-12-21T07:09:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.bbc.com/news/articles/cwgklldrp8lko` |
-| `2026-12-21T07:09:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=bbc.com/news/articles/cwgklldrp8lko` |
-| `2026-12-21T07:09:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50978652.json` |
-| `2026-12-21T07:05:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bbc.com/news/articles/cwgklldrp8lko` |
-| `2026-12-21T07:04:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50978652` |
-| `2026-12-21T07:04:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=exam%20results%20sparked%20suspicions%20of%20AI%20cheating%20then%20was%20found%20dead%20BBC&rows=4` |
-| `2026-12-21T07:00:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=student%20exam%20results%20AI%20cheating%20suspicions%20found%20dead%20BBC&rows=4` |
-| `2026-12-21T06:59:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hand.read_file%20%E5%88%86%E5%9D%97%E8%AF%BB%E5%8F%96%20%E5%A4%A7%E6%96%87%E4%BB%B6%20%E7%BC%96%E7%A0%81%20%E6%88%AA%E6%96%AD&rows=3` |
-| `2026-12-21T06:59:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=hand.read_file%20%E5%88%86%E5%9D%97%E8%AF%BB%E5%8F%96%20%E5%A4%A7%E6%96%87%E4%BB%B6%20%E7%BC%96%E7%A0%81%20%E6%88%AA%E6%96%AD&per-page=3&selec` |
-| `2026-12-21T06:56:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50979240.json` |
-| `2026-12-21T06:49:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20fetch%20intermittent%20failure%20rate%20limit%20timeout%20retry%20strategy&per-page=3&select=id,display_name,publication_year,doi,abstra` |
