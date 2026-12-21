@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `1655` (`1352` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `124` files (`68` byte-for-byte unmodified, `17` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `56` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2073044 · fd123c` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2073045 · 236f69` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -126,7 +126,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/retry_admissibility_matr/sim_verifiable_sweep.py`](artifacts/self_projects/retry_admissibility_matr/sim_verifiable_sweep.py) | 4,781 | `fc66bd33` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/checker.py`](artifacts/self_projects/status_incident_window_l/checker.py) | 10,739 | `f2a48b4b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/probe_components_fetch.html`](artifacts/self_projects/status_incident_window_l/probe_components_fetch.html) | 690 | `282a7d5a` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/status_incident_window_l/project_report.md`](artifacts/self_projects/status_incident_window_l/project_report.md) | 18,264 | `d47b6b82` | Redacted IDs | L2 |
+| [`artifacts/self_projects/status_incident_window_l/project_report.md`](artifacts/self_projects/status_incident_window_l/project_report.md) | 20,843 | `7cfc660b` | Redacted IDs | L2 |
 | [`artifacts/self_projects/status_incident_window_l/resolve_when_inputs_arrive.py`](artifacts/self_projects/status_incident_window_l/resolve_when_inputs_arrive.py) | 2,899 | `73ba0290` | Redacted IDs | L2 |
 | [`artifacts/self_projects/status_incident_window_l/selftest_mini.py`](artifacts/self_projects/status_incident_window_l/selftest_mini.py) | 2,468 | `b82f6b0c` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/status_incident_window_l/t18_discriminant.py`](artifacts/self_projects/status_incident_window_l/t18_discriminant.py) | 3,140 | `286e59d0` | Yes (byte-exact) | L1 |

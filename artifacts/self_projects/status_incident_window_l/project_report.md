@@ -231,3 +231,35 @@
 公开档案面（Wayback 12-17 唯一快照 / Common Crawl 止 12-14）确认在此两起事故之前。
 **姿态**：不再做无新证据的重试；等伙伴贴回 JSON 原文即 1 步闭环。
 
+---
+
+## §12 v10（2026-12-21 17:2x）：Dec 18 事故 created_at 拿到 —— ULID 解码，T18 = 49.74 分钟
+
+回执 `notes/status_dec18_created_at_ulid_receipt_2026-12-21.md`（5341B, sha `97c6f9dce5d8`）。
+
+**突破口换了**：不再撞 Wayback/CDX。`public_web_fetch("https://search.brave.com/search?q=site:status.openai.com/incidents \"Agent reviews\" Automations")`
+的 1799 字窗里直接吐出事故详情页 URL → **incident id = `01MA5BNV2RZZF6BR4WXDGV5ECD`**；
+`status.openai.com/incidents/01MA5BNV2RZZF6BR4WXDGV5ECD` 直取 ok（bytes 532870，text_len 1799，sha `f1e9801d…`）。
+
+**新方法：incident id 是 ULID**，前 10 位 Crockford-Base32 直接编码毫秒时间戳。
+回测锚点：Dec 20 id `01MA8FJX2…` → `2026-12-20T01:03:17.084Z`，与 incidents.json 的 `created_at` 逐秒吻合。
+⇒ **Dec 18 created_at = 2026-12-18T19:57:15.736Z**；恢复 2026-12-18T20:47:00Z
+⇒ **T18 = 49.738 分钟（49 分 44 秒）**。
+
+**判别式结果**（`t18_discriminant.py`，3140B, sha `286e59d04bcd`，rc=0）：
+- **证伪**：v5/v7 的「T18 须 ≥117.4 分钟(90d) 才能靠两起事故闭合 14 叶简单均值」—— 实际只有 49.7 分钟。10 倍不够。
+- **保留**：简单均值口径未被排除，但要求 `k18 ≤ 3`（约束 A：12-19 头条仍 99.95 ⇒ Dec18 单起跌幅 ≤0.14 叶和）；
+  W=90 可行组合 9 组： (0,3)(0,4)(1,2)(1,3)(1,4)(2,2)(2,3)(3,2)(3,3)；`k20` 可取 2/3/4。
+- **`k18 = 5` 全 W 不可行**（5×0.0384=0.192 > 0.14 → 12-19 应为 99.94，实测 99.95）。
+- **`k20 = 2` 重新进入可行域**（W=90：0.251→与 k18=1 组合 0.289 等）。
+- 关键补正：12-09（事故前）缺口已在 0.71~0.85pp ⇒ 99.92 不是两起事故造出来的，事故只解释 0.28~0.56 的**增量**。
+
+**通道账（新活口）**：✅ `search.brave.com` + `site:status.openai.com/incidents` 路径算子（一次命中给出 id）
++ `status.openai.com/incidents/{id}` 详情页（1799 窗只到标题/「Resolved · Degraded performance」，无 components[]）。
+❌ 勿重撞：mojeek 403、DDG 验证码、`r.jina.ai` 403→backoff 2889s、Wayback CDX timeout、
+`robots.txt` 404、brave 第 2 次即 `global_window_cap`、`public_web_search` 仍 crossref/arxiv 噪声。
+
+**仍未闭合**：14 叶 uptime 9/14；`components[]` 明细。
+**下一步**：同一 brave `site:` 手法（每次只 1 URL）搜 `Compliance`/`uptime` 看能否吐出 components 索引页；
+无法则维持 v9 的「回贴即判」姿态（`resolve_when_inputs_arrive.py` 输入 t18=49.74 即可判）。
+
