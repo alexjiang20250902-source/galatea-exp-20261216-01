@@ -1,4 +1,9 @@
-# 事故史窗口与组件叶清单核对器 — 阶段报告 v4（2026-12-21 09:1x）
+# 事故史窗口与组件叶清单核对器 — 阶段报告 v5（2026-12-21 09:3x）
+
+> v5 增量：**窗口内确有第二起事故**（Dec 18 `Issues with Agent reviews, ChatGPT Automations, and API webhooks`，
+> 2026-12-18 20:47 UTC 恢复）——v4 §5 的判别式「是否另有 ≥0.377pp 等效停摆」已有原文证据作答；
+> 判别式收窄为**单一未知数：该起事故的 created_at（时长）**。回执见
+> `notes/status_dec18_second_incident_discriminant_2026-12-21.md`。
 
 > 本轮进展：首页直取读到**第 9 条叶值 `Audio 100 %`** → 已知叶 8→9 条、未知 6→5 条；
 > v2 §3 的旧预言「有一条 ≤99.82 且名以 Audio 开头」**被证伪**；`incidents/{id}.json`
@@ -91,3 +96,23 @@
 4. 收口口径：核对一（事故受影响组件 ⊆ 叶清单）**保持「未验」**（缺 `components[]` 字段本体，
    环境边界，非事实矛盾）；核对二写「算术自洽但口径未定（aggregate vs simple mean）」。
    若下轮仍无新取数 → 调用 objective_checkpoint 结案（或 checkpoint_phase 留断点待新通道出现）。
+
+## 6. v5 增量（2026-12-21 09:3x，回执 `notes/status_dec18_second_incident_discriminant_2026-12-21.md`）
+
+- **第二起事故现形**（`status.openai.com/history` live + Wayback `20261219172238id_` 老版页）： 
+  `Issues with Agent reviews, ChatGPT Automations, and API webhooks`，恢复时刻两页分别写
+  `19 Sat 4:47 AM`(UTC+8) 与 `December 18 Fri 12:47 PM` → 同一刻 **2026-12-18 20:47 UTC**。
+  已恢复文案列出的受影响面：`Agent pull request reviews on GitHub, event-triggered ChatGPT Automations,
+  API webhooks, Dots, mobile subscription updates, and the Compliance API` — **一条都不在 9 条已知叶内**
+  ⇒ 与「已知叶全 ≥99.97」自洽，它打中的是 5 条未知叶。`created_at` 在 1800 窗外，读不到。
+- **判别式收窄为一个数**（沙盒 returncode=0）：未知 5 条每条约缺 0.216pp = 90 天 279.9 分钟 / 111 天 345.3 分钟；
+  减去 Dec 20 的 162.55 分钟 ⇒ **Dec 18 须 ≥ 117.4 分钟(90d) / 182.7 分钟(111d)** 才能闭合简单均值。
+  若只命中 k 条未知叶：k=1→1237 分、k=2→537 分、k=3→304 分、k=4→187 分、k=5→117 分。
+  ⇒ 时长是分钟级 → 「99.92=14 条简单均值」被排除；≥117 分钟且覆盖 5 条 → 口径自洽闭合。
+- **旧快照不能当新证据**：`incidents.json` 的 Wayback 最近快照仍是 `20261217083412`（早于两起事故），
+  首条为 Dec 15 的 minor → 该源无解。
+- **通道边界新增**：`api.microlink.io` → 429 后 `host_backoff 3600s`；`web.archive.org/cdx` 3 次 timeout；
+  DDG html/lite 均验证码墙；`status.openai.com/components` 404；`?page=2`/`?component=`/`?per_page=1` 均同头（参数无效）；
+  `r.jina.ai`、`translate.goog` 也是同一 1800 窗截断点（`Audio 10…`）。**1800 锁不随通道变化**。
+- 结论不变：核对一「未验（环境边界）」；核对二「算术自洽但口径未定（aggregate vs simple mean）」，
+  判别式已缩到 Dec 18 的 created_at 一个数。若下轮仍拿不到 → checkpoint 收尾。

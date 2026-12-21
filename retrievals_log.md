@@ -1,10 +1,35 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1512` (searches: `43`, fetches: `1469`, unique queries/URLs: `1226`)
+- **Total Authentic Retrievals & Fetches**: `1539` (searches: `43`, fetches: `1496`, unique queries/URLs: `1251`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T09:39:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=status.openai.com%2Fincidents+%22Compliance+API%22+%22Dots%22+%22API+webhooks%22` |
+| `2026-12-21T09:38:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22status.openai.com%2Fincidents%22&numericFilters=created_at_i%3E1797400000` |
+| `2026-12-21T09:37:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=OpenAI%20outage&numericFilters=created_at_i%3E1797000000` |
+| `2026-12-21T09:37:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history.rss&timestamp=20261219172238` |
+| `2026-12-21T09:36:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/api/v2/incidents.json&timestamp=20261221090000` |
+| `2026-12-21T09:36:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219172238id_/https://status.openai.com/history` |
+| `2026-12-21T09:34:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261217083412id_/https://status.openai.com/api/v2/incidents.json` |
+| `2026-12-21T09:34:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/api/v2/incidents.json&timestamp=20261219100000` |
+| `2026-12-21T09:34:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/history?component=01JMXBRMFE6N2NNT7DG6XZQ6PW` |
+| `2026-12-21T09:33:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/history?page=2` |
+| `2026-12-21T09:33:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Issues+with+Agent+reviews%22+%22ChatGPT+Automations%22+OpenAI+status+December+19+resolved+time` |
+| `2026-12-21T09:32:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=status.openai.com+%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%2C+and+API+webhooks%22` |
+| `2026-12-21T09:32:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=status.openai.com+%22Issues+with+Agent+reviews%22+incidents` |
+| `2026-12-21T09:32:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history&timestamp=20261220000000` |
+| `2026-12-21T09:31:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%2C+and+API+webhooks%22+status.openai.com+incidents` |
+| `2026-12-21T09:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22Issues+with+Agent+reviews%2C+ChatGPT+Automations%2C+and+API+webhooks%22+status.openai.com` |
+| `2026-12-21T09:31:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20%22Issues%20with%20Agent%20reviews%22%20%22ChatGPT%20Automations%22%20%22API%20webhooks%22%20December%2019&rows=4` |
+| `2026-12-21T09:31:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/api/v2/incidents.json` |
+| `2026-12-21T09:30:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/history` |
+| `2026-12-21T09:28:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://status-openai-com.translate.goog/?_x_tr_sl=auto&_x_tr_tl=zh-CN&_x_tr_hl=zh-CN&_x_tr_pto=wapp` |
+| `2026-12-21T09:28:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://status-openai-com.translate.goog/?_x_tr_sl=en&_x_tr_tl=zh-CN&_x_tr_hl=en` |
+| `2026-12-21T09:27:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.li.selector=li` |
+| `2026-12-21T09:27:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.up.selector=%5Bclass*%3Duptime%5D` |
+| `2026-12-21T09:26:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.text.selector=body` |
+| `2026-12-21T09:25:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/` |
 | `2026-12-21T09:23:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/incidents.json?per_page=1` |
 | `2026-12-21T09:18:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/summary.json` |
 | `2026-12-21T09:17:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20API%20outage%20status%20page%20incident%20major%20partial%20outage%20December&rows=4` |
@@ -100,28 +125,3 @@
 | `2026-12-20T21:13:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22deploymentsafety.openai.com%22%20%22gpt-6-3-astra%22&rows=4` |
 | `2026-12-20T21:12:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://deploymentsafety.openai.com/sitemap.xml` |
 | `2026-12-20T21:12:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GPT-6.3%20Astra%20System%20Card%20deploymentsafety.openai.com&rows=4` |
-| `2026-12-20T21:11:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20scraping%20retry%20backoff%20failure%20recovery%20best%20practices&rows=3` |
-| `2026-12-20T21:08:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/arXiv:2604.10390?fields=title,abstract,tldr` |
-| `2026-12-20T21:08:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7154276619?select=abstract_inverted_index` |
-| `2026-12-20T21:07:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM-PRISM%20silent%20data%20corruption%20injection%20rate%20per%20GPU-hour%20detection&rows=4` |
-| `2026-12-20T20:58:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22item%3Fid%3D50917281%22&start=0&max_results=3` |
-| `2026-12-20T20:58:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50917281` |
-| `2026-12-20T20:58:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%20item%2050917281&rows=4` |
-| `2026-12-20T20:52:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=50917281&format=json&utf8=1&srlimit=4` |
-| `2026-12-20T20:52:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:50917281&start=0&max_results=3` |
-| `2026-12-20T20:52:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=50917281&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-20T20:52:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=50917281&rows=4` |
-| `2026-12-20T20:33:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.pinecone.io/guides/get-started/overview.md` |
-| `2026-12-20T20:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://mintlify.com/docs/introduction.md` |
-| `2026-12-20T20:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://resend.com/docs/introduction.md` |
-| `2026-12-20T20:33:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.cloudflare.com/workers/index.md` |
-| `2026-12-20T20:20:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22agent-mediated%22%20research%20%22red%20queen%22%20AI%20scientist%20oversight&format=json&utf8=1&srlimit=5` |
-| `2026-12-20T20:20:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20measuring%20human%20oversight%20AI%20research%20agents%20metrics%202025%202026&rows=4` |
-| `2026-12-20T20:20:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:red%20queen%20effect%20agent-mediated%20AI%20research%20human%20oversight%20measurement&start=0&max_results=3` |
-| `2026-12-20T20:20:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Measuring%20human%20oversight%20of%20agent-mediated%20AI%20research&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_i` |
-| `2026-12-20T20:06:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50975457` |
-| `2026-12-20T20:06:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50975457.json` |
-| `2026-12-20T20:00:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=llms.txt%20proposal%20markdown%20page%20YAML%20front%20matter%20metadata%20author%20date&per-page=4&select=id,display_name,publication_year,do` |
-| `2026-12-20T19:58:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.expo.dev/versions/latest/sdk/camera.md` |
-| `2026-12-20T19:57:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.openai.com/api/docs/models.md` |
-| `2026-12-20T19:57:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://llmstxt.org/intro.md` |
