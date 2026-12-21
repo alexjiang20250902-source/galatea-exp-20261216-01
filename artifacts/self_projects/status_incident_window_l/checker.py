@@ -57,10 +57,22 @@ def days_from_civil(y, m, d):
 
 
 def _to_min(ts):
-    """'YYYY-MM-DDTHH:MM' (UTC) → 绝对分钟数。"""
+    """'YYYY-MM-DDTHH:MM[:SS]' (UTC) → 绝对分钟数（秒级时间戳按小数分钟保留）。"""
     y = int(ts[0:4]); mo = int(ts[5:7]); d = int(ts[8:10])
     h = int(ts[11:13]); mi = int(ts[14:16])
-    return days_from_civil(y, mo, d) * 1440 + h * 60 + mi
+    sec = 0
+    if len(ts) >= 19 and ts[17:19].isdigit():
+        sec = int(ts[17:19])
+    return days_from_civil(y, mo, d) * 1440 + h * 60 + mi + sec / 60.0
+
+
+def _onset(inc):
+    """事故起点：2026-12-21 实测 incidents.json 只有 created_at，无 started_at 键。
+    取 started_at 优先、created_at 回退；两者皆无则抛错（不静默当 0）。"""
+    ts = inc.get("started_at") or inc.get("created_at")
+    if not ts:
+        raise KeyError("incident missing started_at/created_at: %r" % inc.get("id"))
+    return ts
 
 
 def downtime_minutes(incidents, component_id, window_start_min, window_end_min):
@@ -74,7 +86,7 @@ def downtime_minutes(incidents, component_id, window_start_min, window_end_min):
                 break
         if not ids:
             continue
-        s = _to_min(inc["started_at"]) - window_start_min
+        s = _to_min(_onset(inc)) - window_start_min
         e = (_to_min(inc["resolved_at"]) if inc.get("resolved_at") else window_end_min) - window_start_min
         lo = max(0, s); hi = min(window_end_min - window_start_min, e)
         if hi > lo:

@@ -1,10 +1,34 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1466` (searches: `43`, fetches: `1423`, unique queries/URLs: `1186`)
+- **Total Authentic Retrievals & Fetches**: `1493` (searches: `43`, fetches: `1450`, unique queries/URLs: `1210`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T08:24:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/history.rss` |
+| `2026-12-21T08:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20incidents.json%20components%20uptime%2099.92&rows=4` |
+| `2026-12-21T08:22:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/incidents.json` |
+| `2026-12-21T08:22:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2Fapi%2Fv2%2Fincidents.json&text=true` |
+| `2026-12-21T08:21:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2Fuptime&text=true` |
+| `2026-12-21T08:20:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/feed.atom` |
+| `2026-12-21T08:19:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/feed.rss` |
+| `2026-12-21T08:18:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.w3.org/services/html2txt?url=https%3A%2F%2Fstatus.openai.com%2Fuptime` |
+| `2026-12-21T08:13:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=Revisiting%20CPU%20SDC%20in%20Modern%20Datacenters%2010.1145%2F3799406%20silent%20data%20corruption%20rate&hitsPerPage=5` |
+| `2026-12-21T08:13:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Revisiting%20CPU%20SDC%20in%20Modern%20Datacenters%2010.1145%2F3799406%20silent%20data%20corruption%20rate&per-page=4&select=id,display_name,p` |
+| `2026-12-21T08:13:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202102.11245%20silent%20data%20corruption%20not%20captured%20by%20error%20reporting%20mechanisms%20within%20a%20CPU%20not%20traceable%20a` |
+| `2026-12-21T08:13:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%202102.11245%20silent%20data%20corruption%20not%20captured%20by%20error%20reporting%20mechanisms%20within%20a%20CPU%20not%` |
+| `2026-12-21T08:07:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:families.google%20familylink%20%22help%20keep%20your%20family%20safer%20online%22%20footnote%20time%20limits&start=0&max_results` |
+| `2026-12-21T08:01:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%E9%9B%B6%E6%95%B0%E6%8D%AE%E4%BF%9D%E7%95%99%20ZDR%20%E4%BC%81%E4%B8%9A%20API%20%E6%95%B0%E6%8D%AE%E4%BF%9D%E7%95%99%2030%20%E5%A4%A9%` |
+| `2026-12-21T08:01:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E9%9B%B6%E6%95%B0%E6%8D%AE%E4%BF%9D%E7%95%99%20ZDR%20%E4%BC%81%E4%B8%9A%20API%20%E6%95%B0%E6%8D%AE%E4%BF%9D%E7` |
+| `2026-12-21T08:01:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20API%20data%20retention%2030%20days%20abuse%20monitoring%20zero%20data%20retention&rows=4` |
+| `2026-12-21T08:01:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20API%20data%20retention%2030%20days%20abuse%20monitoring%20policy&per-page=4&select=id,display_name,publication_year,doi,abstract_inve` |
+| `2026-12-21T07:50:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Revisiting%20CPU%20Silent%20Data%20Corruptions%20in%20Modern%20Datacenters%202026%20detection%20rate%20findings&per-page=4&select=id,display_n` |
+| `2026-12-21T07:50:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22SDCs%20are%20not%20captured%20by%20error%20reporting%20mechanisms%22%20CPU%20silent%20data%20corruption%20abstract&start=0&ma` |
+| `2026-12-21T07:50:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Silent%20Data%20Corruptions%20at%20Scale%202102.11245%20abstract%20SDC%20rate%20per%20thousand%20machines&rows=3` |
+| `2026-12-21T07:46:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=silent%20data%20corruption%20undetected%20no%20error%20log%20recorded%20missing%20telemetry%20datacenter&per_page=4` |
+| `2026-12-21T07:46:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Revisiting%20CPU%20Silent%20Data%20Corruptions%20in%20Modern%20Datacenters%20measurement%20rate&start=0&max_results=3` |
+| `2026-12-21T07:46:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=checksum%20silent%20data%20corruption%20undetected%20error%20rate%20field%20study%20storage%20erasure%20coding&per-page=4&select=id,display_na` |
+| `2026-12-21T07:46:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LLM%20training%20silent%20data%20corruption%20detection%20rate%20per%20GPU%20hour%20measurement%20study%202026&rows=4` |
 | `2026-12-21T07:38:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20platform%20status%20page%20components%20Chat%20Completions%20Responses%20Agents%20Decisions%20Fine-tuning%20Embeddings%20Images%20Bat` |
 | `2026-12-21T07:38:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22status.openai.com%22%20api%20v2%20components.json%20components%20list&start=0&max_results=3` |
 | `2026-12-21T07:38:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20Status%20incident%20history%20components%20uptime%20November%202026&rows=4` |
@@ -101,27 +125,3 @@
 | `2026-12-20T19:10:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22AI%20Solution%20Finder%22%20Gemini%20Enterprise%20integrations%20catalog&rows=4` |
 | `2026-12-20T19:07:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20response%20truncation%20limit%20JSON&rows=3` |
 | `2026-12-20T19:06:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?rows=1&select=DOI,title` |
-| `2026-12-20T19:04:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?rows=8&select=DOI,title,publisher,issued` |
-| `2026-12-20T18:54:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.47197%2Fretos.v63.120361&select=update-to,relation,published,DOI,page,volume&rows=1` |
-| `2026-12-20T18:54:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.47197%2Fretos.v63.120361&select=abstract,update-to,relation,published,DOI&rows=1` |
-| `2026-12-20T18:31:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://aisolutionfinder.withgoogle.com/catalog/?solution_type=Plugin` |
-| `2026-12-20T18:31:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gemini%20Enterprise%20AI%20Solution%20Finder%20catalog%20partners%20100%20solutions&rows=4` |
-| `2026-12-20T18:30:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22AI%20Solution%20Finder%22%20Google%20Cloud%20Gemini%20Enterprise%20connectors%20plugins%20agents&per-page=4&select=id,display_name,publicat` |
-| `2026-12-20T18:30:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20Cloud%20%22AI%20Solution%20Finder%22%20catalog%20launch%20blog%20partners%20connectors%20agents%20plugins&rows=4` |
-| `2026-12-20T18:30:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:aisolutionfinder.withgoogle.com%20AI%20Solution%20Finder%20catalog%20integrations%20list&start=0&max_results=3` |
-| `2026-12-20T18:30:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://aisolutionfinder.withgoogle.com/` |
-| `2026-12-20T18:25:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.47197%2Fretos.v63.120361&format=json&utf8=1&srlimit=4` |
-| `2026-12-20T18:25:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.47197%2Fretos.v63.120361&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-20T18:25:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.47197%2Fretos.v63.120361&start=0&max_results=3` |
-| `2026-12-20T18:25:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.47197/retos.v63.120361` |
-| `2026-12-20T18:21:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=RETRACTION%20Tabla%20De%20Retorno%20De%20Eficacia%20Para%20Mejorar%20El%20Tenis%20De%20Mesa&per-page=4&select=id,display_name,publication_year` |
-| `2026-12-20T18:21:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.47197/retos.v63.120361` |
-| `2026-12-20T18:21:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.47197%2Fretos.v63.120361%20retraction&start=0&max_results=3` |
-| `2026-12-20T18:21:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=RETRACTION%20Santosa%20Pratama%20Imron&rows=4` |
-| `2026-12-20T18:04:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:aisolutionfinder.withgoogle.com%20catalog%20plugin%20connector%20agent%20integration&start=0&max_results=3` |
-| `2026-12-20T18:04:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=aisolutionfinder.withgoogle.com%20catalog%20plugin%20connector%20agent%20integration&per-page=4&select=id,display_name,publication_year,doi,ab` |
-| `2026-12-20T18:03:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Google%20%22AI%20Solution%20Finder%22%20catalog%20plugin%20solution%20type&rows=4` |
-| `2026-12-20T18:03:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://aisolutionfinder.withgoogle.com/catalog/` |
-| `2026-12-20T17:51:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://datasets-server.huggingface.co/first-rows?dataset=Ambrosio1994%2Fwikipedia_structured_contents&config=default&split=train` |
-| `2026-12-20T17:50:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://hf.co/datasets/Ambrosio1994/wikipedia_structured_contents/raw/main/README.md` |
-| `2026-12-20T17:50:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/info?dataset=Ambrosio1994/wikipedia_structured_contents` |
