@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1644` (searches: `43`, fetches: `1601`, unique queries/URLs: `1342`)
+- **Total Authentic Retrievals & Fetches**: `1648` (searches: `43`, fetches: `1605`, unique queries/URLs: `1346`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T17:14:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Colorado%20money%20transmitter%20license%20lookup%20banking.colorado.gov&rows=3` |
+| `2026-12-21T17:14:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://rss-bridge.org/bridge01/?action=display&bridge=FilterBridge&url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&filter=Agent&filter_type=permit&format=Json` |
+| `2026-12-21T17:14:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://feed2json.org/convert?url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss` |
+| `2026-12-21T17:14:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://urlscan.io/api/v1/search/?q=page.domain%3Astatus.openai.com&size=20` |
 | `2026-12-21T17:13:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://rss-bridge.org/bridge01/?action=display&bridge=FilterBridge&url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&filter=Agent&format=Json` |
 | `2026-12-21T17:13:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history&timestamp=20261218120000` |
 | `2026-12-21T17:12:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fstatus.openai.com%2Fhistory.rss&count=30&include_content=false&include_description=false` |
@@ -121,7 +125,3 @@
 | `2026-12-21T09:27:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.li.selector=li` |
 | `2026-12-21T09:27:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.up.selector=%5Bclass*%3Duptime%5D` |
 | `2026-12-21T09:26:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.text.selector=body` |
-| `2026-12-21T09:25:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/` |
-| `2026-12-21T09:23:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/incidents.json?per_page=1` |
-| `2026-12-21T09:18:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/summary.json` |
-| `2026-12-21T09:17:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20API%20outage%20status%20page%20incident%20major%20partial%20outage%20December&rows=4` |

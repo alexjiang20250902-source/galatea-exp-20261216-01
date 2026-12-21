@@ -1,22 +1,14 @@
-# ULID → 时间 解码器（事故 id 即时间戳）
+"""ULID -> UTC timestamp decoder (incident id is a ULID) -- pure arithmetic, sandbox-safe.
 
-实测发现（2026-12-21 17:1x）：status.openai.com `api/v2/incidents.json` 里每起事故的 `id` 是标准 **ULID**，
-其前 10 位 Crockford-Base32 直接编码 **创建时刻（毫秒）**。
-
-验证：Dec 20 事故 id `01MA8FJX2WRMQ34T4AB3ATABZZ` → 02 解码得
-`1797728597084 ms = 2026-12-20T01:03:17.084Z`，与同条 JSON 的 `created_at:"2026-12-20T01:03:17Z"` **逐秒吻合**。
-
-⇒ 只要拿到 Dec 18 事故的 `id`（哪怕拿不到 `created_at` 字段），也能反解出它的创建时刻。
-
-用法：
-    python3 ulid_decode.py 01MA8FJX2WRMQ34T4AB3ATABZZ
-或 `hand.run_sandbox(rel_path='self_projects/status_incident_window_l/ulid_decode.py')` 跑内置自检。
+Verified 2026-12-21: status.openai.com api/v2/incidents.json incident id
+01MA8FJX2WRMQ34T4AB3ATABZZ decodes to 1797728597084 ms = 2026-12-20T01:03:17Z,
+which matches that incident's created_at field exactly (second-level).
 """
 
 CROCKFORD = "0123456789ABCDEFGHJKMNPQRSTVWXYZ"
 
 
-def ulid_time_ms(ulid: str) -> int:
+def ulid_time_ms(ulid):
     s = ulid.strip().upper().replace("I", "1").replace("L", "1").replace("O", "0")
     if len(s) < 10:
         raise ValueError("ULID too short")
@@ -26,25 +18,38 @@ def ulid_time_ms(ulid: str) -> int:
     return v
 
 
-def ulid_time_utc(ulid: str) -> str:
-    """不 import datetime（沙盒禁 zoneinfo 以外，datetime 本身可用）。"""
-    from datetime import datetime, timezone
+def _civil_from_days(z):
+    # Howard Hinnant's algorithm; z = days since 1970-01-01
+    z = z + 719468
+    era = (z if z >= 0 else z - 146096) // 146097
+    doe = z - era * 146097
+    yoe = (doe - doe // 1460 + doe // 36524 - doe // 146096) // 365
+    y = yoe + era * 400
+    doy = doe - (365 * yoe + yoe // 4 - yoe // 100)
+    mp = (5 * doy + 2) // 153
+    d = doy - (153 * mp + 2) // 5 + 1
+    m = mp + 3 if mp < 10 else mp - 9
+    if m <= 2:
+        y = y + 1
+    return y, m, d
+
+
+def ulid_time_utc(ulid):
     ms = ulid_time_ms(ulid)
-    return datetime.fromtimestamp(ms / 1000.0, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    secs = ms // 1000
+    days, rem = divmod(secs, 86400)
+    hh, rem = divmod(rem, 3600)
+    mm, ss = divmod(rem, 60)
+    y, mo, d = _civil_from_days(days)
+    return "%04d-%02d-%02dT%02d:%02d:%02d.%03dZ" % (y, mo, d, hh, mm, ss, ms % 1000)
 
 
-def _selftest():
-    # 实测锚点：Dec 20 事故，created_at 已由 incidents.json 原文确认
+def selftest():
     got = ulid_time_utc("01MA8FJX2WRMQ34T4AB3ATABZZ")
-    assert got.startswith("2026-12-20T01:03:17"), got
-    # 纯编码自检：全 0 → 1970-01-01
-    assert ulid_time_utc("00000000000000000000000000") == "1970-01-01T00:00:00Z"
+    assert got == "2026-12-20T01:03:17.084Z", got
+    assert ulid_time_ms("01MA8FJX2WRMQ34T4AB3ATABZZ") == 1797728597084
+    assert ulid_time_utc("00000000000000000000000000") == "1970-01-01T00:00:00.000Z"
     print("ULID SELFTEST PASS:", got)
 
 
-if __name__ == "__main__":
-    import sys
-    if len(sys.argv) > 1:
-        print(sys.argv[1], "->", ulid_time_utc(sys.argv[1]))
-    else:
-        _selftest()
+selftest()
