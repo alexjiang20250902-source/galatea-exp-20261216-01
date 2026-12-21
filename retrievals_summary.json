@@ -2,34 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1687,
+    "total": 1690,
     "search_count": 43,
-    "fetch_count": 1644,
-    "unique_sources": 1383
+    "fetch_count": 1647,
+    "unique_sources": 1386
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-20T13:13:04Z",
-      "at_utc8": "2026-12-20T21:13:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=deploymentsafety.openai.com%20system%20card%20sitemap&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_l"
-    },
-    {
-      "at_utc": "2026-12-20T13:13:24Z",
-      "at_utc8": "2026-12-20T21:13:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:deploymentsafety.openai.com%20gpt-6-3-astra%20system%20card%20published%20date%20version&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-20T13:14:44Z",
-      "at_utc8": "2026-12-20T21:14:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Crossref%20created%20vs%20published%20date%20field%20semantics&start=0&max_results=3"
-    },
     {
       "at_utc": "2026-12-20T13:15:32Z",
       "at_utc8": "2026-12-20T21:15:32+08:00",
@@ -1758,6 +1737,27 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://web.archive.org/web/20261216090000id_/https://status.openai.com/history"
+    },
+    {
+      "at_utc": "2026-12-21T11:49:01Z",
+      "at_utc8": "2026-12-21T19:49:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://archive.org/wayback/available?url=status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R&timestamp=20261214"
+    },
+    {
+      "at_utc": "2026-12-21T11:49:26Z",
+      "at_utc8": "2026-12-21T19:49:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/web/20261214211557id_/https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R"
+    },
+    {
+      "at_utc": "2026-12-21T11:49:31Z",
+      "at_utc8": "2026-12-21T19:49:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://archive.org/wayback/available?url=status.openai.com/history.rss&timestamp=20261214120000"
     }
   ]
 }

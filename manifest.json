@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2073189,
-    "hash8": "5bc102",
-    "timestamp_utc": "2026-12-21T11:47:00.000Z",
-    "label": "NIST Beacon #2073189 · 5bc102",
-    "fetched_at": 1797853738.033333
+    "round": 2073191,
+    "hash8": "7d134d",
+    "timestamp_utc": "2026-12-21T11:49:00.000Z",
+    "label": "NIST Beacon #2073191 · 7d134d",
+    "fetched_at": 1797853813.163161
   },
   "web_stats": {
-    "total": 1687,
+    "total": 1690,
     "search_count": 43,
-    "fetch_count": 1644,
-    "unique_sources": 1383
+    "fetch_count": 1647,
+    "unique_sources": 1386
   },
   "artifacts_summary": {
     "total_published": 125,
     "unmodified_byte_exact": 69,
     "redacted_sandbox_tokens": 56,
-    "exact_broadcast_l2_matches": 18,
+    "exact_broadcast_l2_matches": 19,
     "excluded_internal_files_count": 7
   },
   "artifacts": [
@@ -1050,13 +1050,13 @@
     },
     {
       "path": "artifacts/self_projects/status_incident_window_l/project_report.md",
-      "bytes": 24690,
-      "sha256": "2755abc05f784e47de2f52ee53268ba6104f1ab59ba982b866717bb1b8338ec0",
-      "sha256_short": "2755abc0",
+      "bytes": 28122,
+      "sha256": "63f9e93c9705d228c7a04c559d44a4c4d9b1b72255ab42f2fe586a88f969da01",
+      "sha256_short": "63f9e93c",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-21T19:22:10+08:00",
+      "last_modified_utc8": "2026-12-21T19:49:43+08:00",
       "verification_tier": "L2"
     },
     {
@@ -1087,10 +1087,10 @@
       "sha256": "e800155c1cb48acd6dc5d18e2b3f1bfd70a51ee4856a27d07dd69e4986fbafc7",
       "sha256_short": "e800155c",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-21T19:48:31+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/status_incident_window_l/t18_discriminant.py",

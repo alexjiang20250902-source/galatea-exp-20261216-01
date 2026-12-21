@@ -315,3 +315,35 @@
 **下一步**：继续用 brave `site:` 换修饰词补窗口内其余事故（9月内、11月其余、12月上中旬），
 优先打「12-13 恢复时刻」以判上面第 3 条判别式。
 
+---
+
+## §14 v13（2026-12-21 19:5x）：Wayback 12-14/12-16 快照换路成功 → 12-13 事故页拿到、新事故 +4、判别式转上界
+
+回执 `notes/wayback_dec14_snapshot_dec13_dec11_receipt_2026-12-21.md`（2995B, sha `bb33949c39ca`）；
+新增 `t13_discriminant.py`（2237B, sha `e800155c1cb4`，rc=0）；增补 `deliverables/status_incident_window_l_v13_addendum_2026-12-21.md`。
+
+**换路**：不再打 live 站/brave，也不碰 `/api/v2/incidents.json`；直接用 `web.archive.org/web/{ts}id_/status.openai.com/…`。
+
+| URL | 实测 |
+|---|---|
+| `…/20261214120000id_/…/incidents/01M9RNR3B60NGC52DM88NQ673R` | ✅ 536132B, text_len 1776, sha `c07bfe92…`：`Elevated error rates in ChatGPT, Agent` / `Resolved · Degraded performance` / 时间串 `Mon, De…`（窗截断） |
+| `…/20261214100000id_/…/history` | ✅ 1306649B, sha `79b0a7af…`：**Dec 11 新增两起**（8:01 AM Business/Education/Team/Work 对话报错；1:27 AM Agent+ChatGPT 对话报错） |
+| `…/20261216090000id_/…/history` | ✅ 1341712B, sha `dea5bdae…`：**Dec 15 新增两起**（10:57 PM private plugin skills；9:50 PM 打开/分享文件延迟） |
+| `archive.org/wayback/available?url=…01M9RNR3…&timestamp=20261214` | ✅ 309B → **该页有 12-14T21:15:57Z 精确快照**（下轮首选，可读全时间串） |
+| `search.brave.com/…"Elevated error rates" ChatGPT Agent` | ✅ sha `bb35c406…` → `01K2QQKF33AG…`，ULID=**2025-08-15**（窗口外旧事故，作废） |
+
+- **窗口内事故 ≥10 起**（v11 为 ≥6）：10-21、11-11、12-01、12-11×2、12-13、12-15×2、12-18、12-20。
+- **v11 判别式 #3 改写为上界**：12-09(99.94, 已知9叶和 899.94) → 12-18 14:15(99.95, 899.96)
+  ⇒ 未知 5 叶和只允许变 `[-0.020, +0.260] pp` ⇒ 12-13 全部配额 = **337 叶·分钟(W=90) / 416(W=111)**。
+  - 若 12-14 页按 UTC 渲染 ⇒ T13 ≥ 137.2 min ⇒ W=90 时 **k13 ≤ 2**（k=3 要 T≤112.3）；
+  - 若按 PT 渲染（12-18 老版页即 PT）⇒ T13 ≥ 617.2 min ⇒ **k13 = 0**（头条完全不可见）→ 简单均值口径强矛盾。
+- **通道账**：✅ wayback id_ 直取本轮 4 成功 / 4 被拒（同一宿主约 3~4 次后 host_cooldown，需隔 ≥10 分钟）；
+  ✅ `wayback/available` 小接口不受该限制，可先探时刻再取页；❌ `…/api/v2/incidents.json`(cooldown)、brave 第 2 次 429。
+- **本轮末期两个否定实测（重要，别重撞）**：
+  - `…/20261214211557id_/…/incidents/01M9RNR3…` → ✅ 但 sha `c07bfe92…`、text_len 1776，与 12-14 12:00 那次**逐字节相同** ⇒ 该页可见正文就 1776 字，恢复时刻被 1800 窗截在 `Mon, De…` 后 ⇒ **浏览器窗读不到分钟**，12-13 的 T 不能靠 incident 页取。
+  - `wayback/available?url=status.openai.com/history.rss&timestamp=20261214` → 最近快照 **2026-11-08**（早于事故）⇒ rss 无 12 月档案。
+- **下轮**：① 12-11 / 12-15 四条新事故用 `wayback/available` 探 incident 页 + history 快照标题里的链接取 id（history 快照的 1800 窗只到标题/时间，但标题+日期够做 ULID 前缀比对）；
+  ② 12-13 的 T 改走「用 history 快照里该条目的时间」或接受不可得 → 以 `T13 ≥ 137.2 min`（Mon 下界）继续；
+  ③ 若 k13 被压到 ≤2 而 12-11×2 + 12-15×2 也补不出配额 → 简单均值正式判死，改用官方 aggregate 口径收口。
+
+

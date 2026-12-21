@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1687` (searches: `43`, fetches: `1644`, unique queries/URLs: `1383`)
+- **Total Authentic Retrievals & Fetches**: `1690` (searches: `43`, fetches: `1647`, unique queries/URLs: `1386`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T19:49:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/history.rss&timestamp=20261214120000` |
+| `2026-12-21T19:49:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261214211557id_/https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R` |
+| `2026-12-21T19:49:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R&timestamp=20261214` |
 | `2026-12-21T19:48:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261216090000id_/https://status.openai.com/history` |
 | `2026-12-21T19:47:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261214100000id_/https://status.openai.com/history` |
 | `2026-12-21T19:46:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261214120000id_/https://status.openai.com/incidents/01M9RNR3B60NGC52DM88NQ673R` |
@@ -122,6 +125,3 @@
 | `2026-12-21T10:20:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261210000000` |
 | `2026-12-21T10:20:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261221020000id_/https://status.openai.com/history` |
 | `2026-12-21T10:19:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261219220242id_/https://status.openai.com/` |
-| `2026-12-21T10:19:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261221000000` |
-| `2026-12-21T10:18:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261221120000id_/https://status.openai.com/` |
-| `2026-12-21T10:17:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com&timestamp=20261219120000` |
