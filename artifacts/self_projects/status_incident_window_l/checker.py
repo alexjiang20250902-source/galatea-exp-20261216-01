@@ -174,11 +174,12 @@ def _selftest():
 
 # ============================ 已验真叶值的算术核对 ============================
 def observed_arithmetic():
-    """只用摘要页原文已验真的数字（8 条叶值 + 汇总 99.92 / 14 components）。"""
-    known = {
-        "Chat Completions": 99.995, "Responses": 99.995, "Agents": 99.97,
-        "Decisions": 100.0, "Fine-tuning": 100.0, "Embeddings": 100.0,
-        "Images": 100.0, "Batch": 100.0,
+    """只用摘要页原文已验真的数字（9 条叶值 + 汇总 99.92 / 14 components）。
+    第 9 条由 2026-12-21 09:0x 首页直取原文读到：尾部 "Batch 100 % uptime Batch Audio 10…"，
+    值以 "10" 起头且 uptime≤100 ⇒ 只能为 100%。""" + chr(10) + "    known = {
+        \"Chat Completions\": 99.995, \"Responses\": 99.995, \"Agents\": 99.97,
+        \"Decisions\": 100.0, \"Fine-tuning\": 100.0, \"Embeddings\": 100.0,
+        \"Images\": 100.0, \"Batch\": 100.0, \"Audio\": 100.0,
     }
     total_components = 14
     summary = 99.92

@@ -1,10 +1,24 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1494` (searches: `43`, fetches: `1451`, unique queries/URLs: `1211`)
+- **Total Authentic Retrievals & Fetches**: `1511` (searches: `43`, fetches: `1468`, unique queries/URLs: `1225`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-21T09:18:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/api/v2/summary.json` |
+| `2026-12-21T09:17:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20API%20outage%20status%20page%20incident%20major%20partial%20outage%20December&rows=4` |
+| `2026-12-21T09:14:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20page%20components%20uptime%20Chat%20Completions%20Responses%20Agents%20Realtime%20Audio&start=0&max_results=3` |
+| `2026-12-21T09:14:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20OpenAI%20API%20outage%20elevated%20errors%20latency&rows=4` |
+| `2026-12-21T09:09:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20API%20outage%20December%202026%20affected%20models%20Chat%20Completions%20responses%20embeddings&rows=4` |
+| `2026-12-21T09:08:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20status%20incident%20%22Elevated%20errors%20and%20latency%20across%20several%20APIs%22%20December%2020%202026&rows=4` |
+| `2026-12-21T09:04:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20api%2Fv2%20components%20list%20OpenAI%20status%20page%20components%20names&rows=4` |
+| `2026-12-21T08:51:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22gpt-6-3-astra%22%20deploymentsafety%20safety%20overview%20preparedness%20assessment&rows=4` |
+| `2026-12-21T08:50:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:deploymentsafety.openai.com%20%22self-improvement%22%20evaluations&start=0&max_results=3` |
+| `2026-12-21T08:50:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://deploymentsafety.openai.com/gpt-6-3-astra` |
+| `2026-12-21T08:45:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.google.com/googleplay/answer/7018481?hl=en` |
+| `2026-12-21T08:45:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://support.apple.com/en-us/118428` |
+| `2026-12-21T08:45:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:subscription%20cancellation%20refund%20policy%20Apple%20App%20Store%20Google%20Play&start=0&max_results=3` |
+| `2026-12-21T08:45:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=App%20Store%20%E8%AE%A2%E9%98%85%20%E5%8F%96%E6%B6%88%20%E9%80%80%E6%AC%BE%20%E6%97%B6%E9%99%90%20Google%20Play%20%E5%8F%96%E6%B6%88%E8%AE%A2%E` |
 | `2026-12-21T08:27:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ` |
 | `2026-12-21T08:24:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.openai.com/history.rss` |
 | `2026-12-21T08:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20incidents.json%20components%20uptime%2099.92&rows=4` |
@@ -111,17 +125,3 @@
 | `2026-12-20T19:57:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://developers.openai.com/api/docs/models.md` |
 | `2026-12-20T19:57:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://llmstxt.org/intro.md` |
 | `2026-12-20T19:31:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=contentcredentials.org%20verify%20C2PA%20content%20credentials%20inspector&format=json&utf8=1&srlimit=5` |
-| `2026-12-20T19:31:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=contentcredentials.org%20verify%20C2PA%20content%20credentials%20inspector&per-page=4&select=id,display_name,publication_year,doi,abstract_inv` |
-| `2026-12-20T19:31:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:SynthID%20detector%20open%20source%20watermark%20check&start=0&max_results=3` |
-| `2026-12-20T19:31:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Content%20Credentials%20verify%20C2PA%20tool%20no%20login%20upload%20image&rows=4` |
-| `2026-12-20T19:13:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22v14i3sep%22&format=json&utf8=1&srlimit=5` |
-| `2026-12-20T19:13:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22v14i3sep%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-20T19:13:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22v14i3sep%22&start=0&max_results=3` |
-| `2026-12-20T19:13:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22v14i3sep%22&rows=4` |
-| `2026-12-20T19:11:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=sejpgsd.v14i3sep.60865&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-20T19:11:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:sejpgsd.v14i3sep.60865&start=0&max_results=3` |
-| `2026-12-20T19:11:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Gemini%20Enterprise%20%22100%2B%22%20connectors%20plugins%20agents%20partners&rows=4` |
-| `2026-12-20T19:10:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Google%20Cloud%20AI%20Solution%20Finder%20launch%20partners%20agents%20connectors%20plugins%20announcement&per-page=4&select=id,display_name,p` |
-| `2026-12-20T19:10:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22aisolutionfinder%22%20Google%20Cloud%20%22100%2B%22%20integrations&start=0&max_results=3` |
-| `2026-12-20T19:10:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22AI%20Solution%20Finder%22%20Gemini%20Enterprise%20integrations%20catalog&rows=4` |
-| `2026-12-20T19:07:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20response%20truncation%20limit%20JSON&rows=3` |
