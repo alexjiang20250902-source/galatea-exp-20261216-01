@@ -453,6 +453,19 @@ wayback `20261221181859id_/history`（sha `ddd67da0…`）写 `December 19 Sat �
 
 **通道账**：`web.archive.org/web/…id_/…components.json` 再取只会得同前 1800 字（勿重撞）；CDX 本轮 cooldown；r.jina.ai 403/host_backoff 3600s；`/subscribe` 404；eye 内核缺失；live `summary.json` 仍可达（只给前 2 条）。
 
+---
+
+## §19 v17（2026-12-22 12:5x）：组件花名册**会变** → 未知 5 叶的候选名首次出现
+
+增补全文：`deliverables/status_incident_window_l_v17_addendum_2026-12-22.md`（3751B, sha `dd4e7e27…`）。
+
+- **新事实**：CDX `components.json` 2026 全年有月频快照；取到的 2026-01-23 / 03-29 / 04-03 / 2025-04-07 存档头三条各不相同
+  （`Video viewing` / `Fine-tuning` / `Files` …），**逐张只回 1800 字**（道具层硬窗仍锁在新版 ~7.1KB 文件上）；
+  2023 两张老版仅 1537–1561B，**全量可读**（老版花名册 = `API` 单条）。
+- ⇒ `Video viewing`、`Video generation` 等是 2026 年真实存在的组件名、且不在已知 9 叶内 → **5 条未知叶的候选名池首次非空（待证）**。
+- **仍不变**：check1「未验」；14 叶 9/14；12-18 created_at 未取到；新试 10 条通道全死（unresolved.json / metrics.json 404、4 个 CORS 代理 401/429/521/超时、timetravel URLError、mojeek 403、grep.app 429）。
+- **下一步**：冷却后取 2026-11/12 快照头；伙伴回贴 5 值 + created_at → `resolve_when_inputs_arrive.py` 闭合两处核对；否则正式 checkpoint 收口。
+
 
 
 
