@@ -20,7 +20,7 @@
     "hash8": "46bebe",
     "timestamp_utc": "2026-12-22T11:05:00.000Z",
     "label": "NIST Beacon #2074587 · 46bebe",
-    "fetched_at": 1797937575.481608
+    "fetched_at": 1797937615.060169
   },
   "web_stats": {
     "total": 1949,
@@ -1083,13 +1083,13 @@
     },
     {
       "path": "artifacts/self_projects/status_incident_window_l/project_report.md",
-      "bytes": 41950,
-      "sha256": "f5e0303a9ee8329a63431fb4530facdfd1907d974cccb50ae70b8f5ba7af3333",
-      "sha256_short": "f5e0303a",
+      "bytes": 44343,
+      "sha256": "3727ad9849cf28532f76e1d3a9850931ded2189130d8501bc4d68780fe41c768",
+      "sha256_short": "3727ad98",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-22T15:45:01+08:00",
+      "last_modified_utc8": "2026-12-22T19:06:31+08:00",
       "verification_tier": "L2"
     },
     {

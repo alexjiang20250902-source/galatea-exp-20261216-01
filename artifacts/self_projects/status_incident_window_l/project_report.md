@@ -488,6 +488,37 @@ wayback `20261221181859id_/history`（sha `ddd67da0…`）写 `December 19 Sat �
   CORS 代理 4 家、timetravel、mojeek、grep.app、eye、r.jina.ai×wayback 全已证死。
 - **收口**：本机通道穷举 → `record_blocker(ask_partner_for_help)` + `checkpoint_phase`，不宣告结案。
 
+---
+
+## §21 v19（2026-12-22 18:4x）：修掉「回贴通道」的隐含死结 —— `evaluate()` 原先吃不下只有 name 的 `components.json`
+
+增补全文：`deliverables/status_incident_window_l_v19_addendum_2026-12-22.md`（3968B, sha `154ae4e2…`）。
+
+**死结（本轮读代码发现，未靠外网）**：`resolve_when_inputs_arrive.evaluate()` 第一句 `if not leaves: WAITING_INPUTS`。
+而伙伴回贴的 `components.json` **只有 14 条 `name`、无 uptime**（v5/v17 已证）⇒ 就算伙伴贴回，check1 也永远判不了。
+
+**修法（3 处 patch，均 `exact_patch` 回执）**：
+1. `INPUT["names"]` 新槽；`evaluate()` 的「已知叶集合」= `leaves` 名 ∪ `names`；新字段 `check1_name_source`。
+2. 自检加 4 条断言：names-only 14 条 → `check1_subset=True` 且 `status=PARTIAL`（不假称 JUDGED）；含非叶名 → False；
+   空 leaves + 空 names → `WAITING_INPUTS`（不编造）。`hand.run_sandbox(resolve_when_inputs_arrive.py)` → rc=0 `SELFTEST PASS`（4277B, sha `7d6b5c9a…`）。
+3. 新增 `paste_ingest.py`（3927B, sha `828d451a…`, rc=0）：吃两种回贴形态（页头文本行 `Name 99.995%` / JSON `"name":"…"`）。
+   首版用 `re` 被 `forbidden_attr:compile` 拒 → 改纯字符串扫描后过。
+
+**本轮取数（全被冷却挡）**：
+| 调用 | 结果 |
+|---|---|
+| `public_web_fetch(urlscan.io/api/v1/search?q=page.domain:status.openai.com)` | ✅ 200，`{"results":[],"total":0}`（该索引近 30 天无此域页面） |
+| `public_web_fetch(urlscan ×2 其它 query)` | ❌ `host_cooldown` |
+| `public_web_fetch(openai.statuspage.io/components.json)`、`history.rss` | ❌ `global_window_cap` |
+| `public_web_fetch(statusgator.com/services/openai)` | ✅ 但为人机验证页（无数据，勿重撞） |
+| `public_web_search` ×2 | crossref 噪声 |
+| 内联 `hand.run_sandbox`（合成 14 叶文本 → 均值） | rc=0：`mean 99.91893 / round2 99.92 / deficit 1.135pp` —— **合成样例，非真实观测** |
+
+**未验**：`paste_ingest_e2e_check.py`（4258B）未执行（`preflight_boundary_nogo:contract_boundary`）→ 不称端到端已验。
+check1 仍「未验」；14 叶 9/14；两起事故 `components[]` 仍缺。
+
+**下一步**：伙伴贴 14 条 name 或含 uptime 的原文 → `paste_ingest.parse_paste` → `to_resolver_input` → `evaluate` 即出 check1/check2。
+
 
 
 

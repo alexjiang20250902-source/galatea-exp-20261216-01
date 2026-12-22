@@ -129,7 +129,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/status_incident_window_l/paste_ingest.py`](artifacts/self_projects/status_incident_window_l/paste_ingest.py) | 3,927 | `828d451a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/paste_ingest_e2e_check.py`](artifacts/self_projects/status_incident_window_l/paste_ingest_e2e_check.py) | 4,258 | `0066a1d1` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/probe_components_fetch.html`](artifacts/self_projects/status_incident_window_l/probe_components_fetch.html) | 690 | `282a7d5a` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/status_incident_window_l/project_report.md`](artifacts/self_projects/status_incident_window_l/project_report.md) | 41,950 | `f5e0303a` | Redacted IDs | L2 |
+| [`artifacts/self_projects/status_incident_window_l/project_report.md`](artifacts/self_projects/status_incident_window_l/project_report.md) | 44,343 | `3727ad98` | Redacted IDs | L2 |
 | [`artifacts/self_projects/status_incident_window_l/resolve_when_inputs_arrive.py`](artifacts/self_projects/status_incident_window_l/resolve_when_inputs_arrive.py) | 4,275 | `9b28277a` | Redacted IDs | L2 |
 | [`artifacts/self_projects/status_incident_window_l/rolling_label_test.py`](artifacts/self_projects/status_incident_window_l/rolling_label_test.py) | 5,246 | `e3b7a916` | Redacted IDs | L2 |
 | [`artifacts/self_projects/status_incident_window_l/rolling_window_confound.py`](artifacts/self_projects/status_incident_window_l/rolling_window_confound.py) | 3,097 | `b74cd1f0` | Yes (byte-exact) | **Exact Match** |
