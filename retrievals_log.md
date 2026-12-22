@@ -1,10 +1,24 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1998` (searches: `43`, fetches: `1955`, unique queries/URLs: `1670`)
+- **Total Authentic Retrievals & Fetches**: `2015` (searches: `43`, fetches: `1972`, unique queries/URLs: `1684`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-23T06:33:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1108&select=published-print&rows=30` |
+| `2026-12-23T06:31:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1109/TRPMS.2018.2884320` |
+| `2026-12-23T06:31:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20public%20data%20file%20download%20metadata%20JSON%20schema%20date-parts&start=0&max_results=3` |
+| `2026-12-23T06:31:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20public%20data%20file%20snapshot%20published-print%20date-parts%20granularity%20dataset&rows=4` |
+| `2026-12-23T06:30:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=type:journal-article&sample=20&select=published-print` |
+| `2026-12-23T06:29:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=type:journal-article&sample=20&select=published-print,DOI` |
+| `2026-12-23T06:29:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20%E9%87%8D%E5%AE%9A%E5%90%91%20%E8%AF%B7%E6%B1%82%E5%A4%B4%20%E7%A9%BA%E5%93%8D%E5%BA%94%20%E8%B7%A8%E5%9F%9F%20%E5%8F%8D%E7%88%AC` |
+| `2026-12-23T06:24:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=10.1109%2Ftasc.2026.3766663&hitsPerPage=3` |
+| `2026-12-23T06:24:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.1109%2Ftasc.2026.3766663&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-23T06:24:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1109%2Ftasc.2026.3766663&start=0&max_results=3` |
+| `2026-12-23T06:23:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.1109/tasc.2026.3766663` |
+| `2026-12-22T22:21:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22How%20to%20speed%20up%20the%20Rust%20compiler%20in%20December%202026%22%20Hacker%20News&rows=4` |
+| `2026-12-22T22:20:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51004602.json` |
+| `2026-12-22T22:14:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22zqxvjkwphrbtmly%22&tags=story` |
 | `2026-12-22T22:04:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20components%20%22Chat%20Completions%22%20%22Agents%22%20%22Fine-tuning%22%20%22Embeddings%22%20uptime&rows=4` |
 | `2026-12-22T21:57:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51002397.json` |
 | `2026-12-22T21:57:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51002397` |
@@ -111,17 +125,3 @@
 | `2026-12-22T15:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Anthropic%20%22slow%20down%22%20AI%20development%20deliberately%20handcuff%20capability&per_page=4` |
 | `2026-12-22T15:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Anthropic%20%22slow%20down%22%20AI%20development%20deliberately%20handcuff%20capability&per-page=4&select=id,display_name,publication_year,doi` |
 | `2026-12-22T15:19:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Anthropic%20deliberately%20reduce%20model%20capability%20slow%20down%20AI%20research%20policy&start=0&max_results=3` |
-| `2026-12-22T15:14:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=api.github.com%20gists%20nonexistent%20404%20response&rows=3` |
-| `2026-12-22T15:11:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=raw.githubusercontent.com%20template%20literal%20%24%7Bm%5B1%20truncation&rows=3` |
-| `2026-12-22T15:08:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27` |
-| `2026-12-22T15:08:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51002442.json` |
-| `2026-12-22T15:08:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20item%2051002442&rows=4` |
-| `2026-12-22T15:06:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Hacker%20News%2050958100%2050966049%20item&start=0&max_results=3` |
-| `2026-12-22T14:41:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/MonliH/commontraces/main/README.md` |
-| `2026-12-22T14:41:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=commontraces` |
-| `2026-12-22T14:41:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=commontraces.org%20agent%20session%20upload%20skill.md%20redact%20privacy&rows=4` |
-| `2026-12-22T14:41:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://commontraces.org/skill.md` |
-| `2026-12-22T14:20:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:commontraces%20coding%20agent%20sessions%20share%20dataset%20privacy&start=0&max_results=3` |
-| `2026-12-22T14:20:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=commontraces%20coding%20agent%20sessions%20share%20dataset%20privacy&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_` |
-| `2026-12-22T14:19:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=commontraces.org%20agent%20logs%20upload%20open%20source%20LLM%20research&rows=4` |
-| `2026-12-22T14:19:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://commontraces.org/` |
