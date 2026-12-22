@@ -2,377 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1740,
+    "total": 1796,
     "search_count": 43,
-    "fetch_count": 1697,
-    "unique_sources": 1431
+    "fetch_count": 1753,
+    "unique_sources": 1483
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-20T23:37:17Z",
-      "at_utc8": "2026-12-21T07:37:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20status%20page%20components%20list%20%22Chat%20Completions%22%20%22Responses%22%20%22Agents%22%20%22Decisions%22%20%22Fine-tuning%22%20"
-    },
-    {
-      "at_utc": "2026-12-20T23:38:15Z",
-      "at_utc8": "2026-12-21T07:38:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20Status%20incident%20history%20components%20uptime%20November%202026&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T23:38:27Z",
-      "at_utc8": "2026-12-21T07:38:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22status.openai.com%22%20api%20v2%20components.json%20components%20list&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-20T23:38:28Z",
-      "at_utc8": "2026-12-21T07:38:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=OpenAI%20platform%20status%20page%20components%20Chat%20Completions%20Responses%20Agents%20Decisions%20Fine-tuning%20Embeddings%20Images%20Bat"
-    },
-    {
-      "at_utc": "2026-12-20T23:46:16Z",
-      "at_utc8": "2026-12-21T07:46:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=LLM%20training%20silent%20data%20corruption%20detection%20rate%20per%20GPU%20hour%20measurement%20study%202026&rows=4"
-    },
-    {
-      "at_utc": "2026-12-20T23:46:18Z",
-      "at_utc8": "2026-12-21T07:46:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=checksum%20silent%20data%20corruption%20undetected%20error%20rate%20field%20study%20storage%20erasure%20coding&per-page=4&select=id,display_na"
-    },
-    {
-      "at_utc": "2026-12-20T23:46:22Z",
-      "at_utc8": "2026-12-21T07:46:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Revisiting%20CPU%20Silent%20Data%20Corruptions%20in%20Modern%20Datacenters%20measurement%20rate&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-20T23:46:23Z",
-      "at_utc8": "2026-12-21T07:46:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=silent%20data%20corruption%20undetected%20no%20error%20log%20recorded%20missing%20telemetry%20datacenter&per_page=4"
-    },
-    {
-      "at_utc": "2026-12-20T23:50:38Z",
-      "at_utc8": "2026-12-21T07:50:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Silent%20Data%20Corruptions%20at%20Scale%202102.11245%20abstract%20SDC%20rate%20per%20thousand%20machines&rows=3"
-    },
-    {
-      "at_utc": "2026-12-20T23:50:55Z",
-      "at_utc8": "2026-12-21T07:50:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22SDCs%20are%20not%20captured%20by%20error%20reporting%20mechanisms%22%20CPU%20silent%20data%20corruption%20abstract&start=0&ma"
-    },
-    {
-      "at_utc": "2026-12-20T23:50:57Z",
-      "at_utc8": "2026-12-21T07:50:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Revisiting%20CPU%20Silent%20Data%20Corruptions%20in%20Modern%20Datacenters%202026%20detection%20rate%20findings&per-page=4&select=id,display_n"
-    },
-    {
-      "at_utc": "2026-12-21T00:01:00Z",
-      "at_utc8": "2026-12-21T08:01:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=OpenAI%20API%20data%20retention%2030%20days%20abuse%20monitoring%20policy&per-page=4&select=id,display_name,publication_year,doi,abstract_inve"
-    },
-    {
-      "at_utc": "2026-12-21T00:01:16Z",
-      "at_utc8": "2026-12-21T08:01:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20API%20data%20retention%2030%20days%20abuse%20monitoring%20zero%20data%20retention&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T00:01:17Z",
-      "at_utc8": "2026-12-21T08:01:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E9%9B%B6%E6%95%B0%E6%8D%AE%E4%BF%9D%E7%95%99%20ZDR%20%E4%BC%81%E4%B8%9A%20API%20%E6%95%B0%E6%8D%AE%E4%BF%9D%E7"
-    },
-    {
-      "at_utc": "2026-12-21T00:01:18Z",
-      "at_utc8": "2026-12-21T08:01:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=%E9%9B%B6%E6%95%B0%E6%8D%AE%E4%BF%9D%E7%95%99%20ZDR%20%E4%BC%81%E4%B8%9A%20API%20%E6%95%B0%E6%8D%AE%E4%BF%9D%E7%95%99%2030%20%E5%A4%A9%"
-    },
-    {
-      "at_utc": "2026-12-21T00:07:09Z",
-      "at_utc8": "2026-12-21T08:07:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:families.google%20familylink%20%22help%20keep%20your%20family%20safer%20online%22%20footnote%20time%20limits&start=0&max_results"
-    },
-    {
-      "at_utc": "2026-12-21T00:13:15Z",
-      "at_utc8": "2026-12-21T08:13:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%202102.11245%20silent%20data%20corruption%20not%20captured%20by%20error%20reporting%20mechanisms%20within%20a%20CPU%20not%"
-    },
-    {
-      "at_utc": "2026-12-21T00:13:18Z",
-      "at_utc8": "2026-12-21T08:13:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%202102.11245%20silent%20data%20corruption%20not%20captured%20by%20error%20reporting%20mechanisms%20within%20a%20CPU%20not%20traceable%20a"
-    },
-    {
-      "at_utc": "2026-12-21T00:13:19Z",
-      "at_utc8": "2026-12-21T08:13:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Revisiting%20CPU%20SDC%20in%20Modern%20Datacenters%2010.1145%2F3799406%20silent%20data%20corruption%20rate&per-page=4&select=id,display_name,p"
-    },
-    {
-      "at_utc": "2026-12-21T00:13:21Z",
-      "at_utc8": "2026-12-21T08:13:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/search?query=Revisiting%20CPU%20SDC%20in%20Modern%20Datacenters%2010.1145%2F3799406%20silent%20data%20corruption%20rate&hitsPerPage=5"
-    },
-    {
-      "at_utc": "2026-12-21T00:18:43Z",
-      "at_utc8": "2026-12-21T08:18:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.w3.org/services/html2txt?url=https%3A%2F%2Fstatus.openai.com%2Fuptime"
-    },
-    {
-      "at_utc": "2026-12-21T00:19:52Z",
-      "at_utc8": "2026-12-21T08:19:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://status.openai.com/feed.rss"
-    },
-    {
-      "at_utc": "2026-12-21T00:20:55Z",
-      "at_utc8": "2026-12-21T08:20:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://status.openai.com/feed.atom"
-    },
-    {
-      "at_utc": "2026-12-21T00:21:36Z",
-      "at_utc8": "2026-12-21T08:21:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2Fuptime&text=true"
-    },
-    {
-      "at_utc": "2026-12-21T00:22:03Z",
-      "at_utc8": "2026-12-21T08:22:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2Fapi%2Fv2%2Fincidents.json&text=true"
-    },
-    {
-      "at_utc": "2026-12-21T00:22:04Z",
-      "at_utc8": "2026-12-21T08:22:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://status.openai.com/api/v2/incidents.json"
-    },
-    {
-      "at_utc": "2026-12-21T00:24:10Z",
-      "at_utc8": "2026-12-21T08:24:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=status.openai.com%20incidents.json%20components%20uptime%2099.92&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T00:24:53Z",
-      "at_utc8": "2026-12-21T08:24:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://status.openai.com/history.rss"
-    },
-    {
-      "at_utc": "2026-12-21T00:27:00Z",
-      "at_utc8": "2026-12-21T08:27:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ"
-    },
-    {
-      "at_utc": "2026-12-21T00:45:23Z",
-      "at_utc8": "2026-12-21T08:45:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=App%20Store%20%E8%AE%A2%E9%98%85%20%E5%8F%96%E6%B6%88%20%E9%80%80%E6%AC%BE%20%E6%97%B6%E9%99%90%20Google%20Play%20%E5%8F%96%E6%B6%88%E8%AE%A2%E"
-    },
-    {
-      "at_utc": "2026-12-21T00:45:28Z",
-      "at_utc8": "2026-12-21T08:45:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:subscription%20cancellation%20refund%20policy%20Apple%20App%20Store%20Google%20Play&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-21T00:45:32Z",
-      "at_utc8": "2026-12-21T08:45:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://support.apple.com/en-us/118428"
-    },
-    {
-      "at_utc": "2026-12-21T00:45:33Z",
-      "at_utc8": "2026-12-21T08:45:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://support.google.com/googleplay/answer/7018481?hl=en"
-    },
-    {
-      "at_utc": "2026-12-21T00:50:47Z",
-      "at_utc8": "2026-12-21T08:50:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
-    },
-    {
-      "at_utc": "2026-12-21T00:50:52Z",
-      "at_utc8": "2026-12-21T08:50:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:deploymentsafety.openai.com%20%22self-improvement%22%20evaluations&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-21T00:51:04Z",
-      "at_utc8": "2026-12-21T08:51:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22gpt-6-3-astra%22%20deploymentsafety%20safety%20overview%20preparedness%20assessment&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T01:04:34Z",
-      "at_utc8": "2026-12-21T09:04:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=status.openai.com%20api%2Fv2%20components%20list%20OpenAI%20status%20page%20components%20names&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T01:08:10Z",
-      "at_utc8": "2026-12-21T09:08:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20status%20incident%20%22Elevated%20errors%20and%20latency%20across%20several%20APIs%22%20December%2020%202026&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T01:09:35Z",
-      "at_utc8": "2026-12-21T09:09:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20API%20outage%20December%202026%20affected%20models%20Chat%20Completions%20responses%20embeddings&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T01:14:07Z",
-      "at_utc8": "2026-12-21T09:14:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Hacker%20News%20OpenAI%20API%20outage%20elevated%20errors%20latency&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T01:14:10Z",
-      "at_utc8": "2026-12-21T09:14:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20page%20components%20uptime%20Chat%20Completions%20Responses%20Agents%20Realtime%20Audio&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-21T01:17:00Z",
-      "at_utc8": "2026-12-21T09:17:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20API%20outage%20status%20page%20incident%20major%20partial%20outage%20December&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T01:18:52Z",
-      "at_utc8": "2026-12-21T09:18:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://status.openai.com/api/v2/summary.json"
-    },
-    {
-      "at_utc": "2026-12-21T01:23:02Z",
-      "at_utc8": "2026-12-21T09:23:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://status.openai.com/api/v2/incidents.json?per_page=1"
-    },
-    {
-      "at_utc": "2026-12-21T01:25:33Z",
-      "at_utc8": "2026-12-21T09:25:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://status.openai.com/"
-    },
-    {
-      "at_utc": "2026-12-21T01:26:27Z",
-      "at_utc8": "2026-12-21T09:26:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.text.selector=body"
-    },
-    {
-      "at_utc": "2026-12-21T01:27:03Z",
-      "at_utc8": "2026-12-21T09:27:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.up.selector=%5Bclass*%3Duptime%5D"
-    },
-    {
-      "at_utc": "2026-12-21T01:27:44Z",
-      "at_utc8": "2026-12-21T09:27:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Fstatus.openai.com%2F&meta=false&data.li.selector=li"
-    },
-    {
-      "at_utc": "2026-12-21T01:28:04Z",
-      "at_utc8": "2026-12-21T09:28:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://status-openai-com.translate.goog/?_x_tr_sl=en&_x_tr_tl=zh-CN&_x_tr_hl=en"
-    },
-    {
-      "at_utc": "2026-12-21T01:28:56Z",
-      "at_utc8": "2026-12-21T09:28:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://status-openai-com.translate.goog/?_x_tr_sl=auto&_x_tr_tl=zh-CN&_x_tr_hl=zh-CN&_x_tr_pto=wapp"
-    },
-    {
-      "at_utc": "2026-12-21T01:30:13Z",
-      "at_utc8": "2026-12-21T09:30:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://status.openai.com/history"
-    },
-    {
-      "at_utc": "2026-12-21T01:31:00Z",
-      "at_utc8": "2026-12-21T09:31:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://status.openai.com/api/v2/incidents.json"
-    },
     {
       "at_utc": "2026-12-21T01:31:04Z",
       "at_utc8": "2026-12-21T09:31:04+08:00",
@@ -1758,6 +1394,370 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Quantitative%20Science%20Studies%2010.1162%20qss_a_00022%20article&format=json&utf8=1&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-21T22:44:47Z",
+      "at_utc8": "2026-12-22T06:44:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/search?query=bin%20packing&tags=story&hitsPerPage=2"
+    },
+    {
+      "at_utc": "2026-12-21T22:44:51Z",
+      "at_utc8": "2026-12-22T06:44:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22bin%20packing%20problem%22%20approximation%20algorithm&rows=3"
+    },
+    {
+      "at_utc": "2026-12-21T22:48:24Z",
+      "at_utc8": "2026-12-22T06:48:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22Ophiopogon%20dailunkaii%22%20new%20species%20Asparagaceae&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr"
+    },
+    {
+      "at_utc": "2026-12-21T22:48:25Z",
+      "at_utc8": "2026-12-22T06:48:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Ophiopogon%20dailunkaii%22%20new%20species%20Asparagaceae&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-21T22:48:29Z",
+      "at_utc8": "2026-12-22T06:48:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.gbif.org/v1/species/match?name=Ophiopogon%20dailunkaii"
+    },
+    {
+      "at_utc": "2026-12-21T23:27:50Z",
+      "at_utc8": "2026-12-22T07:27:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=10.22460%2Fjiml.v9i4.34495&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T23:27:52Z",
+      "at_utc8": "2026-12-22T07:27:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Performance-Matched%20Wind%20Turbine%20Design%20Method%20crossref&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-21T23:30:09Z",
+      "at_utc8": "2026-12-22T07:30:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Meta%20Spies%20on%20Muse%20Conversations%22%20Hacker%20News%2050989599&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T23:30:13Z",
+      "at_utc8": "2026-12-22T07:30:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50989599.json"
+    },
+    {
+      "at_utc": "2026-12-21T23:43:19Z",
+      "at_utc8": "2026-12-22T07:43:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=crossref%20api%20status%202026%20alternative%20open%20scholarly%20metadata%20api&rows=4"
+    },
+    {
+      "at_utc": "2026-12-21T23:43:36Z",
+      "at_utc8": "2026-12-22T07:43:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=OpenAlex%20API%20%E5%AD%A6%E6%9C%AF%E5%85%83%E6%95%B0%E6%8D%AE%20%E6%9B%BF%E4%BB%A3%20Crossref&per-page=3&select=id,display_name,publication_y"
+    },
+    {
+      "at_utc": "2026-12-21T23:43:37Z",
+      "at_utc8": "2026-12-22T07:43:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=OpenAlex%20API%20%E5%AD%A6%E6%9C%AF%E5%85%83%E6%95%B0%E6%8D%AE%20%E6%9B%BF%E4%BB%A3%20Crossref&format=json&utf8"
+    },
+    {
+      "at_utc": "2026-12-21T23:43:37Z",
+      "at_utc8": "2026-12-22T07:43:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=OpenAlex%20API%20%E5%AD%A6%E6%9C%AF%E5%85%83%E6%95%B0%E6%8D%AE%20%E6%9B%BF%E4%BB%A3%20Crossref&per_page=3"
+    },
+    {
+      "at_utc": "2026-12-21T23:49:08Z",
+      "at_utc8": "2026-12-22T07:49:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%222%25%20of%20readers%22%20donate%20%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E7%BB%9F%E8%AE%A1%20%E6%9D%A5%E6%BA%90&rows=3"
+    },
+    {
+      "at_utc": "2026-12-21T23:49:52Z",
+      "at_utc8": "2026-12-22T07:49:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works/https://doi.org/10.2139/ssrn.7694219?select=created_date,updated_date,type,publication_date,locations"
+    },
+    {
+      "at_utc": "2026-12-21T23:49:56Z",
+      "at_utc8": "2026-12-22T07:49:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Framing%20Effects%20and%20Internal%20State%20Interventions%20on%20Collusive%20Behavior%22&rows=3"
+    },
+    {
+      "at_utc": "2026-12-21T23:56:13Z",
+      "at_utc8": "2026-12-22T07:56:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=long%20context%20retrieval%20degradation%20lost%20in%20the%20middle%20proxy%20metric%20overfitting%20evaluation&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T00:05:43Z",
+      "at_utc8": "2026-12-22T08:05:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://news.ycombinator.com/item?id=50989599"
+    },
+    {
+      "at_utc": "2026-12-22T00:38:16Z",
+      "at_utc8": "2026-12-22T08:38:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=10.22460%2Fjiml&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T00:38:18Z",
+      "at_utc8": "2026-12-22T08:38:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Journal%20of%20Innovative%20Mathematics%20Learning%20volume%209%20issue%204&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-22T00:38:23Z",
+      "at_utc8": "2026-12-22T08:38:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50919057.json"
+    },
+    {
+      "at_utc": "2026-12-22T00:38:28Z",
+      "at_utc8": "2026-12-22T08:38:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=world%20stone%20skimming%20championship%20cheating%20scandal&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr"
+    },
+    {
+      "at_utc": "2026-12-22T00:42:46Z",
+      "at_utc8": "2026-12-22T08:42:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50969929.json"
+    },
+    {
+      "at_utc": "2026-12-22T00:42:50Z",
+      "at_utc8": "2026-12-22T08:42:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://news.ycombinator.com/item?id=50969929"
+    },
+    {
+      "at_utc": "2026-12-22T00:43:15Z",
+      "at_utc8": "2026-12-22T08:43:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/"
+    },
+    {
+      "at_utc": "2026-12-22T00:57:47Z",
+      "at_utc8": "2026-12-22T08:57:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Google%20Mozilla%20NSA%20warning%20cryptographic%20standard%20deprecated&per-page=3&select=id,display_name,publication_year,doi,abstract_inver"
+    },
+    {
+      "at_utc": "2026-12-22T00:58:42Z",
+      "at_utc8": "2026-12-22T08:58:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=NIST%20IR%208547%20transition%20post-quantum%20cryptography%202030%202035%20deprecate%20disallow&per-page=4&select=id,display_name,publication"
+    },
+    {
+      "at_utc": "2026-12-22T00:58:45Z",
+      "at_utc8": "2026-12-22T08:58:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=CNSA%202.0%20timeline%202030%202033%202035%20NSA%20post-quantum%20algorithms%20deadline&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T00:58:52Z",
+      "at_utc8": "2026-12-22T08:58:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://csrc.nist.gov/pubs/ir/8547/final"
+    },
+    {
+      "at_utc": "2026-12-22T01:03:20Z",
+      "at_utc8": "2026-12-22T09:03:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=nvlpubs.nist.gov%20NIST.IR.8547%20pdf%20Transition%20to%20Post-Quantum%20Cryptography%20Standards&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T01:03:26Z",
+      "at_utc8": "2026-12-22T09:03:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf"
+    },
+    {
+      "at_utc": "2026-12-22T01:03:38Z",
+      "at_utc8": "2026-12-22T09:03:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf"
+    },
+    {
+      "at_utc": "2026-12-22T01:03:54Z",
+      "at_utc8": "2026-12-22T09:03:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=NIST%20IR%208547%20withdrawn%20October%202026%20final%20Transition%20to%20Post-Quantum%20Cryptography%20Standards&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T01:07:22Z",
+      "at_utc8": "2026-12-22T09:07:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=NIST%20IR%208547%20withdrawn%20draft%20followed%20by%20the%20document%20identified%20below&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T01:07:31Z",
+      "at_utc8": "2026-12-22T09:07:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=NIST%20IR%208547%20final%20%22Transition%20to%20Post-Quantum%20Cryptography%20Standards%22%202025&per-page=4&select=id,display_name,publicatio"
+    },
+    {
+      "at_utc": "2026-12-22T01:07:47Z",
+      "at_utc8": "2026-12-22T09:07:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=nvlpubs%20NIST.IR.8547.pdf%202025%20final%20Transition%20to%20Post-Quantum%20Cryptography%20Standards&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-22T01:13:44Z",
+      "at_utc8": "2026-12-22T09:13:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22IR%208547%22%20%22has%20been%20followed%20by%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_loca"
+    },
+    {
+      "at_utc": "2026-12-22T01:13:48Z",
+      "at_utc8": "2026-12-22T09:13:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22IR%208547%22%20%22has%20been%20followed%20by%22&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T01:13:53Z",
+      "at_utc8": "2026-12-22T09:13:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.pdf"
+    },
+    {
+      "at_utc": "2026-12-22T01:15:16Z",
+      "at_utc8": "2026-12-22T09:15:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=NIST%20IR%208547%20withdrawn&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T01:15:27Z",
+      "at_utc8": "2026-12-22T09:15:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22Transition%20to%20Post-Quantum%20Cryptography%20Standards%22%20NIST%20IR%208547%20final%202026&per-page=4&select=id,display_name,publicatio"
+    },
+    {
+      "at_utc": "2026-12-22T01:15:29Z",
+      "at_utc8": "2026-12-22T09:15:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:NIST%20IR%208547%20withdrawn%20draft%20replaced%20by&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-22T01:15:36Z",
+      "at_utc8": "2026-12-22T09:15:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=%22IR%208547%22%20post-quantum%20cryptography%20standards%20final%20publication&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-22T01:34:05Z",
+      "at_utc8": "2026-12-22T09:34:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://archive.org/wayback/available?url=status.openai.com/api/v2/components.json&timestamp=20261220"
+    },
+    {
+      "at_utc": "2026-12-22T01:45:15Z",
+      "at_utc8": "2026-12-22T09:45:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/web/20261201113128id_/https://status.openai.com/api/v2/incidents.json"
+    },
+    {
+      "at_utc": "2026-12-22T01:46:27Z",
+      "at_utc8": "2026-12-22T09:46:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/incidents.json&output=json&fl=timestamp,digest,length&from=20261220&to=20261222"
+    },
+    {
+      "at_utc": "2026-12-22T01:46:29Z",
+      "at_utc8": "2026-12-22T09:46:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://archive.org/wayback/available?url=status.openai.com/history&timestamp=20261222"
+    },
+    {
+      "at_utc": "2026-12-22T01:47:14Z",
+      "at_utc8": "2026-12-22T09:47:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/web/20261221181859id_/https://status.openai.com/history"
+    },
+    {
+      "at_utc": "2026-12-22T01:47:48Z",
+      "at_utc8": "2026-12-22T09:47:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/components.json&output=json&fl=timestamp,digest,length&limit=30"
+    },
+    {
+      "at_utc": "2026-12-22T01:47:58Z",
+      "at_utc8": "2026-12-22T09:47:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://archive.org/wayback/available?url=status.openai.com/api/v2/components.json&timestamp=20261221"
+    },
+    {
+      "at_utc": "2026-12-22T01:48:22Z",
+      "at_utc8": "2026-12-22T09:48:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arquivo.pt/wayback/cdx?url=status.openai.com/api/v2/components.json&output=json"
+    },
+    {
+      "at_utc": "2026-12-22T01:50:06Z",
+      "at_utc8": "2026-12-22T09:50:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/web/20261206100349id_/https://status.openai.com/api/v2/components.json"
     }
   ]
 }

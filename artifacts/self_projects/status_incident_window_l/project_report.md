@@ -407,6 +407,28 @@ v14 留的开放项「窗口固定还是滚动」本轮拿到一手原文，**�
 
 **阶段状态**：v14 的「窗口滚动 or 固定」开放项**已关闭**（滚动）。剩余缺件仍是两处、仍只能靠伙伴回贴：14 叶中 5 条名/值、12-13 与 11-11×1 / 12-11×2 / 12-15×2 的恢复时刻；判定器 `resolve_when_inputs_arrive.py` 就绪。
 
+---
+
+## §17 v16（2026-12-22 09:5x）：页面口钟 = 读者本地时区（实测坐实）→ 12-13 的 PT 读法由「假设」升为「前提已证」
+
+增补：`deliverables/status_incident_window_l_v16_addendum_2026-12-22.md`；新脚本 `tz_render_test.py`（3199B, sha `d7b5fbd0…`, rc=0）；
+线索回执 `notes/wayback_components_json_snapshot_lead_2026-12-22.md`（3737B, sha `4390dc86…`）。
+
+**四组对照（逐字，非推演）**：同一 `resolved_at 2026-12-20T03:45:50Z`，live history（本机 +08:00）写 `December 20 Sun … 11:45 AM`；
+wayback `20261221181859id_/history`（sha `ddd67da0…`）写 `December 19 Sat … 7:45 PM`；12-18 `20:47Z` 在 wayback 写 `12:47 PM`、在 live 写 `19 Sat 04:47`。
+⇒ 页面时间**按读数者时区渲染**，无「统一 PT/UTC」。
+⇒ 12-13 事故（created `2026-12-13T21:43:07Z`）在 12-14 wayback 页显示 `Mon 14` ⇒ PST 读法 `T13 ≥ 616.9 min` ⇒ 617 > 滚窗预算 436 叶·分钟 ⇒ **k13 = 0**，简单均值强矛盾（v14/v15 的 PT 支前提现已实证）。
+
+**两条新证据**：① `components.json` **有 Wayback 存档**（CDX ok sha `ca35b3d6…`，`wayback/available` → `20261206100349`，sha `ebbd024e…`），取页遇 host_cooldown（本轮 4 连）——**下轮第一枪**，可给 14 条 name（无 uptime）。
+② `web/20261201113128id_/incidents.json`（sha `fcd88d4e…`）首条 `01M8R1HB3Z8JBC95KCZCD4DBJA`「Errors viewing API usage」45.97 min, `impact=none` ⇒ 窗口内事故 **≥11**，none 者零配额。
+③ 复证：CDX incidents.json 12-20..12-22 = `[]`；④ 待查异常：12-21 18:18Z history 快照缺 Dec 20 那条（未定论）。
+
+**通道账**：❌ wayback 取页 3 成功后 host_cooldown；❌ arquivo.pt 空正文、commoncrawl TimeoutError、archive.ph global_window_cap、allorigins TimeoutError、eye 探 wayback 失败。
+✅ CDX 小口、`wayback/available` 小口本轮均可用（限速较宽）。
+
+**下一步**：冷却后取 `web/20261206100349id_/…components.json` → 填 `resolve_when_inputs_arrive.py` 跑 check1；仍等伙伴回贴 5 个 uptime 值 + 12-18 created_at。
+
+
 
 
 
