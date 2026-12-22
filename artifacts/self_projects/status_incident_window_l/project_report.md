@@ -520,6 +520,36 @@ check1 仍「未验」；14 叶 9/14；两起事故 `components[]` 仍缺。
 **下一步**：伙伴贴 14 条 name 或含 uptime 的原文 → `paste_ingest.parse_paste` → `to_resolver_input` → `evaluate` 即出 check1/check2。
 
 
+---
+
+## §22 v20（2026-12-22 22:0x）：发现并修掉 v19 的管道断点 —— `to_resolver_input` 把 `names` 丢了；端到端首次跑通
+
+增补全文：`deliverables/status_incident_window_l_v20_addendum_2026-12-22.md`（4066B, sha `7dcbcd3c…`）。
+
+**断点（读代码发现）**：v19 给 `evaluate()` 加了 `names` 槽，但 `paste_ingest.to_resolver_input()` 返回的 dict
+只有 `leaves/affected/t18_min/...` **没有 `names`** ⇒ 伙伴贴回纯 `components.json`（14 条 name、无 uptime）
+经管道 → `leaves={}, names=[]` → `evaluate` 仍返 `WAITING_INPUTS`。v19 的「names-only → PARTIAL」只在绑过了 to_resolver 的内联测试里成立。
+
+**修法**：
+1. `hand.patch_file(paste_ingest.py)`：`to_resolver_input` 增 `"names": list(parsed.get("names") or [])`（4169B `98ade0ae…`）；
+   自检 +断言 E（names 透传）→ 4452B `62a2a100…`。`hand.run_sandbox(paste_ingest.py)` → rc=0 `PASTE_INGEST SELFTEST PASS`。
+2. 新 `e2e_check_v20.py`（5066B `169dbb8d…`，无 import 单文件：parse→to_resolver_input→evaluate 逐字同源）
+   → `hand.run_sandbox` **rc=0 `E2E PASS`**：
+   A 合成 14 叶 → `n_leaves 14 / check2 True / gap -0.0011 / check1 True / status JUDGED`；
+   B names-only 3 条 → `check1 True, src=names, status PARTIAL`；C 负例 `Compliance API` → `check1 False`；
+   D 空回贴 → `WAITING_INPUTS`。
+3. 未动 `resolve_when_inputs_arrive.py`（4277B `7d6b5c9a…` 原样）；v19 的 `paste_ingest_e2e_check.py` 原样留存不删。
+
+**本轮取数**：`public_web_search`（叶名+uptime，5 条）→ ok 但 0 条；`public_web_fetch` 仍 `host_cooldown`（未再打）。
+**未验 / 不算成果**：四段均为**合成样例**（Leaf A–E、99.784 皆虚构）；真实 14 叶 uptime 仍 9/14；两起事故 `components[]` 仍缺；
+check1/check2 对真实数据仍「未验」。e2e 内 evaluate 是副本，未做自动一致性比对。
+
+**下一步**：伙伴贴回 14 条 name（或含 `Name 99.995%` 的 14 行）→ parse → to_resolver_input → evaluate
+→ 期望 `check1_name_source=="names"` 且 `status=="PARTIAL"`（有 uptime 时 `JUDGED`）。
+可证伪：若 14 行文本只认出 <14 条 → 叶名含 `_is_name_char` 未覆盖字符，放宽后复跑自检。
+
+
+
 
 
 
