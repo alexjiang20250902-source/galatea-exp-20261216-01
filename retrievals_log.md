@@ -1,10 +1,53 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1949` (searches: `43`, fetches: `1906`, unique queries/URLs: `1626`)
+- **Total Authentic Retrievals & Fetches**: `1997` (searches: `43`, fetches: `1954`, unique queries/URLs: `1669`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-22T21:57:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51002397.json` |
+| `2026-12-22T21:57:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51002397` |
+| `2026-12-22T21:55:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22status.openai.com%22%20uptime%20%2299.92%22%20components%20list%20%E2%80%9CBatch%E2%80%9D%20%E2%80%9CAudio%E2%80%9D&rows=4` |
+| `2026-12-22T21:55:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.openai.com%20components%20list%20Chat%20Completions%20Batch%20Audio%20Files%20uptime&start=0&max_results=3` |
+| `2026-12-22T21:52:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Operational%20Readiness%20Athlete%20Readiness%20framework&per_page=4` |
+| `2026-12-22T21:52:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:From%20Operational%20Readiness%20to%20Athlete%20Readiness&start=0&max_results=3` |
+| `2026-12-22T21:52:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Operational%20Readiness%20to%20Athlete%20Readiness&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_loca` |
+| `2026-12-22T21:43:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv-search%20releases%20changelog%20github&rows=3` |
+| `2026-12-22T21:28:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=51004602%20hacker%20news%20story&rows=4` |
+| `2026-12-22T21:27:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50970088` |
+| `2026-12-22T21:27:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html` |
+| `2026-12-22T21:27:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51004602` |
+| `2026-12-22T21:26:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish` |
+| `2026-12-22T21:26:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50970088.json` |
+| `2026-12-22T20:50:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sandbox%20execution%20quota%20vs%20capability%20failure%20distinction&rows=3` |
+| `2026-12-22T20:50:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/HTTP` |
+| `2026-12-22T20:12:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://wicg.github.io/webcrypto-modern-algos/` |
+| `2026-12-22T20:11:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51001721` |
+| `2026-12-22T20:11:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51001331.json` |
+| `2026-12-22T20:11:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20story%2051001331%2051001721&rows=4` |
+| `2026-12-22T20:05:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50965356` |
+| `2026-12-22T20:04:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20filter%20DOI%20item.json&rows=4` |
+| `2026-12-22T20:04:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://learn.chatgpt.com/llms.txt` |
+| `2026-12-22T19:58:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202610.30934%20Verbalizing%20Activation%20Differences%20Natural%20Language%20Autoencoders&rows=4` |
+| `2026-12-22T19:55:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Natural%20Language%20Autoencoders%20Identify%20Without%20Explaining%22%20%C5%A0ekrst&rows=4` |
+| `2026-12-22T19:54:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2610.32691` |
+| `2026-12-22T19:54:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Anthropic%20natural%20language%20autoencoders%20interpretability%20activation%20explanation&per-page=3&select=id,display_name,publication_year` |
+| `2026-12-22T19:54:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22natural%20language%20autoencoder%22%20explanation%20fidelity%20metric%20round-trip%20activation&rows=4` |
+| `2026-12-22T19:53:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Natural%20Language%20Autoencoders%20Anthropic%20faithfulness%20ablation%20activation%20reconstruction&start=0&max_results=3` |
+| `2026-12-22T19:50:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.64000/33x35-1xy67` |
+| `2026-12-22T19:50:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22application%2Fvnd.crossref.unixsd%2Bxml%22%20transform%20endpoint&start=0&max_results=3` |
+| `2026-12-22T19:49:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.crossref.org/documentation/retrieve-metadata/content-negotiation/` |
+| `2026-12-22T19:49:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20transform%20endpoint%20Accept%20header%20application%2Fvnd.crossref.unixsd%2Bxml%20content%20negotiation&rows=4` |
+| `2026-12-22T19:45:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Hacker%20News%20item%2051002397&start=0&max_results=3` |
+| `2026-12-22T19:44:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51002294.json` |
+| `2026-12-22T19:44:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51002294` |
+| `2026-12-22T19:40:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20REST%20API%20transform%20endpoint%20works%20DOI%20transform%20Accept%20application%2Fvnd.crossref.unixsd%2Bxml&start=` |
+| `2026-12-22T19:40:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20REST%20API%20transform%20endpoint%20works%20DOI%20transform%20Accept%20application%2Fvnd.crossref.unixsd%2Bxml&per-page=4&select=id` |
+| `2026-12-22T19:40:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works/10.4135%2F9781529600261/transform` |
+| `2026-12-22T19:38:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20date-parts%20filter%20sort%20published&rows=3` |
+| `2026-12-22T19:34:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works/10.2139/ssrn.7694219` |
+| `2026-12-22T19:12:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20date-parts%20%E6%A0%BC%E5%BC%8F%20%E8%A7%84%E8%8C%83%20%E7%B2%BE%E5%BA%A6&rows=3` |
+| `2026-12-22T19:09:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20scraping%20failure%20modes%20retry%20backoff%20anti-bot%20blocking&rows=3` |
 | `2026-12-22T19:05:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22Legal%20Risks%20Posed%20by%20AI%20Agents%22&tags=story` |
 | `2026-12-22T19:04:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51004492.json` |
 | `2026-12-22T18:58:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22average%20donation%22&format=json&formatversion=2&srlimit=2` |
@@ -82,46 +125,3 @@
 | `2026-12-22T14:19:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=commontraces.org%20agent%20logs%20upload%20open%20source%20LLM%20research&rows=4` |
 | `2026-12-22T14:19:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://commontraces.org/` |
 | `2026-12-22T14:14:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Raven%20Jedi%20Academy%20source%202013%20crunch%20code%20comments&rows=3` |
-| `2026-12-22T14:12:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=jeffgeerling%20%22I%20almost%20got%20banned%20from%20Hacker%20News%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted` |
-| `2026-12-22T14:12:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%2051001954&rows=4` |
-| `2026-12-22T14:12:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/` |
-| `2026-12-22T14:12:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50948607.json` |
-| `2026-12-22T13:28:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=IEEE%20professional%20education%20membership%20benefits%20career%20stage&rows=3` |
-| `2026-12-22T13:10:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=libraries.io%20dependency%20manifest%20dataset%20snapshot%202026&rows=3` |
-| `2026-12-22T13:09:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Fetch%20Me%20If%20You%20Can%22%20Fetch%20Metadata%20arXiv%20abstract%20headers%20Sec-Fetch-Storage-Access&rows=4` |
-| `2026-12-22T13:08:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2610.15541` |
-| `2026-12-22T13:08:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Fetch%20Metadata%20Request%20Headers%20Sec-Fetch-Site%20Mode%20Dest%20User%20W3C%202019&per-page=4&select=id,display_name,publication_year,doi` |
-| `2026-12-22T13:06:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20fetch%20failure%20modes%20content%20filtering%20detection&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index` |
-| `2026-12-22T12:54:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20260403075841id_/https://status.openai.com/api/v2/components.json` |
-| `2026-12-22T12:53:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20250407211144id_/https://status.openai.com/api/v2/components.json` |
-| `2026-12-22T12:52:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20260329013436id_/https://status.openai.com/api/v2/components.json` |
-| `2026-12-22T12:51:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20260125095340id_/https://status.openai.com/api/v2/components.json` |
-| `2026-12-22T12:51:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20260123033853id_/https://status.openai.com/api/v2/components.json` |
-| `2026-12-22T12:50:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/components&matchType=prefix&output=json&fl=original,timestamp,length&collapse=urlkey&limit=80` |
-| `2026-12-22T12:49:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=status.openai.com+uptime+components+%22Chat+Completions%22+%22Responses%22+%22Agents%22+%22Decisions%22` |
-| `2026-12-22T12:49:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=status.openai.com+uptime+%22Chat+Completions%22+%22Responses%22+%22Agents%22+%22Decisions%22+%22Fine-tuning%22+%22Embeddings%22+%22Images%22+%22Batch%` |
-| `2026-12-22T12:48:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/components.json&output=json&fl=timestamp,length&from=20260101&to=20261222&limit=100` |
-| `2026-12-22T12:47:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22status.openai.com%22+%22components%22+%22uptime%22+%22Realtime%22` |
-| `2026-12-22T12:47:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/components.json&output=json&fl=timestamp,length&collapse=timestamp:6&limit=200` |
-| `2026-12-22T12:47:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20231221022041id_/https://status.openai.com/api/v2/components.json` |
-| `2026-12-22T12:45:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/api/v2/components.json&timestamp=20231101` |
-| `2026-12-22T12:45:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20230330185136id_/https://status.openai.com/api/v2/components.json` |
-| `2026-12-22T12:45:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20status%20page%20component%20list%20%22Chat%20Completions%22%20%22Responses%22%20%22Agents%22%20%22Decisions%22%20%22Fine-tuning%22%20` |
-| `2026-12-22T12:45:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.openai.com%20api%20v2%20components.json%20list%20Chat%20Completions%20Responses%20Agents%20Decisions%20Fine-tuning%20Embe` |
-| `2026-12-22T12:30:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.beautifulpublicdata.com/places-renamed/` |
-| `2026-12-22T12:30:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51001011` |
-| `2026-12-22T12:29:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50998615.json` |
-| `2026-12-22T12:20:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:IEEE%20Job%20Site%20recent%20engineering%20jobs%20trends&start=0&max_results=3` |
-| `2026-12-22T12:15:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.anthropic.com/news/piloting-a-speed-limit` |
-| `2026-12-22T12:15:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50999483` |
-| `2026-12-22T12:15:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://quanta.moonlabs.one/` |
-| `2026-12-22T12:14:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50974172.json` |
-| `2026-12-22T12:13:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:IEEE%20Profession%20and%20Education%20getProfEduInformation%20redirect&start=0&max_results=3` |
-| `2026-12-22T12:13:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=IEEE%20Profession%20and%20Education%20getProfEduInformation%20redirect&per-page=3&select=id,display_name,publication_year,doi,abstract_inverte` |
-| `2026-12-22T12:10:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=IEEE%20Xplore%20cookie%20consent%20login%20full%20text%20access&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index` |
-| `2026-12-22T12:06:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=IEEE%20Xplore%20cookie%20consent%20tracking%20opt-out&rows=3` |
-| `2026-12-22T11:48:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/jeboldman-rgb/hyper-palace-4d@main/readme.md` |
-| `2026-12-22T11:48:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/jeboldman-rgb/hyper-palace-4d@main` |
-| `2026-12-22T11:42:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hyper-palace-4d%20jeboldman&rows=4` |
-| `2026-12-22T11:42:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/jeboldman-rgb/hyper-palace-4d/main/index.html` |
-| `2026-12-22T11:35:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/jeboldman-rgb/hyper-palace-4d` |

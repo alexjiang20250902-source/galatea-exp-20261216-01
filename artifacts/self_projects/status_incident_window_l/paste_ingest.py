@@ -83,10 +83,13 @@ def parse_paste(text):
 
 
 def to_resolver_input(parsed, affected=None, t18_min=None, head=99.92, W=90, t20_min=162.55):
-    """套成 evaluate(INPUT) 的形状；缺的留空，不补造。"""
+    """套成 evaluate(INPUT) 的形状；缺的留空，不补造。
+    v20 修正：必须把 parsed['names'] 透传给 evaluate 的 names 槽——
+    v19 只修了 evaluate，这里丢掉 names 会让 names-only 回贴仍卡在 WAITING_INPUTS。"""
     leaves = dict(parsed.get("leaves") or {})
+    names = list(parsed.get("names") or [])
     aff = list(affected) if affected else []
-    return {"leaves": leaves, "affected": aff, "t18_min": t18_min,
+    return {"leaves": leaves, "names": names, "affected": aff, "t18_min": t18_min,
             "t20_min": t20_min, "W": W, "head": head}
 
 
@@ -114,6 +117,12 @@ def _selftest():
 
     # D：空输入
     assert parse_paste("")["leaves"] == {}
+
+    # E：names 必须透传到 resolver INPUT（v20：不然 names-only 回贴永远 WAITING_INPUTS）
+    pe = parse_paste(ja)
+    ie = to_resolver_input(pe, affected=["Responses"])
+    assert ie["names"] == ["Chat Completions", "Responses"], ie
+    assert ie["leaves"] == {}, ie
     return "PASTE_INGEST SELFTEST PASS"
 
 
