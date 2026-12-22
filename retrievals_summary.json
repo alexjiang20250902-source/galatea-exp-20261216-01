@@ -2,167 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 1874,
+    "total": 1896,
     "search_count": 43,
-    "fetch_count": 1831,
-    "unique_sources": 1554
+    "fetch_count": 1853,
+    "unique_sources": 1576
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-21T06:20:04Z",
-      "at_utc8": "2026-12-21T14:20:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?id_list=2102.11245"
-    },
-    {
-      "at_utc": "2026-12-21T06:20:07Z",
-      "at_utc8": "2026-12-21T14:20:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Silent%20Data%20Corruptions%20at%20Scale%20Dixit%20abstract%20silicon%20errors%20rate&rows=3"
-    },
-    {
-      "at_utc": "2026-12-21T06:53:02Z",
-      "at_utc8": "2026-12-21T14:53:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50951981.json"
-    },
-    {
-      "at_utc": "2026-12-21T06:53:14Z",
-      "at_utc8": "2026-12-21T14:53:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Old%20Man%20River%27s%20City%20project%20East%20St.%20Louis&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T06:53:50Z",
-      "at_utc8": "2026-12-21T14:53:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAI%20status%20incident%20December%2018%202026%20created_at%20resolved_at%20components.json&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T06:53:57Z",
-      "at_utc8": "2026-12-21T14:53:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:status.openai.com%20incident%20history%20RSS%20feed%20December%202026%20outage&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-21T06:54:13Z",
-      "at_utc8": "2026-12-21T14:54:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20%22API%20webhooks%22%20OpenAI%20incident%20December%2018%202026&per-page=4&select=id,dis"
-    },
-    {
-      "at_utc": "2026-12-21T06:54:15Z",
-      "at_utc8": "2026-12-21T14:54:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Agent%20reviews%22%20%22ChatGPT%20Automations%22%20%22API%20webhooks%22%20OpenAI%20incident%20December%2018%"
-    },
-    {
-      "at_utc": "2026-12-21T06:54:52Z",
-      "at_utc8": "2026-12-21T14:54:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=statusgator%20OpenAI%20status%20history%20outage%20%22December%2018%2C%202026%22&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T06:55:08Z",
-      "at_utc8": "2026-12-21T14:55:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Issues%20with%20Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-21T06:56:15Z",
-      "at_utc8": "2026-12-21T14:56:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=status.openai.com%20components%20list%20%22Chat%20Completions%22%20%22Responses%22%20%22Agents%22%20%22Fine-tuning%22%20uptime%2099.9&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T06:57:15Z",
-      "at_utc8": "2026-12-21T14:57:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=status.openai.com%2Fincidents%20%22Agent%20reviews%2C%20ChatGPT%20Automations%2C%20and%20API%20webhooks%22&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T06:57:17Z",
-      "at_utc8": "2026-12-21T14:57:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:site%3Astatus.openai.com%20incidents%20Agent%20reviews%20ChatGPT%20Automations%20webhooks&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-21T07:02:27Z",
-      "at_utc8": "2026-12-21T15:02:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=csp.withgoogle.com%20csp%20protobuf%20adoption%20browsers&rows=3"
-    },
-    {
-      "at_utc": "2026-12-21T07:08:13Z",
-      "at_utc8": "2026-12-21T15:08:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=10.2139%2Fssrn.6439323%20performance-matched%20wind%20turbine%20reconstruction%20method%20floater%20tower%20base%20loads&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T07:08:15Z",
-      "at_utc8": "2026-12-21T15:08:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Old%20Man%20River%27s%20City%20project%20East%20St.%20Louis%20public%20housing&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-21T07:08:22Z",
-      "at_utc8": "2026-12-21T15:08:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50979080.json"
-    },
-    {
-      "at_utc": "2026-12-21T07:08:27Z",
-      "at_utc8": "2026-12-21T15:08:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://davidrg.github.io/ckwin/dev/all-ctlseqs.html"
-    },
-    {
-      "at_utc": "2026-12-21T07:59:44Z",
-      "at_utc8": "2026-12-21T15:59:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=terms%20of%20service%20version%20V5%20effective%202026%20August%2013%20version%20V6&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T07:59:45Z",
-      "at_utc8": "2026-12-21T15:59:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://openai.com/policies/terms-of-use/"
-    },
-    {
-      "at_utc": "2026-12-21T07:59:52Z",
-      "at_utc8": "2026-12-21T15:59:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:OpenAI%20Terms%20of%20Use%20%22effective%22%20date%20version%202026&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-21T07:59:53Z",
-      "at_utc8": "2026-12-21T15:59:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=openai.com/policies/terms-of-use/&output=json&limit=8&from=2026"
-    },
     {
       "at_utc": "2026-12-21T08:08:39Z",
       "at_utc8": "2026-12-21T16:08:39+08:00",
@@ -1758,6 +1604,160 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:commontraces%20coding%20agent%20sessions%20share%20dataset%20privacy&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-22T06:41:31Z",
+      "at_utc8": "2026-12-22T14:41:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://commontraces.org/skill.md"
+    },
+    {
+      "at_utc": "2026-12-22T06:41:39Z",
+      "at_utc8": "2026-12-22T14:41:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=commontraces.org%20agent%20session%20upload%20skill.md%20redact%20privacy&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T06:41:48Z",
+      "at_utc8": "2026-12-22T14:41:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=commontraces"
+    },
+    {
+      "at_utc": "2026-12-22T06:41:57Z",
+      "at_utc8": "2026-12-22T14:41:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/MonliH/commontraces/main/README.md"
+    },
+    {
+      "at_utc": "2026-12-22T07:06:54Z",
+      "at_utc8": "2026-12-22T15:06:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Hacker%20News%2050958100%2050966049%20item&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-22T07:08:12Z",
+      "at_utc8": "2026-12-22T15:08:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Hacker%20News%20item%2051002442&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T07:08:13Z",
+      "at_utc8": "2026-12-22T15:08:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/51002442.json"
+    },
+    {
+      "at_utc": "2026-12-22T07:08:25Z",
+      "at_utc8": "2026-12-22T15:08:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
+    },
+    {
+      "at_utc": "2026-12-22T07:11:34Z",
+      "at_utc8": "2026-12-22T15:11:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=raw.githubusercontent.com%20template%20literal%20%24%7Bm%5B1%20truncation&rows=3"
+    },
+    {
+      "at_utc": "2026-12-22T07:14:47Z",
+      "at_utc8": "2026-12-22T15:14:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=api.github.com%20gists%20nonexistent%20404%20response&rows=3"
+    },
+    {
+      "at_utc": "2026-12-22T07:19:28Z",
+      "at_utc8": "2026-12-22T15:19:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Anthropic%20deliberately%20reduce%20model%20capability%20slow%20down%20AI%20research%20policy&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-22T07:19:33Z",
+      "at_utc8": "2026-12-22T15:19:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Anthropic%20%22slow%20down%22%20AI%20development%20deliberately%20handcuff%20capability&per-page=4&select=id,display_name,publication_year,doi"
+    },
+    {
+      "at_utc": "2026-12-22T07:19:33Z",
+      "at_utc8": "2026-12-22T15:19:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=Anthropic%20%22slow%20down%22%20AI%20development%20deliberately%20handcuff%20capability&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-22T07:26:20Z",
+      "at_utc8": "2026-12-22T15:26:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%E5%89%8D%E6%B2%BF%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%20%E5%AE%89%E5%85%A8%20%E8%87%AA%E5%BE%8B%E5%A3%B0%E6%98%8E%20%E6%89%BF%E8%AF%BA%20%E5%"
+    },
+    {
+      "at_utc": "2026-12-22T07:26:47Z",
+      "at_utc8": "2026-12-22T15:26:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Frontier%20AI%20Safety%20Commitments%20signatories%20thresholds&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T07:26:49Z",
+      "at_utc8": "2026-12-22T15:26:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22frontier%20AI%20safety%20commitments%22%20Seoul%20summit%20voluntary%20commitments%20text&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-22T07:26:59Z",
+      "at_utc8": "2026-12-22T15:26:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Do%20AI%20Companies%20Make%20Good%20on%20Voluntary%20Commitments%20to%20the%20White%20House%20arXiv%202508.08345%20findings&per-page=4&select="
+    },
+    {
+      "at_utc": "2026-12-22T07:27:52Z",
+      "at_utc8": "2026-12-22T15:27:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=arXiv%202508.08345%20voluntary%20commitments%20White%20House%20AI%20companies%20compliance%20audit%20results&per-page=4&select=id,display_name"
+    },
+    {
+      "at_utc": "2026-12-22T07:43:50Z",
+      "at_utc8": "2026-12-22T15:43:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=OpenAI%20status%20page%20components%20list%20%22Video%20viewing%22%20%22Video%20generation%22%20api%2Fv2%2Fcomponents.json&per-page=4&select=i"
+    },
+    {
+      "at_utc": "2026-12-22T07:43:51Z",
+      "at_utc8": "2026-12-22T15:43:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20page%20components%20list%20%22Video%20viewing%22%20%22Video%20generation%22%20api%2Fv2%2Fcomponents.json&start"
+    },
+    {
+      "at_utc": "2026-12-22T07:44:13Z",
+      "at_utc8": "2026-12-22T15:44:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/components.json&from=20261001&to=20261222&fl=timestamp,length,statuscode&limit=40"
+    },
+    {
+      "at_utc": "2026-12-22T07:45:01Z",
+      "at_utc8": "2026-12-22T15:45:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Issues%20with%20Agent%20reviews%22%20ChatGPT%20Automations%20API%20webhooks%20December%2018%202026%20OpenAI%20status%20incide"
     }
   ]
 }

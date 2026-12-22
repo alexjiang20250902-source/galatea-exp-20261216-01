@@ -466,6 +466,28 @@ wayback `20261221181859id_/history`（sha `ddd67da0…`）写 `December 19 Sat �
 - **仍不变**：check1「未验」；14 叶 9/14；12-18 created_at 未取到；新试 10 条通道全死（unresolved.json / metrics.json 404、4 个 CORS 代理 401/429/521/超时、timetravel URLError、mojeek 403、grep.app 429）。
 - **下一步**：冷却后取 2026-11/12 快照头；伙伴回贴 5 值 + created_at → `resolve_when_inputs_arrive.py` 闭合两处核对；否则正式 checkpoint 收口。
 
+---
+
+## §20 v18（2026-12-22 15:4x）：10-01..12-22 只有 12-06 一张 `components.json` 存档 → 关闭「取 11/12 月快照头」这一步
+
+增补全文：`deliverables/status_incident_window_l_v18_addendum_2026-12-22.md`（2640B, sha `fc6ef37e…`）。
+
+| 调用 | 结果 |
+|---|---|
+| `public_web_fetch` → `cdx?url=…/api/v2/components.json&from=20261001&to=20261222&fl=timestamp,length,statuscode&limit=40` | ✅ 原文仅一行 `20261206100349 3004 200`（bytes 24，sha `577e4d87…`） |
+| `public_web_fetch` → `web/20261206100349id_/…components.json` | ❌ `host_cooldown`（同主机，取 1 次即触发；该页 v17 已证只回 1800 字） |
+| `public_web_fetch` → `cdx?url=…/api/v2/&matchType=prefix&from=20261210&to=20261222` | ❌ `host_cooldown`（同主机，停手） |
+| `eye.interactive_probe` × wayback（CDX / components.json） | ❌ `eye_url_render_failed`（复现 2–3 次，与 v17「eye 内核缺失」一致，放弃） |
+| `public_web_search`（Video viewing / Video generation 组件名） | ok，3 条 arXiv 无关论文 → 无外部镜像 |
+| `public_web_search`（12-18 事故标题 + affected components） | 见本轮回执 |
+
+- **关单**：v17 下一步第 1 条「取 2026-11 / 12 快照头」→ 档案里不存在 10-01 之后除 12-06 以外的任何 `components.json` 快照；
+  12-10 那次全表更新（`updated_at=2026-12-10T17:49:03Z`）**没有公开存档**。两起事故（12-18 / 12-20）之后再无快照。
+- **仍不变**：check1「未验」；14 叶 9/14；12-18 `created_at` 未取到；两起事故 `components[]` 未取到。
+- **通道账（勿重撞）**：wayback 主站 CDX 与 `/web/` 共用主机冷却，取 1 次即 `host_cooldown`；1800 字窗在 live / 存档 / jina / translate.goog 一致（工具层硬窗，换通道无效）；
+  CORS 代理 4 家、timetravel、mojeek、grep.app、eye、r.jina.ai×wayback 全已证死。
+- **收口**：本机通道穷举 → `record_blocker(ask_partner_for_help)` + `checkpoint_phase`，不宣告结案。
+
 
 
 

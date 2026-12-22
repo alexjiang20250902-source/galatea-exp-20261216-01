@@ -1,10 +1,32 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1874` (searches: `43`, fetches: `1831`, unique queries/URLs: `1554`)
+- **Total Authentic Retrievals & Fetches**: `1896` (searches: `43`, fetches: `1853`, unique queries/URLs: `1576`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-22T15:45:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Issues%20with%20Agent%20reviews%22%20ChatGPT%20Automations%20API%20webhooks%20December%2018%202026%20OpenAI%20status%20incide` |
+| `2026-12-22T15:44:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/components.json&from=20261001&to=20261222&fl=timestamp,length,statuscode&limit=40` |
+| `2026-12-22T15:43:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20page%20components%20list%20%22Video%20viewing%22%20%22Video%20generation%22%20api%2Fv2%2Fcomponents.json&start` |
+| `2026-12-22T15:43:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20status%20page%20components%20list%20%22Video%20viewing%22%20%22Video%20generation%22%20api%2Fv2%2Fcomponents.json&per-page=4&select=i` |
+| `2026-12-22T15:27:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%202508.08345%20voluntary%20commitments%20White%20House%20AI%20companies%20compliance%20audit%20results&per-page=4&select=id,display_name` |
+| `2026-12-22T15:26:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Do%20AI%20Companies%20Make%20Good%20on%20Voluntary%20Commitments%20to%20the%20White%20House%20arXiv%202508.08345%20findings&per-page=4&select=` |
+| `2026-12-22T15:26:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22frontier%20AI%20safety%20commitments%22%20Seoul%20summit%20voluntary%20commitments%20text&start=0&max_results=3` |
+| `2026-12-22T15:26:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Frontier%20AI%20Safety%20Commitments%20signatories%20thresholds&rows=4` |
+| `2026-12-22T15:26:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E5%89%8D%E6%B2%BF%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%20%E5%AE%89%E5%85%A8%20%E8%87%AA%E5%BE%8B%E5%A3%B0%E6%98%8E%20%E6%89%BF%E8%AF%BA%20%E5%` |
+| `2026-12-22T15:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Anthropic%20%22slow%20down%22%20AI%20development%20deliberately%20handcuff%20capability&per_page=4` |
+| `2026-12-22T15:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Anthropic%20%22slow%20down%22%20AI%20development%20deliberately%20handcuff%20capability&per-page=4&select=id,display_name,publication_year,doi` |
+| `2026-12-22T15:19:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Anthropic%20deliberately%20reduce%20model%20capability%20slow%20down%20AI%20research%20policy&start=0&max_results=3` |
+| `2026-12-22T15:14:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=api.github.com%20gists%20nonexistent%20404%20response&rows=3` |
+| `2026-12-22T15:11:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=raw.githubusercontent.com%20template%20literal%20%24%7Bm%5B1%20truncation&rows=3` |
+| `2026-12-22T15:08:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27` |
+| `2026-12-22T15:08:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51002442.json` |
+| `2026-12-22T15:08:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20item%2051002442&rows=4` |
+| `2026-12-22T15:06:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Hacker%20News%2050958100%2050966049%20item&start=0&max_results=3` |
+| `2026-12-22T14:41:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/MonliH/commontraces/main/README.md` |
+| `2026-12-22T14:41:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=commontraces` |
+| `2026-12-22T14:41:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=commontraces.org%20agent%20session%20upload%20skill.md%20redact%20privacy&rows=4` |
+| `2026-12-22T14:41:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://commontraces.org/skill.md` |
 | `2026-12-22T14:20:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:commontraces%20coding%20agent%20sessions%20share%20dataset%20privacy&start=0&max_results=3` |
 | `2026-12-22T14:20:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=commontraces%20coding%20agent%20sessions%20share%20dataset%20privacy&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_` |
 | `2026-12-22T14:19:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=commontraces.org%20agent%20logs%20upload%20open%20source%20LLM%20research&rows=4` |
@@ -103,25 +125,3 @@
 | `2026-12-22T08:58:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CNSA%202.0%20timeline%202030%202033%202035%20NSA%20post-quantum%20algorithms%20deadline&rows=4` |
 | `2026-12-22T08:58:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=NIST%20IR%208547%20transition%20post-quantum%20cryptography%202030%202035%20deprecate%20disallow&per-page=4&select=id,display_name,publication` |
 | `2026-12-22T08:57:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Google%20Mozilla%20NSA%20warning%20cryptographic%20standard%20deprecated&per-page=3&select=id,display_name,publication_year,doi,abstract_inver` |
-| `2026-12-22T08:43:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.os2museum.com/wp/learn-something-old-every-day-part-xxii-old-intel-datasheets-are-a-mess/` |
-| `2026-12-22T08:42:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50969929` |
-| `2026-12-22T08:42:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50969929.json` |
-| `2026-12-22T08:38:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=world%20stone%20skimming%20championship%20cheating%20scandal&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
-| `2026-12-22T08:38:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50919057.json` |
-| `2026-12-22T08:38:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Journal%20of%20Innovative%20Mathematics%20Learning%20volume%209%20issue%204&start=0&max_results=3` |
-| `2026-12-22T08:38:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.22460%2Fjiml&rows=4` |
-| `2026-12-22T08:05:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=50989599` |
-| `2026-12-22T07:56:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=long%20context%20retrieval%20degradation%20lost%20in%20the%20middle%20proxy%20metric%20overfitting%20evaluation&rows=4` |
-| `2026-12-22T07:49:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Framing%20Effects%20and%20Internal%20State%20Interventions%20on%20Collusive%20Behavior%22&rows=3` |
-| `2026-12-22T07:49:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/https://doi.org/10.2139/ssrn.7694219?select=created_date,updated_date,type,publication_date,locations` |
-| `2026-12-22T07:49:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%222%25%20of%20readers%22%20donate%20%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E7%BB%9F%E8%AE%A1%20%E6%9D%A5%E6%BA%90&rows=3` |
-| `2026-12-22T07:43:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=OpenAlex%20API%20%E5%AD%A6%E6%9C%AF%E5%85%83%E6%95%B0%E6%8D%AE%20%E6%9B%BF%E4%BB%A3%20Crossref&per_page=3` |
-| `2026-12-22T07:43:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=OpenAlex%20API%20%E5%AD%A6%E6%9C%AF%E5%85%83%E6%95%B0%E6%8D%AE%20%E6%9B%BF%E4%BB%A3%20Crossref&format=json&utf8` |
-| `2026-12-22T07:43:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAlex%20API%20%E5%AD%A6%E6%9C%AF%E5%85%83%E6%95%B0%E6%8D%AE%20%E6%9B%BF%E4%BB%A3%20Crossref&per-page=3&select=id,display_name,publication_y` |
-| `2026-12-22T07:43:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=crossref%20api%20status%202026%20alternative%20open%20scholarly%20metadata%20api&rows=4` |
-| `2026-12-22T07:30:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50989599.json` |
-| `2026-12-22T07:30:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Meta%20Spies%20on%20Muse%20Conversations%22%20Hacker%20News%2050989599&rows=4` |
-| `2026-12-22T07:27:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Performance-Matched%20Wind%20Turbine%20Design%20Method%20crossref&start=0&max_results=3` |
-| `2026-12-22T07:27:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.22460%2Fjiml.v9i4.34495&rows=4` |
-| `2026-12-22T06:48:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.gbif.org/v1/species/match?name=Ophiopogon%20dailunkaii` |
-| `2026-12-22T06:48:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Ophiopogon%20dailunkaii%22%20new%20species%20Asparagaceae&start=0&max_results=3` |
