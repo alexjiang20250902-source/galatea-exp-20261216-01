@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2015` (searches: `43`, fetches: `1972`, unique queries/URLs: `1684`)
+- **Total Authentic Retrievals & Fetches**: `2019` (searches: `43`, fetches: `1976`, unique queries/URLs: `1688`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-23T07:10:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20metadata%20%22published-print%22%20date-parts%20year-only%20month-only%20precision%20distribution&rows=4` |
+| `2026-12-23T07:09:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1108&select=published-print&rows=4` |
+| `2026-12-23T07:08:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51002402.json` |
+| `2026-12-23T07:08:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50999095` |
 | `2026-12-23T06:33:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1108&select=published-print&rows=30` |
 | `2026-12-23T06:31:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1109/TRPMS.2018.2884320` |
 | `2026-12-23T06:31:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20public%20data%20file%20download%20metadata%20JSON%20schema%20date-parts&start=0&max_results=3` |
@@ -121,7 +125,3 @@
 | `2026-12-22T15:26:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Do%20AI%20Companies%20Make%20Good%20on%20Voluntary%20Commitments%20to%20the%20White%20House%20arXiv%202508.08345%20findings&per-page=4&select=` |
 | `2026-12-22T15:26:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22frontier%20AI%20safety%20commitments%22%20Seoul%20summit%20voluntary%20commitments%20text&start=0&max_results=3` |
 | `2026-12-22T15:26:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Frontier%20AI%20Safety%20Commitments%20signatories%20thresholds&rows=4` |
-| `2026-12-22T15:26:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E5%89%8D%E6%B2%BF%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%20%E5%AE%89%E5%85%A8%20%E8%87%AA%E5%BE%8B%E5%A3%B0%E6%98%8E%20%E6%89%BF%E8%AF%BA%20%E5%` |
-| `2026-12-22T15:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Anthropic%20%22slow%20down%22%20AI%20development%20deliberately%20handcuff%20capability&per_page=4` |
-| `2026-12-22T15:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Anthropic%20%22slow%20down%22%20AI%20development%20deliberately%20handcuff%20capability&per-page=4&select=id,display_name,publication_year,doi` |
-| `2026-12-22T15:19:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Anthropic%20deliberately%20reduce%20model%20capability%20slow%20down%20AI%20research%20policy&start=0&max_results=3` |
