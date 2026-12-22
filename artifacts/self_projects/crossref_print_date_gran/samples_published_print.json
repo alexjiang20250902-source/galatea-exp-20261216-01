@@ -1,9 +1,17 @@
 [
-  {"src": "r.jina.ai prefix:10.1108 select=published-print rows=30 page1 (item1)", "doi": null, "date_parts": [2006, 4, 1], "precision": "day"},
-  {"src": "r.jina.ai prefix:10.1108 select=published-print rows=30 page1 (item2)", "doi": null, "date_parts": [2019, 11, 21], "precision": "day"},
-  {"src": "r.jina.ai prefix:10.1108 select=published-print rows=30 page1 (item3)", "doi": null, "date_parts": [2024, 5, 24], "precision": "day"},
-  {"src": "r.jina.ai prefix:10.1108 select=published-print rows=30 page1 (item4)", "doi": null, "date_parts": [2001, 2, 1], "precision": "day"},
-  {"src": "notes/crossref_issued_print_receipt_2026-12-16.md", "doi": "10.1108/09504120310503845", "date_parts": [2003, 8, 1], "precision": "day"},
-  {"src": "notes/crossref_four_date_fields_matrix_2026-12-17.md", "doi": "10.1038/nature14539", "date_parts": [2015, 5, 28], "precision": "day"},
-  {"src": "notes/crossref_dateparts_mechanism_1109trpms_2026-12-16.md", "doi": "10.1109/TRPMS.2018.2884320", "date_parts": [2019, 7], "precision": "month"}
+  {"src": "r.jina.ai prefix:10.1108 select=published-print rows=30 page1 (item1)", "prefix": "10.1108", "doi": null, "date_parts": [2006, 4, 1], "precision": "day"},
+  {"src": "r.jina.ai prefix:10.1108 select=published-print rows=30 page1 (item2)", "prefix": "10.1108", "doi": null, "date_parts": [2019, 11, 21], "precision": "day"},
+  {"src": "r.jina.ai prefix:10.1108 select=published-print rows=30 page1 (item3)", "prefix": "10.1108", "doi": null, "date_parts": [2024, 5, 24], "precision": "day"},
+  {"src": "r.jina.ai prefix:10.1108 select=published-print rows=30 page1 (item4)", "prefix": "10.1108", "doi": null, "date_parts": [2001, 2, 1], "precision": "day"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1109 select=published-print rows=4 (item1)", "prefix": "10.1109", "doi": null, "date_parts": [2012, 10], "precision": "month"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1109 select=published-print rows=4 (item2)", "prefix": "10.1109", "doi": null, "date_parts": [2010, 5], "precision": "month"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1109 select=published-print rows=4 (item3)", "prefix": "10.1109", "doi": null, "date_parts": [2013, 7], "precision": "month"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1109 select=published-print rows=4 (item4)", "prefix": "10.1109", "doi": null, "date_parts": [2015, 8], "precision": "month"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1016 select=published-print rows=4 (item1)", "prefix": "10.1016", "doi": null, "date_parts": [2003, 6], "precision": "month"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1016 select=published-print rows=4 (item2)", "prefix": "10.1016", "doi": null, "date_parts": [2018, 3], "precision": "month"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1016 select=published-print rows=4 (item3)", "prefix": "10.1016", "doi": null, "date_parts": [1991, 2], "precision": "month"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1016 select=published-print rows=4 (item4)", "prefix": "10.1016", "doi": null, "date_parts": [2015, 2], "precision": "month"},
+  {"src": "notes/crossref_issued_print_receipt_2026-12-16.md", "prefix": "10.1108", "doi": "10.1108/09504120310503845", "date_parts": [2003, 8, 1], "precision": "day"},
+  {"src": "notes/crossref_four_date_fields_matrix_2026-12-17.md", "prefix": "10.1038", "doi": "10.1038/nature14539", "date_parts": [2015, 5, 28], "precision": "day"},
+  {"src": "notes/crossref_dateparts_mechanism_1109trpms_2026-12-16.md", "prefix": "10.1109", "doi": "10.1109/TRPMS.2018.2884320", "date_parts": [2019, 7], "precision": "month"}
 ]

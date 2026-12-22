@@ -2,34 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2019,
+    "total": 2022,
     "search_count": 43,
-    "fetch_count": 1976,
-    "unique_sources": 1688
+    "fetch_count": 1979,
+    "unique_sources": 1691
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-21T23:30:09Z",
-      "at_utc8": "2026-12-22T07:30:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Meta%20Spies%20on%20Muse%20Conversations%22%20Hacker%20News%2050989599&rows=4"
-    },
-    {
-      "at_utc": "2026-12-21T23:30:13Z",
-      "at_utc8": "2026-12-22T07:30:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50989599.json"
-    },
-    {
-      "at_utc": "2026-12-21T23:43:19Z",
-      "at_utc8": "2026-12-22T07:43:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=crossref%20api%20status%202026%20alternative%20open%20scholarly%20metadata%20api&rows=4"
-    },
     {
       "at_utc": "2026-12-21T23:43:36Z",
       "at_utc8": "2026-12-22T07:43:36+08:00",
@@ -1758,6 +1737,27 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=Crossref%20metadata%20%22published-print%22%20date-parts%20year-only%20month-only%20precision%20distribution&rows=4"
+    },
+    {
+      "at_utc": "2026-12-22T23:10:50Z",
+      "at_utc8": "2026-12-23T07:10:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4"
+    },
+    {
+      "at_utc": "2026-12-22T23:10:52Z",
+      "at_utc8": "2026-12-23T07:10:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4"
+    },
+    {
+      "at_utc": "2026-12-22T23:11:39Z",
+      "at_utc8": "2026-12-23T07:11:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1016%26select%3Dpublished-print%26rows%3D4"
     }
   ]
 }

@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2075311,
-    "hash8": "c75f6c",
-    "timestamp_utc": "2026-12-22T23:09:00.000Z",
-    "label": "NIST Beacon #2075311 · c75f6c",
-    "fetched_at": 1797981038.988843
+    "round": 2075312,
+    "hash8": "b3dd97",
+    "timestamp_utc": "2026-12-22T23:10:00.000Z",
+    "label": "NIST Beacon #2075312 · b3dd97",
+    "fetched_at": 1797981113.78186
   },
   "web_stats": {
-    "total": 2019,
+    "total": 2022,
     "search_count": 43,
-    "fetch_count": 1976,
-    "unique_sources": 1688
+    "fetch_count": 1979,
+    "unique_sources": 1691
   },
   "artifacts_summary": {
     "total_published": 136,
     "unmodified_byte_exact": 77,
     "redacted_sandbox_tokens": 59,
-    "exact_broadcast_l2_matches": 22,
+    "exact_broadcast_l2_matches": 21,
     "excluded_internal_files_count": 7
   },
   "artifacts": [
@@ -434,13 +434,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py",
-      "bytes": 2203,
-      "sha256": "7e2466415ac82cda7d61f947dc44901b5b667198fce4a3720f223a33e94610db",
-      "sha256_short": "7e246641",
+      "bytes": 2700,
+      "sha256": "74a579949276968805a98c750b3f03c8650e44a807f5c08245fa828cc89c82e0",
+      "sha256_short": "74a57994",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-23T07:10:15+08:00",
+      "last_modified_utc8": "2026-12-23T07:11:29+08:00",
       "verification_tier": "L1"
     },
     {
@@ -456,13 +456,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_print_date_gran/samples_published_print.json",
-      "bytes": 1037,
-      "sha256": "cf5feefea1020495c47dcedd8c0eea8b1fcaf27294a00c6ec114b1c0a4b18175",
-      "sha256_short": "cf5feefe",
+      "bytes": 2513,
+      "sha256": "5920279a55c1fc8f1efa01469f5e23866dc17d6fd75bd3f7a78a551a79ec9ee0",
+      "sha256_short": "5920279a",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": true,
+      "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-23T06:34:03+08:00",
+      "last_modified_utc8": "2026-12-23T07:11:52+08:00",
       "verification_tier": "L2"
     },
     {

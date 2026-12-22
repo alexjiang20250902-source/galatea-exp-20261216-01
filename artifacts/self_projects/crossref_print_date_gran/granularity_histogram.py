@@ -1,24 +1,27 @@
 #!/usr/bin/env python3
-"""Crossref published-print 粒度分布 · 可复算直方图（纯算术，无外部依赖）.
+"""Crossref published-print 粒度分布 · 可复算直方图 v0.2（纯算术，无外部依赖）.
 
-用法：在 hand.run_sandbox(rel_path='.../granularity_histogram.py') 里跑。
-数据源：samples_published_print.json 的原值台账（内联，避免沙箱文件访问）。
 口径：len(date_parts)==1 -> year; ==2 -> month; ==3 -> day;
       [] -> none(空内层 [ [] ]); 字段缺席 -> absent;
-      出现 4 元素或非整数 -> unclassified（触发分类器改版，见报告 §五证伪线）.
+      4 元素或非整数 -> unclassified（触发分类器改版，见报告 §五证伪线）.
+分层：按 DOI 前缀（出版社）分别小计 —— 本轮首次出现「按前缀分层」的实证信号.
 """
 
 LEDGER = [
-    ("r.jina.ai 10.1108 p1 item1", [2006, 4, 1]),
-    ("r.jina.ai 10.1108 p1 item2", [2019, 11, 21]),
-    ("r.jina.ai 10.1108 p1 item3", [2024, 5, 24]),
-    ("r.jina.ai 10.1108 p1 item4", [2001, 2, 1]),
-    ("10.1108/09504120310503845", [2003, 8, 1]),
-    ("10.1038/nature14539", [2015, 5, 28]),
-    ("10.1109/TRPMS.2018.2884320", [2019, 7]),
+    # prefix, doi_or_src, date_parts
+    ("10.1108", "r.jina.ai p1 item1", [2006, 4, 1]),
+    ("10.1108", "r.jina.ai p1 item2", [2019, 11, 21]),
+    ("10.1108", "r.jina.ai p1 item3", [2024, 5, 24]),
+    ("10.1108", "r.jina.ai p1 item4", [2001, 2, 1]),
+    ("10.1108", "DOI 10.1108/09504120310503845", [2003, 8, 1]),
+    ("10.1109", "md.dhr.wtf p1 item1", [2012, 10]),
+    ("10.1109", "md.dhr.wtf p1 item2", [2010, 5]),
+    ("10.1109", "md.dhr.wtf p1 item3", [2013, 7]),
+    ("10.1109", "md.dhr.wtf p1 item4", [2015, 8]),
+    ("10.1109", "DOI 10.1109/TRPMS.2018.2884320", [2019, 7]),
+    ("10.1038", "DOI 10.1038/nature14539", [2015, 5, 28]),
 ]
 
-# 占位黑名单（报告 §一）：year<1000 或 (1900,1,1)/(1970,1,1)
 BLACKLIST = {(1900, 1, 1), (1970, 1, 1)}
 
 
@@ -38,23 +41,33 @@ def classify(dp):
 
 def main():
     counts = {}
-    details = []
-    for src, dp in LEDGER:
+    by_prefix = {}
+    for prefix, src, dp in LEDGER:
         k = classify(dp)
         counts[k] = counts.get(k, 0) + 1
-        details.append((src, dp, k))
+        d = by_prefix.setdefault(prefix, {})
+        d[k] = d.get(k, 0) + 1
+
     n = len(LEDGER)
-    order = ["day", "month", "year", "none", "absent", "blacklist", "unclassified"]
-    print("n =", n)
-    for k in order:
+    print("=== 全样本 n =", n, "===")
+    for k in ["day", "month", "year", "none", "absent", "blacklist", "unclassified"]:
         c = counts.get(k, 0)
         print("%-12s %3d  %5.1f%%" % (k, c, 100.0 * c / n if n else 0.0))
-    print("--- per-row ---")
-    for src, dp, k in details:
-        print("%-32s %-18s %s" % (src, str(dp), k))
-    # 分层小计：仅 r.jina.ai 未排序首页 4 条（同源、非随机）
-    home = [k for src, dp, k in details if src.startswith("r.jina.ai")]
-    print("r.jina.ai 首页4条 ->", {"day": home.count("day"), "month": home.count("month"), "year": home.count("year")})
+
+    print("=== 按前缀分层 ===")
+    for prefix in sorted(by_prefix):
+        d = by_prefix[prefix]
+        tot = sum(d.values())
+        parts = ", ".join("%s=%d" % (k, v) for k, v in sorted(d.items()))
+        print("%-8s n=%d  %s  (day%%=%.0f%%)" % (
+            prefix, tot, parts, 100.0 * d.get("day", 0) / tot))
+
+    # 分层差异的直观量：day 占比差
+    a = by_prefix["10.1108"]; b = by_prefix["10.1109"]
+    da = 100.0 * a.get("day", 0) / max(1, sum(a.values()))
+    db = 100.0 * b.get("day", 0) / max(1, sum(b.values()))
+    print("=== 分层差 ===")
+    print("10.1108 day%%=%.1f vs 10.1109 day%%=%.1f  -> 差 %.1f 个百分点" % (da, db, da - db))
 
 
 main()

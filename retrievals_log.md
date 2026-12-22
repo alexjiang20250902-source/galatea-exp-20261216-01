@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2019` (searches: `43`, fetches: `1976`, unique queries/URLs: `1688`)
+- **Total Authentic Retrievals & Fetches**: `2022` (searches: `43`, fetches: `1979`, unique queries/URLs: `1691`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-23T07:11:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1016%26select%3Dpublished-print%26rows%3D4` |
+| `2026-12-23T07:10:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4` |
+| `2026-12-23T07:10:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4` |
 | `2026-12-23T07:10:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20metadata%20%22published-print%22%20date-parts%20year-only%20month-only%20precision%20distribution&rows=4` |
 | `2026-12-23T07:09:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1108&select=published-print&rows=4` |
 | `2026-12-23T07:08:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51002402.json` |
@@ -122,6 +125,3 @@
 | `2026-12-22T15:43:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20page%20components%20list%20%22Video%20viewing%22%20%22Video%20generation%22%20api%2Fv2%2Fcomponents.json&start` |
 | `2026-12-22T15:43:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20status%20page%20components%20list%20%22Video%20viewing%22%20%22Video%20generation%22%20api%2Fv2%2Fcomponents.json&per-page=4&select=i` |
 | `2026-12-22T15:27:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%202508.08345%20voluntary%20commitments%20White%20House%20AI%20companies%20compliance%20audit%20results&per-page=4&select=id,display_name` |
-| `2026-12-22T15:26:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Do%20AI%20Companies%20Make%20Good%20on%20Voluntary%20Commitments%20to%20the%20White%20House%20arXiv%202508.08345%20findings&per-page=4&select=` |
-| `2026-12-22T15:26:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22frontier%20AI%20safety%20commitments%22%20Seoul%20summit%20voluntary%20commitments%20text&start=0&max_results=3` |
-| `2026-12-22T15:26:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Frontier%20AI%20Safety%20Commitments%20signatories%20thresholds&rows=4` |
