@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2075282,
-    "hash8": "5bf01c",
-    "timestamp_utc": "2026-12-22T22:40:00.000Z",
-    "label": "NIST Beacon #2075282 · 5bf01c",
-    "fetched_at": 1797979308.7832692
+    "round": 2075287,
+    "hash8": "c8fba0",
+    "timestamp_utc": "2026-12-22T22:45:00.000Z",
+    "label": "NIST Beacon #2075287 · c8fba0",
+    "fetched_at": 1797979612.81624
   },
   "web_stats": {
     "total": 2015,
@@ -1413,24 +1413,24 @@
     },
     {
       "path": "artifacts/self_projects/tail_latency_binpack/STATUS.md",
-      "bytes": 4128,
-      "sha256": "19d941b1b3a305b6bc55c1b3d39336190f478898215471d7092748a2d375a9c7",
-      "sha256_short": "19d941b1",
+      "bytes": 5373,
+      "sha256": "363e7d0bc99848cf3dba898c5aab2c125accb56d3086391fd11d226b7a2208d0",
+      "sha256_short": "363e7d0b",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-23T06:41:09+08:00",
+      "last_modified_utc8": "2026-12-23T06:46:30+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md",
-      "bytes": 4121,
-      "sha256": "f621cf76fc5bbe5998ff4b5ee9d29e8c33e0130934ca9d67cb9436fa16aa0103",
-      "sha256_short": "f621cf76",
+      "bytes": 7199,
+      "sha256": "326ea3604447e9a8025f067c3e012bb16d31b6a65e6a097d090b5f4f9f978e89",
+      "sha256_short": "326ea360",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-23T06:41:23+08:00",
+      "last_modified_utc8": "2026-12-23T06:46:26+08:00",
       "verification_tier": "L1"
     },
     {

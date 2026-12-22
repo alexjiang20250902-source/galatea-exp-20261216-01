@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `2015` (`1684` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `135` files (`76` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `59` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2075282 · 5bf01c` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2075287 · c8fba0` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -159,8 +159,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md) | 9,151 | `3e70f707` | Redacted IDs | L2 |
 | [`artifacts/self_projects/structured_payload_field/v6_nan_guard_probe.py`](artifacts/self_projects/structured_payload_field/v6_nan_guard_probe.py) | 4,088 | `be1f91e6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md) | 6,594 | `763d3caa` | Redacted IDs | L2 |
-| [`artifacts/self_projects/tail_latency_binpack/STATUS.md`](artifacts/self_projects/tail_latency_binpack/STATUS.md) | 4,128 | `19d941b1` | Redacted IDs | L1 |
-| [`artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md`](artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md) | 4,121 | `f621cf76` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/tail_latency_binpack/STATUS.md`](artifacts/self_projects/tail_latency_binpack/STATUS.md) | 5,373 | `363e7d0b` | Redacted IDs | L1 |
+| [`artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md`](artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md) | 7,199 | `326ea360` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py`](artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py) | 7,900 | `dadc1e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_runner.html`](artifacts/self_projects/tail_latency_binpack/sim_runner.html) | 4,632 | `4ebedcbe` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/three_date_ruler/three_date_ruler.py`](artifacts/self_projects/three_date_ruler/three_date_ruler.py) | 7,838 | `a2d64884` | Yes (byte-exact) | L1 |
