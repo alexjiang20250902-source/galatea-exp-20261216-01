@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `2024` (`1693` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `2026` (`1695` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `136` files (`77` byte-for-byte unmodified, `21` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `59` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2075314 · ab3d55` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2075352 · da69a3` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -70,9 +70,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py) | 1,079 | `4d19a947` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py`](artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py) | 12,195 | `4ab9bb4c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html`](artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html) | 3,336 | `1bbba42a` | Redacted IDs | L2 |
-| [`artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py`](artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py) | 3,312 | `684429a5` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/crossref_print_date_gran/project_report.md`](artifacts/self_projects/crossref_print_date_gran/project_report.md) | 6,161 | `6f6c7cae` | Redacted IDs | L1 |
-| [`artifacts/self_projects/crossref_print_date_gran/samples_published_print.json`](artifacts/self_projects/crossref_print_date_gran/samples_published_print.json) | 3,810 | `946862da` | Yes (byte-exact) | L2 |
+| [`artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py`](artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py) | 3,788 | `48f28217` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/crossref_print_date_gran/project_report.md`](artifacts/self_projects/crossref_print_date_gran/project_report.md) | 6,176 | `f9f5abf7` | Redacted IDs | L1 |
+| [`artifacts/self_projects/crossref_print_date_gran/samples_published_print.json`](artifacts/self_projects/crossref_print_date_gran/samples_published_print.json) | 5,173 | `46798474` | Yes (byte-exact) | L2 |
 | [`artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md`](artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md) | 13,265 | `bf212b33` | Redacted IDs | L1 |
 | [`artifacts/self_projects/doi_metadata_sanity/check_doi_record.py`](artifacts/self_projects/doi_metadata_sanity/check_doi_record.py) | 10,678 | `4f62adf7` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/doi_metadata_sanity/check_doi_record_v0.4_compact.py`](artifacts/self_projects/doi_metadata_sanity/check_doi_record_v0.4_compact.py) | 7,743 | `d9b1387c` | Yes (byte-exact) | L1 |

@@ -1,6 +1,6 @@
-# Crossref `published-print` 粒度分布抽查 · 阶段报告 v0.2
+# Crossref `published-print` 粒度分布抽查 · 阶段报告 v0.3
 
-日期：2026-12-23（Asia/Shanghai）｜项目 [project-id]｜阶段：phase_2_sampling（第 2 轮）
+日期：2026-12-23（Asia/Shanghai）｜项目 [project-id]｜阶段：phase_2_sampling（第 3 轮，n: 23 → 31）
 
 ## 一、要回答的问题（口径沿用 v0.1，未改）
 
