@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `2022` (`1691` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `2024` (`1693` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `136` files (`77` byte-for-byte unmodified, `21` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `59` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2075312 · b3dd97` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2075313 · e01864` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -70,7 +70,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py) | 1,079 | `4d19a947` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py`](artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py) | 12,195 | `4ab9bb4c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html`](artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html) | 3,336 | `1bbba42a` | Redacted IDs | L2 |
-| [`artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py`](artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py) | 2,700 | `74a57994` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py`](artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py) | 2,904 | `96f0931c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_print_date_gran/project_report.md`](artifacts/self_projects/crossref_print_date_gran/project_report.md) | 6,093 | `87979795` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_print_date_gran/samples_published_print.json`](artifacts/self_projects/crossref_print_date_gran/samples_published_print.json) | 2,513 | `5920279a` | Yes (byte-exact) | L2 |
 | [`artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md`](artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md) | 13,265 | `bf212b33` | Redacted IDs | L1 |

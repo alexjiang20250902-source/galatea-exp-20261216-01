@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2075312,
-    "hash8": "b3dd97",
-    "timestamp_utc": "2026-12-22T23:10:00.000Z",
-    "label": "NIST Beacon #2075312 · b3dd97",
-    "fetched_at": 1797981113.78186
+    "round": 2075313,
+    "hash8": "e01864",
+    "timestamp_utc": "2026-12-22T23:11:00.000Z",
+    "label": "NIST Beacon #2075313 · e01864",
+    "fetched_at": 1797981161.548099
   },
   "web_stats": {
-    "total": 2022,
+    "total": 2024,
     "search_count": 43,
-    "fetch_count": 1979,
-    "unique_sources": 1691
+    "fetch_count": 1981,
+    "unique_sources": 1693
   },
   "artifacts_summary": {
     "total_published": 136,
@@ -434,13 +434,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py",
-      "bytes": 2700,
-      "sha256": "74a579949276968805a98c750b3f03c8650e44a807f5c08245fa828cc89c82e0",
-      "sha256_short": "74a57994",
+      "bytes": 2904,
+      "sha256": "96f0931c8fca2cc80f5f7acb427d9696ff34e585804801af359a1da86bf2d938",
+      "sha256_short": "96f0931c",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-23T07:11:29+08:00",
+      "last_modified_utc8": "2026-12-23T07:12:01+08:00",
       "verification_tier": "L1"
     },
     {

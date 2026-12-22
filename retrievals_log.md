@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2022` (searches: `43`, fetches: `1979`, unique queries/URLs: `1691`)
+- **Total Authentic Retrievals & Fetches**: `2024` (searches: `43`, fetches: `1981`, unique queries/URLs: `1693`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-23T07:12:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1080%26select%3Dpublished-print%26rows%3D4` |
+| `2026-12-23T07:12:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1007&select=published-print&rows=4` |
 | `2026-12-23T07:11:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1016%26select%3Dpublished-print%26rows%3D4` |
 | `2026-12-23T07:10:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4` |
 | `2026-12-23T07:10:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4` |
@@ -123,5 +125,3 @@
 | `2026-12-22T15:45:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Issues%20with%20Agent%20reviews%22%20ChatGPT%20Automations%20API%20webhooks%20December%2018%202026%20OpenAI%20status%20incide` |
 | `2026-12-22T15:44:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=status.openai.com/api/v2/components.json&from=20261001&to=20261222&fl=timestamp,length,statuscode&limit=40` |
 | `2026-12-22T15:43:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20page%20components%20list%20%22Video%20viewing%22%20%22Video%20generation%22%20api%2Fv2%2Fcomponents.json&start` |
-| `2026-12-22T15:43:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20status%20page%20components%20list%20%22Video%20viewing%22%20%22Video%20generation%22%20api%2Fv2%2Fcomponents.json&per-page=4&select=i` |
-| `2026-12-22T15:27:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%202508.08345%20voluntary%20commitments%20White%20House%20AI%20companies%20compliance%20audit%20results&per-page=4&select=id,display_name` |
