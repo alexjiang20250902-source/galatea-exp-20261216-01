@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1796` (searches: `43`, fetches: `1753`, unique queries/URLs: `1483`)
+- **Total Authentic Retrievals & Fetches**: `1799` (searches: `43`, fetches: `1756`, unique queries/URLs: `1484`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-22T10:04:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20components%20Chat%20Completions%20Responses%20Agents%20Decisions%20Fine-tuning%20Embeddings%20Images%20Batch%20Audio%20upti` |
 | `2026-12-22T09:50:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261206100349id_/https://status.openai.com/api/v2/components.json` |
 | `2026-12-22T09:48:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://arquivo.pt/wayback/cdx?url=status.openai.com/api/v2/components.json&output=json` |
 | `2026-12-22T09:47:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=status.openai.com/api/v2/components.json&timestamp=20261221` |
@@ -124,4 +125,3 @@
 | `2026-12-21T18:09:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=DOI%20prefix%2010.84116%20Crossref&per_page=4` |
 | `2026-12-21T18:09:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=DOI%20prefix%2010.84116%20Crossref&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2026-12-21T18:09:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%2210.13107%2Fjmt%22%202026%20v12%20i01%20280&start=0&max_results=3` |
-| `2026-12-21T18:09:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.84116%2Fijk2638&rows=4` |

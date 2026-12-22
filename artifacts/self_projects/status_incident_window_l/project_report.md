@@ -429,6 +429,31 @@ wayback `20261221181859id_/history`（sha `ddd67da0…`）写 `December 19 Sat �
 
 **下一步**：冷却后取 `web/20261206100349id_/…components.json` → 填 `resolve_when_inputs_arrive.py` 跑 check1；仍等伙伴回贴 5 个 uptime 值 + 12-18 created_at。
 
+---
+
+## §18 v17（2026-12-22 10:0x）：Wayback 12-06 `components.json` 快照**取到了**，但 1800 字窗在存档上同样成立 → check1 仍「未验」
+
+回执 `notes/wayback_components_json_20261206100349_receipt_2026-12-22.md`（4440B, sha `1404b0d0…`）。
+
+| 调用 | 结果 |
+|---|---|
+| `web.archive.org/web/20261206100349id_/…/api/v2/components.json` | ✅ ok，bytes **7521**，text_len **1800**，sha `9efe2b08…` |
+| `web.archive.org/cdx/…components.json&from=20260101…` | ❌ host_cooldown（repeat 6） |
+| `status.openai.com/api/v2/summary.json`（live） | ✅ ok，bytes 7518，text_len 1800，sha `7764dbe9…` |
+| `r.jina.ai` × wayback | ❌ 403；`r.jina.ai` × live summary → ❌ host_backoff 3600s |
+| `status.openai.com/subscribe` | ❌ 404（路由不存在） |
+| `eye.interactive_probe`（本地 HTML 内 fetch 取全文的探针） | ❌ playwright 内核缺失（本轮再证，放弃） |
+| `public_web_search(components…uptime)` | ok 但 crossref 4 条全为无关学术文献 |
+
+**窗内逐字（截在第 3 条中间）**：`Chat Completions`（pos 0, id 01JMXBRMFE…）、`Responses`（pos 1）、`Agents`（pos 2, id 01M3Q6W0264T1RJS1YEM47CAQJ, 截断）。7 键、无 `group` 字段 → 前三条为叶形态，与 12-21 live 同构。
+**新观测（只记不猜）**：`updated_at` 12-06 快照 = `2026-10-16T20:01:40Z`，12-21 live = `2026-12-10T17:49:03Z`（live `page.updated_at` = `2026-12-10T17:49:04Z`）⇒ 12-10 有一次全表更新。
+
+**判定**：❌ 证伪 §17「拿到 wayback 整份 = 拿到 14 条 name」的期待 —— **1800 字窗是工具层硬窗，存档页同样只回 1800 字符**（live 7318B / wayback 7521B → 都是 1800）。
+⇒ check1（affected ⊆ leaves）**仍记「未验 / 无本机通道可及」**，不得写成通过；5 个未知叶 uptime、12-18 created_at 仍缺。
+
+**通道账**：`web.archive.org/web/…id_/…components.json` 再取只会得同前 1800 字（勿重撞）；CDX 本轮 cooldown；r.jina.ai 403/host_backoff 3600s；`/subscribe` 404；eye 内核缺失；live `summary.json` 仍可达（只给前 2 条）。
+
+
 
 
 
