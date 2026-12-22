@@ -1,10 +1,25 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `1859` (searches: `43`, fetches: `1816`, unique queries/URLs: `1539`)
+- **Total Authentic Retrievals & Fetches**: `1874` (searches: `43`, fetches: `1831`, unique queries/URLs: `1554`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-22T14:20:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:commontraces%20coding%20agent%20sessions%20share%20dataset%20privacy&start=0&max_results=3` |
+| `2026-12-22T14:20:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=commontraces%20coding%20agent%20sessions%20share%20dataset%20privacy&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_` |
+| `2026-12-22T14:19:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=commontraces.org%20agent%20logs%20upload%20open%20source%20LLM%20research&rows=4` |
+| `2026-12-22T14:19:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://commontraces.org/` |
+| `2026-12-22T14:14:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Raven%20Jedi%20Academy%20source%202013%20crunch%20code%20comments&rows=3` |
+| `2026-12-22T14:12:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=jeffgeerling%20%22I%20almost%20got%20banned%20from%20Hacker%20News%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted` |
+| `2026-12-22T14:12:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hacker%20news%2051001954&rows=4` |
+| `2026-12-22T14:12:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/` |
+| `2026-12-22T14:12:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50948607.json` |
+| `2026-12-22T13:28:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=IEEE%20professional%20education%20membership%20benefits%20career%20stage&rows=3` |
+| `2026-12-22T13:10:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=libraries.io%20dependency%20manifest%20dataset%20snapshot%202026&rows=3` |
+| `2026-12-22T13:09:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Fetch%20Me%20If%20You%20Can%22%20Fetch%20Metadata%20arXiv%20abstract%20headers%20Sec-Fetch-Storage-Access&rows=4` |
+| `2026-12-22T13:08:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2610.15541` |
+| `2026-12-22T13:08:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Fetch%20Metadata%20Request%20Headers%20Sec-Fetch-Site%20Mode%20Dest%20User%20W3C%202019&per-page=4&select=id,display_name,publication_year,doi` |
+| `2026-12-22T13:06:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20fetch%20failure%20modes%20content%20filtering%20detection&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index` |
 | `2026-12-22T12:54:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20260403075841id_/https://status.openai.com/api/v2/components.json` |
 | `2026-12-22T12:53:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20250407211144id_/https://status.openai.com/api/v2/components.json` |
 | `2026-12-22T12:52:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20260329013436id_/https://status.openai.com/api/v2/components.json` |
@@ -110,18 +125,3 @@
 | `2026-12-22T07:27:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.22460%2Fjiml.v9i4.34495&rows=4` |
 | `2026-12-22T06:48:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.gbif.org/v1/species/match?name=Ophiopogon%20dailunkaii` |
 | `2026-12-22T06:48:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Ophiopogon%20dailunkaii%22%20new%20species%20Asparagaceae&start=0&max_results=3` |
-| `2026-12-22T06:48:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Ophiopogon%20dailunkaii%22%20new%20species%20Asparagaceae&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
-| `2026-12-22T06:44:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22bin%20packing%20problem%22%20approximation%20algorithm&rows=3` |
-| `2026-12-22T06:44:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=bin%20packing&tags=story&hitsPerPage=2` |
-| `2026-12-22T06:41:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Quantitative%20Science%20Studies%2010.1162%20qss_a_00022%20article&format=json&utf8=1&srlimit=5` |
-| `2026-12-22T06:41:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2210.1162%2Fqss_a_00022%22&rows=4` |
-| `2026-12-22T06:41:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%2210.1162%2Fqss_a_00022%22&start=0&max_results=3` |
-| `2026-12-22T06:41:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20REST%20API%20transform%20endpoint%20text%20and%20data%20mining%20%2Fworks%2F%7BDOI%7D%2Ftransform&per-page=4&select=id,display_name` |
-| `2026-12-22T06:39:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261101002717id_/https://status.openai.com/` |
-| `2026-12-22T06:38:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20created%20date%20published%20date%20lag%20analysis&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
-| `2026-12-22T06:38:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://help.incident.io/articles/6051287306-how-does-uptime-work` |
-| `2026-12-22T06:37:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Amplitude-Aware%20Polarization%20Fusion%20Space-Target%20Semantic%20Sensing%20Integrated%20IoT%20Networks%20polarization&per-page=4&select=id,` |
-| `2026-12-22T06:37:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1109%2Fjiot.2026.3766023%20Amplitude-Aware%20Polarization%20Fusion%20Space-Target%20Semantic%20Sensing&start=0&max_results=3` |
-| `2026-12-22T06:37:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Amplitude-Aware%20Polarization%20Fusion%20space&rows=4` |
-| `2026-12-22T06:37:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.openai.com/api/v2/incidents.json?page=2` |
-| `2026-12-22T06:36:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.openai.com%20uptime%2014%20components%20Chat%20Completions%20Responses%20Agents%20Audio%20Realtime&rows=4` |

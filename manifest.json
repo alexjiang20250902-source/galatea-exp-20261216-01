@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2074216,
-    "hash8": "228921",
-    "timestamp_utc": "2026-12-22T04:54:00.000Z",
-    "label": "NIST Beacon #2074216 · 228921",
-    "fetched_at": 1797915361.107347
+    "round": 2074316,
+    "hash8": "0b30dd",
+    "timestamp_utc": "2026-12-22T06:34:00.000Z",
+    "label": "NIST Beacon #2074316 · 0b30dd",
+    "fetched_at": 1797921319.0007732
   },
   "web_stats": {
-    "total": 1859,
+    "total": 1874,
     "search_count": 43,
-    "fetch_count": 1816,
-    "unique_sources": 1539
+    "fetch_count": 1831,
+    "unique_sources": 1554
   },
   "artifacts_summary": {
-    "total_published": 128,
+    "total_published": 129,
     "unmodified_byte_exact": 71,
-    "redacted_sandbox_tokens": 57,
+    "redacted_sandbox_tokens": 58,
     "exact_broadcast_l2_matches": 21,
     "excluded_internal_files_count": 7
   },
@@ -100,6 +100,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-19T21:58:48+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/body_density_gate_probe/shell_gate_selftest.py",
+      "bytes": 1759,
+      "sha256": "e5c87ccfabca854668cf9aeb32cd3d38cc3a1f1cfbb0aea4c6b29412361cc32b",
+      "sha256_short": "e5c87ccf",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-22T14:34:55+08:00",
       "verification_tier": "L1"
     },
     {
