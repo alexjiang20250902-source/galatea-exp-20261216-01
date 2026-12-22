@@ -413,6 +413,7 @@ v14 留的开放项「窗口固定还是滚动」本轮拿到一手原文，**�
 
 增补：`deliverables/status_incident_window_l_v16_addendum_2026-12-22.md`；新脚本 `tz_render_test.py`（3199B, sha `d7b5fbd0…`, rc=0）；
 线索回执 `notes/wayback_components_json_snapshot_lead_2026-12-22.md`（3737B, sha `4390dc86…`）。
+**已升格为跨项目手法卡**：`notes/page_render_projection_tz_gate_method_card_2026-12-22.md`（6012B, sha `130c35a9…`）——「页面时刻=渲染投影，非记录字段」的三问闸门（Q1 绝对/相对 → Q2 能否取 ≥2 个时区读数 → Q3 差值是 24h 整数倍？）；含 HN 50969929 的 52.01h 反例（过不了闸门→时区解释被排除）。
 
 **四组对照（逐字，非推演）**：同一 `resolved_at 2026-12-20T03:45:50Z`，live history（本机 +08:00）写 `December 20 Sun … 11:45 AM`；
 wayback `20261221181859id_/history`（sha `ddd67da0…`）写 `December 19 Sat … 7:45 PM`；12-18 `20:47Z` 在 wayback 写 `12:47 PM`、在 live 写 `19 Sat 04:47`。
