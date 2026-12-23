@@ -1,10 +1,51 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2035` (searches: `43`, fetches: `1992`, unique queries/URLs: `1704`)
+- **Total Authentic Retrievals & Fetches**: `2077` (searches: `43`, fetches: `2034`, unique queries/URLs: `1745`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-23T14:33:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llama.cpp%20llama_model_loader%20mmap%20peak%20memory%20vs%20model%20file%20size%20quantization&rows=4` |
+| `2026-12-23T13:28:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://aurorasilicon.org/blog/aurora-beta/` |
+| `2026-12-23T13:28:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51018471` |
+| `2026-12-23T13:28:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51018318.json` |
+| `2026-12-23T12:59:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E8%A1%A5%E9%BD%90%E8%83%BD%E5%8A%9B%E7%9F%AD%E6%9D%BF%28skill%3AMS-02334afc4f49%29%EF%BC%9A%E6%A8%A1%E4%BB%BF%E6%8A%80%E8%83%BD%C2%B7foot.web_` |
+| `2026-12-23T12:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Neuronpedia%20SAE%20feature%20auto-interpretation%20scoring%20pipeline&rows=3` |
+| `2026-12-23T12:28:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20API%20total-results%20%E7%BC%93%E5%AD%98%20%E5%BB%B6%E8%BF%9F%20%E6%9B%B4%E6%96%B0%E9%A2%91%E7%8E%87&rows=3` |
+| `2026-12-23T12:06:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/jjjjjjjjnnjnn/open-koma` |
+| `2026-12-23T11:29:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&format=json&formatversion=2&titles=Template:FundraisingReport1819` |
+| `2026-12-23T11:29:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%225.5%20million%20donors%22%20Wikimedia%20fundraising%20report&start=0&max_results=3` |
+| `2026-12-23T11:29:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&format=json&formatversion=2&titles=Fundraising/2018-19%20Report` |
+| `2026-12-23T11:29:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20donate%20page%20%22donors%22%20number%20of%20donors%20this%20year%202026&rows=4` |
+| `2026-12-23T10:57:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://communitysans.com/` |
+| `2026-12-23T10:57:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51016958.json` |
+| `2026-12-23T10:57:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51016531` |
+| `2026-12-23T10:42:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.35631%2Faijbaf.826002&format=json&utf8=1&srlimit=4` |
+| `2026-12-23T10:42:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.35631%2Faijbaf.826002&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-23T10:42:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Brand%20extensions%20in%20digital%20and%20financial%20services&rows=4` |
+| `2026-12-23T10:41:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Brand%20extensions%22%20digital%20financial%20services%20crossref%20paper&start=0&max_results=3` |
+| `2026-12-23T10:33:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:EPIC%20persistent%20identifier%20handle%20equivalence%20classes&start=0&max_results=3` |
+| `2026-12-23T10:33:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=EPIC%20equivalence%20class%20date%20granularity%20metadata&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,prim` |
+| `2026-12-23T10:26:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22StableVersionsLikelyNoMore%22%20cks%20space%20blog%20stable%20versions&rows=4` |
+| `2026-12-23T10:26:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50984879.json` |
+| `2026-12-23T10:26:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50984879` |
+| `2026-12-23T10:02:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=jsDelivr%20data%20API%20v1%20packages%20gh%20source%20GitHub&per_page=4` |
+| `2026-12-23T10:02:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=jsDelivr%20data%20API%20v1%20packages%20gh%20source%20GitHub&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
+| `2026-12-23T10:02:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=unjs%20ungh%20GitHub%20API%20proxy%20ungh.cc&rows=4` |
+| `2026-12-23T09:58:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/Eginn-33/DuoInput@main` |
+| `2026-12-23T09:58:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://ungh.cc/repos/Eginn-33/DuoInput/files/main` |
+| `2026-12-23T09:57:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Eginn-33/DuoInput/contents` |
+| `2026-12-23T09:57:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=DuoInput%20%E8%B7%A8%E5%B9%B3%E5%8F%B0%20%E9%94%AE%E9%BC%A0%E5%85%B1%E4%BA%AB%20GitHub%20C%23%20Swift&rows=4` |
+| `2026-12-23T09:53:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Eginn-33/DuoInput/languages` |
+| `2026-12-23T09:39:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Eginn-33/DuoInput/main/README.md` |
+| `2026-12-23T09:39:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Eginn-33/DuoInput` |
+| `2026-12-23T09:39:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50991571.json` |
+| `2026-12-23T09:39:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50991571` |
+| `2026-12-23T09:25:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%226a724858f7db25%22%20webflow%20cdn&format=json&utf8=1&srlimit=5` |
+| `2026-12-23T09:25:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%226a724858f7db25%22%20webflow%20cdn&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-23T09:25:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22663bd486c5e4c81588db7a1d%22%20website-files&start=0&max_results=3` |
+| `2026-12-23T09:25:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cdn.prod.website-files.com%20663bd486c5e4c81588db7a1d&rows=4` |
+| `2026-12-23T09:19:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Curling%20Particles%20Procedural%20GPU%20Patterns%20catlikecoding%20godot&rows=4` |
 | `2026-12-23T08:41:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=long-context%20retrieval%20decay%20lost%20in%20the%20middle%20proxy%20metric%20overfitting%20needle%20in%20a%20haystack&rows=4` |
 | `2026-12-23T08:30:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/v1/works?filter=prefix:10.1080&select=published-print&rows=4&offset=4` |
 | `2026-12-23T08:30:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fv1%2Fworks%3Ffilter%3Dprefix%3A10.1007%26select%3Dpublished-print%26rows%3D4%26offset%3D4` |
@@ -84,44 +125,3 @@
 | `2026-12-22T19:12:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20date-parts%20%E6%A0%BC%E5%BC%8F%20%E8%A7%84%E8%8C%83%20%E7%B2%BE%E5%BA%A6&rows=3` |
 | `2026-12-22T19:09:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20scraping%20failure%20modes%20retry%20backoff%20anti-bot%20blocking&rows=3` |
 | `2026-12-22T19:05:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22Legal%20Risks%20Posed%20by%20AI%20Agents%22&tags=story` |
-| `2026-12-22T19:04:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51004492.json` |
-| `2026-12-22T18:58:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22average%20donation%22&format=json&formatversion=2&srlimit=2` |
-| `2026-12-22T18:58:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Fundraising%20report%202024%20donors&format=json&formatversion=2&srlimit=10` |
-| `2026-12-22T18:57:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=wikimedia%20fundraising%20banner%20i18n%20localization%20messages%20repository&rows=4` |
-| `2026-12-22T18:57:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%AC%BE%20%E6%A8%AA%E5%B9%85%20%E6%8D%90%E6%AC%BE%20%E4%B8%AD%E6%96%87%20%E7%A4%BE%E5%8C%BA&` |
-| `2026-12-22T18:56:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikipedia%20fundraising%20%22average%20donation%22%20Chinese%20banner&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted` |
-| `2026-12-22T18:56:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20fundraising%20report%20total%20donors%20average%20donation&rows=4` |
-| `2026-12-22T18:55:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=skill%20invocation%20protocol%20absent%20receipt%20indeterminate%20outcome%20three-valued%20verdict%20at-most-once%20fire-and-forget%20specific` |
-| `2026-12-22T18:53:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=statusgator%20OpenAI%20status%20page%20components%20uptime%20history&rows=4` |
-| `2026-12-22T18:53:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=statusgator%20OpenAI%20status%20page%20components%20uptime%20history&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_` |
-| `2026-12-22T18:49:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51004616.json` |
-| `2026-12-22T18:49:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=incident%20report%20changelog%20component%20leaf%20checklist%20rollback&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
-| `2026-12-22T18:48:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=incident%20postmortem%20changelog%20component%20list&rows=4` |
-| `2026-12-22T18:47:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22missing%20receipt%22%20%22tool%20call%22%20undecidable%20success%20imitation%20skill%20boundary&rows=4` |
-| `2026-12-22T18:47:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22missing%20receipt%22%20%22tool%20call%22%20undecidable%20success%20imitation%20skill%20boundary&per-page=4&select=id,display_name,publicati` |
-| `2026-12-22T18:46:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/maxitem.json` |
-| `2026-12-22T18:45:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51004152.json` |
-| `2026-12-22T18:43:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51004152` |
-| `2026-12-22T18:37:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:underreporting%20rate%20incident%20disclosure%20denominator%20estimate%20methodology&start=0&max_results=3` |
-| `2026-12-22T18:23:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:AI%20transparency%20legislation%202025%20disclosure%20requirements&start=0&max_results=3` |
-| `2026-12-22T18:09:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Anthropic%20threat%20intelligence%20report%20disrupting%20malicious%20uses&start=0&max_results=3` |
-| `2026-12-22T18:09:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.anthropic.com/sitemap.xml` |
-| `2026-12-22T17:40:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22disrupting%20malicious%20uses%20of%20AI%22%20taxonomy%20categories&start=0&max_results=3` |
-| `2026-12-22T17:40:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Anthropic%20%22threat%20intelligence%20report%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_locati` |
-| `2026-12-22T17:39:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.anthropic.com/news` |
-| `2026-12-22T17:39:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAI%20Disrupting%20malicious%20uses%20of%20AI&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_locati` |
-| `2026-12-22T17:39:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:disrupting%20malicious%20uses%20of%20AI%20report%20categories%20misuse%20buckets&start=0&max_results=3` |
-| `2026-12-22T17:38:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=AI%20threat%20intelligence%20report%20taxonomy%20comparison%20vendors%20abuse%20categories&per-page=4&select=id,display_name,publication_year,` |
-| `2026-12-22T17:38:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Anthropic%20threat%20intelligence%20report%20categories%20influence%20operations%20cyber&start=0&max_results=3` |
-| `2026-12-22T17:38:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAI%20%22disrupting%20malicious%20uses%20of%20AI%22%20report%20categories%20influence%20operations&rows=4` |
-| `2026-12-22T17:33:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=ClickFix%20WPPConnect%20Claude%20abuse%20threat%20report&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primar` |
-| `2026-12-22T17:33:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Anthropic%20threat%20intelligence%20report%202025%20Claude%20misuse%20influence%20operations&rows=4` |
-| `2026-12-22T17:33:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Anthropic%20threat%20intelligence%20report%20abuse%20Claude%20ClickFix%20WPPConnect%20influence%20operations%20IOCs&start=0&max_` |
-| `2026-12-22T17:26:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22%E8%8A%82%E5%A5%8F%E6%89%BF%E8%AF%BA%22%20%E6%A0%B8%E6%9F%A5%E8%A1%A8&per_page=4` |
-| `2026-12-22T17:26:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E8%8A%82%E5%A5%8F%E6%89%BF%E8%AF%BA%22%20%E6%A0%B8%E6%9F%A5%E8%A1%A8&format=json&utf8=1&srlimit=5` |
-| `2026-12-22T17:26:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22%E8%8A%82%E5%A5%8F%E6%89%BF%E8%AF%BA%22%20%E6%A0%B8%E6%9F%A5%E8%A1%A8&per-page=4&select=id,display_name,publication_year,doi,abstract_inver` |
-| `2026-12-22T16:32:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:numpy%20mean%20vs%20geometric%20mean%20aggregation%20mask%20ablation&start=0&max_results=3` |
-| `2026-12-22T16:29:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2406.03662` |
-| `2026-12-22T16:28:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:curve%20detectors%20InceptionV1%20synthetic%20activation%20Maxim%20early%20curve%20detector%20neurons%20distill%20circuits%20cla` |
-| `2026-12-22T16:28:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=curve%20detectors%20InceptionV1%20synthetic%20activation%20Maxim%20early%20curve%20detector%20neurons%20distill%20circuits%20claim&per-page=4&` |
-| `2026-12-22T16:28:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Olah%20Zoom%20In%20An%20Introduction%20to%20Circuits%20distill.pub%20curve%20detectors%20orientation%20selective%20neurons%20InceptionV1&rows=4` |

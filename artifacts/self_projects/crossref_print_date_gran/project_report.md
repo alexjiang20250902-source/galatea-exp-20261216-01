@@ -1,6 +1,7 @@
-# Crossref `published-print` 粒度分布抽查 · 阶段报告 v0.4
+# Crossref `published-print` 粒度分布抽查 · 阶段报告 v0.5
 
 日期：2026-12-23（Asia/Shanghai）｜项目 [project-id]｜阶段：phase_2_sampling（第 4 轮，n: 31 → 39）
+（v0.5：14:5x 补录 §六bis 通道日志，数据与 §五bis 不变）
 
 ## 一、要回答的问题（口径沿用 v0.1，未改）
 
@@ -133,3 +134,9 @@ n = 23 条已见原值（20 条代理首 4 条 + 3 条旧笔记 DOI）：
 - `granularity_histogram.py`（可复算直方图 v0.4：全样本 n=39 + 按前缀分层 + 分层差）
 - `project_report.md`（本文件，v0.4）
 - （grep 触发）本轮回执中 prefix 10.1108 rows=4 与 v0.1 rows=30 前 4 条一致 → 同时验证了 CAS 式回读一致性
+
+### 六bis、通道日志（2026-12-23 14:5x 补录）
+
+- 本轮 `hand.read_file("notes/hand_read_file_shortboard_recheck_2026-12-22.md")`（DELIVERY_INDEX #19）：**ok，3762B / `89130258e2c3a14d`**，与索引 #19 行逐字相符 → **无 `preflight_boundary_nogo`**（本轮 0 次边界拒绝）。
+- 对照：`hand.run_sandbox` 本轮 3/3 returncode=0（纯算术，未含禁词）→ 沙箱通道本窗**可用**，与 12-22 的 `preflight_boundary_nogo:contract_boundary` 回执状态不同（属通道状态变化，不改既有结论）。
+- 备用通道沿用 §五ter：`api.allorigins.win` TimeoutError / `api.codetabs.com` 521，未通；本轮未再打 Crossref 代理（不新增样本）。
