@@ -40,6 +40,15 @@ LEDGER = [
     ("10.1080", "md.dhr.wtf p1 item3", [1984, 4]),
     ("10.1080", "md.dhr.wtf p1 item4", [2005, 2, 15]),
     ("10.1038", "DOI 10.1038/nature14539", [2015, 5, 28]),
+    # --- 第 4 轮（2026-12-23）：offset=4，10.1007 + 10.1080 ---
+    ("10.1007", "md.dhr.wtf offset4 item1", [1932, 12]),
+    ("10.1007", "md.dhr.wtf offset4 item2", [2011, 6]),
+    ("10.1007", "md.dhr.wtf offset4 item3", [2006, 12, 14]),
+    ("10.1007", "md.dhr.wtf offset4 item4", [2022, 10]),
+    ("10.1080", "r.jina.ai offset4 item1", [2010, 8, 15]),
+    ("10.1080", "r.jina.ai offset4 item2", [2021, 3, 4]),
+    ("10.1080", "r.jina.ai offset4 item3", [1953, 4]),
+    ("10.1080", "r.jina.ai offset4 item4", [2023, 1, 1]),
 ]
 
 BLACKLIST = {(1900, 1, 1), (1970, 1, 1)}

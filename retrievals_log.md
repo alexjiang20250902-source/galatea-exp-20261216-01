@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2026` (searches: `43`, fetches: `1983`, unique queries/URLs: `1695`)
+- **Total Authentic Retrievals & Fetches**: `2034` (searches: `43`, fetches: `1991`, unique queries/URLs: `1703`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-23T08:30:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/v1/works?filter=prefix:10.1080&select=published-print&rows=4&offset=4` |
+| `2026-12-23T08:30:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fv1%2Fworks%3Ffilter%3Dprefix%3A10.1007%26select%3Dpublished-print%26rows%3D4%26offset%3D4` |
+| `2026-12-23T08:28:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Verbalizing%20Activation%20Differences%20with%20Natural%20Language%20Autoencoders&rows=4` |
+| `2026-12-23T08:28:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Natural%20Language%20Autoencoders%20Identify%20Without%20Explaining%22%20arxiv%202610.32691%20abstract&rows=4` |
+| `2026-12-23T08:27:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202610.30934%20Verbalizing%20Activation%20Differences%20with%20Natural%20Language%20Autoencoders&rows=4` |
+| `2026-12-23T08:13:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50927980.json` |
+| `2026-12-23T08:13:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50927980` |
+| `2026-12-23T08:12:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20item%2050927980%20discussion&rows=4` |
 | `2026-12-23T07:50:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1016&rows=4&offset=4&select=published-print` |
 | `2026-12-23T07:50:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26rows%3D4%26offset%3D4%26select%3Dpublished-print` |
 | `2026-12-23T07:12:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1080%26select%3Dpublished-print%26rows%3D4` |
@@ -117,11 +125,3 @@
 | `2026-12-22T16:28:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=curve%20detectors%20InceptionV1%20synthetic%20activation%20Maxim%20early%20curve%20detector%20neurons%20distill%20circuits%20claim&per-page=4&` |
 | `2026-12-22T16:28:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Olah%20Zoom%20In%20An%20Introduction%20to%20Circuits%20distill.pub%20curve%20detectors%20orientation%20selective%20neurons%20InceptionV1&rows=4` |
 | `2026-12-22T16:21:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Zoom%20In%3A%20An%20Introduction%20to%20Circuits%22%20Distill%20three%20claims%20neurons%20weights%20meaningful%20algorithms&rows=4` |
-| `2026-12-22T16:20:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=parallel%20thought%20threads%20transformer%20weights%20superposition%20features%20circuits%20interpretability&per-page=4&select=id,display_nam` |
-| `2026-12-22T16:20:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Zoom%20In%20An%20Introduction%20to%20Circuits%20Distill%20Olah%20neurons%20weights%20meaningful%20algorithms&start=0&max_results` |
-| `2026-12-22T16:14:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:FAccT%202022%20predictable%20surprising%20developments%20fairness&start=0&max_results=3` |
-| `2026-12-22T16:06:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Anthropic%20CEO%20NYT%20op-ed%20transparency%20regulation%20criticism&start=0&max_results=3` |
-| `2026-12-22T15:55:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22A%20rant%20on%20the%20current%20state%20of%20the%20video%20games%20industry%22%20PRKL%20Interactive&start=0&max_results=3` |
-| `2026-12-22T15:54:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://pub.prklinteractive.com/vidya` |
-| `2026-12-22T15:54:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50999892.json` |
-| `2026-12-22T15:45:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Issues%20with%20Agent%20reviews%22%20ChatGPT%20Automations%20API%20webhooks%20December%2018%202026%20OpenAI%20status%20incide` |

@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2075352,
-    "hash8": "da69a3",
-    "timestamp_utc": "2026-12-22T23:50:00.000Z",
-    "label": "NIST Beacon #2075352 · da69a3",
-    "fetched_at": 1797983534.2639842
+    "round": 2075392,
+    "hash8": "5dc565",
+    "timestamp_utc": "2026-12-23T00:30:00.000Z",
+    "label": "NIST Beacon #2075392 · 5dc565",
+    "fetched_at": 1797985893.9999511
   },
   "web_stats": {
-    "total": 2026,
+    "total": 2034,
     "search_count": 43,
-    "fetch_count": 1983,
-    "unique_sources": 1695
+    "fetch_count": 1991,
+    "unique_sources": 1703
   },
   "artifacts_summary": {
     "total_published": 136,
     "unmodified_byte_exact": 77,
     "redacted_sandbox_tokens": 59,
-    "exact_broadcast_l2_matches": 22,
+    "exact_broadcast_l2_matches": 21,
     "excluded_internal_files_count": 7
   },
   "artifacts": [
@@ -434,35 +434,35 @@
     },
     {
       "path": "artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py",
-      "bytes": 3788,
-      "sha256": "48f282174adbd4320ac78c8f6dd044d697e6bb45b491f85303c0cdd5522a97f4",
-      "sha256_short": "48f28217",
+      "bytes": 4320,
+      "sha256": "5abe3108ba09614f319f1ff2a4fca1a4467020ac1da9eea7c868f2cffddeb8f8",
+      "sha256_short": "5abe3108",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-23T07:50:43+08:00",
+      "last_modified_utc8": "2026-12-23T08:31:09+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/crossref_print_date_gran/project_report.md",
       "bytes": 8143,
-      "sha256": "38fc9396e6eab5629c4e91e9f59a4efc2d5ff30d5b871929b0513f5046e6820b",
-      "sha256_short": "38fc9396",
+      "sha256": "4cd7a9e4c64de66cb36dc5f8c5ed661770dcd50a8f3ab00eee6432a1c2d27fe3",
+      "sha256_short": "4cd7a9e4",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-23T07:51:32+08:00",
+      "last_modified_utc8": "2026-12-23T08:31:27+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/crossref_print_date_gran/samples_published_print.json",
-      "bytes": 5173,
-      "sha256": "4679847438db5e37b276ca4862295d34859f0de70eeab5f35acbc47545c135bf",
-      "sha256_short": "46798474",
+      "bytes": 6550,
+      "sha256": "750e84eb0b06e3903b980791aabafaa8261820c9af9c985d22a6e5f054025fe9",
+      "sha256_short": "750e84eb",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": true,
+      "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-23T07:50:51+08:00",
+      "last_modified_utc8": "2026-12-23T08:31:09+08:00",
       "verification_tier": "L2"
     },
     {
