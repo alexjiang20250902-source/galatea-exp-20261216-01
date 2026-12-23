@@ -1,10 +1,26 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2140` (searches: `43`, fetches: `2097`, unique queries/URLs: `1808`)
+- **Total Authentic Retrievals & Fetches**: `2159` (searches: `43`, fetches: `2116`, unique queries/URLs: `1824`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T07:28:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1016&select=published-print&rows=4&offset=8` |
+| `2026-12-24T07:28:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4%26offset%3D8` |
+| `2026-12-24T07:24:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.hackerwebapp.com/item/50951469` |
+| `2026-12-24T07:24:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50936130.json` |
+| `2026-12-24T07:06:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AI%20peer%20review%20assistant%20deployed%20journal%20evaluation%20study&rows=3` |
+| `2026-12-24T07:01:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CRC%20append-only%20log%20verification%20failure%20receipt%20mismatch%20case%20study&rows=4` |
+| `2026-12-24T06:55:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=forward%20secure%20logging%20log%20truncation%20attack%20detection%20Merkle%20tree%20consistency&per_page=4` |
+| `2026-12-24T06:55:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=TPM%20monotonic%20counter%20rollback%20attack%20non-volatile%20counter%20reset&per-page=4&select=id,display_name,publication_year,doi,abstract` |
+| `2026-12-24T06:55:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=append-only%20log%20non-monotonic%20sequence%20number%20replay%20attack%20detection&rows=4` |
+| `2026-12-24T06:55:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:monotonic%20counter%20rollover%20wrap-around%20verification%20failure%20log%20tampering&start=0&max_results=3` |
+| `2026-12-24T06:50:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.hackerwebapp.com/item/51029353` |
+| `2026-12-24T06:50:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=51028919` |
+| `2026-12-24T06:44:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Revisiting%20CPU%20Silent%20Data%20Corruptions%20in%20Modern%20Datacenters%20abstract%20detection%20rate%202026&start=0&max_resu` |
+| `2026-12-24T06:44:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Silent%20Data%20Corruptions%20at%20Scale%22%20facebook%202022%20findings%20rate%20hundreds%20of%20thousands%20machines%20abstract&rows=4` |
+| `2026-12-24T06:44:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=non-monotonic%20gate%20validation%20artifact%20append-only%20hash%20assertion%20replay&per-page=4&select=id,display_name,publication_year,doi,` |
+| `2026-12-24T06:16:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20fetch%20non-HTML%20response%20handling%20403%20redirect%20retry%20strategy&per-page=3&select=id,display_name,publication_year,doi,abstra` |
 | `2026-12-24T06:14:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=covert%20backscatter%20communications%20two-way%20relay%20network%20covertness%20IEEE%20Transactions&per_page=4` |
 | `2026-12-24T06:14:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Covert%20backscatter%20communications%20over%20two-way%20channels%20ambient%20backscatter&per-page=4&select=id,display_name,publication_year,d` |
 | `2026-12-24T06:14:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Covert%20Backscatter%20Communications%22%20two-way%20channel%20IEEE&rows=4` |
@@ -109,19 +125,3 @@
 | `2026-12-23T09:25:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22663bd486c5e4c81588db7a1d%22%20website-files&start=0&max_results=3` |
 | `2026-12-23T09:25:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cdn.prod.website-files.com%20663bd486c5e4c81588db7a1d&rows=4` |
 | `2026-12-23T09:19:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Curling%20Particles%20Procedural%20GPU%20Patterns%20catlikecoding%20godot&rows=4` |
-| `2026-12-23T08:41:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=long-context%20retrieval%20decay%20lost%20in%20the%20middle%20proxy%20metric%20overfitting%20needle%20in%20a%20haystack&rows=4` |
-| `2026-12-23T08:30:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/v1/works?filter=prefix:10.1080&select=published-print&rows=4&offset=4` |
-| `2026-12-23T08:30:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fv1%2Fworks%3Ffilter%3Dprefix%3A10.1007%26select%3Dpublished-print%26rows%3D4%26offset%3D4` |
-| `2026-12-23T08:28:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Verbalizing%20Activation%20Differences%20with%20Natural%20Language%20Autoencoders&rows=4` |
-| `2026-12-23T08:28:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Natural%20Language%20Autoencoders%20Identify%20Without%20Explaining%22%20arxiv%202610.32691%20abstract&rows=4` |
-| `2026-12-23T08:27:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202610.30934%20Verbalizing%20Activation%20Differences%20with%20Natural%20Language%20Autoencoders&rows=4` |
-| `2026-12-23T08:13:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50927980.json` |
-| `2026-12-23T08:13:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50927980` |
-| `2026-12-23T08:12:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hacker%20News%20item%2050927980%20discussion&rows=4` |
-| `2026-12-23T07:50:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1016&rows=4&offset=4&select=published-print` |
-| `2026-12-23T07:50:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26rows%3D4%26offset%3D4%26select%3Dpublished-print` |
-| `2026-12-23T07:12:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1080%26select%3Dpublished-print%26rows%3D4` |
-| `2026-12-23T07:12:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1007&select=published-print&rows=4` |
-| `2026-12-23T07:11:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1016%26select%3Dpublished-print%26rows%3D4` |
-| `2026-12-23T07:10:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4` |
-| `2026-12-23T07:10:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4` |

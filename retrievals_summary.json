@@ -2,125 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2140,
+    "total": 2159,
     "search_count": 43,
-    "fetch_count": 2097,
-    "unique_sources": 1808
+    "fetch_count": 2116,
+    "unique_sources": 1824
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-22T07:06:54Z",
-      "at_utc8": "2026-12-22T15:06:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Hacker%20News%2050958100%2050966049%20item&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-22T07:08:12Z",
-      "at_utc8": "2026-12-22T15:08:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Hacker%20News%20item%2051002442&rows=4"
-    },
-    {
-      "at_utc": "2026-12-22T07:08:13Z",
-      "at_utc8": "2026-12-22T15:08:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/51002442.json"
-    },
-    {
-      "at_utc": "2026-12-22T07:08:25Z",
-      "at_utc8": "2026-12-22T15:08:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27"
-    },
-    {
-      "at_utc": "2026-12-22T07:11:34Z",
-      "at_utc8": "2026-12-22T15:11:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=raw.githubusercontent.com%20template%20literal%20%24%7Bm%5B1%20truncation&rows=3"
-    },
-    {
-      "at_utc": "2026-12-22T07:14:47Z",
-      "at_utc8": "2026-12-22T15:14:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=api.github.com%20gists%20nonexistent%20404%20response&rows=3"
-    },
-    {
-      "at_utc": "2026-12-22T07:19:28Z",
-      "at_utc8": "2026-12-22T15:19:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Anthropic%20deliberately%20reduce%20model%20capability%20slow%20down%20AI%20research%20policy&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-22T07:19:33Z",
-      "at_utc8": "2026-12-22T15:19:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Anthropic%20%22slow%20down%22%20AI%20development%20deliberately%20handcuff%20capability&per-page=4&select=id,display_name,publication_year,doi"
-    },
-    {
-      "at_utc": "2026-12-22T07:19:33Z",
-      "at_utc8": "2026-12-22T15:19:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=Anthropic%20%22slow%20down%22%20AI%20development%20deliberately%20handcuff%20capability&per_page=4"
-    },
-    {
-      "at_utc": "2026-12-22T07:26:20Z",
-      "at_utc8": "2026-12-22T15:26:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%E5%89%8D%E6%B2%BF%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%20%E5%AE%89%E5%85%A8%20%E8%87%AA%E5%BE%8B%E5%A3%B0%E6%98%8E%20%E6%89%BF%E8%AF%BA%20%E5%"
-    },
-    {
-      "at_utc": "2026-12-22T07:26:47Z",
-      "at_utc8": "2026-12-22T15:26:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Frontier%20AI%20Safety%20Commitments%20signatories%20thresholds&rows=4"
-    },
-    {
-      "at_utc": "2026-12-22T07:26:49Z",
-      "at_utc8": "2026-12-22T15:26:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22frontier%20AI%20safety%20commitments%22%20Seoul%20summit%20voluntary%20commitments%20text&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-22T07:26:59Z",
-      "at_utc8": "2026-12-22T15:26:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Do%20AI%20Companies%20Make%20Good%20on%20Voluntary%20Commitments%20to%20the%20White%20House%20arXiv%202508.08345%20findings&per-page=4&select="
-    },
-    {
-      "at_utc": "2026-12-22T07:27:52Z",
-      "at_utc8": "2026-12-22T15:27:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=arXiv%202508.08345%20voluntary%20commitments%20White%20House%20AI%20companies%20compliance%20audit%20results&per-page=4&select=id,display_name"
-    },
-    {
-      "at_utc": "2026-12-22T07:43:50Z",
-      "at_utc8": "2026-12-22T15:43:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=OpenAI%20status%20page%20components%20list%20%22Video%20viewing%22%20%22Video%20generation%22%20api%2Fv2%2Fcomponents.json&per-page=4&select=i"
-    },
-    {
-      "at_utc": "2026-12-22T07:43:51Z",
-      "at_utc8": "2026-12-22T15:43:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:OpenAI%20status%20page%20components%20list%20%22Video%20viewing%22%20%22Video%20generation%22%20api%2Fv2%2Fcomponents.json&start"
-    },
     {
       "at_utc": "2026-12-22T07:44:13Z",
       "at_utc8": "2026-12-22T15:44:13+08:00",
@@ -1758,6 +1646,118 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.github.com/search/repositories?q=covert%20backscatter%20communications%20two-way%20relay%20network%20covertness%20IEEE%20Transactions&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-23T22:16:50Z",
+      "at_utc8": "2026-12-24T06:16:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=web%20fetch%20non-HTML%20response%20handling%20403%20redirect%20retry%20strategy&per-page=3&select=id,display_name,publication_year,doi,abstra"
+    },
+    {
+      "at_utc": "2026-12-23T22:44:05Z",
+      "at_utc8": "2026-12-24T06:44:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=non-monotonic%20gate%20validation%20artifact%20append-only%20hash%20assertion%20replay&per-page=4&select=id,display_name,publication_year,doi,"
+    },
+    {
+      "at_utc": "2026-12-23T22:44:12Z",
+      "at_utc8": "2026-12-24T06:44:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Silent%20Data%20Corruptions%20at%20Scale%22%20facebook%202022%20findings%20rate%20hundreds%20of%20thousands%20machines%20abstract&rows=4"
+    },
+    {
+      "at_utc": "2026-12-23T22:44:14Z",
+      "at_utc8": "2026-12-24T06:44:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Revisiting%20CPU%20Silent%20Data%20Corruptions%20in%20Modern%20Datacenters%20abstract%20detection%20rate%202026&start=0&max_resu"
+    },
+    {
+      "at_utc": "2026-12-23T22:50:28Z",
+      "at_utc8": "2026-12-24T06:50:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://news.ycombinator.com/item?id=51028919"
+    },
+    {
+      "at_utc": "2026-12-23T22:50:33Z",
+      "at_utc8": "2026-12-24T06:50:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.hackerwebapp.com/item/51029353"
+    },
+    {
+      "at_utc": "2026-12-23T22:55:44Z",
+      "at_utc8": "2026-12-24T06:55:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:monotonic%20counter%20rollover%20wrap-around%20verification%20failure%20log%20tampering&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-23T22:55:49Z",
+      "at_utc8": "2026-12-24T06:55:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=append-only%20log%20non-monotonic%20sequence%20number%20replay%20attack%20detection&rows=4"
+    },
+    {
+      "at_utc": "2026-12-23T22:55:54Z",
+      "at_utc8": "2026-12-24T06:55:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=TPM%20monotonic%20counter%20rollback%20attack%20non-volatile%20counter%20reset&per-page=4&select=id,display_name,publication_year,doi,abstract"
+    },
+    {
+      "at_utc": "2026-12-23T22:55:54Z",
+      "at_utc8": "2026-12-24T06:55:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=forward%20secure%20logging%20log%20truncation%20attack%20detection%20Merkle%20tree%20consistency&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-23T23:01:15Z",
+      "at_utc8": "2026-12-24T07:01:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=CRC%20append-only%20log%20verification%20failure%20receipt%20mismatch%20case%20study&rows=4"
+    },
+    {
+      "at_utc": "2026-12-23T23:06:08Z",
+      "at_utc8": "2026-12-24T07:06:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=AI%20peer%20review%20assistant%20deployed%20journal%20evaluation%20study&rows=3"
+    },
+    {
+      "at_utc": "2026-12-23T23:24:20Z",
+      "at_utc8": "2026-12-24T07:24:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50936130.json"
+    },
+    {
+      "at_utc": "2026-12-23T23:24:32Z",
+      "at_utc8": "2026-12-24T07:24:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.hackerwebapp.com/item/50951469"
+    },
+    {
+      "at_utc": "2026-12-23T23:28:01Z",
+      "at_utc8": "2026-12-24T07:28:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4%26offset%3D8"
+    },
+    {
+      "at_utc": "2026-12-23T23:28:08Z",
+      "at_utc8": "2026-12-24T07:28:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1016&select=published-print&rows=4&offset=8"
     }
   ]
 }
