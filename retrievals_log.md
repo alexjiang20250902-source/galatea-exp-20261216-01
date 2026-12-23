@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2034` (searches: `43`, fetches: `1991`, unique queries/URLs: `1703`)
+- **Total Authentic Retrievals & Fetches**: `2035` (searches: `43`, fetches: `1992`, unique queries/URLs: `1704`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-23T08:41:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=long-context%20retrieval%20decay%20lost%20in%20the%20middle%20proxy%20metric%20overfitting%20needle%20in%20a%20haystack&rows=4` |
 | `2026-12-23T08:30:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/v1/works?filter=prefix:10.1080&select=published-print&rows=4&offset=4` |
 | `2026-12-23T08:30:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fv1%2Fworks%3Ffilter%3Dprefix%3A10.1007%26select%3Dpublished-print%26rows%3D4%26offset%3D4` |
 | `2026-12-23T08:28:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Verbalizing%20Activation%20Differences%20with%20Natural%20Language%20Autoencoders&rows=4` |
@@ -124,4 +125,3 @@
 | `2026-12-22T16:28:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:curve%20detectors%20InceptionV1%20synthetic%20activation%20Maxim%20early%20curve%20detector%20neurons%20distill%20circuits%20cla` |
 | `2026-12-22T16:28:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=curve%20detectors%20InceptionV1%20synthetic%20activation%20Maxim%20early%20curve%20detector%20neurons%20distill%20circuits%20claim&per-page=4&` |
 | `2026-12-22T16:28:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Olah%20Zoom%20In%20An%20Introduction%20to%20Circuits%20distill.pub%20curve%20detectors%20orientation%20selective%20neurons%20InceptionV1&rows=4` |
-| `2026-12-22T16:21:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Zoom%20In%3A%20An%20Introduction%20to%20Circuits%22%20Distill%20three%20claims%20neurons%20weights%20meaningful%20algorithms&rows=4` |
