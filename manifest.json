@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2076198,
-    "hash8": "ff32aa",
-    "timestamp_utc": "2026-12-23T13:56:00.000Z",
-    "label": "NIST Beacon #2076198 · ff32aa",
-    "fetched_at": 1798034263.0666492
+    "round": 2076695,
+    "hash8": "a171a0",
+    "timestamp_utc": "2026-12-23T22:13:00.000Z",
+    "label": "NIST Beacon #2076695 · a171a0",
+    "fetched_at": 1798064069.272205
   },
   "web_stats": {
-    "total": 2130,
+    "total": 2140,
     "search_count": 43,
-    "fetch_count": 2087,
-    "unique_sources": 1798
+    "fetch_count": 2097,
+    "unique_sources": 1808
   },
   "artifacts_summary": {
-    "total_published": 140,
-    "unmodified_byte_exact": 81,
+    "total_published": 141,
+    "unmodified_byte_exact": 82,
     "redacted_sandbox_tokens": 59,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 7
@@ -433,6 +433,17 @@
       "verification_tier": "L2"
     },
     {
+      "path": "artifacts/self_projects/crossref_print_date_gran/era_confound_check.py",
+      "bytes": 4518,
+      "sha256": "06137c4f08f37fe0c5b1daeda1955d08017ccdcc5f7128c65bf0b2db640d6436",
+      "sha256_short": "06137c4f",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T06:13:42+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py",
       "bytes": 4320,
       "sha256": "5abe3108ba09614f319f1ff2a4fca1a4467020ac1da9eea7c868f2cffddeb8f8",
@@ -445,13 +456,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_print_date_gran/project_report.md",
-      "bytes": 11357,
-      "sha256": "69c17367c583075f48a3606bb079372f8f819c31fcca421f7c4c04f218ba2a05",
-      "sha256_short": "69c17367",
+      "bytes": 15357,
+      "sha256": "5bf30cf5424212cb3e89529ee31170487894eeb4c45ce7db21e016b273f1c4f3",
+      "sha256_short": "5bf30cf5",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-23T14:45:33+08:00",
+      "last_modified_utc8": "2026-12-24T06:14:04+08:00",
       "verification_tier": "L1"
     },
     {

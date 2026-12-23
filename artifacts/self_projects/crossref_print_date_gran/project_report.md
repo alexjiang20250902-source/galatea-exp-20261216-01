@@ -1,6 +1,7 @@
-# Crossref `published-print` 粒度分布抽查 · 阶段报告 v0.5
+# Crossref `published-print` 粒度分布抽查 · 阶段性报告 v0.6
 
-日期：2026-12-23（Asia/Shanghai）｜项目 [project-id]｜阶段：phase_2_sampling（第 4 轮，n: 31 → 39）
+日期：2026-12-24（Asia/Shanghai）｜项目 [project-id]｜阶段：phase_2_sampling（第 5 轮，n=39 不变，新增统计检验）
+（v0.6 新增 §七「年代混杂检验」；样本数据与 §五ter 完全一致，未新增任何联网样本）
 （v0.5：14:5x 补录 §六bis 通道日志，数据与 §五bis 不变）
 
 ## 一、要回答的问题（口径沿用 v0.1，未改）
@@ -140,3 +141,59 @@ n = 23 条已见原值（20 条代理首 4 条 + 3 条旧笔记 DOI）：
 - 本轮 `hand.read_file("notes/hand_read_file_shortboard_recheck_2026-12-22.md")`（DELIVERY_INDEX #19）：**ok，3762B / `89130258e2c3a14d`**，与索引 #19 行逐字相符 → **无 `preflight_boundary_nogo`**（本轮 0 次边界拒绝）。
 - 对照：`hand.run_sandbox` 本轮 3/3 returncode=0（纯算术，未含禁词）→ 沙箱通道本窗**可用**，与 12-22 的 `preflight_boundary_nogo:contract_boundary` 回执状态不同（属通道状态变化，不改既有结论）。
 - 备用通道沿用 §五ter：`api.allorigins.win` TimeoutError / `api.codetabs.com` 521，未通；本轮未再打 Crossref 代理（不新增样本）。
+
+## 七、第 5 轮：年代混杂检验（2026-12-24，n=39 台账不变，无新增样本）
+
+> 本轮联网通道全灭（md.dhr.wtf / r.jina.ai 均 `public_sandbox_rate_limited:global_window_cap`；
+> eye.interactive_probe 渲染 Crossref URL `eye_url_render_failed`；web_search 长查询 `no_results_found`）。
+> 按「不重撞失败调用」原则转向**离线统计强化**：只用已落盘的 39 条台账，做上一轮欠着的
+> 「年代混杂」证伪检验。复算脚本：`era_confound_check.py`（沙箱 returncode=0）。
+
+### 7.1 观测到的年代效应
+
+| 组 | n | 年份均值 | 年份中位 |
+|---|---|---|---|
+| day（日精度） | 11 | 2012.1 | 2010 |
+| month/year（非日精度） | 27 | 1992.8 | 2006 |
+
+- 以 2000 年为界：**year≥2000 的 28 条里有 11 条 day（39%）；year<2000 的 10 条里 day = 0 条（0%）**。
+  Fisher 双侧 **p=0.037**（切点 1995 同值，1990 为 p=0.038）→ **年代效应真实存在**：
+  **新文献才有日精度，老文献基本只有月/年**（合理：数字出版后日期才逐日规范化）。
+- day 的 11 条年份全在 2001~2024，**没有任何 2000 年前的 day**。
+
+### 7.2 但年代效应不能解释前缀分层（关键证伪）
+
+- **前缀内对照**：10.1080 的 day 年=2005/2010/2021/2023，非 day 年=1944/1953/1978/1984 →
+  同前缀内也是「新的 day、旧的非 day」；10.1007 day=2006，非 day 跨 1932~2024。
+  说明前缀内确实叠着年代效应。
+- **限 modern-only（year≥2000）后分层仍在**：
+  10.1080 4/4 day (100%)、10.1108 5/5 day (100%)、10.1007 1/6 day (17%)、
+  10.1016 0/4 day (0%)、10.1109 0/8 day (0%)。
+  → **控制年代之后，前缀差仍是 100 个百分点**。现代子集 Fisher：10.1080 vs 10.1016 **p=0.029**；
+  10.1108 vs 10.1109 **p=0.0005**；10.1108 vs 10.1016 **p=0.0008**；10.1007 vs 10.1108 **p=0.0047**。
+- 结论：**「出版社分层」与「年代」是两个独立信号，前者未被后者吸收**（year≥2000 子集内仍成立）。
+  此前 §五ter 只报了未控制年代的 Fisher p，本轮补上控制后，结论**更稳而不是被推翻**。
+- 新增读法：10.1016 / 10.1109 在现代文献上 day 仍为 0 → 这两家是「结构上不给日」；
+  10.1007 现代子集 1/6 day → 属「多数月 + 少数日」。
+
+### 7.3 保守说明（不夸大）
+
+- n=39、p 值只作量级参考；modern-only 子集 n 更小（每 prefix 4~8 条）。
+- 未做过多重比较校正；10.1109 vs 10.1108 是最强差异（p≈0.0005），宜作核心证据引用。
+- 抽样仍为各 prefix 默认排序前 8 条（非随机），结论限于「default sort 头部窗口」。
+
+### 7.4 本轮通道日志（2026-12-24 06:1x）
+
+- `public_web_fetch` ×2（md.dhr.wtf / r.jina.ai 各 1）：`public_sandbox_rate_limited:global_window_cap` → 停手不重试。
+- `eye.interactive_probe`（直读 Crossref URL）：`eye_url_render_failed`。
+- `public_web_search`（Crossref granularity + Zenodo dataset）：`no_results_found`。
+- `hand.run_sandbox`：1 次因 NameError 失败（fisher 闭包写错），改写为独立脚本 `era_confound_check.py` 后 returncode=0。
+- 结论：本窗**零新增样本**，全部产出为离线统计（§七），无编造数据。
+
+### 7.5 下一窗口（优先级降序，若通道恢复）
+
+1. 扩样验「现代子集」：10.1016 / 10.1109 各再取 offset=8 的 4 条，看现代 day 是否仍 0（验 §7.2 最强零假设）。
+2. 10.1108 offset=4（上轮未做成）——验 day% 在 n=9 时是否仍 100%。
+3. 用 `member=` 或单刊 ISSN 复核「前缀≠出版社」混杂（§五ter 第 3 条，仍欠）。
+4. 专门统计 absent / `{}` 出现率（当前 1/39）。
+5. 若连续 2 窗联网通道仍全灭 → 视为已达「可验证的阶段实证结论」，用 `complete` 收口本阶段。
