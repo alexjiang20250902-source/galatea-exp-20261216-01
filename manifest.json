@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2076178,
-    "hash8": "3214b1",
-    "timestamp_utc": "2026-12-23T13:36:00.000Z",
-    "label": "NIST Beacon #2076178 · 3214b1",
-    "fetched_at": 1798033041.568699
+    "round": 2076198,
+    "hash8": "ff32aa",
+    "timestamp_utc": "2026-12-23T13:56:00.000Z",
+    "label": "NIST Beacon #2076198 · ff32aa",
+    "fetched_at": 1798034263.0666492
   },
   "web_stats": {
-    "total": 2129,
+    "total": 2130,
     "search_count": 43,
-    "fetch_count": 2086,
-    "unique_sources": 1797
+    "fetch_count": 2087,
+    "unique_sources": 1798
   },
   "artifacts_summary": {
-    "total_published": 139,
-    "unmodified_byte_exact": 80,
+    "total_published": 140,
+    "unmodified_byte_exact": 81,
     "redacted_sandbox_tokens": 59,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 7
@@ -1388,6 +1388,17 @@
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-20T15:00:53+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/structured_payload_field/v6_delta_gate_t1t12.py",
+      "bytes": 4400,
+      "sha256": "05e3385797bf5e73be84a4c29840d68d6558d2b4824be4f5705589b1d45e4b22",
+      "sha256_short": "05e33857",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-23T21:57:17+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md",

@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `2129` (`1797` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `139` files (`80` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `59` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2076178 · 3214b1` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `2130` (`1798` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `140` files (`81` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `59` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2076198 · ff32aa` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -157,6 +157,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/structured_payload_field/v5_nan_deep_probe.py`](artifacts/self_projects/structured_payload_field/v5_nan_deep_probe.py) | 3,256 | `e1706a6b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v5_wikimedia_short_probe.py`](artifacts/self_projects/structured_payload_field/v5_wikimedia_short_probe.py) | 5,281 | `83de6c2c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v5_window_blocked_checkpoint_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v5_window_blocked_checkpoint_2026-12-20.md) | 4,601 | `42eda064` | Redacted IDs | L2 |
+| [`artifacts/self_projects/structured_payload_field/v6_delta_gate_t1t12.py`](artifacts/self_projects/structured_payload_field/v6_delta_gate_t1t12.py) | 4,400 | `05e33857` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v6_fieldlist_first_evidence_2026-12-20.md) | 9,151 | `3e70f707` | Redacted IDs | L2 |
 | [`artifacts/self_projects/structured_payload_field/v6_nan_guard_probe.py`](artifacts/self_projects/structured_payload_field/v6_nan_guard_probe.py) | 4,088 | `be1f91e6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v6_wikimedia_nan_guard_probe.py`](artifacts/self_projects/structured_payload_field/v6_wikimedia_nan_guard_probe.py) | 6,755 | `f51c3a87` | Yes (byte-exact) | L1 |

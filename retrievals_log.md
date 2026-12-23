@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2129` (searches: `43`, fetches: `2086`, unique queries/URLs: `1797`)
+- **Total Authentic Retrievals & Fetches**: `2130` (searches: `43`, fetches: `2087`, unique queries/URLs: `1798`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-23T21:48:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:serving-time%20close%20rule%20LLM%20inference%20termination&start=0&max_results=3` |
 | `2026-12-23T20:54:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/hughobrien/santa-phone` |
 | `2026-12-23T20:53:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51014341.json` |
 | `2026-12-23T20:53:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51013153` |
@@ -124,4 +125,3 @@
 | `2026-12-23T06:31:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20public%20data%20file%20snapshot%20published-print%20date-parts%20granularity%20dataset&rows=4` |
 | `2026-12-23T06:30:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=type:journal-article&sample=20&select=published-print` |
 | `2026-12-23T06:29:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=type:journal-article&sample=20&select=published-print,DOI` |
-| `2026-12-23T06:29:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20%E9%87%8D%E5%AE%9A%E5%90%91%20%E8%AF%B7%E6%B1%82%E5%A4%B4%20%E7%A9%BA%E5%93%8D%E5%BA%94%20%E8%B7%A8%E5%9F%9F%20%E5%8F%8D%E7%88%AC` |
