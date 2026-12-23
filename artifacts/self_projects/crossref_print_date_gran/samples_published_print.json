@@ -37,5 +37,13 @@
   {"src": "r.jina.ai prefix:10.1080 select=published-print rows=4 offset=4 (item1)", "prefix": "10.1080", "doi": null, "date_parts": [2010, 8, 15], "precision": "day"},
   {"src": "r.jina.ai prefix:10.1080 select=published-print rows=4 offset=4 (item2)", "prefix": "10.1080", "doi": null, "date_parts": [2021, 3, 4], "precision": "day"},
   {"src": "r.jina.ai prefix:10.1080 select=published-print rows=4 offset=4 (item3)", "prefix": "10.1080", "doi": null, "date_parts": [1953, 4], "precision": "month"},
-  {"src": "r.jina.ai prefix:10.1080 select=published-print rows=4 offset=4 (item4)", "prefix": "10.1080", "doi": null, "date_parts": [2023, 1, 1], "precision": "day"}
+  {"src": "r.jina.ai prefix:10.1080 select=published-print rows=4 offset=4 (item4)", "prefix": "10.1080", "doi": null, "date_parts": [2023, 1, 1], "precision": "day"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1109 select=published-print rows=4 offset=8 (item1)", "prefix": "10.1109", "doi": null, "date_parts": [2017, 9], "precision": "month"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1109 select=published-print rows=4 offset=8 (item2)", "prefix": "10.1109", "doi": null, "date_parts": [2015, 7], "precision": "month"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1109 select=published-print rows=4 offset=8 (item3)", "prefix": "10.1109", "doi": null, "date_parts": [2007], "precision": "year"},
+  {"src": "md.dhr.wtf(proxy) prefix:10.1109 select=published-print rows=4 offset=8 (item4)", "prefix": "10.1109", "doi": null, "date_parts": [2011, 5], "precision": "month"},
+  {"src": "r.jina.ai prefix:10.1016 select=published-print rows=4 offset=8 (item1)", "prefix": "10.1016", "doi": null, "date_parts": [1954, 11], "precision": "month"},
+  {"src": "r.jina.ai prefix:10.1016 select=published-print rows=4 offset=8 (item2)", "prefix": "10.1016", "doi": null, "date_parts": [1981, 5], "precision": "month"},
+  {"src": "r.jina.ai prefix:10.1016 select=published-print rows=4 offset=8 (item3)", "prefix": "10.1016", "doi": null, "date_parts": [1830, 11], "precision": "month"},
+  {"src": "r.jina.ai prefix:10.1016 select=published-print rows=4 offset=8 (item4)", "prefix": "10.1016", "doi": null, "date_parts": [1959, 6], "precision": "month"}
 ]
