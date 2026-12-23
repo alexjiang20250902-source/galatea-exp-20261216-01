@@ -20,7 +20,7 @@
     "hash8": "5dc565",
     "timestamp_utc": "2026-12-23T00:30:00.000Z",
     "label": "NIST Beacon #2075392 · 5dc565",
-    "fetched_at": 1797985893.9999511
+    "fetched_at": 1797985932.848303
   },
   "web_stats": {
     "total": 2034,
@@ -445,13 +445,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_print_date_gran/project_report.md",
-      "bytes": 8143,
-      "sha256": "4cd7a9e4c64de66cb36dc5f8c5ed661770dcd50a8f3ab00eee6432a1c2d27fe3",
-      "sha256_short": "4cd7a9e4",
+      "bytes": 10572,
+      "sha256": "000d6ea418d2b81c782f123820c30abe8c017b90aa27c164761acbae1c55974f",
+      "sha256_short": "000d6ea4",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-23T08:31:27+08:00",
+      "last_modified_utc8": "2026-12-23T08:31:49+08:00",
       "verification_tier": "L1"
     },
     {

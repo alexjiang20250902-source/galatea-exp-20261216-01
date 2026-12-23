@@ -71,7 +71,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py`](artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py) | 12,195 | `4ab9bb4c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html`](artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html) | 3,336 | `1bbba42a` | Redacted IDs | L2 |
 | [`artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py`](artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py) | 4,320 | `5abe3108` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/crossref_print_date_gran/project_report.md`](artifacts/self_projects/crossref_print_date_gran/project_report.md) | 8,143 | `4cd7a9e4` | Redacted IDs | L1 |
+| [`artifacts/self_projects/crossref_print_date_gran/project_report.md`](artifacts/self_projects/crossref_print_date_gran/project_report.md) | 10,572 | `000d6ea4` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_print_date_gran/samples_published_print.json`](artifacts/self_projects/crossref_print_date_gran/samples_published_print.json) | 6,550 | `750e84eb` | Yes (byte-exact) | L2 |
 | [`artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md`](artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md) | 13,265 | `bf212b33` | Redacted IDs | L1 |
 | [`artifacts/self_projects/doi_metadata_sanity/check_doi_record.py`](artifacts/self_projects/doi_metadata_sanity/check_doi_record.py) | 10,678 | `4f62adf7` | Yes (byte-exact) | L1 |

@@ -67,13 +67,14 @@ n = 23 条已见原值（20 条代理首 4 条 + 3 条旧笔记 DOI）：
 5. `api.microlink.io` 只回页面元数据不含 JSON 正文 → 不是读数通道（v0.1 里没试过，本轮试后弃）。
 6. **样本仍非随机**：均为 `offset=0` 默认排序首 4 条（无 `sort=` 随机化）。默认序在 10.1108 上已验「rows=4 与 rows=30 前 4 条一致」→ 排序确定，故「每 prefix 取首 4 条」可复算、可复制。
 
-## 五、下一窗口可复算动作（v0.3 更新：第 1 项已完成 2/3）
+## 五、下一窗口可复算动作（v0.4 更新：1~4 项已完成）
 
-1. **扩样本**：✅ 已做 10.1109、10.1016 的 offset=4；**待做：10.1007 offset=4**（本窗两发后即 host_cooldown）。
-   再加一发 10.1080 offset=4（该前缀是混合粒度，最值得追）、10.1108 offset=4（查日精度是否仍 100%）。
-2. **证伪口径**：10.1016 8/8 month 已排除「年代混杂」；10.1109 offset=4 出现 year+absent → 强版本「出版社默认一种粒度」需降级为「主粒度 + 边缘例外」。
-3. **待解混杂**：前缀 ≠ 出版社的唯一键 → 须用 `member=` 或 `publisher=` 维度复核，或取单刊 ISSN 做同一刊内部一致性检查。
-4. **absent 已在 10.1109 offset=4 命中 1 例（item 为 `{}`）**→ 下一步用 `filter=has-full-text:false` 或直接统计 `{}` 出现率，看 absent 是否集中在某前缀。
+1. **扩样本**：✅ 10.1109 / 10.1016 / 10.1007 / 10.1080 的 offset=4 均已做；**待做：10.1108 offset=4**（验 day% 是否仍 100%；
+   10.1080 已升为最混杂前缀，可再打 offset=8 看 day% 收敛到多少）。
+2. **证伪口径**：✅ 10.1016 8/8 month、10.1007 首次见 day、10.1109 见 year+absent → 「出版社默认一种粒度」强版本已弃，
+   现口径 =「前缀有主粒度倾向 + 边缘例外」；显著性读数见 §五ter 第 3 条（p=0.0008 一组）。
+3. **待解混杂**：前缀 ≠ 出版社的唯一键 → 须用 `member=` 或 `publisher=` 维度复核，或取单刊 ISSN 做同一刊内部一致性检查。**仍未做。**
+4. **absent 集中度**：仍只 1/39 → 需专门一发 `filter=has-full-text:false` 或直接统计 `{}` 出现率。**仍未做。**
 5. 不做跨精度日差比较（F4 gate 仍有效）。
 
 ## 五bis、第 3 轮新增回执（offset=4，n: 23 → 31）
@@ -96,9 +97,39 @@ n = 23 条已见原值（20 条代理首 4 条 + 3 条旧笔记 DOI）：
 4. 新直方图（n=31，沙箱 returncode=0）：day 7 (22.6%) / month 21 (67.7%) / year 2 (6.5%) / absent 1 (3.2%) / none 0 / blacklist 0。
    分层：10.1016 n=8 month 8；10.1109 n=9 month 7, year 1, absent 1；10.1108 n=5 day 5；10.1007 n=4 month 4；10.1080 n=4 day1/month2/year1；10.1038 n=1 day1。
 
+## 五ter、第 4 轮新增回执（offset=4，n: 31 → 39）
+
+本窗成功 2 发（随后 `host_cooldown` + `global_window_cap`）：`md.dhr.wtf` 1 发 + `r.jina.ai` 1 发。
+备用通道复测：`api.allorigins.win` → TimeoutError；`api.codetabs.com` → 521；均未通（与上轮一致）。
+
+| # | 调用 | 读到的 4 条 date-parts | 精度 |
+|---|---|---|---|
+| K | `md.dhr.wtf` ∶ prefix 10.1007 rows=4 offset=4 | [1932,12] [2011,6] [2006,12,14] [2022,10] | month×3, **day×1** |
+| L | `r.jina.ai` ∶ prefix 10.1080 rows=4 offset=4 | [2010,8,15] [2021,3,4] [1953,4] [2023,1,1] | **day×3**, month×1 |
+
+### 本轮关键读数
+
+1. **10.1007（Springer）的「全月精度」被证伪**：offset=0 是 4/4 month，offset=4 出现首条 day `[2006,12,14]`
+   → 分层 n=8：month 7, day 1（day%=12%）。「一前缀=一种粒度」的强版本在 4 家前缀上都被打掉
+   （10.1080 / 10.1109 / 10.1007 三家已见混用）。
+2. **10.1080（T&F）是全场最混杂的前缀**：n=8 → day 4 / month 3 / year 1，**三种精度齐全且 day 占一半**；
+   offset=4 的 4 条里 3 条 day（含 `[2023,1,1]`——年份新、日精度，非「老文献才补日」）。
+   → 10.1080 的 day% 从 25% 升到 50%，与 10.1109（0 day）的 Fisher 双侧 p=0.077（边缘、不显著，n 太小）。
+3. **「高 day% 前缀 vs 低 day% 前缀」的差异现在是统计上硬的**：
+   10.1108 5/5 day vs 10.1109 0/8 day（含 absent 1 剔除）→ Fisher 双侧 **p=0.0008**；
+   10.1108 vs 10.1016（0/8）同样 p=0.0008；10.1108 vs 10.1007（1/7）p=0.0047。
+   → 「出版社分层是真实信号而非抽样噪声」有了第一组可复算的显著性读数（注意：n 仍小，p 只作量级参考）。
+4. **10.1016（Elsevier）仍 8/8 month、10.1109 仍 0 day**（9 条中 month 7, year 1, absent 1）——
+   两家是目前「低 day% 阵营」里最稳的两块。
+5. **新全样本直方图（n=39，沙箱 returncode=0）**：day 11 (28.2%) / month 25 (64.1%) / year 2 (5.1%)
+   / absent 1 (2.6%) / none 0 / blacklist 0 / unclassified 0。
+   分层：10.1016 n=8 month 8；10.1007 n=8 month 7 day 1；10.1109 n=9 month 7 year 1 absent 1；
+   10.1080 n=8 day 4 month 3 year 1；10.1108 n=5 day 5；10.1038 n=1 day 1。
+6. **口径提醒**：absent 目前仍只 1/39（2.6%），集中在 10.1109 offset=4 的一条 `{}`；本轮 8 条新样本无 absent。
+
 ## 六、产物清单
 
-- `samples_published_print.json`（23 条原值台账，含 prefix 字段）
-- `granularity_histogram.py`（可复算直方图：全样本 + 按前缀分层 + 分层差）
-- `project_report.md`（本文件，v0.2）
+- `samples_published_print.json`（39 条原值台账，含 prefix 字段）
+- `granularity_histogram.py`（可复算直方图 v0.4：全样本 n=39 + 按前缀分层 + 分层差）
+- `project_report.md`（本文件，v0.4）
 - （grep 触发）本轮回执中 prefix 10.1108 rows=4 与 v0.1 rows=30 前 4 条一致 → 同时验证了 CAS 式回读一致性
