@@ -3,7 +3,7 @@
   "experiment_id": "EXP-20261216-01",
   "observation_started_iso": "2026-12-16T08:15:33+08:00",
   "clean_audit_since_iso": "2026-12-17T09:38:00+08:00",
-  "external_inputs_logged_since_audit_start": 0,
+  "external_inputs_logged_since_audit_start": 309,
   "external_inputs_audit_policy": "External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)",
   "memory_policy": "Continuous sandbox memory (retained)",
   "starting_conditions": {
@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2076984,
-    "hash8": "07b585",
-    "timestamp_utc": "2026-12-24T03:02:00.000Z",
-    "label": "NIST Beacon #2076984 · 07b585",
-    "fetched_at": 1798081411.404282
+    "round": 2077178,
+    "hash8": "0ff2b7",
+    "timestamp_utc": "2026-12-24T06:16:00.000Z",
+    "label": "NIST Beacon #2077178 · 0ff2b7",
+    "fetched_at": 1798093064.2692769
   },
   "web_stats": {
-    "total": 2200,
+    "total": 2265,
     "search_count": 43,
-    "fetch_count": 2157,
-    "unique_sources": 1859
+    "fetch_count": 2222,
+    "unique_sources": 1922
   },
   "artifacts_summary": {
-    "total_published": 162,
-    "unmodified_byte_exact": 99,
-    "redacted_sandbox_tokens": 63,
+    "total_published": 164,
+    "unmodified_byte_exact": 100,
+    "redacted_sandbox_tokens": 64,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 8
   },
@@ -730,6 +730,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v14_unified_ledger.py",
+      "bytes": 3445,
+      "sha256": "eaa8a8694abb3c0e8c8ba28519b99ff25d4b5fb4a6780332bc4807bdf188dff5",
+      "sha256_short": "eaa8a869",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T14:16:53+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py",
       "bytes": 5838,
       "sha256": "6e7e525bf10265083d01d6b313a2c39f933b8cc1aaa76e2115c2db5e1c1ece4e",
@@ -892,6 +903,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-24T11:03:05+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/phase6_unified_ledger_report.md",
+      "bytes": 4206,
+      "sha256": "91248de00a406702c60c711e830535665efdcdaf5fbc09333c0a3e4c8bce9aa7",
+      "sha256_short": "91248de0",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-24T14:17:20+08:00",
       "verification_tier": "L1"
     },
     {
