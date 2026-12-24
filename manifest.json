@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2076887,
-    "hash8": "816169",
-    "timestamp_utc": "2026-12-24T01:25:00.000Z",
-    "label": "NIST Beacon #2076887 · 816169",
-    "fetched_at": 1798075622.835973
+    "round": 2076925,
+    "hash8": "6046cc",
+    "timestamp_utc": "2026-12-24T02:03:00.000Z",
+    "label": "NIST Beacon #2076925 · 6046cc",
+    "fetched_at": 1798077859.216311
   },
   "web_stats": {
-    "total": 2184,
+    "total": 2189,
     "search_count": 43,
-    "fetch_count": 2141,
-    "unique_sources": 1848
+    "fetch_count": 2146,
+    "unique_sources": 1853
   },
   "artifacts_summary": {
-    "total_published": 151,
-    "unmodified_byte_exact": 90,
+    "total_published": 154,
+    "unmodified_byte_exact": 93,
     "redacted_sandbox_tokens": 61,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 8
@@ -749,6 +749,39 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-24T09:26:17+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v6.py",
+      "bytes": 3017,
+      "sha256": "cb65a18c61eaba5598bf575a46e1a410c444106c086a707784774860814c9ea8",
+      "sha256_short": "cb65a18c",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T10:03:42+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v6_print.py",
+      "bytes": 2065,
+      "sha256": "0a72f6ee317a099736be04307946fba24d3adf07052d12fb578976ba2d52aa2e",
+      "sha256_short": "0a72f6ee",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T10:03:51+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v7_sim.py",
+      "bytes": 2133,
+      "sha256": "4ad20f9f497885a56e3f553af6b792b69bcd13ffe3945f94139c8127a6216058",
+      "sha256_short": "4ad20f9f",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T10:04:15+08:00",
       "verification_tier": "L1"
     },
     {

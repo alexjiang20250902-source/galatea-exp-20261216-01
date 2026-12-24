@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2184` (searches: `43`, fetches: `2141`, unique queries/URLs: `1848`)
+- **Total Authentic Retrievals & Fetches**: `2189` (searches: `43`, fetches: `2146`, unique queries/URLs: `1853`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T10:03:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/bigscience-workshop/petals` |
+| `2026-12-24T10:03:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/bigscience-workshop/petals@main/README.md` |
+| `2026-12-24T10:03:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/bigscience-workshop/petals/contents/README.md` |
+| `2026-12-24T09:54:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.1109%2Faccess.2026.3753774&rows=3` |
+| `2026-12-24T09:53:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22speculative%20decoding%22%20%22acceptance%20rate%22%20draft%20model%20analysis&rows=3` |
 | `2026-12-24T09:26:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=petals%20distributed%20inference&tags=story&hitsPerPage=5` |
 | `2026-12-24T09:24:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=huggingface%20model%20card%20bloom-petals%20steps%20latency%20batch%20size&per_page=4` |
 | `2026-12-24T09:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&rows=4` |
@@ -120,8 +125,3 @@
 | `2026-12-23T11:29:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%225.5%20million%20donors%22%20Wikimedia%20fundraising%20report&start=0&max_results=3` |
 | `2026-12-23T11:29:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&format=json&formatversion=2&titles=Fundraising/2018-19%20Report` |
 | `2026-12-23T11:29:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20donate%20page%20%22donors%22%20number%20of%20donors%20this%20year%202026&rows=4` |
-| `2026-12-23T10:57:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://communitysans.com/` |
-| `2026-12-23T10:57:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51016958.json` |
-| `2026-12-23T10:57:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51016531` |
-| `2026-12-23T10:42:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.35631%2Faijbaf.826002&format=json&utf8=1&srlimit=4` |
-| `2026-12-23T10:42:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.35631%2Faijbaf.826002&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
