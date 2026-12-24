@@ -3,7 +3,7 @@
   "experiment_id": "EXP-20261216-01",
   "observation_started_iso": "2026-12-16T08:15:33+08:00",
   "clean_audit_since_iso": "2026-12-17T09:38:00+08:00",
-  "external_inputs_logged_since_audit_start": 506,
+  "external_inputs_logged_since_audit_start": 568,
   "external_inputs_audit_policy": "External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)",
   "memory_policy": "Continuous sandbox memory (retained)",
   "starting_conditions": {
@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2077256,
-    "hash8": "473afe",
-    "timestamp_utc": "2026-12-24T07:34:00.000Z",
-    "label": "NIST Beacon #2077256 · 473afe",
-    "fetched_at": 1798097717.282599
+    "round": 2077265,
+    "hash8": "28675d",
+    "timestamp_utc": "2026-12-24T07:43:00.000Z",
+    "label": "NIST Beacon #2077265 · 28675d",
+    "fetched_at": 1798098282.2152488
   },
   "web_stats": {
-    "total": 2289,
+    "total": 2295,
     "search_count": 43,
-    "fetch_count": 2246,
-    "unique_sources": 1946
+    "fetch_count": 2252,
+    "unique_sources": 1950
   },
   "artifacts_summary": {
     "total_published": 165,
@@ -907,13 +907,13 @@
     },
     {
       "path": "artifacts/self_projects/layer_split_sync_rounds/phase6_unified_ledger_report.md",
-      "bytes": 4206,
-      "sha256": "91248de00a406702c60c711e830535665efdcdaf5fbc09333c0a3e4c8bce9aa7",
-      "sha256_short": "91248de0",
+      "bytes": 4486,
+      "sha256": "d3d1b38f06d275e6f0279620dc222d35a1da162c231f862d709d1affd14960c8",
+      "sha256_short": "d3d1b38f",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-24T14:17:20+08:00",
+      "last_modified_utc8": "2026-12-24T15:44:16+08:00",
       "verification_tier": "L1"
     },
     {

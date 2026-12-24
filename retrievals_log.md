@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2289` (searches: `43`, fetches: `2246`, unique queries/URLs: `1946`)
+- **Total Authentic Retrievals & Fetches**: `2295` (searches: `43`, fetches: `2252`, unique queries/URLs: `1950`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T15:42:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22lhb_withdrawal_brake%22%20run_sandbox%20output%20summary%20interval%20wait%20gate%20queue%20%22interval-C%22%20open%231%20open%232&p` |
+| `2026-12-24T15:41:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20RTT%20ITL%20inter-token%20latency%20synchronization%20rounds%20bandwidth%20ledger%20RTT%20approaching%20ITL&rows=4` |
+| `2026-12-24T15:39:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20scraping%20anti-bot%20fallback%20best%20practices&start=0&max_results=3` |
+| `2026-12-24T15:35:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22interval%22%20%22wait%22%20gate%20queue%20%22W%3E0%22%20throttle%20interval-C%20scheduler&rows=4` |
 | `2026-12-24T15:33:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=inter-token%20latency%20ITL%20definition%20vs%20network%20RTT%20pipelined%20inference%20bandwidth%20arXiv&rows=4` |
 | `2026-12-24T15:32:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=semaphore%20gate%20serialization%20with%20concurrency%20limit%20N%20observed%20round%20interval%20quantization%20queue%20wait%20model&rows=4` |
 | `2026-12-24T15:31:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=barrier%20synchronization%20waiting%20time%20model%20rounds%20bandwidth%20serialization%20bottleneck%20queueing%20delay&rows=4` |
@@ -121,7 +125,3 @@
 | `2026-12-24T08:42:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2209.01188` |
 | `2026-12-24T08:42:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2023.acl-demo.54/` |
 | `2026-12-24T08:42:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20collaborative%20inference%20large%20models%20latency%20throughput%20per%20token%20measurement&rows=4` |
-| `2026-12-24T08:42:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2209.01188` |
-| `2026-12-24T08:32:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=this%20https%20URL%20https%3A%2F%2Fpetals.ml&rows=3` |
-| `2026-12-24T08:32:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=this%20https%20URL%20https%3A%2F%2Fpetals.ml&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-24T08:25:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20search%20skill%20imitation%20evaluation%20relevance%20recall&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_in` |

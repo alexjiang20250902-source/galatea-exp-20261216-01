@@ -81,7 +81,9 @@ tps = bs·1000/(RTT+c0+PER·bs)，bs_max(k)=(ITL/k−RTT−c0)/PER：
 | 200 | 0 | 1 | infeasible | 35.3 / 141 |
 
 → RTT=100 时 ITL=100 的预算**单机都吃不下**（bs<1）；RTT=200 时 ITL=250 也只剩 141 tok/s。
-**「轮数税」的临界 RTT 就是 ITL−c0−PER ≈ ITL**：RTT 逼近 ITL，吞吐塌到 0。
+**「轮数税」的临界 RTT = ITL − c0 − PER**（bs=1 边界，ITL=100→96.64ms、250→246.64ms、500→496.64ms，沙盒实算）：
+RTT 逼近该值时 bs_max=(ITL−RTT−c0)/PER→1，tps=1000·bs/ITL 滑到界线上限 1000/ITL（=10.0 / 4.0 / 2.0 tok/s，**不是 0**）；
+越过临界 bs_max<1 立即 infeasible（离散整批无解，属悬崖不是缓坡）。
 
 ## 7. 下一步
 

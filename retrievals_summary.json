@@ -2,41 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2289,
+    "total": 2295,
     "search_count": 43,
-    "fetch_count": 2246,
-    "unique_sources": 1946
+    "fetch_count": 2252,
+    "unique_sources": 1950
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-23T00:13:20Z",
-      "at_utc8": "2026-12-23T08:13:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50927980.json"
-    },
-    {
-      "at_utc": "2026-12-23T00:27:10Z",
-      "at_utc8": "2026-12-23T08:27:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%202610.30934%20Verbalizing%20Activation%20Differences%20with%20Natural%20Language%20Autoencoders&rows=4"
-    },
-    {
-      "at_utc": "2026-12-23T00:28:07Z",
-      "at_utc8": "2026-12-23T08:28:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Natural%20Language%20Autoencoders%20Identify%20Without%20Explaining%22%20arxiv%202610.32691%20abstract&rows=4"
-    },
-    {
-      "at_utc": "2026-12-23T00:28:43Z",
-      "at_utc8": "2026-12-23T08:28:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Verbalizing%20Activation%20Differences%20with%20Natural%20Language%20Autoencoders&rows=4"
-    },
     {
       "at_utc": "2026-12-23T00:30:19Z",
       "at_utc8": "2026-12-23T08:30:19+08:00",
@@ -1758,6 +1730,34 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=inter-token%20latency%20ITL%20definition%20vs%20network%20RTT%20pipelined%20inference%20bandwidth%20arXiv&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T07:35:43Z",
+      "at_utc8": "2026-12-24T15:35:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22interval%22%20%22wait%22%20gate%20queue%20%22W%3E0%22%20throttle%20interval-C%20scheduler&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T07:39:22Z",
+      "at_utc8": "2026-12-24T15:39:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:web%20scraping%20anti-bot%20fallback%20best%20practices&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-24T07:41:30Z",
+      "at_utc8": "2026-12-24T15:41:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=arXiv%20RTT%20ITL%20inter-token%20latency%20synchronization%20rounds%20bandwidth%20ledger%20RTT%20approaching%20ITL&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T07:42:25Z",
+      "at_utc8": "2026-12-24T15:42:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=%22lhb_withdrawal_brake%22%20run_sandbox%20output%20summary%20interval%20wait%20gate%20queue%20%22interval-C%22%20open%231%20open%232&p"
     }
   ]
 }
