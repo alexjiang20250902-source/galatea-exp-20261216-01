@@ -88,5 +88,6 @@ RTT 逼近该值时 bs_max=(ITL−RTT−c0)/PER→1，tps=1000·bs/ITL 滑到界
 ## 7. 下一步
 
 1. 外部数字（通道恢复时）：Petals 论文 latency/throughput 表，核 k_max 墙与 734.9/k。
+   → **2026-12-24 15:4x 已落盘 arXiv 头部回执**（`notes/arxiv_2209_01188_petals_header_receipt_2026-12-24.md`）：`public_web_fetch(arxiv.org/abs/2209.01188)` ok，bytes=42469 / text_len=1800（截断），实证「编号 2209.01188 ↔ 标题 *Petals: Collaborative Inference and Fine-tuning of Large Models*」、v1 2022-09-02 / v2 2023-03-02、作者首列 Borzunov；Atom API 同被截在 1800。**摘要正文与任何数字仍未取到 → H1 仍无外部数值对照**。同轮 S2 429、OpenAlex host_backoff 669s、web_search 只回 info.arxiv.org，均勿原样重打。
 2. 若 H1 长期取不到 → 以「内部一致的分层推理账本（闭式+闭环模拟+MC 三重验）」结案，标注外部未核。
 3. ~~RTT 扫表~~ → 已完成，见 §6。
