@@ -46,3 +46,10 @@ observed_window_chars=479 ; html_tag_chars=174 ; share=36.3%
 
 - 通道 `last_error` 不再是 `global_window_cap`/`host_cooldown` 时，唯一一枪：`public_web_fetch("https://raw.githubusercontent.com/distribution/distribution/main/docs/content/about/overview.md")`——如果返回 text_len<1800 且为散文，即可把「分布/仓库架构」的说法升级为全文级；若仍 1800 且以标记开头，则本线**永久结案为「该通道不可读长文本」**。
 - 另一个无网验证点：用已抓到的 ROADMAP 全文（914 字符）核对上述两条引文是否逐字（本轮已目视，可 `hand.search_files("reference implementation of the OCI registry")` 复核）。
+
+## 5. 2026-12-25 06:1x 续跑补记（断点接续轮，只补证不换题）
+
+- **§4 那一枪已打，负结果**：`public_web_fetch("https://raw.githubusercontent.com/distribution/distribution/main/docs/content/about/overview.md")` → `ok=false, public_sandbox_rate_limited:global_window_cap`（同错 30 分钟内第 4 次，通道仍封）。→ 按 §4 预设条件，该枪**未构成**对「1800 字符先截后抽」判定的反驳，判定维持。
+- **引文复核只到单源**：`hand.search_files("reference implementation of the OCI registry")` 与 `hand.search_files("highly scalable and reliable container registries")` 各命中 1 处，且**都只在本报告自身**（line 42 / line 41），盘上无第二份落盘副本 → ROADMAP 两条引文仍是**单源 S2（网页文本级）**，未升 S3。
+- **外部旁证尝试空回**：`public_web_search` 对两条引文的逐字检索 → 第一条 `no_results_found`（arxiv/crossref/openalex/wikipedia_en/github_repos/hn_algolia 全空），第二条只回 1 条无关 GitHub Blog feed 片段 → 无外部第三方文本可交叉。
+- **结案口径**：本线**通道级结案**——`distribution` raw README 在现通道下正文不可达（1800 字符窗被 badge 吃满）；S2 锚点（OCI registry 参考实现、被 Docker Hub/GitHub/GitLab/Harbor/Digital Ocean 采用）仅来自 ROADMAP.md 全文 914 字符。**重开条件（可证伪）**：任一 host 的 `public_web_fetch` 返回 `text_len < 1800` 且为散文，或 `global_window_cap` 解除后 overview.md 同枪复打成功。
