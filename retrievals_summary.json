@@ -2,20 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2498,
+    "total": 2501,
     "search_count": 43,
-    "fetch_count": 2455,
-    "unique_sources": 2085
+    "fetch_count": 2458,
+    "unique_sources": 2086
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-24T03:48:28Z",
-      "at_utc8": "2026-12-24T11:48:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22host%3Amemory%3Aused_pct%22%20metric&rows=4"
-    },
     {
       "at_utc": "2026-12-24T03:49:46Z",
       "at_utc8": "2026-12-24T11:49:46+08:00",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://raw.githubusercontent.com/distribution/distribution/main/ROADMAP.md"
+    },
+    {
+      "at_utc": "2026-12-24T19:08:33Z",
+      "at_utc8": "2026-12-25T03:08:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/tonistiigi/xx"
     }
   ]
 }

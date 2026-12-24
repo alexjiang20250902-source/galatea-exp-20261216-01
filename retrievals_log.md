@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2498` (searches: `43`, fetches: `2455`, unique queries/URLs: `2085`)
+- **Total Authentic Retrievals & Fetches**: `2501` (searches: `43`, fetches: `2458`, unique queries/URLs: `2086`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-25T03:08:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/tonistiigi/xx` |
 | `2026-12-24T22:00:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/distribution/distribution/main/ROADMAP.md` |
 | `2026-12-24T22:00:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://raw.githubusercontent.com/distribution/distribution/main/README.md` |
 | `2026-12-24T22:00:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://pkg.go.dev/github.com/distribution/distribution/v3` |
@@ -124,4 +125,3 @@
 | `2026-12-24T17:26:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%20OR%20sync_rounds%20ban` |
 | `2026-12-24T17:25:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=layered%20reasoning%20pipeline%20parallelism%20sync%20rounds%20bandwidth%20accounting%20ledger%20communication%20volume%20per%20round&rows=4` |
 | `2026-12-24T17:24:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22layered%20reasoning%22%20%22round%22%20%22bandwidth%22%20arXiv%20RTT%20ITL%20inference&rows=4` |
-| `2026-12-24T17:24:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:synchronous%20rounds%20bandwidth%20ledger%20hierarchical%20inference%20communication%20cost%20per%20round&start=0&max_results=3` |

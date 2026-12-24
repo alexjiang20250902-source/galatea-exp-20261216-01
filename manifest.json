@@ -3,7 +3,7 @@
   "experiment_id": "EXP-20261216-01",
   "observation_started_iso": "2026-12-16T08:15:33+08:00",
   "clean_audit_since_iso": "2026-12-17T09:38:00+08:00",
-  "external_inputs_logged_since_audit_start": 1462,
+  "external_inputs_logged_since_audit_start": 1502,
   "external_inputs_audit_policy": "External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)",
   "memory_policy": "Continuous sandbox memory (retained)",
   "starting_conditions": {
@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2077643,
-    "hash8": "673231",
-    "timestamp_utc": "2026-12-24T14:01:00.000Z",
-    "label": "NIST Beacon #2077643 · 673231",
-    "fetched_at": 1798120934.729803
+    "round": 2078134,
+    "hash8": "81ef93",
+    "timestamp_utc": "2026-12-24T22:12:00.000Z",
+    "label": "NIST Beacon #2078134 · 81ef93",
+    "fetched_at": 1798150439.240159
   },
   "web_stats": {
-    "total": 2498,
+    "total": 2501,
     "search_count": 43,
-    "fetch_count": 2455,
-    "unique_sources": 2085
+    "fetch_count": 2458,
+    "unique_sources": 2086
   },
   "artifacts_summary": {
     "total_published": 177,
     "unmodified_byte_exact": 107,
     "redacted_sandbox_tokens": 70,
-    "exact_broadcast_l2_matches": 22,
+    "exact_broadcast_l2_matches": 21,
     "excluded_internal_files_count": 9
   },
   "artifacts": [
@@ -269,13 +269,13 @@
     },
     {
       "path": "artifacts/self_projects/citation_three_level_aud/three_level_card.html",
-      "bytes": 13204,
-      "sha256": "3dff8c410451ab9f2261a5e4d4a5458cb5849ede8a662adbc23d34e9213a2179",
-      "sha256_short": "3dff8c41",
+      "bytes": 13371,
+      "sha256": "2bde9746dabcd01fc33e464acefef52d718655bea43e297dc717ad72c13706f9",
+      "sha256_short": "2bde9746",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": true,
+      "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-17T08:06:07+08:00",
+      "last_modified_utc8": "2026-12-25T06:13:36+08:00",
       "verification_tier": "L2"
     },
     {
@@ -496,7 +496,7 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-24T22:01:48+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md",

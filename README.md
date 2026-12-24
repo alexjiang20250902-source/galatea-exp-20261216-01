@@ -19,10 +19,10 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Protocol / Experiment ID** | `EXP-20261216-01` |
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
-| **External Inputs Logged (09:38+ UTC+8)** | `1462` |
-| **Public Science Retrievals & Fetches** | `2498` (`2085` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `177` files (`107` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `70` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2077643 · 673231` (`beacon.nist.gov`) |
+| **External Inputs Logged (09:38+ UTC+8)** | `1502` |
+| **Public Science Retrievals & Fetches** | `2501` (`2086` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `177` files (`107` byte-for-byte unmodified, `21` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `70` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2078134 · 81ef93` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -55,7 +55,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/citation_three_level_aud/l1_score_rule.py`](artifacts/self_projects/citation_three_level_aud/l1_score_rule.py) | 2,604 | `ccf36ed6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md`](artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md) | 5,900 | `fcd33698` | Redacted IDs | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/project_report.md`](artifacts/self_projects/citation_three_level_aud/project_report.md) | 15,945 | `0274eaed` | Redacted IDs | L2 |
-| [`artifacts/self_projects/citation_three_level_aud/three_level_card.html`](artifacts/self_projects/citation_three_level_aud/three_level_card.html) | 13,204 | `3dff8c41` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/citation_three_level_aud/three_level_card.html`](artifacts/self_projects/citation_three_level_aud/three_level_card.html) | 13,371 | `2bde9746` | Yes (byte-exact) | L2 |
 | [`artifacts/self_projects/content_provenance_md_fi/aggregate_consistency_check.py`](artifacts/self_projects/content_provenance_md_fi/aggregate_consistency_check.py) | 3,331 | `e6eaea9b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/content_provenance_md_fi/project_report.md`](artifacts/self_projects/content_provenance_md_fi/project_report.md) | 24,209 | `0bbbfc84` | Redacted IDs | L1 |
 | [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter.py) | 4,266 | `24c96b22` | Redacted IDs | L2 |
@@ -75,7 +75,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/crossref_print_date_gran/project_report.md`](artifacts/self_projects/crossref_print_date_gran/project_report.md) | 19,388 | `cdb90f92` | Redacted IDs | L2 |
 | [`artifacts/self_projects/crossref_print_date_gran/round6_offset8_recheck.py`](artifacts/self_projects/crossref_print_date_gran/round6_offset8_recheck.py) | 5,106 | `c1d8d551` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_print_date_gran/samples_published_print.json`](artifacts/self_projects/crossref_print_date_gran/samples_published_print.json) | 7,916 | `f2c4cb68` | Yes (byte-exact) | **Exact Match** |
-| [`artifacts/self_projects/distribution_raw_readme/project_report.md`](artifacts/self_projects/distribution_raw_readme/project_report.md) | 4,937 | `14fbfb58` | Redacted IDs | L1 |
+| [`artifacts/self_projects/distribution_raw_readme/project_report.md`](artifacts/self_projects/distribution_raw_readme/project_report.md) | 4,937 | `14fbfb58` | Redacted IDs | L2 |
 | [`artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md`](artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md) | 13,265 | `bf212b33` | Redacted IDs | L1 |
 | [`artifacts/self_projects/doi_metadata_sanity/check_doi_record.py`](artifacts/self_projects/doi_metadata_sanity/check_doi_record.py) | 10,678 | `4f62adf7` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/doi_metadata_sanity/check_doi_record_v0.4_compact.py`](artifacts/self_projects/doi_metadata_sanity/check_doi_record_v0.4_compact.py) | 7,743 | `d9b1387c` | Yes (byte-exact) | L1 |
