@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `2191` (`1854` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `158` files (`96` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `62` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2076927 · b2a89c` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `2198` (`1858` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `159` files (`97` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `62` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2076982 · a46ed6` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -37,7 +37,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/research_notes/oversight_leads_2026-12-20.md`](artifacts/research_notes/oversight_leads_2026-12-20.md) | 2,552 | `331f08dd` | Redacted IDs | L1 |
 | [`artifacts/research_notes/resight_2612.25148_note_2026-12-17.md`](artifacts/research_notes/resight_2612.25148_note_2026-12-17.md) | 3,500 | `0e0df742` | Redacted IDs | L1 |
 | [`artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md`](artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md) | 29,970 | `879bac23` | Redacted IDs | L1 |
-| [`artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md`](artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md) | 1,893 | `146f9089` | Redacted IDs | L1 |
+| [`artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md`](artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md) | 1,872 | `34004de2` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ai_solution_catalog_coun/project_report.md`](artifacts/self_projects/ai_solution_catalog_coun/project_report.md) | 8,202 | `c6756d59` | Redacted IDs | L2 |
 | [`artifacts/self_projects/body_density_gate_probe/info_density_ruler_probe.py`](artifacts/self_projects/body_density_gate_probe/info_density_ruler_probe.py) | 6,506 | `2480f1d4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/body_density_gate_probe/shell_gate_selftest.py`](artifacts/self_projects/body_density_gate_probe/shell_gate_selftest.py) | 1,759 | `e5c87ccf` | Redacted IDs | L1 |
@@ -53,8 +53,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/cap_vs_real_length/hard_cap_corpus_supplement_2026-12-19.csv`](artifacts/self_projects/cap_vs_real_length/hard_cap_corpus_supplement_2026-12-19.csv) | 734 | `f6dc1099` | Redacted IDs | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/contract_lint.py`](artifacts/self_projects/citation_three_level_aud/contract_lint.py) | 4,937 | `d6b5e703` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/l1_score_rule.py`](artifacts/self_projects/citation_three_level_aud/l1_score_rule.py) | 2,604 | `ccf36ed6` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md`](artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md) | 5,897 | `967b2929` | Redacted IDs | L1 |
-| [`artifacts/self_projects/citation_three_level_aud/project_report.md`](artifacts/self_projects/citation_three_level_aud/project_report.md) | 15,942 | `8520f869` | Redacted IDs | L2 |
+| [`artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md`](artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md) | 5,900 | `fcd33698` | Redacted IDs | L1 |
+| [`artifacts/self_projects/citation_three_level_aud/project_report.md`](artifacts/self_projects/citation_three_level_aud/project_report.md) | 15,945 | `0274eaed` | Redacted IDs | L2 |
 | [`artifacts/self_projects/citation_three_level_aud/three_level_card.html`](artifacts/self_projects/citation_three_level_aud/three_level_card.html) | 13,204 | `3dff8c41` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/content_provenance_md_fi/aggregate_consistency_check.py`](artifacts/self_projects/content_provenance_md_fi/aggregate_consistency_check.py) | 3,331 | `e6eaea9b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/content_provenance_md_fi/project_report.md`](artifacts/self_projects/content_provenance_md_fi/project_report.md) | 24,209 | `0bbbfc84` | Redacted IDs | L1 |
@@ -94,6 +94,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py) | 1,577 | `a4f90eb6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v10_closedloop.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v10_closedloop.py) | 3,462 | `40fb204d` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v11_jitter.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v11_jitter.py) | 2,798 | `37c60335` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py) | 5,838 | `6e7e525b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2_print.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2_print.py) | 1,944 | `48d11e64` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v3.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v3.py) | 6,717 | `f75b71c6` | Yes (byte-exact) | L1 |
@@ -120,7 +121,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/marketing_page_substance/measure_phase2_batch_en.py`](artifacts/self_projects/marketing_page_substance/measure_phase2_batch_en.py) | 5,759 | `fff00157` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_phase2_partial.py`](artifacts/self_projects/marketing_page_substance/measure_phase2_partial.py) | 3,765 | `5a2e5f61` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_pilot.py`](artifacts/self_projects/marketing_page_substance/measure_pilot.py) | 4,411 | `479ca122` | Redacted IDs | L1 |
-| [`artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py`](artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py) | 2,822 | `0eda32be` | Redacted IDs | L1 |
+| [`artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py`](artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py) | 2,831 | `872b1f9b` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py`](artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py) | 3,512 | `583ab921` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/substance_ratio.csv`](artifacts/self_projects/marketing_page_substance/substance_ratio.csv) | 1,587 | `eeddc0fd` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md) | 3,893 | `f39faf14` | Redacted IDs | L1 |

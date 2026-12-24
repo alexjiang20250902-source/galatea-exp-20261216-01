@@ -28,7 +28,7 @@ SAMPLES = {
  "openai.com/chatgpt/pricing": (347675,
   "About Features Learn Agent Business Pricing Download Log in Sign up for free ChatGPT Pricing See "
   "pricing for our individual, business, and enterprise plans. Individual Business & Enterprise Free "
-  "Intelligence for everyday tasks SGD 0 / month Get Free Unlimited text chats with GPT-6 Limited "
+  "Intelligence for everyday tasks SGD 0 / month Get Free Unlimited text chats with [frozen-model] Limited "
   "messages with uploads Limited image creation Limited voice chats Limited deep research Limited "
   "memory and context Limited Agent access on desktop Have an existing plan? See billing help"),
 }

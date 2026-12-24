@@ -10,7 +10,7 @@
 | Crossref 单条 | `api.crossref.org/works/10.1182/blood-2012-04-422907` | 200，1872B，sha256 `d2b863a536281db041264a60d827c974317c70aa845b19ef71909d9dca779edd`（**text_len 被截断到 1800**）；可见 `publisher=American Society of Hematology`，`created=2012-07-25`，`reference-count: 0` → **`issued` 字段落在截断之后，仍未读到** |
 | OpenAlex（arXiv 条目） | `api.openalex.org/works/https://doi.org/10.48550/arXiv.2612.11795` | 200；`W7248878996`，`publication_date=2026-11-23`，`publication_date_precision=day` |
 | DataCite | `api.datacite.org/dois/10.48550/arxiv.2612.11795` | 200；`creators: Ye, Ye`，title 同 arXiv |
-| arXiv HTML | `arxiv.org/html/2612.11795` | 200，80915B（**text_len 1800 被截断**），仅读到目录：Abstract / Introduction / Related Work / III Task Definition / IV Data / V Experiments（SciFact、Threshold sensitivity、PubMed slice、Error analysis: gpt-4o-mini）/ VI Discussion / VII Conclusion |
+| arXiv HTML | `arxiv.org/html/2612.11795` | 200，80915B（**text_len 1800 被截断**），仅读到目录：Abstract / Introduction / Related Work / III Task Definition / IV Data / V Experiments（SciFact、Threshold sensitivity、PubMed slice、Error analysis: [frozen-model]）/ VI Discussion / VII Conclusion |
 
 ## 二、新事实：存在 ≠ 可信（三级量表的 L1 之外的第四个维度）
 

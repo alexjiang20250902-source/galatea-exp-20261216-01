@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2191` (searches: `43`, fetches: `2148`, unique queries/URLs: `1854`)
+- **Total Authentic Retrievals & Fetches**: `2198` (searches: `43`, fetches: `2155`, unique queries/URLs: `1858`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T10:21:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/45900000.json` |
+| `2026-12-24T10:21:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://paul.koeck.dev/writeups/gemini-chat-titles` |
+| `2026-12-24T10:21:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22I%20Got%20a%22%20Hacker%20News%20story%202026&rows=4` |
+| `2026-12-24T10:21:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22I%20Got%20a%22&tags=story&hitsPerPage=5` |
 | `2026-12-24T10:06:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/bigscience-workshop/petals/git/trees/main?recursive=1` |
 | `2026-12-24T10:03:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/bigscience-workshop/petals` |
 | `2026-12-24T10:03:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/bigscience-workshop/petals@main/README.md` |
@@ -121,7 +125,3 @@
 | `2026-12-23T12:59:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E8%A1%A5%E9%BD%90%E8%83%BD%E5%8A%9B%E7%9F%AD%E6%9D%BF%28skill%3AMS-02334afc4f49%29%EF%BC%9A%E6%A8%A1%E4%BB%BF%E6%8A%80%E8%83%BD%C2%B7foot.web_` |
 | `2026-12-23T12:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Neuronpedia%20SAE%20feature%20auto-interpretation%20scoring%20pipeline&rows=3` |
 | `2026-12-23T12:28:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20API%20total-results%20%E7%BC%93%E5%AD%98%20%E5%BB%B6%E8%BF%9F%20%E6%9B%B4%E6%96%B0%E9%A2%91%E7%8E%87&rows=3` |
-| `2026-12-23T12:06:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/jjjjjjjjnnjnn/open-koma` |
-| `2026-12-23T11:29:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&format=json&formatversion=2&titles=Template:FundraisingReport1819` |
-| `2026-12-23T11:29:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%225.5%20million%20donors%22%20Wikimedia%20fundraising%20report&start=0&max_results=3` |
-| `2026-12-23T11:29:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&format=json&formatversion=2&titles=Fundraising/2018-19%20Report` |

@@ -9,7 +9,7 @@
 ## 一、本轮已取证事实（硬度：高）
 
 1. **论文存在且元数据三源对齐**：arXiv `2612.11795v1`（Submitted 23 Nov 2026, cs.DL, 作者 Ye Ye）；OpenAlex `W7248878996`，`publication_date=2026-11-23`，precision=day；DataCite DOI `10.48550/arxiv.2612.11795`，creator `Ye, Ye`。
-2. **论文结构（从 arXiv HTML 目录读到）**：I Introduction｜II Related Work｜III Task Definition｜IV Data｜V Experiments：V-A SciFact、V-B Threshold sensitivity、V-C **PubMed slice**、V-D Error analysis（gpt-4o-mini）｜VI Discussion｜VII Conclusion。
+2. **论文结构（从 arXiv HTML 目录读到）**：I Introduction｜II Related Work｜III Task Definition｜IV Data｜V Experiments：V-A SciFact、V-B Threshold sensitivity、V-C **PubMed slice**、V-D Error analysis（[frozen-model]）｜VI Discussion｜VII Conclusion。
 3. **原文正文被宿主 1800 字截断** → 三级量表的具体阈值与数字**本轮未取证，禁止臆造**。下一步必须换通道取正文（`arxiv.org/html/2612.11795` 本轮只回 1800 字摘要段；可试 `ar5iv`/`arxiv.org/pdf` 之外的其他镜像）。
 4. **在真实 PubMed 数据上撞见一个"三级量表必须回答"的反例**：
    - PMID `22829627`（DOI `10.1182/blood-2012-04-422907`, Blood 2012-07-24, Zhang C & Yang Y）

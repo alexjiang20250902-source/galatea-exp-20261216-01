@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2076927,
-    "hash8": "b2a89c",
-    "timestamp_utc": "2026-12-24T02:05:00.000Z",
-    "label": "NIST Beacon #2076927 · b2a89c",
-    "fetched_at": 1798078022.490749
+    "round": 2076982,
+    "hash8": "a46ed6",
+    "timestamp_utc": "2026-12-24T03:00:00.000Z",
+    "label": "NIST Beacon #2076982 · a46ed6",
+    "fetched_at": 1798081320.853832
   },
   "web_stats": {
-    "total": 2191,
+    "total": 2198,
     "search_count": 43,
-    "fetch_count": 2148,
-    "unique_sources": 1854
+    "fetch_count": 2155,
+    "unique_sources": 1858
   },
   "artifacts_summary": {
-    "total_published": 158,
-    "unmodified_byte_exact": 96,
+    "total_published": 159,
+    "unmodified_byte_exact": 97,
     "redacted_sandbox_tokens": 62,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 8
@@ -71,9 +71,9 @@
     },
     {
       "path": "artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md",
-      "bytes": 1893,
-      "sha256": "146f9089bf9f879fbbe6a851d46c9dfb4f8973d858f0b1484055ce862d823d22",
-      "sha256_short": "146f9089",
+      "bytes": 1872,
+      "sha256": "34004de2ab03045610cb6c0479ca289ae968ac5042beb10e327e33773e2b941e",
+      "sha256_short": "34004de2",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
@@ -247,9 +247,9 @@
     },
     {
       "path": "artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md",
-      "bytes": 5897,
-      "sha256": "967b292935192dd9bc35145873d9e7903292fa7029c872b71aa23425fca3b35a",
-      "sha256_short": "967b2929",
+      "bytes": 5900,
+      "sha256": "fcd33698a7fe0f4bd3474ab22ad040c2b8bbd0ab479c48840f0ad80858032631",
+      "sha256_short": "fcd33698",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
@@ -258,9 +258,9 @@
     },
     {
       "path": "artifacts/self_projects/citation_three_level_aud/project_report.md",
-      "bytes": 15942,
-      "sha256": "8520f8699e309b99e65a5fe88bf4b65c366d7445bd6686d1c765fa25b7eacea1",
-      "sha256_short": "8520f869",
+      "bytes": 15945,
+      "sha256": "0274eaed27052134f55a5da7fa48559c7d45d10a8d4ea466096e3f58b8aee5f3",
+      "sha256_short": "0274eaed",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
@@ -697,6 +697,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v11_jitter.py",
+      "bytes": 2798,
+      "sha256": "37c6033592d40f16eaf7948b0d696ff1dd0c62b16170bfeced6b6ebb1f512d77",
+      "sha256_short": "37c60335",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T11:01:36+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py",
       "bytes": 5838,
       "sha256": "6e7e525bf10265083d01d6b313a2c39f933b8cc1aaa76e2115c2db5e1c1ece4e",
@@ -984,9 +995,9 @@
     },
     {
       "path": "artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py",
-      "bytes": 2822,
-      "sha256": "0eda32be47588c6215b17c9ddfa0aac425d7b6672a969a22dcad538d85fc5d67",
-      "sha256_short": "0eda32be",
+      "bytes": 2831,
+      "sha256": "872b1f9bb02b3a628d6c41a3391face473014df34b44eff7ccbce2facdeee4db",
+      "sha256_short": "872b1f9b",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
