@@ -1,10 +1,19 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2162` (searches: `43`, fetches: `2119`, unique queries/URLs: `1827`)
+- **Total Authentic Retrievals & Fetches**: `2169` (searches: `43`, fetches: `2126`, unique queries/URLs: `1834`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T08:43:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2209.01188v2` |
+| `2026-12-24T08:43:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20pipeline%20parallelism%20volunteer%20network%20inference%20latency%20RTT%20batches&rows=4` |
+| `2026-12-24T08:42:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2209.01188` |
+| `2026-12-24T08:42:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2023.acl-demo.54/` |
+| `2026-12-24T08:42:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20collaborative%20inference%20large%20models%20latency%20throughput%20per%20token%20measurement&rows=4` |
+| `2026-12-24T08:42:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2209.01188` |
+| `2026-12-24T08:32:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=this%20https%20URL%20https%3A%2F%2Fpetals.ml&rows=3` |
+| `2026-12-24T08:32:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=this%20https%20URL%20https%3A%2F%2Fpetals.ml&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-24T08:25:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20search%20skill%20imitation%20evaluation%20relevance%20recall&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_in` |
 | `2026-12-24T08:02:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=layered%20transformer%20inference%20pipeline%20parallelism%20latency%20per%20token%20rounds%20bandwidth%20overhead&per_page=4` |
 | `2026-12-24T08:02:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Petals%202209.01188%20arXiv%20collaborative%20inference%20latency%20throughput%20blockchain&per-page=4&select=id,display_name,publication_year` |
 | `2026-12-24T08:01:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%3A%20Collaborative%20Inference%20and%20Fine-tuning%20of%20Large%20Models%202209.01188%20latency%20bandwidth&rows=4` |
@@ -116,12 +125,3 @@
 | `2026-12-23T10:02:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=unjs%20ungh%20GitHub%20API%20proxy%20ungh.cc&rows=4` |
 | `2026-12-23T09:58:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/Eginn-33/DuoInput@main` |
 | `2026-12-23T09:58:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://ungh.cc/repos/Eginn-33/DuoInput/files/main` |
-| `2026-12-23T09:57:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Eginn-33/DuoInput/contents` |
-| `2026-12-23T09:57:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=DuoInput%20%E8%B7%A8%E5%B9%B3%E5%8F%B0%20%E9%94%AE%E9%BC%A0%E5%85%B1%E4%BA%AB%20GitHub%20C%23%20Swift&rows=4` |
-| `2026-12-23T09:53:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Eginn-33/DuoInput/languages` |
-| `2026-12-23T09:39:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Eginn-33/DuoInput/main/README.md` |
-| `2026-12-23T09:39:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Eginn-33/DuoInput` |
-| `2026-12-23T09:39:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50991571.json` |
-| `2026-12-23T09:39:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50991571` |
-| `2026-12-23T09:25:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%226a724858f7db25%22%20webflow%20cdn&format=json&utf8=1&srlimit=5` |
-| `2026-12-23T09:25:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%226a724858f7db25%22%20webflow%20cdn&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
