@@ -2,258 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2443,
+    "total": 2483,
     "search_count": 43,
-    "fetch_count": 2400,
-    "unique_sources": 2042
+    "fetch_count": 2440,
+    "unique_sources": 2072
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-23T23:01:15Z",
-      "at_utc8": "2026-12-24T07:01:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=CRC%20append-only%20log%20verification%20failure%20receipt%20mismatch%20case%20study&rows=4"
-    },
-    {
-      "at_utc": "2026-12-23T23:06:08Z",
-      "at_utc8": "2026-12-24T07:06:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=AI%20peer%20review%20assistant%20deployed%20journal%20evaluation%20study&rows=3"
-    },
-    {
-      "at_utc": "2026-12-23T23:24:20Z",
-      "at_utc8": "2026-12-24T07:24:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50936130.json"
-    },
-    {
-      "at_utc": "2026-12-23T23:24:32Z",
-      "at_utc8": "2026-12-24T07:24:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.hackerwebapp.com/item/50951469"
-    },
-    {
-      "at_utc": "2026-12-23T23:28:01Z",
-      "at_utc8": "2026-12-24T07:28:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4%26offset%3D8"
-    },
-    {
-      "at_utc": "2026-12-23T23:28:08Z",
-      "at_utc8": "2026-12-24T07:28:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1016&select=published-print&rows=4&offset=8"
-    },
-    {
-      "at_utc": "2026-12-24T00:01:56Z",
-      "at_utc8": "2026-12-24T08:01:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Petals%3A%20Collaborative%20Inference%20and%20Fine-tuning%20of%20Large%20Models%202209.01188%20latency%20bandwidth&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T00:02:02Z",
-      "at_utc8": "2026-12-24T08:02:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Petals%202209.01188%20arXiv%20collaborative%20inference%20latency%20throughput%20blockchain&per-page=4&select=id,display_name,publication_year"
-    },
-    {
-      "at_utc": "2026-12-24T00:02:04Z",
-      "at_utc8": "2026-12-24T08:02:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=layered%20transformer%20inference%20pipeline%20parallelism%20latency%20per%20token%20rounds%20bandwidth%20overhead&per_page=4"
-    },
-    {
-      "at_utc": "2026-12-24T00:25:50Z",
-      "at_utc8": "2026-12-24T08:25:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=web%20search%20skill%20imitation%20evaluation%20relevance%20recall&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_in"
-    },
-    {
-      "at_utc": "2026-12-24T00:32:40Z",
-      "at_utc8": "2026-12-24T08:32:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=this%20https%20URL%20https%3A%2F%2Fpetals.ml&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-24T00:32:44Z",
-      "at_utc8": "2026-12-24T08:32:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=this%20https%20URL%20https%3A%2F%2Fpetals.ml&rows=3"
-    },
-    {
-      "at_utc": "2026-12-24T00:42:00Z",
-      "at_utc8": "2026-12-24T08:42:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/2209.01188"
-    },
-    {
-      "at_utc": "2026-12-24T00:42:08Z",
-      "at_utc8": "2026-12-24T08:42:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Petals%20collaborative%20inference%20large%20models%20latency%20throughput%20per%20token%20measurement&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T00:42:10Z",
-      "at_utc8": "2026-12-24T08:42:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://aclanthology.org/2023.acl-demo.54/"
-    },
-    {
-      "at_utc": "2026-12-24T00:42:15Z",
-      "at_utc8": "2026-12-24T08:42:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?id_list=2209.01188"
-    },
-    {
-      "at_utc": "2026-12-24T00:43:24Z",
-      "at_utc8": "2026-12-24T08:43:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Petals%20pipeline%20parallelism%20volunteer%20network%20inference%20latency%20RTT%20batches&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T00:43:27Z",
-      "at_utc8": "2026-12-24T08:43:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/html/2209.01188v2"
-    },
-    {
-      "at_utc": "2026-12-24T00:43:32Z",
-      "at_utc8": "2026-12-24T08:43:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://arxiv.org/html/2209.01188v2"
-    },
-    {
-      "at_utc": "2026-12-24T00:43:50Z",
-      "at_utc8": "2026-12-24T08:43:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/doi:10.18653/v1/2023.acl-demo.54"
-    },
-    {
-      "at_utc": "2026-12-24T00:44:42Z",
-      "at_utc8": "2026-12-24T08:44:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/bigscience-workshop/petals"
-    },
-    {
-      "at_utc": "2026-12-24T00:44:45Z",
-      "at_utc8": "2026-12-24T08:44:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/bigscience-workshop/petals/main/README.md"
-    },
-    {
-      "at_utc": "2026-12-24T00:44:49Z",
-      "at_utc8": "2026-12-24T08:44:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://lite.duckduckgo.com/lite/?q=petals+llama+65B+%22tokens+per+second%22+benchmark+offloading+10x"
-    },
-    {
-      "at_utc": "2026-12-24T00:44:54Z",
-      "at_utc8": "2026-12-24T08:44:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/search?query=petals%20llm%20home&hitsPerPage=3&tags=story"
-    },
-    {
-      "at_utc": "2026-12-24T01:22:53Z",
-      "at_utc8": "2026-12-24T09:22:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Petals%20collaborative%20inference%20latency%20tokens%20per%20second%20blockchain%20swarm&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T01:22:58Z",
-      "at_utc8": "2026-12-24T09:22:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=bigscience-workshop%20petals%20distributed%20inference%20throughput%20latency%20measurement&per-page=4&select=id,display_name,publication_year"
-    },
-    {
-      "at_utc": "2026-12-24T01:24:02Z",
-      "at_utc8": "2026-12-24T09:24:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&per-page=4&select=id,display_name,publi"
-    },
-    {
-      "at_utc": "2026-12-24T01:24:10Z",
-      "at_utc8": "2026-12-24T09:24:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T01:24:20Z",
-      "at_utc8": "2026-12-24T09:24:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=huggingface%20model%20card%20bloom-petals%20steps%20latency%20batch%20size&per_page=4"
-    },
-    {
-      "at_utc": "2026-12-24T01:26:07Z",
-      "at_utc8": "2026-12-24T09:26:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/search?query=petals%20distributed%20inference&tags=story&hitsPerPage=5"
-    },
-    {
-      "at_utc": "2026-12-24T01:53:51Z",
-      "at_utc8": "2026-12-24T09:53:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22speculative%20decoding%22%20%22acceptance%20rate%22%20draft%20model%20analysis&rows=3"
-    },
-    {
-      "at_utc": "2026-12-24T01:54:46Z",
-      "at_utc8": "2026-12-24T09:54:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=10.1109%2Faccess.2026.3753774&rows=3"
-    },
-    {
-      "at_utc": "2026-12-24T02:03:00Z",
-      "at_utc8": "2026-12-24T10:03:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/bigscience-workshop/petals/contents/README.md"
-    },
-    {
-      "at_utc": "2026-12-24T02:03:01Z",
-      "at_utc8": "2026-12-24T10:03:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/bigscience-workshop/petals@main/README.md"
-    },
-    {
-      "at_utc": "2026-12-24T02:03:07Z",
-      "at_utc8": "2026-12-24T10:03:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://data.jsdelivr.com/v1/packages/gh/bigscience-workshop/petals"
-    },
     {
       "at_utc": "2026-12-24T02:06:45Z",
       "at_utc8": "2026-12-24T10:06:45+08:00",
@@ -1758,6 +1513,251 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Playwright%20launch%20failed%20Chrome%20path%20missing%20dependencies%20troubleshooting&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-24T11:26:50Z",
+      "at_utc8": "2026-12-24T19:26:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:VLM%20as%20judge%20reward%20bias%20irrelevant%20perturbation%20evaluation&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-24T11:26:59Z",
+      "at_utc8": "2026-12-24T19:26:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=multimodal%20LLM%20judge%20position%20bias%20swap%20order%20evaluation&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T11:27:03Z",
+      "at_utc8": "2026-12-24T19:27:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arxiv.org/abs/2611.13596"
+    },
+    {
+      "at_utc": "2026-12-24T11:27:07Z",
+      "at_utc8": "2026-12-24T19:27:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20VLM%20judges%20abstract&per-page=4&select=id,display_name,publication_year"
+    },
+    {
+      "at_utc": "2026-12-24T11:33:15Z",
+      "at_utc8": "2026-12-24T19:33:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics&per-page=4&select=id,display_name,public"
+    },
+    {
+      "at_utc": "2026-12-24T11:33:18Z",
+      "at_utc8": "2026-12-24T19:33:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?id_list=2611.13596"
+    },
+    {
+      "at_utc": "2026-12-24T11:33:22Z",
+      "at_utc8": "2026-12-24T19:33:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arxiv.org/abs/2611.13596v1"
+    },
+    {
+      "at_utc": "2026-12-24T11:39:00Z",
+      "at_utc8": "2026-12-24T19:39:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://ar5iv.labs.arxiv.org/html/2611.13596"
+    },
+    {
+      "at_utc": "2026-12-24T11:39:02Z",
+      "at_utc8": "2026-12-24T19:39:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22Towards%20Reliable%20VLM%20Judges%22%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20arxiv&per-page=4&select=id,displ"
+    },
+    {
+      "at_utc": "2026-12-24T11:39:02Z",
+      "at_utc8": "2026-12-24T19:39:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://huggingface.co/papers/2611.13596"
+    },
+    {
+      "at_utc": "2026-12-24T11:41:26Z",
+      "at_utc8": "2026-12-24T19:41:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=arXiv%20API%20429%20cooldown%20alternative%20full%20text%20export&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_ind"
+    },
+    {
+      "at_utc": "2026-12-24T11:47:07Z",
+      "at_utc8": "2026-12-24T19:47:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22models.create%22%20API%20reference&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-24T11:47:13Z",
+      "at_utc8": "2026-12-24T19:47:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=ollama%20create%20model%20API%20Modelfile%20endpoint&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T11:47:17Z",
+      "at_utc8": "2026-12-24T19:47:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=%22Models.create%22%20classmethod%20ORM%20model%20factory%20create%20mechanism&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-24T11:52:37Z",
+      "at_utc8": "2026-12-24T19:52:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=NVIDIA%20Marketplace%20account%20purchasing%20licensing&rows=3"
+    },
+    {
+      "at_utc": "2026-12-24T11:53:25Z",
+      "at_utc8": "2026-12-24T19:53:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Towards%20Reliable%20VLM%20Judges%22%20state-conditional%20invariance%20presentation-aware%20diagnostics%202611.13596%20code%20dataset&rows="
+    },
+    {
+      "at_utc": "2026-12-24T11:53:26Z",
+      "at_utc8": "2026-12-24T19:53:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Towards%20Reliable%20VLM%20Judges%22%20state-conditional%20invariance%20presentation-aware%20diagnostics%202611.13596%20code%"
+    },
+    {
+      "at_utc": "2026-12-24T11:59:16Z",
+      "at_utc8": "2026-12-24T19:59:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-24T12:00:06Z",
+      "at_utc8": "2026-12-24T20:00:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://arxiv.org/abs/2611.13596"
+    },
+    {
+      "at_utc": "2026-12-24T12:00:25Z",
+      "at_utc8": "2026-12-24T20:00:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://huggingface.co/api/papers/2611.13596"
+    },
+    {
+      "at_utc": "2026-12-24T12:00:34Z",
+      "at_utc8": "2026-12-24T20:00:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Farxiv.org%2Fabs%2F2611.13596"
+    },
+    {
+      "at_utc": "2026-12-24T12:01:32Z",
+      "at_utc8": "2026-12-24T20:01:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22State-Conditional%20Invariance%22%20%22Presentation-Aware%20Diagnostics%22%20VLM%20judges&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T12:09:00Z",
+      "at_utc8": "2026-12-24T20:09:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20abstract&rows=3"
+    },
+    {
+      "at_utc": "2026-12-24T12:09:02Z",
+      "at_utc8": "2026-12-24T20:09:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20abstract&start=0&max_res"
+    },
+    {
+      "at_utc": "2026-12-24T12:09:07Z",
+      "at_utc8": "2026-12-24T20:09:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=%22State-Conditional%20Invariance%22%20VLM%20judges%202611.13596%20presentation-aware%20diagnostics&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-24T12:13:44Z",
+      "at_utc8": "2026-12-24T20:13:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=vlm_critique_probe%20blocked%20playwright%202026-12-23&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T12:44:29Z",
+      "at_utc8": "2026-12-24T20:44:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%222611.13596%22%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20ar5iv%20OR%20alphaxiv%20OR%20semanticscholar&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T12:49:40Z",
+      "at_utc8": "2026-12-24T20:49:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20arXiv%202611.13596&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T12:49:41Z",
+      "at_utc8": "2026-12-24T20:49:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20arXiv%202611.13596&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-24T12:49:42Z",
+      "at_utc8": "2026-12-24T20:49:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%222611.13596%22%20OR%20%22Towards%20Reliable%20VLM%20Judges%3A%20State-Conditional%20Invariance%22&per-page=4&select=id,display_name,publicat"
+    },
+    {
+      "at_utc": "2026-12-24T12:53:55Z",
+      "at_utc8": "2026-12-24T20:53:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E8%B4%A6%E6%9C%AC%20round"
+    },
+    {
+      "at_utc": "2026-12-24T13:05:12Z",
+      "at_utc8": "2026-12-24T21:05:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22world_ack%22%20OR%20%22receipt%22%20tool%20call%20effect%20result%20protocol%20agent%20effector%20acknowledgment%20field&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T13:05:25Z",
+      "at_utc8": "2026-12-24T21:05:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20ledger%20rounds%"
+    },
+    {
+      "at_utc": "2026-12-24T13:05:26Z",
+      "at_utc8": "2026-12-24T21:05:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20ledger%20"
+    },
+    {
+      "at_utc": "2026-12-24T13:11:43Z",
+      "at_utc8": "2026-12-24T21:11:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.anthropic.com/"
     }
   ]
 }

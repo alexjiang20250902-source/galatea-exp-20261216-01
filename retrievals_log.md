@@ -1,10 +1,45 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2443` (searches: `43`, fetches: `2400`, unique queries/URLs: `2042`)
+- **Total Authentic Retrievals & Fetches**: `2483` (searches: `43`, fetches: `2440`, unique queries/URLs: `2072`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T21:11:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.anthropic.com/` |
+| `2026-12-24T21:05:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20ledger%20` |
+| `2026-12-24T21:05:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20ledger%20rounds%` |
+| `2026-12-24T21:05:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22world_ack%22%20OR%20%22receipt%22%20tool%20call%20effect%20result%20protocol%20agent%20effector%20acknowledgment%20field&rows=4` |
+| `2026-12-24T20:53:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E8%B4%A6%E6%9C%AC%20round` |
+| `2026-12-24T20:49:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%222611.13596%22%20OR%20%22Towards%20Reliable%20VLM%20Judges%3A%20State-Conditional%20Invariance%22&per-page=4&select=id,display_name,publicat` |
+| `2026-12-24T20:49:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20arXiv%202611.13596&per_page=4` |
+| `2026-12-24T20:49:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20arXiv%202611.13596&rows=4` |
+| `2026-12-24T20:44:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%222611.13596%22%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20ar5iv%20OR%20alphaxiv%20OR%20semanticscholar&rows=4` |
+| `2026-12-24T20:13:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=vlm_critique_probe%20blocked%20playwright%202026-12-23&rows=4` |
+| `2026-12-24T20:09:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22State-Conditional%20Invariance%22%20VLM%20judges%202611.13596%20presentation-aware%20diagnostics&per_page=4` |
+| `2026-12-24T20:09:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20abstract&start=0&max_res` |
+| `2026-12-24T20:09:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20abstract&rows=3` |
+| `2026-12-24T20:01:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22State-Conditional%20Invariance%22%20%22Presentation-Aware%20Diagnostics%22%20VLM%20judges&rows=4` |
+| `2026-12-24T20:00:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Farxiv.org%2Fabs%2F2611.13596` |
+| `2026-12-24T20:00:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/api/papers/2611.13596` |
+| `2026-12-24T20:00:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/abs/2611.13596` |
+| `2026-12-24T19:59:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics&start=0&max_results=3` |
+| `2026-12-24T19:53:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Towards%20Reliable%20VLM%20Judges%22%20state-conditional%20invariance%20presentation-aware%20diagnostics%202611.13596%20code%` |
+| `2026-12-24T19:53:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Towards%20Reliable%20VLM%20Judges%22%20state-conditional%20invariance%20presentation-aware%20diagnostics%202611.13596%20code%20dataset&rows=` |
+| `2026-12-24T19:52:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=NVIDIA%20Marketplace%20account%20purchasing%20licensing&rows=3` |
+| `2026-12-24T19:47:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22Models.create%22%20classmethod%20ORM%20model%20factory%20create%20mechanism&per_page=4` |
+| `2026-12-24T19:47:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ollama%20create%20model%20API%20Modelfile%20endpoint&rows=4` |
+| `2026-12-24T19:47:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22models.create%22%20API%20reference&start=0&max_results=3` |
+| `2026-12-24T19:41:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20API%20429%20cooldown%20alternative%20full%20text%20export&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_ind` |
+| `2026-12-24T19:39:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/papers/2611.13596` |
+| `2026-12-24T19:39:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Towards%20Reliable%20VLM%20Judges%22%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20arxiv&per-page=4&select=id,displ` |
+| `2026-12-24T19:39:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2611.13596` |
+| `2026-12-24T19:33:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2611.13596v1` |
+| `2026-12-24T19:33:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2611.13596` |
+| `2026-12-24T19:33:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics&per-page=4&select=id,display_name,public` |
+| `2026-12-24T19:27:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=State-Conditional%20Invariance%20Presentation-Aware%20Diagnostics%20VLM%20judges%20abstract&per-page=4&select=id,display_name,publication_year` |
+| `2026-12-24T19:27:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2611.13596` |
+| `2026-12-24T19:26:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=multimodal%20LLM%20judge%20position%20bias%20swap%20order%20evaluation&rows=4` |
+| `2026-12-24T19:26:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:VLM%20as%20judge%20reward%20bias%20irrelevant%20perturbation%20evaluation&start=0&max_results=3` |
 | `2026-12-24T19:06:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Playwright%20launch%20failed%20Chrome%20path%20missing%20dependencies%20troubleshooting&start=0&max_results=3` |
 | `2026-12-24T19:05:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22eye.interactive_probe%22%20browser%20launch%20failed%20headless%20chrome%20wrapper&start=0&max_results=3` |
 | `2026-12-24T18:58:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Playwright%20%22Executable%20doesn%27t%20exist%22%20chromium%20playwright%20install%20chromium%20channel%20chrome&start=0&max_re` |
@@ -90,38 +125,3 @@
 | `2026-12-24T16:57:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20pipeline%20parallel%20serving%20inter-token%20latency%20ITL%20round-trip%20time%20per%20stage%20bandwidth%20ledger%20synchronous%20step` |
 | `2026-12-24T16:56:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hierarchical%20inference%20synchronization%20rounds%20bandwidth%20tradeoff%20pipeline%20parallelism%20micro-batching%20communication%20lower%20` |
 | `2026-12-24T16:54:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20pipeline%20parallelism%` |
-| `2026-12-24T16:53:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%20long-horizon%20self-driven` |
-| `2026-12-24T16:53:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22hierarchical%20reasoning%22%20sync%20rounds%20bandwidth%20ledger%20per-round%20accounting%20protocol%20benchmark&rows=4` |
-| `2026-12-24T16:52:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:layered%20reasoning%20sync%20rounds%20bandwidth%20ledger%20communication%20rounds%20bandwidth%20tradeoff%20metric&start=0&max_re` |
-| `2026-12-24T16:47:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=run_sandbox%20%E5%9B%9E%E6%89%A7%20%E6%91%98%E8%A6%81%20%E6%88%AA%E6%96%AD%20%E5%AD%97%E7%AC%A6%E4%B8%8A%E9%99%90%20interval%20wait%20%E9%97%A8` |
-| `2026-12-24T16:47:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20synchronous%20rounds%20bandwidth%20lower%20bound%20inter-token%20latency%20RTT%20pipelining%20%22round-trip%20time%22%20` |
-| `2026-12-24T16:47:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22&rows=4` |
-| `2026-12-24T16:35:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E8%B4%A6%E6%9C%AC` |
-| `2026-12-24T16:34:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD` |
-| `2026-12-24T16:33:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22GATE_OPEN%22%20state%20machine%20enum%20gate%20wait%20protocol&start=0&max_results=3` |
-| `2026-12-24T16:31:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22GATE_OPEN%22%20phase%20gate%20wait%20term%20state%20machine%20protocol&start=0&max_results=3` |
-| `2026-12-24T16:30:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22GATE_OPEN%22%20gate%20state%20error%20code%20protocol%20meaning&start=0&max_results=3` |
-| `2026-12-24T16:30:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sync%20rounds%20bandwidth%20ledger%20specification%20field%20name&rows=4` |
-| `2026-12-24T16:29:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=macOS%20dynamic_pager%20swapfile%20automatically%20grows%20swap%20as%20memory%20pressure%20increases&rows=4` |
-| `2026-12-24T16:28:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22GATE_OPEN%22%20gate%20flag%20effector%20receipt%20protocol%20layer%20split%20sync%20round&start=0&max_results=3` |
-| `2026-12-24T16:28:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:pipeline%20parallelism%20bubble%20time%20synchronous%20rounds%20bandwidth%20tradeoff%201F1B%20schedule%20closed%20form&start=0&m` |
-| `2026-12-24T16:27:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6` |
-| `2026-12-24T16:26:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20distributed%20inf` |
-| `2026-12-24T16:25:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22layered%20inference%22%20synchronous%20rounds%20bandwidth%20trade-off%20ledger%20pipeline%20parallelism%20rounds%20vs%20bandw` |
-| `2026-12-24T16:24:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GATE_OPEN%20%E6%95%88%E5%BA%94%E5%99%A8%20%E4%B8%96%E7%95%8C%E5%9B%9E%E6%89%A7%20hand.search_files%20%E9%97%B8%E9%97%A8%20%E5%8D%8F%E8%AE%AE%20` |
-| `2026-12-24T16:18:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Petals%22%202209.01188%20%22per%20token%22%20latency%20seconds%20BLOOM-176B&format=json&utf8=1&srlimit=3` |
-| `2026-12-24T16:18:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Borzunov%20Petals%20collaborative%20inference%20latency%20per%20token&start=0&max_results=3` |
-| `2026-12-24T16:18:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202209.01188%20Petals%20decentralized%20inference&rows=3` |
-| `2026-12-24T16:12:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Skip%20to%20main%20content%22%20%22Why%20HTML%3F%20Report%20Issue%22%20%22Back%20to%20Abstract%22%20%22Reading%20mode%22&star` |
-| `2026-12-24T16:07:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C` |
-| `2026-12-24T16:04:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%20OR%20%E5%90%8C%E6%AD%A` |
-| `2026-12-24T16:02:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20arXiv%202209.01188%20decentralized%20inference&rows=3` |
-| `2026-12-24T15:56:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:inter-token%20latency%20ITL%20RTT%20layer-wise%20inference%20pipelining%20sync%20rounds%20bandwidth%20arXiv%20abstraction&start=` |
-| `2026-12-24T15:54:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=NVentures%20NVIDIA%20portfolio%20investments&rows=3` |
-| `2026-12-24T15:51:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20pipeline%20parallelism%20sync%20` |
-| `2026-12-24T15:50:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:hierarchical%20reasoning%20sync%20rounds%20communication%20bandwidth%20ledger%20table%20roofline&start=0&max_results=3` |
-| `2026-12-24T15:50:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22synchronous%20rounds%22%20%22bandwidth%22%20layered%20inference%20ledger%20benchmark&rows=4` |
-| `2026-12-24T15:45:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22%20arXiv%20RTT%20IT` |
-| `2026-12-24T15:42:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22lhb_withdrawal_brake%22%20run_sandbox%20output%20summary%20interval%20wait%20gate%20queue%20%22interval-C%22%20open%231%20open%232&p` |
-| `2026-12-24T15:41:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20RTT%20ITL%20inter-token%20latency%20synchronization%20rounds%20bandwidth%20ledger%20RTT%20approaching%20ITL&rows=4` |
-| `2026-12-24T15:39:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20scraping%20anti-bot%20fallback%20best%20practices&start=0&max_results=3` |
