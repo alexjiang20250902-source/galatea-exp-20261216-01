@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2328` (searches: `43`, fetches: `2285`, unique queries/URLs: `1974`)
+- **Total Authentic Retrievals & Fetches**: `2331` (searches: `43`, fetches: `2288`, unique queries/URLs: `1976`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T16:47:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=run_sandbox%20%E5%9B%9E%E6%89%A7%20%E6%91%98%E8%A6%81%20%E6%88%AA%E6%96%AD%20%E5%AD%97%E7%AC%A6%E4%B8%8A%E9%99%90%20interval%20wait%20%E9%97%A8` |
+| `2026-12-24T16:47:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20synchronous%20rounds%20bandwidth%20lower%20bound%20inter-token%20latency%20RTT%20pipelining%20%22round-trip%20time%22%20` |
+| `2026-12-24T16:47:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22&rows=4` |
 | `2026-12-24T16:35:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E8%B4%A6%E6%9C%AC` |
 | `2026-12-24T16:34:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD` |
 | `2026-12-24T16:33:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22GATE_OPEN%22%20state%20machine%20enum%20gate%20wait%20protocol&start=0&max_results=3` |
@@ -122,6 +125,3 @@
 | `2026-12-24T11:32:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22host%3Amemory%3Aused_pct%22%20metric%20name%20colon%20separator%20memory%20used%20percent&start=0&max_results=3` |
 | `2026-12-24T11:32:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22host%3Amemory%3Aused_pct%22%20metric%20name%20colon%20separator%20memory%20used%20percent&per-page=4&select=id,display_name,publication_yea` |
 | `2026-12-24T11:31:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=lab_exec%20exit%20code%201%20Traceback%20File%20%22%3Cstdin%3E%22%20line%2020%20sandbox%20restriction%20import%20blocked&rows=4` |
-| `2026-12-24T11:29:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22host%3Amemory%3Aused_pct%22%20metric%20meaning%20collector&rows=4` |
-| `2026-12-24T11:02:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=build.nvidia.com%20API%20free%20tier%20trial&rows=3` |
-| `2026-12-24T10:21:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/45900000.json` |
