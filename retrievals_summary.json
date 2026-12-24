@@ -2,20 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2189,
+    "total": 2191,
     "search_count": 43,
-    "fetch_count": 2146,
-    "unique_sources": 1853
+    "fetch_count": 2148,
+    "unique_sources": 1854
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-22T10:09:09Z",
-      "at_utc8": "2026-12-22T18:09:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.anthropic.com/sitemap.xml"
-    },
     {
       "at_utc": "2026-12-22T10:09:17Z",
       "at_utc8": "2026-12-22T18:09:17+08:00",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://data.jsdelivr.com/v1/packages/gh/bigscience-workshop/petals"
+    },
+    {
+      "at_utc": "2026-12-24T02:06:45Z",
+      "at_utc8": "2026-12-24T10:06:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/bigscience-workshop/petals/git/trees/main?recursive=1"
     }
   ]
 }

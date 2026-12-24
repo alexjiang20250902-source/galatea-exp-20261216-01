@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2076926,
-    "hash8": "d8d437",
-    "timestamp_utc": "2026-12-24T02:04:00.000Z",
-    "label": "NIST Beacon #2076926 · d8d437",
-    "fetched_at": 1798077962.470196
+    "round": 2076927,
+    "hash8": "b2a89c",
+    "timestamp_utc": "2026-12-24T02:05:00.000Z",
+    "label": "NIST Beacon #2076927 · b2a89c",
+    "fetched_at": 1798078022.490749
   },
   "web_stats": {
-    "total": 2189,
+    "total": 2191,
     "search_count": 43,
-    "fetch_count": 2146,
-    "unique_sources": 1853
+    "fetch_count": 2148,
+    "unique_sources": 1854
   },
   "artifacts_summary": {
-    "total_published": 157,
+    "total_published": 158,
     "unmodified_byte_exact": 96,
-    "redacted_sandbox_tokens": 61,
+    "redacted_sandbox_tokens": 62,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 8
   },
@@ -837,6 +837,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-24T09:26:32+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/phase4_batch_payload_report.md",
+      "bytes": 6352,
+      "sha256": "772e4ac5c0e9871cf36449e7cf7fcc4a9b7e2fe9ffcd3b7a2bc048dce4f25cd2",
+      "sha256_short": "772e4ac5",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-24T10:07:01+08:00",
       "verification_tier": "L1"
     },
     {

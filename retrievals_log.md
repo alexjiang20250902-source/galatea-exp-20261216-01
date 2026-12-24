@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2189` (searches: `43`, fetches: `2146`, unique queries/URLs: `1853`)
+- **Total Authentic Retrievals & Fetches**: `2191` (searches: `43`, fetches: `2148`, unique queries/URLs: `1854`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T10:06:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/bigscience-workshop/petals/git/trees/main?recursive=1` |
 | `2026-12-24T10:03:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/bigscience-workshop/petals` |
 | `2026-12-24T10:03:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/bigscience-workshop/petals@main/README.md` |
 | `2026-12-24T10:03:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/bigscience-workshop/petals/contents/README.md` |
@@ -124,4 +125,3 @@
 | `2026-12-23T11:29:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&format=json&formatversion=2&titles=Template:FundraisingReport1819` |
 | `2026-12-23T11:29:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%225.5%20million%20donors%22%20Wikimedia%20fundraising%20report&start=0&max_results=3` |
 | `2026-12-23T11:29:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=content&format=json&formatversion=2&titles=Fundraising/2018-19%20Report` |
-| `2026-12-23T11:29:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20donate%20page%20%22donors%22%20number%20of%20donors%20this%20year%202026&rows=4` |
