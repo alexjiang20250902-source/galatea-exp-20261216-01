@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2285` (searches: `43`, fetches: `2242`, unique queries/URLs: `1942`)
+- **Total Authentic Retrievals & Fetches**: `2289` (searches: `43`, fetches: `2246`, unique queries/URLs: `1946`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T15:33:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=inter-token%20latency%20ITL%20definition%20vs%20network%20RTT%20pipelined%20inference%20bandwidth%20arXiv&rows=4` |
+| `2026-12-24T15:32:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=semaphore%20gate%20serialization%20with%20concurrency%20limit%20N%20observed%20round%20interval%20quantization%20queue%20wait%20model&rows=4` |
+| `2026-12-24T15:31:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=barrier%20synchronization%20waiting%20time%20model%20rounds%20bandwidth%20serialization%20bottleneck%20queueing%20delay&rows=4` |
+| `2026-12-24T15:30:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=estimating%20queueing%20delay%20without%20wait%20time%20metrics%20Little%27s%20law%20Kingman%20approximation%20G%2FG%2F1%20utilization%20variab` |
 | `2026-12-24T15:24:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:barrier%20synchronization%20overhead%20formula%20pipeline%20stall%20queueing%20waiting%20time%20rounds%20bandwidth%20utilization` |
 | `2026-12-24T15:23:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22ruby%20fluorescence%22%20pressure%20calibration%20%22LED%20excitation%22%20site%3Apmc.ncbi.nlm.nih.gov%20OR%20site%3Aopg.optica.org&rows=4` |
 | `2026-12-24T15:22:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LED%20excitation%20ruby%20fluorescence%20pressure%20measurement%20diamond%20anvil%20cell%20review&start=0&max_results=3` |
@@ -121,7 +125,3 @@
 | `2026-12-24T08:32:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=this%20https%20URL%20https%3A%2F%2Fpetals.ml&rows=3` |
 | `2026-12-24T08:32:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=this%20https%20URL%20https%3A%2F%2Fpetals.ml&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2026-12-24T08:25:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20search%20skill%20imitation%20evaluation%20relevance%20recall&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_in` |
-| `2026-12-24T08:02:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=layered%20transformer%20inference%20pipeline%20parallelism%20latency%20per%20token%20rounds%20bandwidth%20overhead&per_page=4` |
-| `2026-12-24T08:02:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Petals%202209.01188%20arXiv%20collaborative%20inference%20latency%20throughput%20blockchain&per-page=4&select=id,display_name,publication_year` |
-| `2026-12-24T08:01:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%3A%20Collaborative%20Inference%20and%20Fine-tuning%20of%20Large%20Models%202209.01188%20latency%20bandwidth&rows=4` |
-| `2026-12-24T07:28:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1016&select=published-print&rows=4&offset=8` |
