@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2198` (searches: `43`, fetches: `2155`, unique queries/URLs: `1858`)
+- **Total Authentic Retrievals & Fetches**: `2200` (searches: `43`, fetches: `2157`, unique queries/URLs: `1859`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T11:02:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=build.nvidia.com%20API%20free%20tier%20trial&rows=3` |
 | `2026-12-24T10:21:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/45900000.json` |
 | `2026-12-24T10:21:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://paul.koeck.dev/writeups/gemini-chat-titles` |
 | `2026-12-24T10:21:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22I%20Got%20a%22%20Hacker%20News%20story%202026&rows=4` |
@@ -124,4 +125,3 @@
 | `2026-12-23T13:28:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/51018318.json` |
 | `2026-12-23T12:59:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E8%A1%A5%E9%BD%90%E8%83%BD%E5%8A%9B%E7%9F%AD%E6%9D%BF%28skill%3AMS-02334afc4f49%29%EF%BC%9A%E6%A8%A1%E4%BB%BF%E6%8A%80%E8%83%BD%C2%B7foot.web_` |
 | `2026-12-23T12:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Neuronpedia%20SAE%20feature%20auto-interpretation%20scoring%20pipeline&rows=3` |
-| `2026-12-23T12:28:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20API%20total-results%20%E7%BC%93%E5%AD%98%20%E5%BB%B6%E8%BF%9F%20%E6%9B%B4%E6%96%B0%E9%A2%91%E7%8E%87&rows=3` |

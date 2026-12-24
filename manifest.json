@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2076982,
-    "hash8": "a46ed6",
-    "timestamp_utc": "2026-12-24T03:00:00.000Z",
-    "label": "NIST Beacon #2076982 · a46ed6",
-    "fetched_at": 1798081320.853832
+    "round": 2076983,
+    "hash8": "cffd30",
+    "timestamp_utc": "2026-12-24T03:01:00.000Z",
+    "label": "NIST Beacon #2076983 · cffd30",
+    "fetched_at": 1798081380.132895
   },
   "web_stats": {
-    "total": 2198,
+    "total": 2200,
     "search_count": 43,
-    "fetch_count": 2155,
-    "unique_sources": 1858
+    "fetch_count": 2157,
+    "unique_sources": 1859
   },
   "artifacts_summary": {
-    "total_published": 159,
-    "unmodified_byte_exact": 97,
+    "total_published": 161,
+    "unmodified_byte_exact": 99,
     "redacted_sandbox_tokens": 62,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 8
@@ -705,6 +705,28 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-24T11:01:36+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v12_smax_selfconsistent.py",
+      "bytes": 3632,
+      "sha256": "5a91cd2d622c7cf7821999a82e459b1dea4800e2990a5bbb37c86b7c2c99edd6",
+      "sha256_short": "5a91cd2d",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T11:02:18+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v13_itl_wall.py",
+      "bytes": 2782,
+      "sha256": "ff5695e902aeef5f3727769d960f4e2bd2a9bf689b85bee26aa6bcc6ffecd047",
+      "sha256_short": "ff5695e9",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T11:02:32+08:00",
       "verification_tier": "L1"
     },
     {
