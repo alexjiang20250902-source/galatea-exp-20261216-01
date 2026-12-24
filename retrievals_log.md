@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2308` (searches: `43`, fetches: `2265`, unique queries/URLs: `1959`)
+- **Total Authentic Retrievals & Fetches**: `2312` (searches: `43`, fetches: `2269`, unique queries/URLs: `1962`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T16:18:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Petals%22%202209.01188%20%22per%20token%22%20latency%20seconds%20BLOOM-176B&format=json&utf8=1&srlimit=3` |
+| `2026-12-24T16:18:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Borzunov%20Petals%20collaborative%20inference%20latency%20per%20token&start=0&max_results=3` |
+| `2026-12-24T16:18:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202209.01188%20Petals%20decentralized%20inference&rows=3` |
 | `2026-12-24T16:12:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Skip%20to%20main%20content%22%20%22Why%20HTML%3F%20Report%20Issue%22%20%22Back%20to%20Abstract%22%20%22Reading%20mode%22&star` |
 | `2026-12-24T16:07:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C` |
 | `2026-12-24T16:04:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%20OR%20%E5%90%8C%E6%AD%A` |
@@ -122,6 +125,3 @@
 | `2026-12-24T09:24:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=huggingface%20model%20card%20bloom-petals%20steps%20latency%20batch%20size&per_page=4` |
 | `2026-12-24T09:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&rows=4` |
 | `2026-12-24T09:24:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&per-page=4&select=id,display_name,publi` |
-| `2026-12-24T09:22:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=bigscience-workshop%20petals%20distributed%20inference%20throughput%20latency%20measurement&per-page=4&select=id,display_name,publication_year` |
-| `2026-12-24T09:22:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20collaborative%20inference%20latency%20tokens%20per%20second%20blockchain%20swarm&rows=4` |
-| `2026-12-24T08:44:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=petals%20llm%20home&hitsPerPage=3&tags=story` |

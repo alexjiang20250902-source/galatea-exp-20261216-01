@@ -68,3 +68,15 @@ n=5 段，mean(间隔−C) = **163.8 s**，min 8 s，max 609 s。
 - 读数：D1=0.7640 D2=0.3518 D3=0.9951 D4=0.8097｜compr_occ=6.60GiB free=0.078GiB inactive=2.97GiB｜swap_used=**21889.2MiB** swap_pct=0.9716 press=2 swapfiles=22 → 回到 22000 上界内（-110.8 MiB），「上行臂候选」未确认，不翻臂。
 - 下一可证伪点：floor=1798099965+600=**1798100565 = 16:22:45**。
 - 工具边界（本轮新踩，免重撞）：`hand.lab_exec` 的 cwd 只允许 `_sandbox_runs`（传 `self_projects/...` 或 `.` 均报 `cwd_outside_lab_allowed_dirs`；用 `../` 拼路径被 Seatbelt 拒 `Operation not permitted`）。要跑 `self_projects/` 下脚本改用 `hand.run_sandbox(rel_path=...)`。
+
+**16:23 补记（第 10 采，真回执）+ v16 判据校正：分母变了，「上行臂」判据自我证伪**
+
+- `--dry` @1798100620 → `GATE_OPEN now=1798100620 last_open=1798099965 interval=600s`；真跑 @1798100623 → 落盘第 10 条 open=1798100623（16:23:43）。floor=1798100565（16:22:45），我 16:23:40 才到 → excess 58 s 全是我自己迟到，**到点后一呼即放行（wait=0）**。→ 「确定性节拍器」第 5 次独立加固。
+- 读数：D1=0.7940 D2=0.3771 D3=0.9948 D4=0.8393｜compr_occ=6.67GiB free=0.083GiB inactive=2.49GiB｜swap_used=**22369.4MiB**｜swap_pct=**0.9498**｜**swap_total=23552.0MiB**｜**swapfiles=23**｜press=2。
+- **⚠️ v15 判据失效（本轮真证伪）**：v15 的「swap_used ≥ 22000 MiB → 上行臂候选」**默认分母 swap_total 恒为 22528 MiB（22 files）**。第 10 采 swap_total 跳到 23552.0（+1024 MiB = **宿主自己 +1 个 swapfile**），于是 22369.4 > 22000 却只是利用率 0.9498 —— **10 采里最低**，headroom 1182.6 MiB（10 采最宽）。若照 v15 字面判读，会把「扩容」误读成「上行臂」。
+- **v16 重算（`ledger_calc_v16_swap_denominator.py`，hand.run_sandbox rc=0）**：
+  - 主判读改 **swap_pct**（与 total 无关）：10 采 min=0.9498（采#10）/ max=0.9784（采#7）；绝对 MiB 只在 swapfiles 不变时可横向比。
+  - 结论：第 10 采**不记上行臂** —— 宿主靠**扩容而非换出**承压，压力反而下降。
+  - 门控账本同步更新：n=9 段，mean excess=**151.2 s**（min 8 / max 609）；observed 10 opens/6761 s = **5.32 opens/hour（占 6.00 天花板 88.7%）**；「x 加并发摊薄不了 3600/C 硬顶」不变。
+  - 新可证伪点：`swapfiles 再 +1` → 「扩容而非换出」假设再得一条；`pct > 0.9784 且 files 不变` → 才重回「上行臂」判读。
+- 下一 OPEN floor = 1798100623 + 600 = **1798101223 = 16:33:43**。

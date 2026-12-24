@@ -19,10 +19,10 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Protocol / Experiment ID** | `EXP-20261216-01` |
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
-| **External Inputs Logged (09:38+ UTC+8)** | `679` |
-| **Public Science Retrievals & Fetches** | `2308` (`1959` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `165` files (`100` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `65` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2077294 · 912b94` (`beacon.nist.gov`) |
+| **External Inputs Logged (09:38+ UTC+8)** | `702` |
+| **Public Science Retrievals & Fetches** | `2312` (`1962` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `166` files (`101` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `65` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2077305 · 183d01` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -98,6 +98,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v12_smax_selfconsistent.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v12_smax_selfconsistent.py) | 3,632 | `5a91cd2d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v13_itl_wall.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v13_itl_wall.py) | 2,782 | `ff5695e9` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v14_unified_ledger.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v14_unified_ledger.py) | 3,445 | `eaa8a869` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v16_swap_denominator.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v16_swap_denominator.py) | 4,015 | `38dd9b9f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py) | 5,838 | `6e7e525b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2_print.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2_print.py) | 1,944 | `48d11e64` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v3.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v3.py) | 6,717 | `f75b71c6` | Yes (byte-exact) | L1 |
@@ -114,7 +115,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/layer_split_sync_rounds/phase4_batch_payload_report.md`](artifacts/self_projects/layer_split_sync_rounds/phase4_batch_payload_report.md) | 6,352 | `772e4ac5` | Redacted IDs | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/phase5_itl_wall_report.md`](artifacts/self_projects/layer_split_sync_rounds/phase5_itl_wall_report.md) | 6,093 | `d8d738f7` | Redacted IDs | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/phase6_unified_ledger_report.md`](artifacts/self_projects/layer_split_sync_rounds/phase6_unified_ledger_report.md) | 5,077 | `86fd3d5a` | Redacted IDs | L1 |
-| [`artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md`](artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md) | 7,216 | `3069c013` | Redacted IDs | L1 |
+| [`artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md`](artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md) | 9,154 | `7b861416` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py`](artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py) | 5,658 | `916c40d3` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/gate_check_b3.py`](artifacts/self_projects/marketing_page_substance/gate_check_b3.py) | 2,843 | `f44f4245` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_p2_b3_stats.py`](artifacts/self_projects/marketing_page_substance/measure_p2_b3_stats.py) | 4,657 | `7dc03176` | Yes (byte-exact) | L1 |
