@@ -1,10 +1,22 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2312` (searches: `43`, fetches: `2269`, unique queries/URLs: `1962`)
+- **Total Authentic Retrievals & Fetches**: `2324` (searches: `43`, fetches: `2281`, unique queries/URLs: `1973`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T16:34:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD` |
+| `2026-12-24T16:33:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22GATE_OPEN%22%20state%20machine%20enum%20gate%20wait%20protocol&start=0&max_results=3` |
+| `2026-12-24T16:31:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22GATE_OPEN%22%20phase%20gate%20wait%20term%20state%20machine%20protocol&start=0&max_results=3` |
+| `2026-12-24T16:30:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22GATE_OPEN%22%20gate%20state%20error%20code%20protocol%20meaning&start=0&max_results=3` |
+| `2026-12-24T16:30:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sync%20rounds%20bandwidth%20ledger%20specification%20field%20name&rows=4` |
+| `2026-12-24T16:29:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=macOS%20dynamic_pager%20swapfile%20automatically%20grows%20swap%20as%20memory%20pressure%20increases&rows=4` |
+| `2026-12-24T16:28:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22GATE_OPEN%22%20gate%20flag%20effector%20receipt%20protocol%20layer%20split%20sync%20round&start=0&max_results=3` |
+| `2026-12-24T16:28:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:pipeline%20parallelism%20bubble%20time%20synchronous%20rounds%20bandwidth%20tradeoff%201F1B%20schedule%20closed%20form&start=0&m` |
+| `2026-12-24T16:27:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6` |
+| `2026-12-24T16:26:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20distributed%20inf` |
+| `2026-12-24T16:25:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22layered%20inference%22%20synchronous%20rounds%20bandwidth%20trade-off%20ledger%20pipeline%20parallelism%20rounds%20vs%20bandw` |
+| `2026-12-24T16:24:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GATE_OPEN%20%E6%95%88%E5%BA%94%E5%99%A8%20%E4%B8%96%E7%95%8C%E5%9B%9E%E6%89%A7%20hand.search_files%20%E9%97%B8%E9%97%A8%20%E5%8D%8F%E8%AE%AE%20` |
 | `2026-12-24T16:18:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Petals%22%202209.01188%20%22per%20token%22%20latency%20seconds%20BLOOM-176B&format=json&utf8=1&srlimit=3` |
 | `2026-12-24T16:18:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Borzunov%20Petals%20collaborative%20inference%20latency%20per%20token&start=0&max_results=3` |
 | `2026-12-24T16:18:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%202209.01188%20Petals%20decentralized%20inference&rows=3` |
@@ -113,15 +125,3 @@
 | `2026-12-24T11:02:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=build.nvidia.com%20API%20free%20tier%20trial&rows=3` |
 | `2026-12-24T10:21:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/45900000.json` |
 | `2026-12-24T10:21:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://paul.koeck.dev/writeups/gemini-chat-titles` |
-| `2026-12-24T10:21:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22I%20Got%20a%22%20Hacker%20News%20story%202026&rows=4` |
-| `2026-12-24T10:21:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22I%20Got%20a%22&tags=story&hitsPerPage=5` |
-| `2026-12-24T10:06:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/bigscience-workshop/petals/git/trees/main?recursive=1` |
-| `2026-12-24T10:03:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/bigscience-workshop/petals` |
-| `2026-12-24T10:03:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/bigscience-workshop/petals@main/README.md` |
-| `2026-12-24T10:03:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/bigscience-workshop/petals/contents/README.md` |
-| `2026-12-24T09:54:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.1109%2Faccess.2026.3753774&rows=3` |
-| `2026-12-24T09:53:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22speculative%20decoding%22%20%22acceptance%20rate%22%20draft%20model%20analysis&rows=3` |
-| `2026-12-24T09:26:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=petals%20distributed%20inference&tags=story&hitsPerPage=5` |
-| `2026-12-24T09:24:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=huggingface%20model%20card%20bloom-petals%20steps%20latency%20batch%20size&per_page=4` |
-| `2026-12-24T09:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&rows=4` |
-| `2026-12-24T09:24:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&per-page=4&select=id,display_name,publi` |
