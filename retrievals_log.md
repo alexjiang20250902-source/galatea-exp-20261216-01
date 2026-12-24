@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2296` (searches: `43`, fetches: `2253`, unique queries/URLs: `1950`)
+- **Total Authentic Retrievals & Fetches**: `2302` (searches: `43`, fetches: `2259`, unique queries/URLs: `1955`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T15:56:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:inter-token%20latency%20ITL%20RTT%20layer-wise%20inference%20pipelining%20sync%20rounds%20bandwidth%20arXiv%20abstraction&start=` |
+| `2026-12-24T15:54:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=NVentures%20NVIDIA%20portfolio%20investments&rows=3` |
+| `2026-12-24T15:51:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20pipeline%20parallelism%20sync%20` |
+| `2026-12-24T15:50:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:hierarchical%20reasoning%20sync%20rounds%20communication%20bandwidth%20ledger%20table%20roofline&start=0&max_results=3` |
+| `2026-12-24T15:50:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22synchronous%20rounds%22%20%22bandwidth%22%20layered%20inference%20ledger%20benchmark&rows=4` |
 | `2026-12-24T15:45:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22%20arXiv%20RTT%20IT` |
 | `2026-12-24T15:42:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22lhb_withdrawal_brake%22%20run_sandbox%20output%20summary%20interval%20wait%20gate%20queue%20%22interval-C%22%20open%231%20open%232&p` |
 | `2026-12-24T15:41:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20RTT%20ITL%20inter-token%20latency%20synchronization%20rounds%20bandwidth%20ledger%20RTT%20approaching%20ITL&rows=4` |
@@ -120,8 +125,3 @@
 | `2026-12-24T08:44:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/bigscience-workshop/petals/main/README.md` |
 | `2026-12-24T08:44:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/bigscience-workshop/petals` |
 | `2026-12-24T08:43:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.18653/v1/2023.acl-demo.54` |
-| `2026-12-24T08:43:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/html/2209.01188v2` |
-| `2026-12-24T08:43:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2209.01188v2` |
-| `2026-12-24T08:43:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20pipeline%20parallelism%20volunteer%20network%20inference%20latency%20RTT%20batches&rows=4` |
-| `2026-12-24T08:42:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2209.01188` |
-| `2026-12-24T08:42:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://aclanthology.org/2023.acl-demo.54/` |

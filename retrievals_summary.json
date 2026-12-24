@@ -2,48 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2296,
+    "total": 2302,
     "search_count": 43,
-    "fetch_count": 2253,
-    "unique_sources": 1950
+    "fetch_count": 2259,
+    "unique_sources": 1955
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-23T00:30:22Z",
-      "at_utc8": "2026-12-23T08:30:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.crossref.org/v1/works?filter=prefix:10.1080&select=published-print&rows=4&offset=4"
-    },
-    {
-      "at_utc": "2026-12-23T00:41:34Z",
-      "at_utc8": "2026-12-23T08:41:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=long-context%20retrieval%20decay%20lost%20in%20the%20middle%20proxy%20metric%20overfitting%20needle%20in%20a%20haystack&rows=4"
-    },
-    {
-      "at_utc": "2026-12-23T01:19:40Z",
-      "at_utc8": "2026-12-23T09:19:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Curling%20Particles%20Procedural%20GPU%20Patterns%20catlikecoding%20godot&rows=4"
-    },
-    {
-      "at_utc": "2026-12-23T01:25:32Z",
-      "at_utc8": "2026-12-23T09:25:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=cdn.prod.website-files.com%20663bd486c5e4c81588db7a1d&rows=4"
-    },
-    {
-      "at_utc": "2026-12-23T01:25:47Z",
-      "at_utc8": "2026-12-23T09:25:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22663bd486c5e4c81588db7a1d%22%20website-files&start=0&max_results=3"
-    },
     {
       "at_utc": "2026-12-23T01:25:48Z",
       "at_utc8": "2026-12-23T09:25:48+08:00",
@@ -1758,6 +1723,41 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22%20arXiv%20RTT%20IT"
+    },
+    {
+      "at_utc": "2026-12-24T07:50:16Z",
+      "at_utc8": "2026-12-24T15:50:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22synchronous%20rounds%22%20%22bandwidth%22%20layered%20inference%20ledger%20benchmark&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T07:50:34Z",
+      "at_utc8": "2026-12-24T15:50:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:hierarchical%20reasoning%20sync%20rounds%20communication%20bandwidth%20ledger%20table%20roofline&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-24T07:51:13Z",
+      "at_utc8": "2026-12-24T15:51:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20pipeline%20parallelism%20sync%20"
+    },
+    {
+      "at_utc": "2026-12-24T07:54:48Z",
+      "at_utc8": "2026-12-24T15:54:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=NVentures%20NVIDIA%20portfolio%20investments&rows=3"
+    },
+    {
+      "at_utc": "2026-12-24T07:56:03Z",
+      "at_utc8": "2026-12-24T15:56:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:inter-token%20latency%20ITL%20RTT%20layer-wise%20inference%20pipelining%20sync%20rounds%20bandwidth%20arXiv%20abstraction&start="
     }
   ]
 }
