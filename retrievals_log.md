@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2183` (searches: `43`, fetches: `2140`, unique queries/URLs: `1847`)
+- **Total Authentic Retrievals & Fetches**: `2184` (searches: `43`, fetches: `2141`, unique queries/URLs: `1848`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T09:26:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=petals%20distributed%20inference&tags=story&hitsPerPage=5` |
 | `2026-12-24T09:24:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=huggingface%20model%20card%20bloom-petals%20steps%20latency%20batch%20size&per_page=4` |
 | `2026-12-24T09:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&rows=4` |
 | `2026-12-24T09:24:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&per-page=4&select=id,display_name,publi` |
@@ -124,4 +125,3 @@
 | `2026-12-23T10:57:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/51016531` |
 | `2026-12-23T10:42:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.35631%2Faijbaf.826002&format=json&utf8=1&srlimit=4` |
 | `2026-12-23T10:42:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.35631%2Faijbaf.826002&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-23T10:42:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Brand%20extensions%20in%20digital%20and%20financial%20services&rows=4` |
