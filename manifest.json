@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2076983,
-    "hash8": "cffd30",
-    "timestamp_utc": "2026-12-24T03:01:00.000Z",
-    "label": "NIST Beacon #2076983 · cffd30",
-    "fetched_at": 1798081380.132895
+    "round": 2076984,
+    "hash8": "07b585",
+    "timestamp_utc": "2026-12-24T03:02:00.000Z",
+    "label": "NIST Beacon #2076984 · 07b585",
+    "fetched_at": 1798081411.404282
   },
   "web_stats": {
     "total": 2200,
@@ -29,9 +29,9 @@
     "unique_sources": 1859
   },
   "artifacts_summary": {
-    "total_published": 161,
+    "total_published": 162,
     "unmodified_byte_exact": 99,
-    "redacted_sandbox_tokens": 62,
+    "redacted_sandbox_tokens": 63,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 8
   },
@@ -881,6 +881,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-24T10:07:01+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/phase5_itl_wall_report.md",
+      "bytes": 6093,
+      "sha256": "d8d738f782e54bb704248002adcfbc491e846af8ab2fbdb3a52c1f39617efb14",
+      "sha256_short": "d8d738f7",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-24T11:03:05+08:00",
       "verification_tier": "L1"
     },
     {
