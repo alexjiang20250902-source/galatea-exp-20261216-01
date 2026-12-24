@@ -1,10 +1,19 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2351` (searches: `43`, fetches: `2308`, unique queries/URLs: `1994`)
+- **Total Authentic Retrievals & Fetches**: `2364` (searches: `43`, fetches: `2321`, unique queries/URLs: `2000`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T17:32:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:hierarchical%20reasoning%20pipeline%20parallelism%20sync%20rounds%20bandwidth%20tradeoff%20table%20benchmark&start=0&max_results` |
+| `2026-12-24T17:31:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4` |
+| `2026-12-24T17:30:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86&rows=4` |
+| `2026-12-24T17:30:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:layered%20inference%20synchronous%20rounds%20bandwidth%20budget%20ledger%20tradeoff%20table%20pipeline%20parallel%20bubble&start` |
+| `2026-12-24T17:27:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22%20OR%20%22%E5%88%8` |
+| `2026-12-24T17:27:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:layered%20inference%20pipeline%20parallelism%20sync%20rounds%20bandwidth%20ledger%20communication%20volume%20per%20round&start=0` |
+| `2026-12-24T17:27:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%20allreduce%20comm_bytes%20r` |
+| `2026-12-24T17:26:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%20OR%20sync_rounds%20ban` |
+| `2026-12-24T17:25:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=layered%20reasoning%20pipeline%20parallelism%20sync%20rounds%20bandwidth%20accounting%20ledger%20communication%20volume%20per%20round&rows=4` |
 | `2026-12-24T17:24:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22layered%20reasoning%22%20%22round%22%20%22bandwidth%22%20arXiv%20RTT%20ITL%20inference&rows=4` |
 | `2026-12-24T17:24:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:synchronous%20rounds%20bandwidth%20ledger%20hierarchical%20inference%20communication%20cost%20per%20round&start=0&max_results=3` |
 | `2026-12-24T17:22:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%E7%BC%96%E6%8E%92%E6%A1%86%E6%9E%B6%20%E5%A4%9A%E7%BA%BF%20%E5%90%88%E6%B5%81%20%E5%9B%9E%E6%89%A7%20%E9%97%AD%E7%8E%AF%20cross-line%2` |
@@ -116,12 +125,3 @@
 | `2026-12-24T12:57:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=round-communication%20tradeoff%20bounded%20rounds%20total%20bits%20sent%20lower%20bound%20parallel%20protocols&rows=4` |
 | `2026-12-24T12:56:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=synchronous%20rounds%20communication%20bandwidth%20tradeoff%20lower%20bound%20pipeline%20parallelism%20bubble%2` |
 | `2026-12-24T12:56:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=synchronous%20rounds%20communication%20bandwidth%20tradeoff%20lower%20bound%20pipeline%20parallelism%20bubble%20mapreduce%20round%20complexity` |
-| `2026-12-24T12:56:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=parallel%20computation%20lower%20bound%20rounds%20times%20bandwidth%20product%20synchronous%20rounds%20communication&rows=4` |
-| `2026-12-24T12:55:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20%E9%95%BF%E` |
-| `2026-12-24T12:49:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20OR%20%22hierarchical%20inference%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20sync%20rounds%20%E5%B` |
-| `2026-12-24T12:48:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E8%B4%A6%E6%9C%AC&rows=4` |
-| `2026-12-24T12:44:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=goal_tracker%20%E6%B4%BB%E8%B7%83%E7%9B%AE%E6%A0%87%20%E8%AE%A1%E6%95%B0%E5%8F%A3%E5%BE%84%20%E6%8A%91%E5%88%B6%20suppressed%20%E5%A2%9E%E9%87%` |
-| `2026-12-24T12:40:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22layered%20reasoning%22%20%22sync%20rounds%22%20bandwidth%20ledger%20protocol%20definition%20per-phase%20normalization&rows=4` |
-| `2026-12-24T12:40:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A` |
-| `2026-12-24T12:40:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22%20%E5%90%8C%E6%AD` |
-| `2026-12-24T12:39:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=synchronous%20rounds%20bandwidth%20tradeoff%20ledger%20BSP%20g%20h%20parameter%20round%20complexity%20per-round%20bandwidth&rows=4` |
