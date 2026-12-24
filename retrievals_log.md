@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2302` (searches: `43`, fetches: `2259`, unique queries/URLs: `1955`)
+- **Total Authentic Retrievals & Fetches**: `2308` (searches: `43`, fetches: `2265`, unique queries/URLs: `1959`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T16:12:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Skip%20to%20main%20content%22%20%22Why%20HTML%3F%20Report%20Issue%22%20%22Back%20to%20Abstract%22%20%22Reading%20mode%22&star` |
+| `2026-12-24T16:07:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C` |
+| `2026-12-24T16:04:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%20OR%20%E5%90%8C%E6%AD%A` |
+| `2026-12-24T16:02:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20arXiv%202209.01188%20decentralized%20inference&rows=3` |
 | `2026-12-24T15:56:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:inter-token%20latency%20ITL%20RTT%20layer-wise%20inference%20pipelining%20sync%20rounds%20bandwidth%20arXiv%20abstraction&start=` |
 | `2026-12-24T15:54:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=NVentures%20NVIDIA%20portfolio%20investments&rows=3` |
 | `2026-12-24T15:51:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20pipeline%20parallelism%20sync%20` |
@@ -121,7 +125,3 @@
 | `2026-12-24T09:22:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=bigscience-workshop%20petals%20distributed%20inference%20throughput%20latency%20measurement&per-page=4&select=id,display_name,publication_year` |
 | `2026-12-24T09:22:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20collaborative%20inference%20latency%20tokens%20per%20second%20blockchain%20swarm&rows=4` |
 | `2026-12-24T08:44:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=petals%20llm%20home&hitsPerPage=3&tags=story` |
-| `2026-12-24T08:44:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=petals+llama+65B+%22tokens+per+second%22+benchmark+offloading+10x` |
-| `2026-12-24T08:44:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/bigscience-workshop/petals/main/README.md` |
-| `2026-12-24T08:44:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/bigscience-workshop/petals` |
-| `2026-12-24T08:43:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.18653/v1/2023.acl-demo.54` |

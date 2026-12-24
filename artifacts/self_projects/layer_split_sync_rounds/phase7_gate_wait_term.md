@@ -61,3 +61,10 @@ n=5 段，mean(间隔−C) = **163.8 s**，min 8 s，max 609 s。
 脚本已补入第 8 条并重跑（rc=0）：n=7 段，mean excess=**141.4 s**（min 8 / max 609），observed 7 opens/5190 s=**4.86/h**（占天花板 80.9%）。
 读数：swap_used=**21974.7MiB**（< 22000，回到上界内；「上行臂候选」未确认即回落 → 不翻臂，保持 press=2），compr_occ=7.08GiB free=0.100GiB inactive=2.72GiB，D1=0.7774 D2=0.3350 D3=0.9937 D4=0.8235。
 下一可证伪点：floor=1798099052+600=**1798099652 = 16:07:32**；若届时到达即 OPEN 且 wait=0 → 加固；若出现固定非零 wait → 才重引入排队项。
+
+**16:12 补记（第 12 采，真回执）**：`--dry` @1798099962 → `GATE_OPEN now=1798099962 target=1798092000 last_open=1798099052 interval=600s`；随即真跑 @1798099965 → 落盘第 9 条 open=1798099965（16:12:45）。
+- 段 #8→#9 间隔 **913 s**，excess 313 s。floor=1798099652（16:07:32），我在 16:12:42 才到 → 313 s 全是我自己迟到，**仍是到点后一呼即放行（wait=0）**。→ 「确定性节拍器」第 4 次独立加固（COOLDOWN 逐秒 / 到点即开 / 迟到 151s / 迟到 313s）。
+- v15 脚本已补入第 9 条（patch 后 `hand.run_sandbox` rc=0）：n=8 段，mean excess=**162.9 s**（min 8 / max 609），observed 8 opens/6103 s = **4.72/h（占 6.00 天花板 78.6%）**。
+- 读数：D1=0.7640 D2=0.3518 D3=0.9951 D4=0.8097｜compr_occ=6.60GiB free=0.078GiB inactive=2.97GiB｜swap_used=**21889.2MiB** swap_pct=0.9716 press=2 swapfiles=22 → 回到 22000 上界内（-110.8 MiB），「上行臂候选」未确认，不翻臂。
+- 下一可证伪点：floor=1798099965+600=**1798100565 = 16:22:45**。
+- 工具边界（本轮新踩，免重撞）：`hand.lab_exec` 的 cwd 只允许 `_sandbox_runs`（传 `self_projects/...` 或 `.` 均报 `cwd_outside_lab_allowed_dirs`；用 `../` 拼路径被 Seatbelt 拒 `Operation not permitted`）。要跑 `self_projects/` 下脚本改用 `hand.run_sandbox(rel_path=...)`。

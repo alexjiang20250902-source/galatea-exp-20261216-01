@@ -2,41 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2302,
+    "total": 2308,
     "search_count": 43,
-    "fetch_count": 2259,
-    "unique_sources": 1955
+    "fetch_count": 2265,
+    "unique_sources": 1959
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-23T01:25:48Z",
-      "at_utc8": "2026-12-23T09:25:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%226a724858f7db25%22%20webflow%20cdn&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-23T01:25:49Z",
-      "at_utc8": "2026-12-23T09:25:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%226a724858f7db25%22%20webflow%20cdn&format=json&utf8=1&srlimit=5"
-    },
-    {
-      "at_utc": "2026-12-23T01:39:37Z",
-      "at_utc8": "2026-12-23T09:39:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/items/50991571"
-    },
-    {
-      "at_utc": "2026-12-23T01:39:38Z",
-      "at_utc8": "2026-12-23T09:39:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/50991571.json"
-    },
     {
       "at_utc": "2026-12-23T01:39:45Z",
       "at_utc8": "2026-12-23T09:39:45+08:00",
@@ -1758,6 +1730,34 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:inter-token%20latency%20ITL%20RTT%20layer-wise%20inference%20pipelining%20sync%20rounds%20bandwidth%20arXiv%20abstraction&start="
+    },
+    {
+      "at_utc": "2026-12-24T08:02:26Z",
+      "at_utc8": "2026-12-24T16:02:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Petals%20arXiv%202209.01188%20decentralized%20inference&rows=3"
+    },
+    {
+      "at_utc": "2026-12-24T08:04:06Z",
+      "at_utc8": "2026-12-24T16:04:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%20OR%20%E5%90%8C%E6%AD%A"
+    },
+    {
+      "at_utc": "2026-12-24T08:07:15Z",
+      "at_utc8": "2026-12-24T16:07:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C"
+    },
+    {
+      "at_utc": "2026-12-24T08:12:52Z",
+      "at_utc8": "2026-12-24T16:12:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Skip%20to%20main%20content%22%20%22Why%20HTML%3F%20Report%20Issue%22%20%22Back%20to%20Abstract%22%20%22Reading%20mode%22&star"
     }
   ]
 }
