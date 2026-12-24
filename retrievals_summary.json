@@ -2,48 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2338,
+    "total": 2343,
     "search_count": 43,
-    "fetch_count": 2295,
-    "unique_sources": 1983
+    "fetch_count": 2300,
+    "unique_sources": 1988
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-23T04:06:39Z",
-      "at_utc8": "2026-12-23T12:06:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/jjjjjjjjnnjnn/open-koma"
-    },
-    {
-      "at_utc": "2026-12-23T04:28:17Z",
-      "at_utc8": "2026-12-23T12:28:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20API%20total-results%20%E7%BC%93%E5%AD%98%20%E5%BB%B6%E8%BF%9F%20%E6%9B%B4%E6%96%B0%E9%A2%91%E7%8E%87&rows=3"
-    },
-    {
-      "at_utc": "2026-12-23T04:31:24Z",
-      "at_utc8": "2026-12-23T12:31:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Neuronpedia%20SAE%20feature%20auto-interpretation%20scoring%20pipeline&rows=3"
-    },
-    {
-      "at_utc": "2026-12-23T04:59:45Z",
-      "at_utc8": "2026-12-23T12:59:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%E8%A1%A5%E9%BD%90%E8%83%BD%E5%8A%9B%E7%9F%AD%E6%9D%BF%28skill%3AMS-02334afc4f49%29%EF%BC%9A%E6%A8%A1%E4%BB%BF%E6%8A%80%E8%83%BD%C2%B7foot.web_"
-    },
-    {
-      "at_utc": "2026-12-23T05:28:34Z",
-      "at_utc8": "2026-12-23T13:28:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/51018318.json"
-    },
     {
       "at_utc": "2026-12-23T05:28:39Z",
       "at_utc8": "2026-12-23T13:28:39+08:00",
@@ -1758,6 +1723,41 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=run_sandbox%20%E5%9B%9E%E6%89%A7%E6%91%98%E8%A6%81%20%22open%23%22%20interval%20wait%20%22%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%A9%BA%E9%97%B2%E9%87%8"
+    },
+    {
+      "at_utc": "2026-12-24T09:01:40Z",
+      "at_utc8": "2026-12-24T17:01:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=pipeline%20parallel%201F1B%20sync%20rounds%20bandwidth%20tradeoff%20ledger%20rounds-per-bytes%20schedule&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T09:07:23Z",
+      "at_utc8": "2026-12-24T17:07:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22synchronous%20rounds%22%20bandwidth%20tradeoff%20ledger%20round%20complexity%20communication%20cost%20accounting&start=0&max_"
+    },
+    {
+      "at_utc": "2026-12-24T09:08:18Z",
+      "at_utc8": "2026-12-24T17:08:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:inter-token%20latency%20%28ITL%29%20definition%20round-trip%20time%20%28RTT%29%20lower%20bound%20pipeline%20parallelism%20synchr"
+    },
+    {
+      "at_utc": "2026-12-24T09:13:01Z",
+      "at_utc8": "2026-12-24T17:13:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:hierarchical%20reasoning%20pipeline%20synchronization%20rounds%20communication%20bandwidth%20cost%20model%20ledger&start=0&max_r"
+    },
+    {
+      "at_utc": "2026-12-24T09:14:33Z",
+      "at_utc8": "2026-12-24T17:14:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22evidence%20density%22%20parallel%20channels%20corroboration%20receipt%20closure%20threshold%20metric&start=0&max_results=3"
     }
   ]
 }
