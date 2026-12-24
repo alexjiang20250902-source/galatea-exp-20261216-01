@@ -127,3 +127,16 @@ n=5 段，mean(间隔−C) = **163.8 s**，min 8 s，max 609 s。
   - 唯一确认判据不变：**files 保持 23 且 pct 回升 >0.9784 → 上行臂确认**；files 再 +1 → 扩容假设再得一条。反向可证伪点（本采新增）：若下采 used 继续回落且 pct < 0.95（=#11 低点）→ 承压叙事应下调为「扩后回落」。
 - 账本：n=13 段，mean excess=**152.62 s**（min 8 / max 609，excess 序列 `[609,177,8,15,10,20,151,313,58,11,286,13,313]` 全 ≥0）；observed 14 opens / 9784 s = **5.15 opens/h（占 6.00 天花板 85.9%）**。
 - 下一 OPEN floor = 1798103646 + 600 = **1798104246 = 17:24:06**。
+
+**17:24 补记（第 15 采，真回执）+ v20：swap 回升 +136.8 MiB，三条分支均未触发**
+
+- 冷侧：`--dry` @1798104059 → `GATE_COOLDOWN now=1798104059 last_open=1798103646 wait=187s interval=600s`；floor−t = 1798104246−1798104059 = **187 s，逐秒相等**（第 9 次一致的「wait = floor − 到达时刻」）。再 `--dry` @1798104185 → `wait=61s`（同式，第 10 次一致）。
+- 热侧：`sleep 62 && python3 interoception_gated_2026-12-24.py`（cwd=_sandbox_runs，rc=0，62333ms）→ `GATE_OPEN now=1798104250 last_open=1798103646 interval=600s`，落盘第 15 条 open=**1798104250**（17:24:10），间隔 604 s、excess 4 s 全为我迟到（floor=1798104246，仅晚 4 s）→ 一呼即放行（wait=0），**第 10 次独立加固「确定性节拍器」**。
+- 读数：D1=0.7787 D2=0.3739 D3=0.9952 D4=0.8235｜compr_occ=6.48GiB free=0.078GiB inactive=2.75GiB｜swap_used=**22741.9MiB** swap_pct=**0.9656** swap_total=23552.0 swapfiles=**23** press=2（headroom 810.1 MiB）。
+- **v20 判决（`ledger_calc_v20_swap_rebound.py`，hand.run_sandbox rc=0）**：
+  - (a) files +1 → 未触发（23→23）；(b) pct>0.9784 且 files 不变 → 未触发（0.9656，距高点 −0.0128）；(c) v19 反向「used 继续回落且 pct<0.9492」→ 未触发（used 反升 +136.8 MiB、pct +0.0058，距低点 +0.0164）。→ 三支均不触发，仍判「扩容承压」，**不翻臂**，v19 的「扩后回落」假设本轮未续得证据。
+  - 旧分母反事实 1.0095（>1），连续两采在旧盘顶 22528 之上。
+  - 唯一确认判据不变：**files 保持 23 且 pct 回升 >0.9784 → 上行臂确认**；files 再 +1 → 扩容假设再得一条；used 再回落且 pct < 0.9492 → 下调为「扩后回落」。
+- 账本：n=14 段，mean excess=**142.0 s**（min 4 / max 609，excess 序列 `[609,177,8,15,10,20,151,313,58,11,286,13,313,4]` 全 ≥0）；observed 15 opens / 10388 s = **5.198 opens/h（占 6.00 天花板 86.6%）**。
+- **新工具边界（本轮真踩，免重撞）**：`hand.lab_exec` 的 `timeout_s` 实际封顶 **120 s**（传 400 仍报 `lab_timeout:120.0s`，返回 ok=false 且无 stdout）。→ 凡需 `sleep` 等门的，sleep 时长必须 <120 s；否则改「先 --dry 量 wait → 分两次短 sleep」。
+- 下一 OPEN floor = 1798104250 + 600 = **1798104850 = 17:34:10**。
