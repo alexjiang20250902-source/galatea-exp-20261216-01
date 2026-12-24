@@ -20,7 +20,7 @@
     "hash8": "816169",
     "timestamp_utc": "2026-12-24T01:25:00.000Z",
     "label": "NIST Beacon #2076887 · 816169",
-    "fetched_at": 1798075582.046953
+    "fetched_at": 1798075622.835973
   },
   "web_stats": {
     "total": 2184,
@@ -29,9 +29,9 @@
     "unique_sources": 1848
   },
   "artifacts_summary": {
-    "total_published": 150,
+    "total_published": 151,
     "unmodified_byte_exact": 90,
-    "redacted_sandbox_tokens": 60,
+    "redacted_sandbox_tokens": 61,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 8
   },
@@ -761,6 +761,17 @@
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-24T08:44:39+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/phase3_ceiling_report.md",
+      "bytes": 5051,
+      "sha256": "c1fd66b6e293bb27e2f6467d6772d15aa463aa014deb8d5d2954f9f27aee26e3",
+      "sha256_short": "c1fd66b6",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-24T09:26:32+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py",
