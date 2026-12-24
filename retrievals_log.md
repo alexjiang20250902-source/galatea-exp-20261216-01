@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2173` (searches: `43`, fetches: `2130`, unique queries/URLs: `1838`)
+- **Total Authentic Retrievals & Fetches**: `2177` (searches: `43`, fetches: `2134`, unique queries/URLs: `1842`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T08:44:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=petals%20llm%20home&hitsPerPage=3&tags=story` |
+| `2026-12-24T08:44:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=petals+llama+65B+%22tokens+per+second%22+benchmark+offloading+10x` |
+| `2026-12-24T08:44:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/bigscience-workshop/petals/main/README.md` |
+| `2026-12-24T08:44:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/bigscience-workshop/petals` |
 | `2026-12-24T08:43:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.18653/v1/2023.acl-demo.54` |
 | `2026-12-24T08:43:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/html/2209.01188v2` |
 | `2026-12-24T08:43:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2209.01188v2` |
@@ -121,7 +125,3 @@
 | `2026-12-23T10:33:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=EPIC%20equivalence%20class%20date%20granularity%20metadata&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,prim` |
 | `2026-12-23T10:26:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22StableVersionsLikelyNoMore%22%20cks%20space%20blog%20stable%20versions&rows=4` |
 | `2026-12-23T10:26:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50984879.json` |
-| `2026-12-23T10:26:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50984879` |
-| `2026-12-23T10:02:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=jsDelivr%20data%20API%20v1%20packages%20gh%20source%20GitHub&per_page=4` |
-| `2026-12-23T10:02:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=jsDelivr%20data%20API%20v1%20packages%20gh%20source%20GitHub&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
-| `2026-12-23T10:02:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=unjs%20ungh%20GitHub%20API%20proxy%20ungh.cc&rows=4` |

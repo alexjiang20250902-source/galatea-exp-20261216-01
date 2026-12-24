@@ -15,22 +15,23 @@
     "live_chat_input": false
   },
   "snapshot_anchor": {
-    "source": "drand",
-    "round": 6754735,
-    "hash8": "44ed5d",
-    "label": "drand #6754735 · 44ed5d",
-    "fetched_at": 1798073077.600032
+    "source": "nist",
+    "round": 2076845,
+    "hash8": "98af09",
+    "timestamp_utc": "2026-12-24T00:43:00.000Z",
+    "label": "NIST Beacon #2076845 · 98af09",
+    "fetched_at": 1798073106.731945
   },
   "web_stats": {
-    "total": 2173,
+    "total": 2177,
     "search_count": 43,
-    "fetch_count": 2130,
-    "unique_sources": 1838
+    "fetch_count": 2134,
+    "unique_sources": 1842
   },
   "artifacts_summary": {
-    "total_published": 145,
+    "total_published": 146,
     "unmodified_byte_exact": 86,
-    "redacted_sandbox_tokens": 59,
+    "redacted_sandbox_tokens": 60,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 8
   },
@@ -704,6 +705,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-24T08:43:02+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/phase2_saturation_report.md",
+      "bytes": 5607,
+      "sha256": "17347e0124621ebf724d4f62a4182bffa304980d4c5381962cb089ac9a78210f",
+      "sha256_short": "17347e01",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-24T08:44:39+08:00",
       "verification_tier": "L1"
     },
     {
