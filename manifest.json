@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2076845,
-    "hash8": "98af09",
-    "timestamp_utc": "2026-12-24T00:43:00.000Z",
-    "label": "NIST Beacon #2076845 · 98af09",
-    "fetched_at": 1798073106.731945
+    "round": 2076886,
+    "hash8": "3c829d",
+    "timestamp_utc": "2026-12-24T01:24:00.000Z",
+    "label": "NIST Beacon #2076886 · 3c829d",
+    "fetched_at": 1798075553.766502
   },
   "web_stats": {
-    "total": 2177,
+    "total": 2183,
     "search_count": 43,
-    "fetch_count": 2134,
-    "unique_sources": 1842
+    "fetch_count": 2140,
+    "unique_sources": 1847
   },
   "artifacts_summary": {
-    "total_published": 146,
-    "unmodified_byte_exact": 86,
+    "total_published": 148,
+    "unmodified_byte_exact": 88,
     "redacted_sandbox_tokens": 60,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 8
@@ -708,6 +708,28 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v3.py",
+      "bytes": 6717,
+      "sha256": "f75b71c646755af1a7a17168b8e3edbbf26fb8c68d00e4d1ec5fce039d615c90",
+      "sha256_short": "f75b71c6",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T09:25:22+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v3_print.py",
+      "bytes": 2329,
+      "sha256": "d25ff2c1f1892e2598d08331ac6174d5b44b6f7d0a6be2a3de5773effa8dd062",
+      "sha256_short": "d25ff2c1",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T09:25:30+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/layer_split_sync_rounds/phase2_saturation_report.md",
       "bytes": 5607,
       "sha256": "17347e0124621ebf724d4f62a4182bffa304980d4c5381962cb089ac9a78210f",
@@ -716,7 +738,7 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-24T08:44:39+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py",

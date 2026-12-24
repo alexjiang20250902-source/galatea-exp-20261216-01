@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2177` (searches: `43`, fetches: `2134`, unique queries/URLs: `1842`)
+- **Total Authentic Retrievals & Fetches**: `2183` (searches: `43`, fetches: `2140`, unique queries/URLs: `1847`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T09:24:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=huggingface%20model%20card%20bloom-petals%20steps%20latency%20batch%20size&per_page=4` |
+| `2026-12-24T09:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&rows=4` |
+| `2026-12-24T09:24:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Petals%20swarm%20inference%20Hacker%20News%20tokens%20per%20second%20latency%20home%20GPU%202209.01188&per-page=4&select=id,display_name,publi` |
+| `2026-12-24T09:22:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=bigscience-workshop%20petals%20distributed%20inference%20throughput%20latency%20measurement&per-page=4&select=id,display_name,publication_year` |
+| `2026-12-24T09:22:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20collaborative%20inference%20latency%20tokens%20per%20second%20blockchain%20swarm&rows=4` |
 | `2026-12-24T08:44:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=petals%20llm%20home&hitsPerPage=3&tags=story` |
 | `2026-12-24T08:44:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=petals+llama+65B+%22tokens+per+second%22+benchmark+offloading+10x` |
 | `2026-12-24T08:44:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/bigscience-workshop/petals/main/README.md` |
@@ -120,8 +125,3 @@
 | `2026-12-23T10:42:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=10.35631%2Faijbaf.826002&format=json&utf8=1&srlimit=4` |
 | `2026-12-23T10:42:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=10.35631%2Faijbaf.826002&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2026-12-23T10:42:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Brand%20extensions%20in%20digital%20and%20financial%20services&rows=4` |
-| `2026-12-23T10:41:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Brand%20extensions%22%20digital%20financial%20services%20crossref%20paper&start=0&max_results=3` |
-| `2026-12-23T10:33:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:EPIC%20persistent%20identifier%20handle%20equivalence%20classes&start=0&max_results=3` |
-| `2026-12-23T10:33:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=EPIC%20equivalence%20class%20date%20granularity%20metadata&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,prim` |
-| `2026-12-23T10:26:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22StableVersionsLikelyNoMore%22%20cks%20space%20blog%20stable%20versions&rows=4` |
-| `2026-12-23T10:26:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50984879.json` |
