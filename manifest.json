@@ -16,16 +16,16 @@
   },
   "snapshot_anchor": {
     "source": "drand",
-    "round": 6754732,
-    "hash8": "7c1444",
-    "label": "drand #6754732 · 7c1444",
-    "fetched_at": 1798073009.7192378
+    "round": 6754735,
+    "hash8": "44ed5d",
+    "label": "drand #6754735 · 44ed5d",
+    "fetched_at": 1798073077.600032
   },
   "web_stats": {
-    "total": 2169,
+    "total": 2173,
     "search_count": 43,
-    "fetch_count": 2126,
-    "unique_sources": 1834
+    "fetch_count": 2130,
+    "unique_sources": 1838
   },
   "artifacts_summary": {
     "total_published": 145,
@@ -686,13 +686,13 @@
     },
     {
       "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py",
-      "bytes": 4361,
-      "sha256": "9257e4d7fd623550f40061de0152b095b8026526fd0dc98da72767c265d46bd8",
-      "sha256_short": "9257e4d7",
+      "bytes": 5838,
+      "sha256": "6e7e525bf10265083d01d6b313a2c39f933b8cc1aaa76e2115c2db5e1c1ece4e",
+      "sha256_short": "6e7e525b",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-24T08:42:47+08:00",
+      "last_modified_utc8": "2026-12-24T08:44:29+08:00",
       "verification_tier": "L1"
     },
     {

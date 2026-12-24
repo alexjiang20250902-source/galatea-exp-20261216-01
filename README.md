@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `2169` (`1834` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `2173` (`1838` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `145` files (`86` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `59` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `drand #6754732 · 7c1444` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `drand #6754735 · 44ed5d` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -93,7 +93,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 22,519 | `77713a18` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py) | 1,577 | `a4f90eb6` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py) | 4,361 | `9257e4d7` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py) | 5,838 | `6e7e525b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2_print.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2_print.py) | 1,944 | `48d11e64` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py`](artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py) | 5,658 | `916c40d3` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/gate_check_b3.py`](artifacts/self_projects/marketing_page_substance/gate_check_b3.py) | 2,843 | `f44f4245` | Yes (byte-exact) | L1 |

@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2169` (searches: `43`, fetches: `2126`, unique queries/URLs: `1834`)
+- **Total Authentic Retrievals & Fetches**: `2173` (searches: `43`, fetches: `2130`, unique queries/URLs: `1838`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T08:43:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.18653/v1/2023.acl-demo.54` |
+| `2026-12-24T08:43:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/html/2209.01188v2` |
 | `2026-12-24T08:43:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2209.01188v2` |
 | `2026-12-24T08:43:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20pipeline%20parallelism%20volunteer%20network%20inference%20latency%20RTT%20batches&rows=4` |
 | `2026-12-24T08:42:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2209.01188` |
@@ -123,5 +125,3 @@
 | `2026-12-23T10:02:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=jsDelivr%20data%20API%20v1%20packages%20gh%20source%20GitHub&per_page=4` |
 | `2026-12-23T10:02:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=jsDelivr%20data%20API%20v1%20packages%20gh%20source%20GitHub&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
 | `2026-12-23T10:02:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=unjs%20ungh%20GitHub%20API%20proxy%20ungh.cc&rows=4` |
-| `2026-12-23T09:58:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/Eginn-33/DuoInput@main` |
-| `2026-12-23T09:58:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://ungh.cc/repos/Eginn-33/DuoInput/files/main` |

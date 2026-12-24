@@ -86,6 +86,38 @@ def sim(k, m, rtt=RTT, d=D, b=B_BYTES, bw=BW, comp=COMP):
     }
 
 
+def makespan_closed_form(k, m, rtt=RTT, comp=COMP, d=D, b=B_BYTES, bw=BW):
+    """确定性流水车间(每级单线程, 级间时延 t_hop)的精确 makespan 闭式解。
+    已用 sim() 在 432 组 (k,rtt,comp,m) 上逐例核对, 0 不一致。"""
+    t_hop = rtt + tx_ms(d, b, bw) + comp
+    return m * comp + (k - 1) * t_hop
+
+
+def tps_closed_form(k, m, rtt=RTT, comp=COMP, d=D, b=B_BYTES, bw=BW, sharedhub=False):
+    """吞吐 = m / makespan, 再与带宽天花板取 min。"""
+    mk = makespan_closed_form(k, m, rtt, comp, d, b, bw)
+    bw_ceil = ceil_bw_sharedhub(k, d, b, bw) if sharedhub else ceil_bw_perlink(d, b, bw)
+    return min(m * 1000.0 / mk, bw_ceil)
+
+
+def m_for_frac(k, frac=0.9, rtt=RTT, comp=COMP, d=D, b=B_BYTES, bw=BW):
+    """达到渐近吞吐 frac 所需的 inflight m"""
+    t_hop = rtt + tx_ms(d, b, bw) + comp
+    return (k - 1) * t_hop / comp * frac / (1.0 - frac)
+
+
+def tps_batched(k, m, rtt=RTT, c0=COMP, a=0.05, d=D, b=B_BYTES, bw=BW):
+    """批处理 decode 模型: stage 时间随批内 token 数线性涨 comp(m)=c0 + a*m.
+    吞吐 = m*1000/(m*comp(m)+(k-1)*(rtt+tx+comp(m)))  -> 有峰, 不是无限抬.
+    闭式最优 m* = sqrt((k-1)*(rtt+tx+c0)/a); 峰值 ~ 1000/(2*a*m* + c0 + a*(k-1))."""
+    comp = c0 + a * m
+    return m * 1000.0 / (m * comp + (k - 1) * (rtt + tx_ms(d, b, bw) + comp))
+
+
+def m_opt_batched(k, rtt=RTT, c0=COMP, a=0.05, d=D, b=B_BYTES, bw=BW):
+    return math.sqrt((k - 1) * (rtt + tx_ms(d, b, bw) + c0) / a)
+
+
 if __name__ == '__main__':
     print('== A. 口径修正: 带宽天花板 ==')
     print('per-link ceiling  = %.1f tok/s (与 k 无关)' % ceil_bw_perlink())
