@@ -2,55 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2367,
+    "total": 2373,
     "search_count": 43,
-    "fetch_count": 2324,
-    "unique_sources": 2001
+    "fetch_count": 2330,
+    "unique_sources": 2007
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-23T08:04:59Z",
-      "at_utc8": "2026-12-23T16:04:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=Visa%20Agentic%20Ready%20program%20agentic%20payments&per_page=3"
-    },
-    {
-      "at_utc": "2026-12-23T08:15:47Z",
-      "at_utc8": "2026-12-23T16:15:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.anthropic.com/legal/consumer-terms"
-    },
-    {
-      "at_utc": "2026-12-23T08:15:52Z",
-      "at_utc8": "2026-12-23T16:15:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://www.anthropic.com/legal/consumer-terms"
-    },
-    {
-      "at_utc": "2026-12-23T08:16:05Z",
-      "at_utc8": "2026-12-23T16:16:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=Anthropic%20Consumer%20Terms%20of%20Service%20arbitration%20clause%20class%20action%20opt%20out&per_page=4"
-    },
-    {
-      "at_utc": "2026-12-23T08:50:53Z",
-      "at_utc8": "2026-12-23T16:50:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://huggingface.co/spaces/bennylabs/vision-belt-paper"
-    },
-    {
-      "at_utc": "2026-12-23T08:52:44Z",
-      "at_utc8": "2026-12-23T16:52:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=%22serving-time%22%20close%20rule%20inference%20termination%20criterion%20stopping&per_page=4"
-    },
     {
       "at_utc": "2026-12-23T08:52:48Z",
       "at_utc8": "2026-12-23T16:52:48+08:00",
@@ -1758,6 +1716,48 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20benchmark&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T09:35:43Z",
+      "at_utc8": "2026-12-24T17:35:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86"
+    },
+    {
+      "at_utc": "2026-12-24T09:36:17Z",
+      "at_utc8": "2026-12-24T17:36:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22sync%20rounds%22%20communication%20bandwidth%20tradeoff%20hierarchical%20inference%20pipeline%20parallel%20ledger%20table&sta"
+    },
+    {
+      "at_utc": "2026-12-24T09:37:46Z",
+      "at_utc8": "2026-12-24T17:37:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22synchronous%20rounds%22%20bandwidth%20ledger%20pipeline%20parallelism%20communication%20cost%20model%20benchmark%20rounds%20x"
+    },
+    {
+      "at_utc": "2026-12-24T09:39:24Z",
+      "at_utc8": "2026-12-24T17:39:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Petals%20distributed%20inference%20Llama%20latency%20throughput%20tokens%20per%20second%20measured%20benchmark%20Borzunov&start="
+    },
+    {
+      "at_utc": "2026-12-24T09:39:41Z",
+      "at_utc8": "2026-12-24T17:39:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Petals%20BLOOM-176B%20inference%20%22tokens%20per%20second%22%20latency%20overhead%20chain%20of%20servers%20measurement&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T09:39:42Z",
+      "at_utc8": "2026-12-24T17:39:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=pipeline%20parallelism%20over%20wide%20area%20network%20per-token%20latency%20measurement%20round%20trip%20time"
     }
   ]
 }

@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2367` (searches: `43`, fetches: `2324`, unique queries/URLs: `2001`)
+- **Total Authentic Retrievals & Fetches**: `2373` (searches: `43`, fetches: `2330`, unique queries/URLs: `2007`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T17:39:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=pipeline%20parallelism%20over%20wide%20area%20network%20per-token%20latency%20measurement%20round%20trip%20time` |
+| `2026-12-24T17:39:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20BLOOM-176B%20inference%20%22tokens%20per%20second%22%20latency%20overhead%20chain%20of%20servers%20measurement&rows=4` |
+| `2026-12-24T17:39:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Petals%20distributed%20inference%20Llama%20latency%20throughput%20tokens%20per%20second%20measured%20benchmark%20Borzunov&start=` |
+| `2026-12-24T17:37:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22synchronous%20rounds%22%20bandwidth%20ledger%20pipeline%20parallelism%20communication%20cost%20model%20benchmark%20rounds%20x` |
+| `2026-12-24T17:36:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22sync%20rounds%22%20communication%20bandwidth%20tradeoff%20hierarchical%20inference%20pipeline%20parallel%20ledger%20table&sta` |
+| `2026-12-24T17:35:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86` |
 | `2026-12-24T17:34:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20benchmark&rows=4` |
 | `2026-12-24T17:34:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E8%B4%A6%E6%9C%AC%20OR%20%22rou` |
 | `2026-12-24T17:33:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cpu%20per%20core%20metric%20core%208%20missing%20or%20always%20zero%20multi-socket%20SMT%20collector%20known%20issue%20%22core_i` |
@@ -119,9 +125,3 @@
 | `2026-12-24T13:15:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=synchronous%20rounds%20communication%20bandwidth%20tradeoff%20allreduce%20latency%20bandwidth%20model%20per%20round%20pipeline%20parallelism&ro` |
 | `2026-12-24T13:14:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=round-elimination%20communication%20complexity%20rounds%20versus%20bits%20per%20round%20tradeoff%20lower%20bound&per-page=4&select=id,display_` |
 | `2026-12-24T13:14:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=alpha-beta%20model%20latency%20bandwidth%20round%20trip%20time%20distributed%20systems%20message%20passing%20formula&rows=4` |
-| `2026-12-24T13:13:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22host%20interoception%20protocol%22%20schema%20fields%20spec&rows=4` |
-| `2026-12-24T13:09:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=communication%20rounds%20versus%20bandwidth%20tradeoff%20lower%20bound%20parallel%20hierarchical%20inference&per-page=4&select=id,display_name` |
-| `2026-12-24T13:06:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22host%20interoception%20protocol%22%202026-12-24&rows=4` |
-| `2026-12-24T13:03:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hierarchical%20inference%20synchronization%20rounds%20communication%20bandwidth%20ledger%20metric&rows=4` |
-| `2026-12-24T13:02:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=synchronous%20rounds%20batch%20size%20bandwidth%20tradeoff%20distributed%20inference&rows=3` |
-| `2026-12-24T13:01:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22host%20interoception%20protocol%22%20%222026-12-24%22%20OR%20%22host_interoception_protocol%22&rows=4` |
