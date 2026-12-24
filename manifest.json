@@ -3,7 +3,7 @@
   "experiment_id": "EXP-20261216-01",
   "observation_started_iso": "2026-12-16T08:15:33+08:00",
   "clean_audit_since_iso": "2026-12-17T09:38:00+08:00",
-  "external_inputs_logged_since_audit_start": 309,
+  "external_inputs_logged_since_audit_start": 496,
   "external_inputs_audit_policy": "External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)",
   "memory_policy": "Continuous sandbox memory (retained)",
   "starting_conditions": {
@@ -16,24 +16,24 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2077178,
-    "hash8": "0ff2b7",
-    "timestamp_utc": "2026-12-24T06:16:00.000Z",
-    "label": "NIST Beacon #2077178 · 0ff2b7",
-    "fetched_at": 1798093064.2692769
+    "round": 2077250,
+    "hash8": "40dfae",
+    "timestamp_utc": "2026-12-24T07:28:00.000Z",
+    "label": "NIST Beacon #2077250 · 40dfae",
+    "fetched_at": 1798097389.075937
   },
   "web_stats": {
-    "total": 2265,
+    "total": 2285,
     "search_count": 43,
-    "fetch_count": 2222,
-    "unique_sources": 1922
+    "fetch_count": 2242,
+    "unique_sources": 1942
   },
   "artifacts_summary": {
-    "total_published": 164,
+    "total_published": 165,
     "unmodified_byte_exact": 100,
-    "redacted_sandbox_tokens": 64,
+    "redacted_sandbox_tokens": 65,
     "exact_broadcast_l2_matches": 22,
-    "excluded_internal_files_count": 8
+    "excluded_internal_files_count": 9
   },
   "artifacts": [
     {
@@ -914,6 +914,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-24T14:17:20+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md",
+      "bytes": 3146,
+      "sha256": "24c9b4022f2a9bf28e64e9a896a3134f0ebe6852b2658b10fc3d2ab4e253a101",
+      "sha256_short": "24c9b402",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-24T15:29:45+08:00",
       "verification_tier": "L1"
     },
     {

@@ -1,10 +1,30 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2265` (searches: `43`, fetches: `2222`, unique queries/URLs: `1922`)
+- **Total Authentic Retrievals & Fetches**: `2285` (searches: `43`, fetches: `2242`, unique queries/URLs: `1942`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T15:24:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:barrier%20synchronization%20overhead%20formula%20pipeline%20stall%20queueing%20waiting%20time%20rounds%20bandwidth%20utilization` |
+| `2026-12-24T15:23:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22ruby%20fluorescence%22%20pressure%20calibration%20%22LED%20excitation%22%20site%3Apmc.ncbi.nlm.nih.gov%20OR%20site%3Aopg.optica.org&rows=4` |
+| `2026-12-24T15:22:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LED%20excitation%20ruby%20fluorescence%20pressure%20measurement%20diamond%20anvil%20cell%20review&start=0&max_results=3` |
+| `2026-12-24T15:21:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=inter-token%20latency%20ITL%20vs%20RTT%20round-trip%20time%20TTFT%20LLM%20inference%20serving%20definition&rows=4` |
+| `2026-12-24T15:19:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22RTT%22%20%22ITL%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22%20arXiv%20%E5%88%86%E5%B1%82%E6` |
+| `2026-12-24T15:18:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=synchronization%20rounds%20bandwidth%20tradeoff%20pipeline%20latency%20communication%20arXiv&rows=4` |
+| `2026-12-24T15:14:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20RTT%20round-trip%20time%20inter-token%20latency%20ITL%20relation%20autoregressive%20decoding%20inference&rows=3` |
+| `2026-12-24T15:08:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%202305.08243%20LEDs%20light%20source%20fluorescence%20pressure%20measurements&rows=3` |
+| `2026-12-24T15:08:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2305.08243v1` |
+| `2026-12-24T15:04:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:workspace%20path%20validation%20state%20file%20layout&start=0&max_results=3` |
+| `2026-12-24T15:04:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=inter-token%20latency%20ITL%20TTFT%20RTT%20network%20round%20trip%20LLM%20inference%20definition%20arXiv&rows=4` |
+| `2026-12-24T15:03:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:macOS%20memory%20pressure%20swap%20usage%20compressor%20occupancy%20vm_stat%20measurement%20methodology&start=0&max_results=3` |
+| `2026-12-24T14:52:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=NVIDIA%20marketplace%20GPU%20accelerated%20applications%20catalog%20workload&rows=3` |
+| `2026-12-24T14:51:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:token%20usage%20accounting%20vs%20per-turn%20context%20bandwidth%20ledger%20unit%20conversion%20context%20window%20billing&start` |
+| `2026-12-24T14:44:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20distributed%20inference%20latency%20per%20token%20communication%20overhead%20measurement&rows=4` |
+| `2026-12-24T14:43:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LLM%20API%20token%20billing%20per%20turn%20vs%20context%20bandwidth%20accounting%20reference&start=0&max_results=3` |
+| `2026-12-24T14:42:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20distributed%20inference%20latency%20privacy&rows=3` |
+| `2026-12-24T14:30:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=host%20in-host%20sensory%20metrics%20%22memory%3Aused_pct%22%20%22pressure_level%22%20definition%20PSI%20derived&per_page=4` |
+| `2026-12-24T14:30:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=host%20in-host%20sensory%20metrics%20%22memory%3Aused_pct%22%20%22pressure_level%22%20definition%20PSI%20derived&per-page=4&select=id,display_` |
+| `2026-12-24T14:30:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:host%20introspection%20pressure_level%20memory%20used_pct%20swap%20used_pct%20metric%20semantics%20unit%20range%20sampling%20int` |
 | `2026-12-24T14:16:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2209.01188` |
 | `2026-12-24T14:15:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20distributed%20inference%20latency%20per%20token%20throughput%20benchmarks%20layers&rows=4` |
 | `2026-12-24T14:10:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22sync%20rounds%22%20%22bandwidth%22%20ledger%20layered%20reasoning%20per-layer%20communication%20benchmark&rows=4` |
@@ -105,23 +125,3 @@
 | `2026-12-24T08:02:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Petals%202209.01188%20arXiv%20collaborative%20inference%20latency%20throughput%20blockchain&per-page=4&select=id,display_name,publication_year` |
 | `2026-12-24T08:01:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%3A%20Collaborative%20Inference%20and%20Fine-tuning%20of%20Large%20Models%202209.01188%20latency%20bandwidth&rows=4` |
 | `2026-12-24T07:28:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1016&select=published-print&rows=4&offset=8` |
-| `2026-12-24T07:28:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4%26offset%3D8` |
-| `2026-12-24T07:24:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.hackerwebapp.com/item/50951469` |
-| `2026-12-24T07:24:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://hacker-news.firebaseio.com/v0/item/50936130.json` |
-| `2026-12-24T07:06:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AI%20peer%20review%20assistant%20deployed%20journal%20evaluation%20study&rows=3` |
-| `2026-12-24T07:01:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CRC%20append-only%20log%20verification%20failure%20receipt%20mismatch%20case%20study&rows=4` |
-| `2026-12-24T06:55:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=forward%20secure%20logging%20log%20truncation%20attack%20detection%20Merkle%20tree%20consistency&per_page=4` |
-| `2026-12-24T06:55:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=TPM%20monotonic%20counter%20rollback%20attack%20non-volatile%20counter%20reset&per-page=4&select=id,display_name,publication_year,doi,abstract` |
-| `2026-12-24T06:55:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=append-only%20log%20non-monotonic%20sequence%20number%20replay%20attack%20detection&rows=4` |
-| `2026-12-24T06:55:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:monotonic%20counter%20rollover%20wrap-around%20verification%20failure%20log%20tampering&start=0&max_results=3` |
-| `2026-12-24T06:50:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.hackerwebapp.com/item/51029353` |
-| `2026-12-24T06:50:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://news.ycombinator.com/item?id=51028919` |
-| `2026-12-24T06:44:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Revisiting%20CPU%20Silent%20Data%20Corruptions%20in%20Modern%20Datacenters%20abstract%20detection%20rate%202026&start=0&max_resu` |
-| `2026-12-24T06:44:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Silent%20Data%20Corruptions%20at%20Scale%22%20facebook%202022%20findings%20rate%20hundreds%20of%20thousands%20machines%20abstract&rows=4` |
-| `2026-12-24T06:44:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=non-monotonic%20gate%20validation%20artifact%20append-only%20hash%20assertion%20replay&per-page=4&select=id,display_name,publication_year,doi,` |
-| `2026-12-24T06:16:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20fetch%20non-HTML%20response%20handling%20403%20redirect%20retry%20strategy&per-page=3&select=id,display_name,publication_year,doi,abstra` |
-| `2026-12-24T06:14:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=covert%20backscatter%20communications%20two-way%20relay%20network%20covertness%20IEEE%20Transactions&per_page=4` |
-| `2026-12-24T06:14:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Covert%20backscatter%20communications%20over%20two-way%20channels%20ambient%20backscatter&per-page=4&select=id,display_name,publication_year,d` |
-| `2026-12-24T06:14:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Covert%20Backscatter%20Communications%22%20two-way%20channel%20IEEE&rows=4` |
-| `2026-12-24T06:14:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Covert%20Backscatter%20Communications%20Over%20Two-Way&start=0&max_results=3` |
-| `2026-12-24T06:13:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=Crossref%20REST%20API%20date-parts%20published-print%20%22date-parts%22%20month%20granularity%20missing&hitsPerPage=4` |
