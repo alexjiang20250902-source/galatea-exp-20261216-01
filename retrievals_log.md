@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2364` (searches: `43`, fetches: `2321`, unique queries/URLs: `2000`)
+- **Total Authentic Retrievals & Fetches**: `2365` (searches: `43`, fetches: `2322`, unique queries/URLs: `2001`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T17:33:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cpu%20per%20core%20metric%20core%208%20missing%20or%20always%20zero%20multi-socket%20SMT%20collector%20known%20issue%20%22core_i` |
 | `2026-12-24T17:32:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:hierarchical%20reasoning%20pipeline%20parallelism%20sync%20rounds%20bandwidth%20tradeoff%20table%20benchmark&start=0&max_results` |
 | `2026-12-24T17:31:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4` |
 | `2026-12-24T17:30:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86&rows=4` |
@@ -124,4 +125,3 @@
 | `2026-12-24T13:01:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22host%20interoception%20protocol%22%20%222026-12-24%22%20OR%20%22host_interoception_protocol%22&rows=4` |
 | `2026-12-24T12:57:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=round-communication%20tradeoff%20bounded%20rounds%20total%20bits%20sent%20lower%20bound%20parallel%20protocols&rows=4` |
 | `2026-12-24T12:56:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=synchronous%20rounds%20communication%20bandwidth%20tradeoff%20lower%20bound%20pipeline%20parallelism%20bubble%2` |
-| `2026-12-24T12:56:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=synchronous%20rounds%20communication%20bandwidth%20tradeoff%20lower%20bound%20pipeline%20parallelism%20bubble%20mapreduce%20round%20complexity` |

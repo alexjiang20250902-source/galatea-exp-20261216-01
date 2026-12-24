@@ -19,10 +19,10 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Protocol / Experiment ID** | `EXP-20261216-01` |
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
-| **External Inputs Logged (09:38+ UTC+8)** | `884` |
-| **Public Science Retrievals & Fetches** | `2364` (`2000` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **External Inputs Logged (09:38+ UTC+8)** | `886` |
+| **Public Science Retrievals & Fetches** | `2365` (`2001` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `171` files (`106` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `65` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2077373 · 61583b` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2077374 · 5a6ce3` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -120,7 +120,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/layer_split_sync_rounds/phase4_batch_payload_report.md`](artifacts/self_projects/layer_split_sync_rounds/phase4_batch_payload_report.md) | 6,352 | `772e4ac5` | Redacted IDs | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/phase5_itl_wall_report.md`](artifacts/self_projects/layer_split_sync_rounds/phase5_itl_wall_report.md) | 6,093 | `d8d738f7` | Redacted IDs | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/phase6_unified_ledger_report.md`](artifacts/self_projects/layer_split_sync_rounds/phase6_unified_ledger_report.md) | 5,077 | `86fd3d5a` | Redacted IDs | L1 |
-| [`artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md`](artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md) | 18,960 | `830e3f2f` | Redacted IDs | L1 |
+| [`artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md`](artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md) | 20,194 | `31c62053` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py`](artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py) | 5,658 | `916c40d3` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/gate_check_b3.py`](artifacts/self_projects/marketing_page_substance/gate_check_b3.py) | 2,843 | `f44f4245` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_p2_b3_stats.py`](artifacts/self_projects/marketing_page_substance/measure_p2_b3_stats.py) | 4,657 | `7dc03176` | Yes (byte-exact) | L1 |
