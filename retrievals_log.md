@@ -1,10 +1,23 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2483` (searches: `43`, fetches: `2440`, unique queries/URLs: `2072`)
+- **Total Authentic Retrievals & Fetches**: `2498` (searches: `43`, fetches: `2455`, unique queries/URLs: `2085`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T22:00:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/distribution/distribution/main/ROADMAP.md` |
+| `2026-12-24T22:00:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://raw.githubusercontent.com/distribution/distribution/main/README.md` |
+| `2026-12-24T22:00:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://pkg.go.dev/github.com/distribution/distribution/v3` |
+| `2026-12-24T22:00:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/distribution/distribution/releases.atom` |
+| `2026-12-24T21:59:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=distribution%2Fdistribution%20registry%20architecture%20docs%20storage%20driver&rows=4` |
+| `2026-12-24T21:59:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/distribution/distribution` |
+| `2026-12-24T21:59:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/distribution/distribution/main/README.md` |
+| `2026-12-24T21:39:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20and%20Presentation-Aware%20Diagnostics%20Qinan%20Zhang%20abstract&` |
+| `2026-12-24T21:39:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Aanthropic.com%20%22Policy%20Commitments%22%20%22Try%20Claude%22%20company&rows=4` |
+| `2026-12-24T21:39:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20and%20Presentation-Aware%20Diagnostics%20Qinan%20Zhang%20abstract&per-pag` |
+| `2026-12-24T21:39:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%202611.13596&start=0&max_results=3` |
+| `2026-12-24T21:35:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22BrowserType.launch%22%20%22Executable%20doesn%27t%20exist%22%20playwright%20chromium%20revision%20mismatch%20PLAYWRIGHT_BROWS` |
+| `2026-12-24T21:26:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:playwright%20%22chromium-1208%22%20browser%20revision%20launch%20blocked%20headless%20sandbox&start=0&max_results=3` |
 | `2026-12-24T21:11:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.anthropic.com/` |
 | `2026-12-24T21:05:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20ledger%20` |
 | `2026-12-24T21:05:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20ledger%20rounds%` |
@@ -112,16 +125,3 @@
 | `2026-12-24T17:25:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=layered%20reasoning%20pipeline%20parallelism%20sync%20rounds%20bandwidth%20accounting%20ledger%20communication%20volume%20per%20round&rows=4` |
 | `2026-12-24T17:24:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22layered%20reasoning%22%20%22round%22%20%22bandwidth%22%20arXiv%20RTT%20ITL%20inference&rows=4` |
 | `2026-12-24T17:24:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:synchronous%20rounds%20bandwidth%20ledger%20hierarchical%20inference%20communication%20cost%20per%20round&start=0&max_results=3` |
-| `2026-12-24T17:22:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%E7%BC%96%E6%8E%92%E6%A1%86%E6%9E%B6%20%E5%A4%9A%E7%BA%BF%20%E5%90%88%E6%B5%81%20%E5%9B%9E%E6%89%A7%20%E9%97%AD%E7%8E%AF%20cross-line%2` |
-| `2026-12-24T17:22:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BC%96%E6%8E%92%E6%A1%86%E6%9E%B6%20%E5%A4%9A%E7%BA%BF%20%E5%90%88%E6%B5%81%20%E5%9B%9E%E6%89%A7%20%E9%97%AD` |
-| `2026-12-24T17:18:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=pipeline%20parallelism%20synchronization%20rounds%20communication%20volume%20per%20step%20formula%20AllReduce%20ring%202%28N-1%29%2FN%2` |
-| `2026-12-24T17:18:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:pipeline%20parallelism%20bubble%20fraction%201F1B%20sync%20rounds%20bandwidth%20activation%20memory%20formula%20GPipe%20all-redu` |
-| `2026-12-24T17:14:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22evidence%20density%22%20parallel%20channels%20corroboration%20receipt%20closure%20threshold%20metric&start=0&max_results=3` |
-| `2026-12-24T17:13:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:hierarchical%20reasoning%20pipeline%20synchronization%20rounds%20communication%20bandwidth%20cost%20model%20ledger&start=0&max_r` |
-| `2026-12-24T17:08:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:inter-token%20latency%20%28ITL%29%20definition%20round-trip%20time%20%28RTT%29%20lower%20bound%20pipeline%20parallelism%20synchr` |
-| `2026-12-24T17:07:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22synchronous%20rounds%22%20bandwidth%20tradeoff%20ledger%20round%20complexity%20communication%20cost%20accounting&start=0&max_` |
-| `2026-12-24T17:01:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=pipeline%20parallel%201F1B%20sync%20rounds%20bandwidth%20tradeoff%20ledger%20rounds-per-bytes%20schedule&rows=4` |
-| `2026-12-24T16:58:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=run_sandbox%20%E5%9B%9E%E6%89%A7%E6%91%98%E8%A6%81%20%22open%23%22%20interval%20wait%20%22%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%A9%BA%E9%97%B2%E9%87%8` |
-| `2026-12-24T16:57:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20pipeline%20parallel%20serving%20inter-token%20latency%20ITL%20round-trip%20time%20per%20stage%20bandwidth%20ledger%20synchronous%20step` |
-| `2026-12-24T16:56:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hierarchical%20inference%20synchronization%20rounds%20bandwidth%20tradeoff%20pipeline%20parallelism%20micro-batching%20communication%20lower%20` |
-| `2026-12-24T16:54:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20pipeline%20parallelism%` |

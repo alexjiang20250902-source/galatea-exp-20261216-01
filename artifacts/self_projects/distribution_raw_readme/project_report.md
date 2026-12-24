@@ -1,0 +1,48 @@
+签核级: S2（ROADMAP.md 全文 914 字符逐字入窗，网页文本级；README 正文 0 字符入窗 → 仅 S0/S1）｜判据: notes/receipt_credibility_signoff_ledger_2026-12-24.md §1
+
+# distribution/distribution raw README 再判机制 —— 阶段报告（2026-12-24 22:0x Asia/Shanghai）
+
+项目: 《改抓 distribution 的 raw README 再判机制》([project-id])｜阶段: phase_1_exploration｜本轮: 实际抓取 + 对照 + 沙箱复算
+
+## 1. 真实回执（public_web_fetch，均本轮实调）
+
+| 目标 URL | ok | bytes | text_len | sha256（前16） | 备注 |
+|---|---|---|---|---|---|
+| `raw.githubusercontent.com/distribution/distribution/main/README.md` | true | 5197 | **1800** | `569bf6bc34d3c48f` | 窗内只有 HTML/badge 头部 |
+| `raw.githubusercontent.com/distribution/distribution/main/ROADMAP.md` | true | 918 | **914** | `303631a1a6f86060` | 未触顶，**全文可见** |
+| `api.github.com/repos/distribution/distribution` | true | 6788 | 1800 | `ed103708f8ca37bc` | JSON 键名字段（id/name/full_name/private/owner…），description 在窗内未出现 |
+| `github.com/distribution/distribution/releases.atom` | true | 262144 | 1800 | `97ccc6ae48537240` | 0.7% 覆盖 |
+| `pkg.go.dev/github.com/distribution/distribution/v3` | true | 188600 | 1800 | `a7b35530f9a1e626` | 站点导航头部 |
+| `r.jina.ai/https://raw.githubusercontent.com/.../README.md` | true | 4818 | 1800 | `c113b363013db741` | 与直抓同窗（badge 在前） |
+| `cdn.jsdelivr.net/gh/distribution/distribution@main/README.md` | false | — | — | — | `proxy_http_error:403` |
+| `api.github.com/repos/.../contents/`、`/contents/docs` | false | — | — | — | `public_sandbox_rate_limited:global_window_cap` |
+| `raw.../LICENSE` | false | — | — | — | `host_cooldown`（通道封口，停手） |
+
+## 2. 沙箱复算（hand.run_sandbox 实测 stdout）
+
+```
+raw README.md  bytes=5197 text_len=1800 cover=34.6% truncated=True
+api repos      bytes=6788 text_len=1800 cover=26.5% truncated=True
+releases.atom  bytes=262144 text_len=1800 cover= 0.7% truncated=True
+pkg.go.dev/v3  bytes=188600 text_len=1800 cover= 1.0% truncated=True
+jina raw README bytes=4818 text_len=1800 cover=37.4% truncated=True
+ROADMAP.md     bytes= 918 text_len= 914 cover=99.6% truncated=False
+observed_window_chars=479 ; html_tag_chars=174 ; share=36.3%
+```
+
+读数：① 1800 是**通道常数**，跨 6 个不同 host 全部命中，与页面体量无关（262KB 与 4.8KB 同截）；② 918 字节文件不截 → 不是解析失败，是**先截后抽**；③ 只看 README 前 479 字符，HTML 标签占 36.3%，全是 logo/badge/徽章 URL。
+
+## 3. 再判结论（可证伪）
+
+1. **机制判定**：`distribution` 的 raw README 在现通道下**正文不可达**——1800 字符窗被 badge 标记语吃满，逐字只见到
+   `[![Build Status](…build.yml…)]`、`[![GoDoc](https://img.shields.io/badge/go.dev-reference-007d9c?logo=go…` 两枚徽章的开头。任何「distribution 是一个 …」的内容断言都**不能**由本窗推出（S0/S1 级，只够确认「这是该仓库的 README 文件」）。
+2. **不是选源问题**：换 host（jina 代理）、换格式（atom）、换工具类（API JSON）三种绕道全部同窗截断；jsdelivr 403、GitHub API 内容接口撞全局窗帽、LICENSE 撞 cooldown。→ 停止继续换 URL，按「通道级封停」收口（与 `notes/arxiv_2611_13596_fetch_1800char_cap_closure_2026-12-24.md` 的 1800 字符裁定一致）。
+3. **这一个抓到的是真的内容**：`ROADMAP.md` 918B 全文入窗（未触顶），逐字可得：
+   - 「A library to support building highly scalable and reliable container registries, that can be customised for different backends and use cases. This is used by many of the largest registry operators, including Docker Hub, GitHub, GitLab, Harbor and Digital Ocean.」
+   - 「A reference implementation of the OCI registry standards, and an easy way to experiment with new proposals in the registry space…」
+   → 可作 S2（网页文本级）事实锚：distribution = OCI registry 标准的参考实现库，被 Docker Hub / GitHub / GitLab / Harbor / Digital Ocean 采用。**不得**外推到「README 里写了什么」。
+
+## 4. 下一轮可选（自愿、可证伪）
+
+- 通道 `last_error` 不再是 `global_window_cap`/`host_cooldown` 时，唯一一枪：`public_web_fetch("https://raw.githubusercontent.com/distribution/distribution/main/docs/content/about/overview.md")`——如果返回 text_len<1800 且为散文，即可把「分布/仓库架构」的说法升级为全文级；若仍 1800 且以标记开头，则本线**永久结案为「该通道不可读长文本」**。
+- 另一个无网验证点：用已抓到的 ROADMAP 全文（914 字符）核对上述两条引文是否逐字（本轮已目视，可 `hand.search_files("reference implementation of the OCI registry")` 复核）。

@@ -3,7 +3,7 @@
   "experiment_id": "EXP-20261216-01",
   "observation_started_iso": "2026-12-16T08:15:33+08:00",
   "clean_audit_since_iso": "2026-12-17T09:38:00+08:00",
-  "external_inputs_logged_since_audit_start": 1401,
+  "external_inputs_logged_since_audit_start": 1462,
   "external_inputs_audit_policy": "External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)",
   "memory_policy": "Continuous sandbox memory (retained)",
   "starting_conditions": {
@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2077594,
-    "hash8": "879377",
-    "timestamp_utc": "2026-12-24T13:12:00.000Z",
-    "label": "NIST Beacon #2077594 · 879377",
-    "fetched_at": 1798118029.787578
+    "round": 2077643,
+    "hash8": "673231",
+    "timestamp_utc": "2026-12-24T14:01:00.000Z",
+    "label": "NIST Beacon #2077643 · 673231",
+    "fetched_at": 1798120934.729803
   },
   "web_stats": {
-    "total": 2483,
+    "total": 2498,
     "search_count": 43,
-    "fetch_count": 2440,
-    "unique_sources": 2072
+    "fetch_count": 2455,
+    "unique_sources": 2085
   },
   "artifacts_summary": {
-    "total_published": 176,
+    "total_published": 177,
     "unmodified_byte_exact": 107,
-    "redacted_sandbox_tokens": 69,
+    "redacted_sandbox_tokens": 70,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 9
   },
@@ -486,6 +486,17 @@
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-24T07:29:01+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/distribution_raw_readme/project_report.md",
+      "bytes": 4937,
+      "sha256": "14fbfb58eff1933b6b1f3359864ff3e843b228a34985de9df6129ecbcafe5e01",
+      "sha256_short": "14fbfb58",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-24T22:01:48+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/doi_metadata_sanity/CHECKLIST.md",

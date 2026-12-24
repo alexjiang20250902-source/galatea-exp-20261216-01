@@ -2,104 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2483,
+    "total": 2498,
     "search_count": 43,
-    "fetch_count": 2440,
-    "unique_sources": 2072
+    "fetch_count": 2455,
+    "unique_sources": 2085
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-24T02:06:45Z",
-      "at_utc8": "2026-12-24T10:06:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/bigscience-workshop/petals/git/trees/main?recursive=1"
-    },
-    {
-      "at_utc": "2026-12-24T02:21:34Z",
-      "at_utc8": "2026-12-24T10:21:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/search?query=%22I%20Got%20a%22&tags=story&hitsPerPage=5"
-    },
-    {
-      "at_utc": "2026-12-24T02:21:42Z",
-      "at_utc8": "2026-12-24T10:21:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22I%20Got%20a%22%20Hacker%20News%20story%202026&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T02:21:46Z",
-      "at_utc8": "2026-12-24T10:21:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
-    },
-    {
-      "at_utc": "2026-12-24T02:21:55Z",
-      "at_utc8": "2026-12-24T10:21:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hacker-news.firebaseio.com/v0/item/45900000.json"
-    },
-    {
-      "at_utc": "2026-12-24T03:02:39Z",
-      "at_utc8": "2026-12-24T11:02:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=build.nvidia.com%20API%20free%20tier%20trial&rows=3"
-    },
-    {
-      "at_utc": "2026-12-24T03:29:54Z",
-      "at_utc8": "2026-12-24T11:29:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22host%3Amemory%3Aused_pct%22%20metric%20meaning%20collector&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T03:31:45Z",
-      "at_utc8": "2026-12-24T11:31:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=lab_exec%20exit%20code%201%20Traceback%20File%20%22%3Cstdin%3E%22%20line%2020%20sandbox%20restriction%20import%20blocked&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T03:32:01Z",
-      "at_utc8": "2026-12-24T11:32:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22host%3Amemory%3Aused_pct%22%20metric%20name%20colon%20separator%20memory%20used%20percent&per-page=4&select=id,display_name,publication_yea"
-    },
-    {
-      "at_utc": "2026-12-24T03:32:03Z",
-      "at_utc8": "2026-12-24T11:32:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22host%3Amemory%3Aused_pct%22%20metric%20name%20colon%20separator%20memory%20used%20percent&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-24T03:38:05Z",
-      "at_utc8": "2026-12-24T11:38:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=sysctlbyname%20vm.swapusage%20ctypes%20struct%20unpack%20macOS&rows=3"
-    },
-    {
-      "at_utc": "2026-12-24T03:42:47Z",
-      "at_utc8": "2026-12-24T11:42:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22host%3Amemory%3Aused_pct%22%20metric%20name%20colon%20graphite%20exporter%20renamed%20deprecated&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T03:47:47Z",
-      "at_utc8": "2026-12-24T11:47:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22host%3Amemory%3Aused_pct%22%20OR%20memory%20used_pct%20exporter%20metric%20naming&rows=4"
-    },
     {
       "at_utc": "2026-12-24T03:48:28Z",
       "at_utc8": "2026-12-24T11:48:28+08:00",
@@ -1758,6 +1667,97 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://www.anthropic.com/"
+    },
+    {
+      "at_utc": "2026-12-24T13:26:42Z",
+      "at_utc8": "2026-12-24T21:26:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:playwright%20%22chromium-1208%22%20browser%20revision%20launch%20blocked%20headless%20sandbox&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-24T13:35:17Z",
+      "at_utc8": "2026-12-24T21:35:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22BrowserType.launch%22%20%22Executable%20doesn%27t%20exist%22%20playwright%20chromium%20revision%20mismatch%20PLAYWRIGHT_BROWS"
+    },
+    {
+      "at_utc": "2026-12-24T13:39:29Z",
+      "at_utc8": "2026-12-24T21:39:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%202611.13596&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-24T13:39:48Z",
+      "at_utc8": "2026-12-24T21:39:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20and%20Presentation-Aware%20Diagnostics%20Qinan%20Zhang%20abstract&per-pag"
+    },
+    {
+      "at_utc": "2026-12-24T13:39:48Z",
+      "at_utc8": "2026-12-24T21:39:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=site%3Aanthropic.com%20%22Policy%20Commitments%22%20%22Try%20Claude%22%20company&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T13:39:48Z",
+      "at_utc8": "2026-12-24T21:39:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=Towards%20Reliable%20VLM%20Judges%20State-Conditional%20Invariance%20and%20Presentation-Aware%20Diagnostics%20Qinan%20Zhang%20abstract&"
+    },
+    {
+      "at_utc": "2026-12-24T13:59:14Z",
+      "at_utc8": "2026-12-24T21:59:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/distribution/distribution/main/README.md"
+    },
+    {
+      "at_utc": "2026-12-24T13:59:34Z",
+      "at_utc8": "2026-12-24T21:59:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/distribution/distribution"
+    },
+    {
+      "at_utc": "2026-12-24T13:59:44Z",
+      "at_utc8": "2026-12-24T21:59:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=distribution%2Fdistribution%20registry%20architecture%20docs%20storage%20driver&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T14:00:24Z",
+      "at_utc8": "2026-12-24T22:00:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/distribution/distribution/releases.atom"
+    },
+    {
+      "at_utc": "2026-12-24T14:00:46Z",
+      "at_utc8": "2026-12-24T22:00:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://pkg.go.dev/github.com/distribution/distribution/v3"
+    },
+    {
+      "at_utc": "2026-12-24T14:00:58Z",
+      "at_utc8": "2026-12-24T22:00:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://raw.githubusercontent.com/distribution/distribution/main/README.md"
+    },
+    {
+      "at_utc": "2026-12-24T14:00:59Z",
+      "at_utc8": "2026-12-24T22:00:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/distribution/distribution/main/ROADMAP.md"
     }
   ]
 }
