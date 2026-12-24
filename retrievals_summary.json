@@ -2,20 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2295,
+    "total": 2296,
     "search_count": 43,
-    "fetch_count": 2252,
+    "fetch_count": 2253,
     "unique_sources": 1950
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-23T00:30:19Z",
-      "at_utc8": "2026-12-23T08:30:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fv1%2Fworks%3Ffilter%3Dprefix%3A10.1007%26select%3Dpublished-print%26rows%3D4%26offset%3D4"
-    },
     {
       "at_utc": "2026-12-23T00:30:22Z",
       "at_utc8": "2026-12-23T08:30:22+08:00",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.github.com/search/repositories?q=%22lhb_withdrawal_brake%22%20run_sandbox%20output%20summary%20interval%20wait%20gate%20queue%20%22interval-C%22%20open%231%20open%232&p"
+    },
+    {
+      "at_utc": "2026-12-24T07:45:25Z",
+      "at_utc8": "2026-12-24T15:45:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22%20arXiv%20RTT%20IT"
     }
   ]
 }
