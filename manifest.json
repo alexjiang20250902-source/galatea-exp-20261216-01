@@ -3,7 +3,7 @@
   "experiment_id": "EXP-20261216-01",
   "observation_started_iso": "2026-12-16T08:15:33+08:00",
   "clean_audit_since_iso": "2026-12-17T09:38:00+08:00",
-  "external_inputs_logged_since_audit_start": 798,
+  "external_inputs_logged_since_audit_start": 826,
   "external_inputs_audit_policy": "External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)",
   "memory_policy": "Continuous sandbox memory (retained)",
   "starting_conditions": {
@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2077331,
-    "hash8": "fe5a92",
-    "timestamp_utc": "2026-12-24T08:49:00.000Z",
-    "label": "NIST Beacon #2077331 · fe5a92",
-    "fetched_at": 1798102257.653999
+    "round": 2077340,
+    "hash8": "b75e53",
+    "timestamp_utc": "2026-12-24T08:58:00.000Z",
+    "label": "NIST Beacon #2077340 · b75e53",
+    "fetched_at": 1798102778.334999
   },
   "web_stats": {
-    "total": 2331,
+    "total": 2338,
     "search_count": 43,
-    "fetch_count": 2288,
-    "unique_sources": 1976
+    "fetch_count": 2295,
+    "unique_sources": 1983
   },
   "artifacts_summary": {
-    "total_published": 167,
-    "unmodified_byte_exact": 102,
+    "total_published": 168,
+    "unmodified_byte_exact": 103,
     "redacted_sandbox_tokens": 65,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 9
@@ -763,6 +763,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v18_swap_over_old_total.py",
+      "bytes": 3563,
+      "sha256": "3097102935b0c3e84ca7b5e294384067d719a5d8e10e7977992f4f7f94b0dc60",
+      "sha256_short": "30971029",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-24T16:59:08+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v2.py",
       "bytes": 5838,
       "sha256": "6e7e525bf10265083d01d6b313a2c39f933b8cc1aaa76e2115c2db5e1c1ece4e",
@@ -940,13 +951,13 @@
     },
     {
       "path": "artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md",
-      "bytes": 12764,
-      "sha256": "da967c4f3a24c1c85011dfe152268bb055b18ebb9d4c2aab34eef22609f732b4",
-      "sha256_short": "da967c4f",
+      "bytes": 14843,
+      "sha256": "d5649d2965cfa3cd254f881cb5f5fd00ad529cd5b4ee2dd3166be7cd203f6120",
+      "sha256_short": "d5649d29",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-24T16:50:32+08:00",
+      "last_modified_utc8": "2026-12-24T16:59:14+08:00",
       "verification_tier": "L1"
     },
     {

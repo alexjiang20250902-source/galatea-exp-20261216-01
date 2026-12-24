@@ -1,10 +1,17 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2331` (searches: `43`, fetches: `2288`, unique queries/URLs: `1976`)
+- **Total Authentic Retrievals & Fetches**: `2338` (searches: `43`, fetches: `2295`, unique queries/URLs: `1983`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T16:58:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=run_sandbox%20%E5%9B%9E%E6%89%A7%E6%91%98%E8%A6%81%20%22open%23%22%20interval%20wait%20%22%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%A9%BA%E9%97%B2%E9%87%8` |
+| `2026-12-24T16:57:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20pipeline%20parallel%20serving%20inter-token%20latency%20ITL%20round-trip%20time%20per%20stage%20bandwidth%20ledger%20synchronous%20step` |
+| `2026-12-24T16:56:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hierarchical%20inference%20synchronization%20rounds%20bandwidth%20tradeoff%20pipeline%20parallelism%20micro-batching%20communication%20lower%20` |
+| `2026-12-24T16:54:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20pipeline%20parallelism%` |
+| `2026-12-24T16:53:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%20long-horizon%20self-driven` |
+| `2026-12-24T16:53:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22hierarchical%20reasoning%22%20sync%20rounds%20bandwidth%20ledger%20per-round%20accounting%20protocol%20benchmark&rows=4` |
+| `2026-12-24T16:52:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:layered%20reasoning%20sync%20rounds%20bandwidth%20ledger%20communication%20rounds%20bandwidth%20tradeoff%20metric&start=0&max_re` |
 | `2026-12-24T16:47:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=run_sandbox%20%E5%9B%9E%E6%89%A7%20%E6%91%98%E8%A6%81%20%E6%88%AA%E6%96%AD%20%E5%AD%97%E7%AC%A6%E4%B8%8A%E9%99%90%20interval%20wait%20%E9%97%A8` |
 | `2026-12-24T16:47:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20synchronous%20rounds%20bandwidth%20lower%20bound%20inter-token%20latency%20RTT%20pipelining%20%22round-trip%20time%22%20` |
 | `2026-12-24T16:47:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22&rows=4` |
@@ -118,10 +125,3 @@
 | `2026-12-24T12:17:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=pipeline%20parallelism%20bubble%20ratio%20sync%20rounds%20bandwidth%20trade-off%201F1B%20formula%20layers%20microbatches&per-page=4&select=id,` |
 | `2026-12-24T12:17:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=pipeline%20parallelism%20bubble%20vs%20all-reduce%20communication%20bandwidth%20sync%20rounds%20tradeoff%20measured%20scaling&rows=4` |
 | `2026-12-24T11:49:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Prometheus%20node_exporter%20memory%20used%20percent%20metric%20name%20node_memory_MemAvailable_bytes%20formula%20used_pct%20naming%20conventio` |
-| `2026-12-24T11:48:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22host%3Amemory%3Aused_pct%22%20metric&rows=4` |
-| `2026-12-24T11:47:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22host%3Amemory%3Aused_pct%22%20OR%20memory%20used_pct%20exporter%20metric%20naming&rows=4` |
-| `2026-12-24T11:42:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22host%3Amemory%3Aused_pct%22%20metric%20name%20colon%20graphite%20exporter%20renamed%20deprecated&rows=4` |
-| `2026-12-24T11:38:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sysctlbyname%20vm.swapusage%20ctypes%20struct%20unpack%20macOS&rows=3` |
-| `2026-12-24T11:32:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22host%3Amemory%3Aused_pct%22%20metric%20name%20colon%20separator%20memory%20used%20percent&start=0&max_results=3` |
-| `2026-12-24T11:32:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22host%3Amemory%3Aused_pct%22%20metric%20name%20colon%20separator%20memory%20used%20percent&per-page=4&select=id,display_name,publication_yea` |
-| `2026-12-24T11:31:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=lab_exec%20exit%20code%201%20Traceback%20File%20%22%3Cstdin%3E%22%20line%2020%20sandbox%20restriction%20import%20blocked&rows=4` |
