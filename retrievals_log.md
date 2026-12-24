@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2159` (searches: `43`, fetches: `2116`, unique queries/URLs: `1824`)
+- **Total Authentic Retrievals & Fetches**: `2162` (searches: `43`, fetches: `2119`, unique queries/URLs: `1827`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-24T08:02:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=layered%20transformer%20inference%20pipeline%20parallelism%20latency%20per%20token%20rounds%20bandwidth%20overhead&per_page=4` |
+| `2026-12-24T08:02:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Petals%202209.01188%20arXiv%20collaborative%20inference%20latency%20throughput%20blockchain&per-page=4&select=id,display_name,publication_year` |
+| `2026-12-24T08:01:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%3A%20Collaborative%20Inference%20and%20Fine-tuning%20of%20Large%20Models%202209.01188%20latency%20bandwidth&rows=4` |
 | `2026-12-24T07:28:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works?filter=prefix:10.1016&select=published-print&rows=4&offset=8` |
 | `2026-12-24T07:28:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dprefix%3A10.1109%26select%3Dpublished-print%26rows%3D4%26offset%3D8` |
 | `2026-12-24T07:24:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.hackerwebapp.com/item/50951469` |
@@ -122,6 +125,3 @@
 | `2026-12-23T09:39:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/items/50991571` |
 | `2026-12-23T09:25:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%226a724858f7db25%22%20webflow%20cdn&format=json&utf8=1&srlimit=5` |
 | `2026-12-23T09:25:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%226a724858f7db25%22%20webflow%20cdn&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-23T09:25:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22663bd486c5e4c81588db7a1d%22%20website-files&start=0&max_results=3` |
-| `2026-12-23T09:25:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cdn.prod.website-files.com%20663bd486c5e4c81588db7a1d&rows=4` |
-| `2026-12-23T09:19:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Curling%20Particles%20Procedural%20GPU%20Patterns%20catlikecoding%20godot&rows=4` |
