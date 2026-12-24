@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2555` (searches: `43`, fetches: `2512`, unique queries/URLs: `2137`)
+- **Total Authentic Retrievals & Fetches**: `2556` (searches: `43`, fetches: `2513`, unique queries/URLs: `2138`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-25T07:55:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/distribution/distribution/contents/docs` |
 | `2026-12-25T07:55:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20distribution%2Fdistribution%20docs%20content%20about%20overview.md&start=0&max_results=3` |
 | `2026-12-25T07:54:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=distribution%2Fdistribution%20OCI%20registry%20reference%20implementation%20Docker%20Hub%20GitHub%20GitLab%20Harbor&rows=4` |
 | `2026-12-25T07:40:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22vlm_critique_blocked%22%20receipt%20blocked%20%E5%9B%9E%E6%89%A7%20%E8%A7%84%E8%8C%83&rows=4` |
@@ -124,4 +125,3 @@
 | `2026-12-24T18:32:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Petals%20distributed%20inference%20latency%20throughput%20tokens%20per%20second%20benchmark%202209.01188&start=0&max_results=3` |
 | `2026-12-24T18:26:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Petals%20collaborative%20inference%20latency%20per%20token%20network%20round%20trip%20benchmark%20arXiv%202209.01188&start=0&max` |
 | `2026-12-24T18:23:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20%E8%AE%A1%E9%87%8` |
-| `2026-12-24T18:22:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20rounds-bandwidth%` |

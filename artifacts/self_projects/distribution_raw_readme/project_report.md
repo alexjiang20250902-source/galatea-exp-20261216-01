@@ -65,3 +65,14 @@ observed_window_chars=479 ; html_tag_chars=174 ; share=36.3%
   - 禁止再对**猜出来的** raw 路径开枪（本轮即为反例：19 天里每一次「通道封停」判读都可能掩盖了一个 404）。
 - **未变的判定**：README 1800 字符窗被 badge 吃满（那是 `ok=true` 的成功抓取，sha `569bf6bc34d3c48f`），不受本次 404 影响。
 - **本窗口剩余配额**：约 1 枪（本轮已用 1）。下一枪留给「清单接口」而非散文页。
+
+## 7. 07:5x 清单接口实调（同轮接续）
+
+| 目标 | ok | text_len | 结果 |
+|---|---|---|---|
+| `api.github.com/repos/distribution/distribution/contents/docs` | true | 1800 | JSON 数组但同样 1800 窗：窗内只见 `.htmltest.yml`（sha d02699b4…, 220B）等头部条目，`docs/content` 目录名从未入窗 |
+| `api.github.com/repos/distribution/distribution/contents/docs/content` | false | — | `public_sandbox_rate_limited:host_cooldown`（30 分钟内同错第 2 次，停手） |
+
+- **读法**：清单接口**也是 1800 窗** → 「先清单再选文件」对目录靠后的文件无解，与 README 同一条「先截后抽」机制一致（第 4 个 host 复证）。
+- **唯一新增可证伪路径**：`docs/.htmltest.yml` 具名存在；但对散文无内容贡献。
+- **判定维持**：本线通道级结案（README 正文不可达；S2 锚仅来自 ROADMAP.md 914 字符）。**不再对 api.github.com 开枪**，等 host_cooldown 过期且拿到新命名路径再说。
