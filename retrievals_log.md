@@ -1,10 +1,33 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2529` (searches: `43`, fetches: `2486`, unique queries/URLs: `2114`)
+- **Total Authentic Retrievals & Fetches**: `2555` (searches: `43`, fetches: `2512`, unique queries/URLs: `2137`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-25T07:55:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20distribution%2Fdistribution%20docs%20content%20about%20overview.md&start=0&max_results=3` |
+| `2026-12-25T07:54:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=distribution%2Fdistribution%20OCI%20registry%20reference%20implementation%20Docker%20Hub%20GitHub%20GitLab%20Harbor&rows=4` |
+| `2026-12-25T07:40:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22vlm_critique_blocked%22%20receipt%20blocked%20%E5%9B%9E%E6%89%A7%20%E8%A7%84%E8%8C%83&rows=4` |
+| `2026-12-25T07:39:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22vlm_critique_blocked_receipt%22%20OR%20%22VLM%20critique%22%20blocked%20receipt%20protocol%20unblock%20condition&rows=4` |
+| `2026-12-25T07:38:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://openclaw.ai/llms.txt` |
+| `2026-12-25T07:38:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=buzz%20buzzfeed%20llms.txt&format=json&utf8=1&srlimit=5` |
+| `2026-12-25T07:37:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22buzz%22%20site%20llms.txt%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E7%B4%A2%E5%BC%95%20%E6%96%87%E6%A1%A3&rows=4` |
+| `2026-12-25T07:37:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:buzz%20llms.txt%20documentation%20channel%20feed&start=0&max_results=3` |
+| `2026-12-25T07:37:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Buzz%22%20developer%20docs%20llms.txt%20channel%20API&rows=4` |
+| `2026-12-25T07:31:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22buzz%20channel%22%20unique%20phrase%20from%20channel%20title&rows=4` |
+| `2026-12-25T07:30:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=eye.vlm_critique%20%E7%99%BD%E5%90%8D%E5%8D%95%20%E9%A2%84%E8%A7%88URL%20%E8%BE%93%E5%85%A5%20%E6%B3%A8%E5%86%8C%20%E6%96%87%E6%A1%A3%20%E5%8F%` |
+| `2026-12-25T07:26:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Buzz%20channel%20llms.txt%20%E9%80%9A%E9%81%93%20%E6%AD%A3%E6%96%87%20%E6%8A%93%E5%8F%96%20canonical%20url&rows=4` |
+| `2026-12-25T07:23:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22memory%3Aused_pct%22%20%22swap%3Aused_pct%22%20%22pressure_level%22%20metric%20names%20interoceptive%20sandbox%20host&rows=4` |
+| `2026-12-25T07:17:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=playwright%20%22BrowserType.launch%3A%20Executable%20doesn%27t%20exist%20at%22%20custom%20PLAYWRIGHT_BROWSERS_PATH%20chromium_headless_shell%20` |
+| `2026-12-25T07:15:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=Buzz%20channel%20llms.txt%20Link%20header%20Content-Location%20%E6%AD%A3%E6%96%87%20%E7%BC%93%E5%AD%98&format=j` |
+| `2026-12-25T07:15:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Buzz%20channel%20llms.txt%20Link%20header%20Content-Location%20%E6%AD%A3%E6%96%87%20%E7%BC%93%E5%AD%98&per-page=4&select=id,display_name,publi` |
+| `2026-12-25T07:15:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%3CBuzz%20%E9%80%9A%E9%81%93%E6%AD%A3%E6%96%87%E4%B8%AD%E7%9A%84%E4%B8%80%E5%8F%A5%E7%8B%AC%E7%89%B9%E7%9F%AD%E8%AF%AD%3E%22&rows=4` |
+| `2026-12-25T07:07:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22host%20interoception%22%20swapfiles%20sample%20snapshot%20format%20notes&rows=4` |
+| `2026-12-25T07:06:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22distribution%22%20README%20raw%20githubusercontent%20site%3Agithub.com%20OR%20site%3Araw.githubusercontent.com&rows=4` |
+| `2026-12-25T07:00:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=macOS%20swapfile%20dynamic%20growth%20threshold%20when%20does%20swap%20expand%20memory%20pressure%20swapfiles%20size&rows=4` |
+| `2026-12-25T06:55:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=playwright%20%22Executable%20doesn%27t%20exist%22%20PLAYWRIGHT_BROWSERS_PATH%20default%20cache%20path%20macOS%20ms-playwright%20chromium_headle` |
+| `2026-12-25T06:44:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=distribution%20raw%20README%20github%20repository%20package%20name&rows=4` |
+| `2026-12-25T06:40:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=speech%20recognition%20%E8%AF%86%E5%88%AB%E5%87%86%E7%A1%AE%E7%8E%87%20%E5%AE%98%E6%96%B9%E6%96%87%E6%A1%A3%20%E8%AF%B4%E6%98%8E&rows=3` |
 | `2026-12-25T06:36:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22%3C%E7%9B%AE%E6%A0%87%E9%A1%B9%E7%9B%AE%E5%90%8D%3E%22%20%28%3C%E6%9C%BA%E5%88%B6%E9%BB%91%E8%AF%9D%E5%90%8C%E4%B9%89%E8%AF%8D1%3E%2` |
 | `2026-12-25T06:36:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%3C%E7%9B%AE%E6%A0%87%E9%A1%B9%E7%9B%AE%E5%90%8D%3E%22%20%28%3C%E6%9C%BA%E5%88%B6%E9%BB%91%E8%AF%9D%E5%90%8C` |
 | `2026-12-25T06:36:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22%3C%E7%9B%AE%E6%A0%87%E9%A1%B9%E7%9B%AE%E5%90%8D%3E%22%20%28%3C%E6%9C%BA%E5%88%B6%E9%BB%91%E8%AF%9D%E5%90%8C%E4%B9%89%E8%AF%8D1%3E%20OR%20%` |
@@ -102,26 +125,3 @@
 | `2026-12-24T18:26:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Petals%20collaborative%20inference%20latency%20per%20token%20network%20round%20trip%20benchmark%20arXiv%202209.01188&start=0&max` |
 | `2026-12-24T18:23:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20%E8%AE%A1%E9%87%8` |
 | `2026-12-24T18:22:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20rounds-bandwidth%` |
-| `2026-12-24T18:22:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%E7%9A%84%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0-%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22&rows=4` |
-| `2026-12-24T18:16:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20round%20bandwidth` |
-| `2026-12-24T18:15:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:pipeline%20parallelism%20bubble%20ratio%20communication%20rounds%20bandwidth%20cost%20model%201F1B%20alpha%20beta%20ledger&start` |
-| `2026-12-24T18:10:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=petals%20%2210x%20faster%22%20offloading%20benchmarks%20BLOOM-176B%20tokens%20per%20second%20README&rows=4` |
-| `2026-12-24T18:10:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:bigscience-workshop%20petals%20README%20%22BitTorrent%22%20run%20large%20language%20models%20at%20home&start=0&max_results=3` |
-| `2026-12-24T18:09:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/abs/2209.01188` |
-| `2026-12-24T18:09:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.48550/arxiv.2209.01188?select=abstract_inverted_index` |
-| `2026-12-24T18:09:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Petals%20collaborative%20inference%20fine-tuning%20large%20models%20communication%20latency%20tokens%20per%20second&start=0&max_` |
-| `2026-12-24T18:07:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22&per-page=` |
-| `2026-12-24T18:06:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:standards-based%20parallel%20programming%20HPC%20OpenMP%20MPI%20OpenACC&start=0&max_results=3` |
-| `2026-12-24T18:06:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%20%E5%B8%A6%E5%AE%BD%20%E8%B4%A6%E6%9C%AC%20%E6%8C%87%E6%A0%` |
-| `2026-12-24T18:05:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:inter-token%20latency%20ITL%20vs%20round-trip%20time%20RTT%20lower%20bound%20asymptotic%20batch%20size%20inference%20serving%20p` |
-| `2026-12-24T18:04:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.18653/v1/2023.acl-demo.54` |
-| `2026-12-24T18:04:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Petals%20collaborative%20inference%20fine-tuning%20large%20models%20ACL%202023%20demo%20Borzunov&start=0&max_results=3` |
-| `2026-12-24T18:04:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%E8%B4%A6%E6%9C%AC%20OR%20` |
-| `2026-12-24T18:03:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22%20OR%20%22` |
-| `2026-12-24T18:03:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:synchronization%20rounds%20bandwidth%20tradeoff%20layered%20reasoning%20pipeline%20stages%20communication%20computation%20budget` |
-| `2026-12-24T18:01:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:pipeline%20parallelism%20bubble%20communication%20volume%20rounds%20bandwidth%20tradeoff%20layered%20inference%20schedule&start=` |
-| `2026-12-24T18:00:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%E8%B4%A6%E6%9C%AC%22%20%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86&rows=4` |
-| `2026-12-24T18:00:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Petals%20Collaborative%20Inference%20Fine-tuning%20Large%20Models%20arXiv%202209.01188%20latency%20tokens%20per%20second&rows=4` |
-| `2026-12-24T17:59:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:synchronous%20rounds%20versus%20bandwidth%20tradeoff%20lower%20bound%20communication%20rounds%20message%20size%20accounting&star` |
-| `2026-12-24T17:59:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenMP%20vs%20vendor%20parallel%20HPC%20portability&rows=3` |
-| `2026-12-24T17:58:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=layered%20reasoning%20synchronization%20rounds%20bandwidth%20ledger%20tradeoff%20pipelined%20parallel&rows=4` |

@@ -2,174 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2529,
+    "total": 2555,
     "search_count": 43,
-    "fetch_count": 2486,
-    "unique_sources": 2114
+    "fetch_count": 2512,
+    "unique_sources": 2137
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-24T05:13:11Z",
-      "at_utc8": "2026-12-24T13:13:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22host%20interoception%20protocol%22%20schema%20fields%20spec&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T05:14:32Z",
-      "at_utc8": "2026-12-24T13:14:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=alpha-beta%20model%20latency%20bandwidth%20round%20trip%20time%20distributed%20systems%20message%20passing%20formula&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T05:14:46Z",
-      "at_utc8": "2026-12-24T13:14:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=round-elimination%20communication%20complexity%20rounds%20versus%20bits%20per%20round%20tradeoff%20lower%20bound&per-page=4&select=id,display_"
-    },
-    {
-      "at_utc": "2026-12-24T05:15:24Z",
-      "at_utc8": "2026-12-24T13:15:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=synchronous%20rounds%20communication%20bandwidth%20tradeoff%20allreduce%20latency%20bandwidth%20model%20per%20round%20pipeline%20parallelism&ro"
-    },
-    {
-      "at_utc": "2026-12-24T05:21:23Z",
-      "at_utc8": "2026-12-24T13:21:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=collective%20all-reduce%20measured%20bandwidth%20versus%20number%20of%20synchronization%20rounds%20benchmark%20table%20data%20points&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T05:21:58Z",
-      "at_utc8": "2026-12-24T13:21:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=alpha-beta%20model%20fitted%20latency%20bandwidth%20coefficients%20allreduce%20measured%20message%20size%20segments%20benchmark%20table&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T05:27:35Z",
-      "at_utc8": "2026-12-24T13:27:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=collective%20allreduce%20benchmark%20ring%20round%20count%20vs%20bytes%20bandwidth%20tradeoff%20issue%20discussion%20log%20elapsed&per-page=4&"
-    },
-    {
-      "at_utc": "2026-12-24T05:31:29Z",
-      "at_utc8": "2026-12-24T13:31:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22memory_used_pct%22%20metric%20definition%20runtime%20OR%20cgroup%20OR%20container%20memory%20usage%20percent%20field&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T05:32:41Z",
-      "at_utc8": "2026-12-24T13:32:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=pipeline%20parallelism%20synchronous%20rounds%20bandwidth%20ledger%20bytes%20per%20round%20accounting%20model&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T05:33:00Z",
-      "at_utc8": "2026-12-24T13:33:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22task_ledger%22%20round-bytes%20schema%20goal%20rpc%20usage%3Abad&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_i"
-    },
-    {
-      "at_utc": "2026-12-24T05:33:02Z",
-      "at_utc8": "2026-12-24T13:33:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=%22task_ledger%22%20round-bytes%20schema%20goal%20rpc%20usage%3Abad&per_page=4"
-    },
-    {
-      "at_utc": "2026-12-24T05:38:54Z",
-      "at_utc8": "2026-12-24T13:38:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=ripgrep%20%E5%86%85%E5%AE%B9%E6%A3%80%E7%B4%A2%20%E6%96%87%E4%BB%B6%E5%AE%9A%E4%BD%8D%20%E6%AD%A3%E5%88%99%20%E5%A4%9A%E6%96%87%E4%BB%B6&rows=3"
-    },
-    {
-      "at_utc": "2026-12-24T05:44:38Z",
-      "at_utc8": "2026-12-24T13:44:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=layered%20inference%20synchronization%20rounds%20bandwidth%20tradeoff%20ledger%20benchmark&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T05:48:10Z",
-      "at_utc8": "2026-12-24T13:48:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=goal_tracker%20%E5%B7%A5%E5%85%B7%20%22%E7%9B%AE%E6%A0%87%E8%B4%A6%E6%9C%AC%22%20%E6%B4%BB%E8%B7%83%E7%9B%AE%E6%A0%87%20%E6%95%B0%E9%87%8F%E4%B"
-    },
-    {
-      "at_utc": "2026-12-24T05:51:05Z",
-      "at_utc8": "2026-12-24T13:51:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=layered%20inference%20synchronous%20rounds%20bandwidth%20budget%20tensor%20parallel%20pipeline%20cost%20model&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T05:54:43Z",
-      "at_utc8": "2026-12-24T13:54:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=goal_tracker%20increment%20no-op%20success%20summary%20active%20count%20%E5%B9%82%E7%AD%89%20%E5%8E%BB%E9%87%8D%20%E5%8F%98%E6%9B%B4%E6%97%A5%E"
-    },
-    {
-      "at_utc": "2026-12-24T05:56:48Z",
-      "at_utc8": "2026-12-24T13:56:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22sync%20rounds%22%20bandwidth%20ledger%20distributed%20training%20checkpoint%20rounds%20%E8%AE%B0%E8%B4%A6&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T06:00:01Z",
-      "at_utc8": "2026-12-24T14:00:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=goal_tracker%20%E5%B7%A5%E5%85%B7%20%E5%9B%9E%E6%89%A7%20%E8%BE%93%E5%87%BA%E6%91%98%E8%A6%81%20%E7%9B%AE%E6%A0%87%E8%B4%A6%E6%9C%AC%20%E6%B4%B"
-    },
-    {
-      "at_utc": "2026-12-24T06:01:19Z",
-      "at_utc8": "2026-12-24T14:01:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22host_interoception_protocol%22%20interoception%20effector%20world%20receipt%20spec&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T06:02:40Z",
-      "at_utc8": "2026-12-24T14:02:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22%E5%90%8C%E6%AD%A5%E8%BD%AE%E6%95%B0%22%20%22%E5%B8%A6%E5%AE%BD%22%20%22%E5%88%86%E5%B1%82%E6%8E%A8%E7%90%86%22%20%E8%B4%A6%E6%9C%AC%20OR%20"
-    },
-    {
-      "at_utc": "2026-12-24T06:08:01Z",
-      "at_utc8": "2026-12-24T14:08:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22host_interoception_protocol%22%20artifact%20path%20convention%20task%20id&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T06:08:51Z",
-      "at_utc8": "2026-12-24T14:08:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22host%20interoception%20protocol%22%20agent%20workspace%20effector%20receipt&rows=4"
-    },
-    {
-      "at_utc": "2026-12-24T06:09:09Z",
-      "at_utc8": "2026-12-24T14:09:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=pipeline%20parallelism%20sync%20rounds%20bandwidth%20ledger%20per-layer%20inference%20bubble%20communication%20volume%20terminology&per-page=4"
-    },
     {
       "at_utc": "2026-12-24T06:09:10Z",
       "at_utc8": "2026-12-24T14:09:10+08:00",
@@ -1758,6 +1597,167 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.github.com/search/repositories?q=%22%3C%E7%9B%AE%E6%A0%87%E9%A1%B9%E7%9B%AE%E5%90%8D%3E%22%20%28%3C%E6%9C%BA%E5%88%B6%E9%BB%91%E8%AF%9D%E5%90%8C%E4%B9%89%E8%AF%8D1%3E%2"
+    },
+    {
+      "at_utc": "2026-12-24T22:40:10Z",
+      "at_utc8": "2026-12-25T06:40:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=speech%20recognition%20%E8%AF%86%E5%88%AB%E5%87%86%E7%A1%AE%E7%8E%87%20%E5%AE%98%E6%96%B9%E6%96%87%E6%A1%A3%20%E8%AF%B4%E6%98%8E&rows=3"
+    },
+    {
+      "at_utc": "2026-12-24T22:44:07Z",
+      "at_utc8": "2026-12-25T06:44:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=distribution%20raw%20README%20github%20repository%20package%20name&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T22:55:31Z",
+      "at_utc8": "2026-12-25T06:55:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=playwright%20%22Executable%20doesn%27t%20exist%22%20PLAYWRIGHT_BROWSERS_PATH%20default%20cache%20path%20macOS%20ms-playwright%20chromium_headle"
+    },
+    {
+      "at_utc": "2026-12-24T23:00:21Z",
+      "at_utc8": "2026-12-25T07:00:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=macOS%20swapfile%20dynamic%20growth%20threshold%20when%20does%20swap%20expand%20memory%20pressure%20swapfiles%20size&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:06:31Z",
+      "at_utc8": "2026-12-25T07:06:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22distribution%22%20README%20raw%20githubusercontent%20site%3Agithub.com%20OR%20site%3Araw.githubusercontent.com&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:07:25Z",
+      "at_utc8": "2026-12-25T07:07:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22host%20interoception%22%20swapfiles%20sample%20snapshot%20format%20notes&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:15:31Z",
+      "at_utc8": "2026-12-25T07:15:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22%3CBuzz%20%E9%80%9A%E9%81%93%E6%AD%A3%E6%96%87%E4%B8%AD%E7%9A%84%E4%B8%80%E5%8F%A5%E7%8B%AC%E7%89%B9%E7%9F%AD%E8%AF%AD%3E%22&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:15:51Z",
+      "at_utc8": "2026-12-25T07:15:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Buzz%20channel%20llms.txt%20Link%20header%20Content-Location%20%E6%AD%A3%E6%96%87%20%E7%BC%93%E5%AD%98&per-page=4&select=id,display_name,publi"
+    },
+    {
+      "at_utc": "2026-12-24T23:15:52Z",
+      "at_utc8": "2026-12-25T07:15:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=Buzz%20channel%20llms.txt%20Link%20header%20Content-Location%20%E6%AD%A3%E6%96%87%20%E7%BC%93%E5%AD%98&format=j"
+    },
+    {
+      "at_utc": "2026-12-24T23:17:02Z",
+      "at_utc8": "2026-12-25T07:17:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=playwright%20%22BrowserType.launch%3A%20Executable%20doesn%27t%20exist%20at%22%20custom%20PLAYWRIGHT_BROWSERS_PATH%20chromium_headless_shell%20"
+    },
+    {
+      "at_utc": "2026-12-24T23:23:34Z",
+      "at_utc8": "2026-12-25T07:23:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22memory%3Aused_pct%22%20%22swap%3Aused_pct%22%20%22pressure_level%22%20metric%20names%20interoceptive%20sandbox%20host&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:26:35Z",
+      "at_utc8": "2026-12-25T07:26:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Buzz%20channel%20llms.txt%20%E9%80%9A%E9%81%93%20%E6%AD%A3%E6%96%87%20%E6%8A%93%E5%8F%96%20canonical%20url&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:30:27Z",
+      "at_utc8": "2026-12-25T07:30:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=eye.vlm_critique%20%E7%99%BD%E5%90%8D%E5%8D%95%20%E9%A2%84%E8%A7%88URL%20%E8%BE%93%E5%85%A5%20%E6%B3%A8%E5%86%8C%20%E6%96%87%E6%A1%A3%20%E5%8F%"
+    },
+    {
+      "at_utc": "2026-12-24T23:31:48Z",
+      "at_utc8": "2026-12-25T07:31:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22buzz%20channel%22%20unique%20phrase%20from%20channel%20title&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:37:22Z",
+      "at_utc8": "2026-12-25T07:37:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Buzz%22%20developer%20docs%20llms.txt%20channel%20API&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:37:47Z",
+      "at_utc8": "2026-12-25T07:37:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:buzz%20llms.txt%20documentation%20channel%20feed&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-24T23:37:54Z",
+      "at_utc8": "2026-12-25T07:37:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22buzz%22%20site%20llms.txt%20%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E7%B4%A2%E5%BC%95%20%E6%96%87%E6%A1%A3&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:38:01Z",
+      "at_utc8": "2026-12-25T07:38:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=buzz%20buzzfeed%20llms.txt&format=json&utf8=1&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-24T23:38:29Z",
+      "at_utc8": "2026-12-25T07:38:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://openclaw.ai/llms.txt"
+    },
+    {
+      "at_utc": "2026-12-24T23:39:19Z",
+      "at_utc8": "2026-12-25T07:39:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22vlm_critique_blocked_receipt%22%20OR%20%22VLM%20critique%22%20blocked%20receipt%20protocol%20unblock%20condition&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:40:13Z",
+      "at_utc8": "2026-12-25T07:40:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22vlm_critique_blocked%22%20receipt%20blocked%20%E5%9B%9E%E6%89%A7%20%E8%A7%84%E8%8C%83&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:54:36Z",
+      "at_utc8": "2026-12-25T07:54:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=distribution%2Fdistribution%20OCI%20registry%20reference%20implementation%20Docker%20Hub%20GitHub%20GitLab%20Harbor&rows=4"
+    },
+    {
+      "at_utc": "2026-12-24T23:55:03Z",
+      "at_utc8": "2026-12-25T07:55:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:github%20distribution%2Fdistribution%20docs%20content%20about%20overview.md&start=0&max_results=3"
     }
   ]
 }
