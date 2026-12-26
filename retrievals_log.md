@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2960` (searches: `43`, fetches: `2917`, unique queries/URLs: `2523`)
+- **Total Authentic Retrievals & Fetches**: `2963` (searches: `43`, fetches: `2920`, unique queries/URLs: `2526`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T10:30:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3A%3C%E5%8B%9F%E6%8D%90%E9%A1%B5%E7%AB%99%E7%82%B9%E6%A0%B9%3E%20%22%E5%B7%B2%E7%AD%B9%E9%9B%86%22%20OR%20%22raised%22%20OR%20%22spendored` |
+| `2026-12-26T10:29:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20fell%20on%20February%2010%202024%20lunar%20new%20year%20date&start=0&max_results=3` |
+| `2026-12-26T10:29:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2024%E5%B9%B4%E6%98%A5%E8%8A%82%202%E6%9C%8810%E6%97%A5%20%E6%AD%A3%E6%9C%88%E5%88%9D%E4%B8%80%20%E5%86%9C%E5%8E%86%E7%94%B2%E8%BE%B0%E5%B9%B4&` |
 | `2026-12-26T10:21:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=donation_social_proof_co%20project_report&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2026-12-26T10:21:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=donation_social_proof_co%20project_report&rows=4` |
 | `2026-12-26T10:21:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:donation_social_proof_co%20project_report&start=0&max_results=3` |
@@ -122,6 +125,3 @@
 | `2026-12-25T20:56:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20channels%2Fbuzz%20markdown%20%E9%87%8D%E5%AE%9A%E5%90%91%20%E5%88%AB%E5%90%8D&rows=3` |
 | `2026-12-25T20:54:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.m.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2210.58%22%20%E6%A0%A1%E5%8F%8B%E6%9C%83&srlimit=1&format=json&srprop=snippet` |
 | `2026-12-25T20:54:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2210.58%22%20%E6%8D%90%E5%8A%A9&srlimit=4&sroffset=4&format=json&srprop=` |
-| `2026-12-25T20:54:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=wikipedia%20%2210.58%22%20%E5%90%84%E5%9B%BD%E4%BA%BA%E5%9D%87%E9%85%92%20%E5%90%84%E5%9B%BD%E8%87%AA%E7%84%B6%E7%81%BE%E5%AE%B3%E9%A3%8E%E9%99` |
-| `2026-12-25T20:52:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraising%202%25%20donors%20report&start=0&max_results=3` |
-| `2026-12-25T20:49:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenClaw%20windows%20gateway%20token%20regenerate%20startup%20state&start=0&max_results=3` |
