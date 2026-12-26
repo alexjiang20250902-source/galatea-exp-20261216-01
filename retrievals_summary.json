@@ -2,90 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2938,
+    "total": 2949,
     "search_count": 43,
-    "fetch_count": 2895,
-    "unique_sources": 2501
+    "fetch_count": 2906,
+    "unique_sources": 2512
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-25T05:17:15Z",
-      "at_utc8": "2026-12-25T13:17:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.tinyfish.ai/llms-full.txt"
-    },
-    {
-      "at_utc": "2026-12-25T05:21:10Z",
-      "at_utc8": "2026-12-25T13:21:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Buzz%22%20channel%20%E6%AD%A3%E6%96%87%20llms.txt%20OR%20%2Fllms.txt%20%E7%AB%99%E7%82%B9&rows=4"
-    },
-    {
-      "at_utc": "2026-12-25T05:22:53Z",
-      "at_utc8": "2026-12-25T13:22:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22TI-7125d1b28ab2c3a2%22%20OR%20%22engine_builtin_organs%22%20effector%20receipt&rows=4"
-    },
-    {
-      "at_utc": "2026-12-25T05:23:29Z",
-      "at_utc8": "2026-12-25T13:23:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.openclaw.ai/llms-full.txt"
-    },
-    {
-      "at_utc": "2026-12-25T05:23:40Z",
-      "at_utc8": "2026-12-25T13:23:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=engine_builtin_organs%20%E5%AE%BF%E4%B8%BB%E5%B9%B6%E5%8F%91%20%E5%A4%9A%E4%BB%BB%E5%8A%A1%20%E6%95%88%E5%BA%94%E5%99%A8%20%E5%9B%9E%E6%89%A7%2"
-    },
-    {
-      "at_utc": "2026-12-25T05:26:27Z",
-      "at_utc8": "2026-12-25T13:26:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=*/llms.txt&output=json&filter=statuscode:200&limit=10"
-    },
-    {
-      "at_utc": "2026-12-25T05:29:26Z",
-      "at_utc8": "2026-12-25T13:29:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.openclaw.ai/llms.txt"
-    },
-    {
-      "at_utc": "2026-12-25T05:31:44Z",
-      "at_utc8": "2026-12-25T13:31:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=site%3A%3C%E7%9B%AE%E6%A0%87%E7%AB%99%E7%82%B9%E5%9F%9F%E5%90%8D%3E%20%28llms.txt%20OR%20llms-full.txt%20OR%20%22buzz%22%20channel%29%20%28mark"
-    },
-    {
-      "at_utc": "2026-12-25T05:35:11Z",
-      "at_utc8": "2026-12-25T13:35:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=engine_builtin_organs%20%E5%AE%9E%E6%97%B6%E8%BA%AB%E4%BD%93%E5%9B%BE%E5%BC%8F%20%E6%95%88%E5%BA%94%E5%99%A8%20%E4%B8%96%E7%95%8C%E5%9B%9E%E6%8"
-    },
-    {
-      "at_utc": "2026-12-25T05:35:14Z",
-      "at_utc8": "2026-12-25T13:35:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.openclaw.ai/announcements/bluebubbles-imessage.md"
-    },
-    {
-      "at_utc": "2026-12-25T05:41:04Z",
-      "at_utc8": "2026-12-25T13:41:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.openclaw.ai/"
-    },
     {
       "at_utc": "2026-12-25T05:41:25Z",
       "at_utc8": "2026-12-25T13:41:25+08:00",
@@ -1758,6 +1681,83 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2F%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%7C%E7%83%8F%E5%85%8B%E8%98%AD%E7%B5%B1%E6%B2%BB%E8%80%85%E5%"
+    },
+    {
+      "at_utc": "2026-12-26T01:37:54Z",
+      "at_utc8": "2026-12-26T09:37:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Prometheus%20recording%20rule%20host%3Acpu%3Acore%3AN_pct%20per-core%20missing%20label%20drop%20collector%20known%20issue&rows=4"
+    },
+    {
+      "at_utc": "2026-12-26T01:43:51Z",
+      "at_utc8": "2026-12-26T09:43:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=per-core%20cpu%20utilization%20metric%20missing%20core%20index%20cpu%20hotplug%20offline%20cpuset%20container%20visible%20cores%20collector%20"
+    },
+    {
+      "at_utc": "2026-12-26T01:43:52Z",
+      "at_utc8": "2026-12-26T09:43:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:per-core%20cpu%20utilization%20metric%20missing%20core%20index%20cpu%20hotplug%20offline%20cpuset%20container%20visible%20cores%"
+    },
+    {
+      "at_utc": "2026-12-26T01:43:55Z",
+      "at_utc8": "2026-12-26T09:43:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=ppf.org%20projects%20list%20charitable%20giving%20social%20proof&rows=4"
+    },
+    {
+      "at_utc": "2026-12-26T01:43:58Z",
+      "at_utc8": "2026-12-26T09:43:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://ppf.org/projects/"
+    },
+    {
+      "at_utc": "2026-12-26T01:45:01Z",
+      "at_utc8": "2026-12-26T09:45:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=node_exporter%20cpu%20collector%20per-core%20utilization%20metric%20cpu_seconds_total%20label%20cpu%20percentage%20rate&rows=4"
+    },
+    {
+      "at_utc": "2026-12-26T01:51:13Z",
+      "at_utc8": "2026-12-26T09:51:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22withdrawal%20brake%22%20OR%20%22lhb_withdrawal%22%20%E8%BF%9E%E7%BB%AD%E6%97%A0%E5%A2%9E%E9%87%8F%20%E7%86%94%E6%96%AD%20%E6%A3%80%E7%B4%A2%"
+    },
+    {
+      "at_utc": "2026-12-26T01:52:26Z",
+      "at_utc8": "2026-12-26T09:52:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allmessages&amprefix=centralnotice&amlang=es&amlimit=50&format=json"
+    },
+    {
+      "at_utc": "2026-12-26T01:52:32Z",
+      "at_utc8": "2026-12-26T09:52:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Foundation%20donate%20payment%20methods%20by%20country%20India%20UPI%20Brazil%20boleto%20Japan%20konbini%20fundraising%20localizati"
+    },
+    {
+      "at_utc": "2026-12-26T01:58:46Z",
+      "at_utc8": "2026-12-26T09:58:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2024010100/2024070100"
+    },
+    {
+      "at_utc": "2026-12-26T01:59:40Z",
+      "at_utc8": "2026-12-26T09:59:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20fundraiser%20banner%20localization%20TranslateWiki%20languages%20priority%20queue&rows=4"
     }
   ]
 }

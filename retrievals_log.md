@@ -1,10 +1,21 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2938` (searches: `43`, fetches: `2895`, unique queries/URLs: `2501`)
+- **Total Authentic Retrievals & Fetches**: `2949` (searches: `43`, fetches: `2906`, unique queries/URLs: `2512`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T09:59:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20fundraiser%20banner%20localization%20TranslateWiki%20languages%20priority%20queue&rows=4` |
+| `2026-12-26T09:58:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2024010100/2024070100` |
+| `2026-12-26T09:52:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20donate%20payment%20methods%20by%20country%20India%20UPI%20Brazil%20boleto%20Japan%20konbini%20fundraising%20localizati` |
+| `2026-12-26T09:52:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=allmessages&amprefix=centralnotice&amlang=es&amlimit=50&format=json` |
+| `2026-12-26T09:51:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22withdrawal%20brake%22%20OR%20%22lhb_withdrawal%22%20%E8%BF%9E%E7%BB%AD%E6%97%A0%E5%A2%9E%E9%87%8F%20%E7%86%94%E6%96%AD%20%E6%A3%80%E7%B4%A2%` |
+| `2026-12-26T09:45:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=node_exporter%20cpu%20collector%20per-core%20utilization%20metric%20cpu_seconds_total%20label%20cpu%20percentage%20rate&rows=4` |
+| `2026-12-26T09:43:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://ppf.org/projects/` |
+| `2026-12-26T09:43:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ppf.org%20projects%20list%20charitable%20giving%20social%20proof&rows=4` |
+| `2026-12-26T09:43:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:per-core%20cpu%20utilization%20metric%20missing%20core%20index%20cpu%20hotplug%20offline%20cpuset%20container%20visible%20cores%` |
+| `2026-12-26T09:43:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=per-core%20cpu%20utilization%20metric%20missing%20core%20index%20cpu%20hotplug%20offline%20cpuset%20container%20visible%20cores%20collector%20` |
+| `2026-12-26T09:37:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Prometheus%20recording%20rule%20host%3Acpu%3Acore%3AN_pct%20per-core%20missing%20label%20drop%20collector%20known%20issue&rows=4` |
 | `2026-12-26T09:36:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2F%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%7C%E7%83%8F%E5%85%8B%E8%98%AD%E7%B5%B1%E6%B2%BB%E8%80%85%E5%` |
 | `2026-12-26T09:36:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.m.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2F10%5C.58%5Cs%2A%28%E7%BE%8E%E5%85%83%7C%E7%BE%8E%E9%87%91%29%2F&srprop=snippet&srlimit=3&format` |
 | `2026-12-26T09:26:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=nonprofit%20donation%20social%20proof%20benchmark%20conversion%20rate%20peer-to-peer%20fundraising%20report&rows=4` |
@@ -114,14 +125,3 @@
 | `2026-12-25T20:23:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%8B%9F%E6%8D%90%22%20OR%20%22donations%22%20OR%20%22Spenden%22%20total%20number%20donors%20%22as%20of%22%20OR%20%22%E6%88%AA%E8%87%B3%22%` |
 | `2026-12-25T20:23:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8B%9F%E6%8D%90%22%20OR%20%22donations%22%20OR%20%22Spenden%22%20total%20number%20donors%20%22as%20of%22%` |
 | `2026-12-25T20:21:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://gerrit.wikimedia.org/r/changes/?q=project:mediawiki/extensions/DonationInterface+file:i18n&n=25` |
-| `2026-12-25T20:20:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://openclaw.ai/install.md` |
-| `2026-12-25T20:20:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:community.openclaw.ai%20OpenClaw%20install%20setup%20guide&start=0&max_results=3` |
-| `2026-12-25T20:14:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20%228%20million%20donors%22%20%22%2410.58%22%20fundraising%20report%202023-2024&start=0&max_results=3` |
-| `2026-12-25T20:14:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Template:FundraisingReport2324&action=raw&section=1&uselang=de` |
-| `2026-12-25T20:14:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20fundraising%20banner%20localization%20translation%20translatewiki%20local%20languages&rows=4` |
-| `2026-12-25T20:12:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E6%B4%BB%E5%8A%A8%E5%90%8D%20or%20%E5%8B%9F%E6%8D%90%E9%A1%B5%E5%9F%9F%E5%90%8D%20%2B%20%28embed%7Cwidget%7Ciframe%7Ccounter%29%20%2B%20%28don` |
-| `2026-12-25T20:08:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22OpenClaw%22%20%22install%22%20OpenAI&rows=4` |
-| `2026-12-25T20:07:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22After%20the%20Party%22%20OpenClaw%20agent%20skill%20ecosystem%20governance%20security%20scanning%20abstract&rows=4` |
-| `2026-12-25T20:07:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22openclaw%22%20install%20github%20docs%20gateway&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_loca` |
-| `2026-12-25T20:07:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenClaw%20install%20mechanism%20CLI%20npm%20install%20guide&start=0&max_results=3` |
-| `2026-12-25T20:01:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenClaw%20%22install%22%20onboard%20gateway%20skills%20install%20command%20docs&start=0&max_results=3` |
