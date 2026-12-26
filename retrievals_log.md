@@ -1,10 +1,36 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2967` (searches: `43`, fetches: `2924`, unique queries/URLs: `2529`)
+- **Total Authentic Retrievals & Fetches**: `2994` (searches: `43`, fetches: `2951`, unique queries/URLs: `2555`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T13:15:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024020800/2024021300` |
+| `2026-12-26T13:08:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=body%20schema%20builtin%20organs%20reserve%20internal%20channel%20non-invocable%20placeholder%20runtime%2022%20%2B%201&per_page=4` |
+| `2026-12-26T13:08:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=body%20schema%20builtin%20organs%20reserve%20internal%20channel%20non-invocable%20placeholder%20runtime%2022%20%2B%201&per-page=4&select=id,di` |
+| `2026-12-26T13:08:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=body%20schema%20builtin%20organs%20reserve%20internal%20channel%20non-invocable%20placeholder%20runtime%2022%20%2B%201&rows=4` |
+| `2026-12-26T12:58:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%3C%E9%A1%B9%E7%9B%AE%E5%90%8D%2F%E5%8B%9F%E6%8D%90%E9%A1%B5%E5%93%81%E7%89%8C%E5%90%8D%3E%20donations%20open%20data%20OR%20%E6%8D%90%E8%B5%A0%` |
+| `2026-12-26T12:55:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22engine_builtin_organs%22%20OR%20%22lhb_withdrawal_brake%22%20receipt%20schema%20inspect_schema&rows=4` |
+| `2026-12-26T12:48:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=screenshot%20path%20whitelist%20validation%20traversal%20VLM&rows=3` |
+| `2026-12-26T12:47:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%8B%9F%E6%8D%90%E6%B4%BB%E5%8A%A8%20%E6%80%BB%E9%A2%9D%20%E6%8D%90%E8%B5%A0%E4%BA%BA%E6%95%B0%20%E5%B9%B4%E6%8A%A5%20%E9%80%8F%E6%98%8E%E5%B` |
+| `2026-12-26T12:45:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Playwright%20BrowserType.launch%20executable%20doesn%27t%20exist%20install%20chromium&rows=3` |
+| `2026-12-26T12:39:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=macOS%20memory_pressure%20%22swapfiles%22%20compressed%20memory%20pressure%20level%202%20warning%20meaning&rows=3` |
+| `2026-12-26T12:39:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22S%3AHA%22%20write%20receipt%20acknowledgment%20protocol&rows=4` |
+| `2026-12-26T12:23:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=XDG%20Base%20Directory%20specification%20XDG_CONFIG_HOME%20unset%20fallback%20behavior%20sandbox%20write%20blocked%20EACCES&hitsPerPage=5` |
+| `2026-12-26T12:23:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=XDG%20Base%20Directory%20specification%20XDG_CONFIG_HOME%20unset%20fallback%20behavior%20sandbox%20write%20blocked%20EACCES&per-page=4&select=` |
+| `2026-12-26T12:22:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PLAYWRIGHT_BROWSERS_PATH%20ms-playwright%20browsers%20path%20environment%20variable&rows=4` |
+| `2026-12-26T12:12:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=XDG%20Base%20Directory%20Specification%20XDG_CONFIG_HOME%20unset%20fallback%20default%20behavior&rows=4` |
+| `2026-12-26T12:11:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Playwright%20PLAYWRIGHT_BROWSERS_PATH%20macOS%20default%20cache%20path%20Library%2FCaches%2Fms-playwright%20XDG_CACHE_HOME%20ignored&rows=4` |
+| `2026-12-26T12:05:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3A%3Cdonation-domain%3E%20%22total%20raised%22%20OR%20%22donors%22%20widget%20iframe%20script%20embed%20counter&rows=4` |
+| `2026-12-26T11:54:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%A4%9A%E8%AF%AD%E8%A8%80%E5%8B%9F%E6%8D%90%E9%A1%B5%20locale%20%E5%8F%98%E4%BD%93%20hreflang%20lang%3D%20%E9%87%8D%E5%AE%9A%E5%90%91%20%E5%9` |
+| `2026-12-26T11:35:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=playwright%20%22Executable%20doesn%27t%20exist%22%20chromium%20build%20revision%20CDN%20404%20known%20issue%20release%20notes&rows=4` |
+| `2026-12-26T11:26:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22unsafe_screenshot%22%20%22path_outside_whitelist%22%20vlm_critique&hitsPerPage=4` |
+| `2026-12-26T11:26:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22unsafe_screenshot%22%20%22path_outside_whitelist%22%20vlm_critique&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted` |
+| `2026-12-26T11:26:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22unsafe_screenshot%22%20%22path_outside_whitelist%22%20vlm_critique&start=0&max_results=3` |
+| `2026-12-26T11:26:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22unsafe_screenshot%22%20%22path_outside_whitelist%22%20vlm_critique&rows=4` |
+| `2026-12-26T11:25:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=playwright%20%22BrowserType.launch%3A%20Executable%20doesn%27t%20exist%22%20chromium-headless-shell%20install%20chromium%201.4x%20release%20not` |
+| `2026-12-26T11:14:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22BrowserType.launch%3A%20Executable%20doesn%27t%20exist%20at%22%20playwright%20chromium_headless_shell%20version%20mismatch%201.49&rows=4` |
+| `2026-12-26T10:54:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=app.goal_tracker%20tasks%20payload.goal_id%20required%20goal_id_required%20how%20to%20obtain%20goal_id&rows=4` |
 | `2026-12-26T10:52:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024020500/2024021700` |
 | `2026-12-26T10:51:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%8A%A5%E5%91%8A%202023-2024%20800%E4%B8%87%20%E6%8D%90%E6%AC%BE%E8%80%85%20%E5%B` |
 | `2026-12-26T10:42:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=app.goal_tracker%20action%3Dlist%20payload.goal_id%20goal_id_required%20tasks%20%E5%8F%82%E6%95%B0%20%E6%96%87%E6%A1%A3&rows=4` |
@@ -99,29 +125,3 @@
 | `2026-12-25T21:46:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22eye_url_render_failed%22%20interactive_probe%20%E8%A7%A6%E5%8F%91%E6%9D%A1%E4%BB%B6%20%E8%A7%A3%E5%86%B3&hitsPerPage=5` |
 | `2026-12-25T21:46:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22eye_url_render_failed%22%20interactive_probe%20%E8%A7%A6%E5%8F%91%E6%9D%A1%E4%BB%B6%20%E8%A7%A3%E5%86%B3&per-page=4&select=id,display_name,` |
 | `2026-12-25T21:46:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22eye_url_render_failed%22%20interactive_probe%20%E8%A7%A6%E5%8F%91%E6%9D%A1%E4%BB%B6%20%E8%A7%A3%E5%86%B3&for` |
-| `2026-12-25T21:41:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22first%20install%22%20%22smoke%20test%22%20deterministic%20order%20hook%20token%20budget%20ledger&start=0&max_results=3` |
-| `2026-12-25T21:28:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22cwd_outside_lab_allowed_dirs%22&per_page=4` |
-| `2026-12-25T21:28:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22cwd_outside_lab_allowed_dirs%22&start=0&max_results=3` |
-| `2026-12-25T21:28:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22cwd_outside_lab_allowed_dirs%22&rows=4` |
-| `2026-12-25T21:27:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=TI-1e7638129787ab7a%20published-print%202026-06-01&rows=4` |
-| `2026-12-25T21:26:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.crossref.org/works/10.1007/s10586-023-04231-3?select=DOI,published-print,published-online,issued,created,deposited,indexed` |
-| `2026-12-25T21:26:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://md.dhr.wtf/?url=https%3A%2F%2Fapi.crossref.org%2Fworks%3Ffilter%3Dfrom-pub-date%3A2024-01-01%2Cuntil-pub-date%3A2024-03-31%26select%3DDOI%2Cpublished-print%2Cpublished-onli` |
-| `2026-12-25T21:25:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=crossref%20%22issued%22%20%22published-print%22%20%22published-online%22%20earliest%20publication%20date%20schema%20definition&hitsPerPag` |
-| `2026-12-25T21:25:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22first%20install%22%20smoke%20test%20ordering%20token%20budget%20ledger%20semantics&rows=4` |
-| `2026-12-25T21:25:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20REST%20API%20work%20fields%20issued%20published-print%20published-online%20date%20precedence%20deposit&start=0&max_re` |
-| `2026-12-25T21:20:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20deposited%20metadata%20best%20practice%20issued%20date%20earliest%20publication%20date%20%22issued%22%20recommendatio` |
-| `2026-12-25T21:19:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=crossref%20issued%20date%20earliest%20publication%20date&rows=4` |
-| `2026-12-25T21:18:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Crossref%20REST%20API%20works%20schema%20%22published-print%22%20%22issued%22%20definition%20earliest%20publication%20date&per_page=4` |
-| `2026-12-25T21:18:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=install%20smoke%20test%20order%20token%20budget%20ledger%20first-install%20sequence%20specification&rows=4` |
-| `2026-12-25T21:18:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20API%20issued%20vs%20published-print%20date%20field%20which%20to%20use%20deposit%20metadata&start=0&max_results=3` |
-| `2026-12-25T21:16:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:incomplete%20provenance%20metadata%20rollback%20reindexing%20web%20data&start=0&max_results=3` |
-| `2026-12-25T21:13:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://zenodo.org/api/records/19558268` |
-| `2026-12-25T21:13:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2603.27517` |
-| `2026-12-25T21:13:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22A%20Security%20Analysis%20of%20the%20OpenClaw%20AI%20Agent%20Framework%22%20ICCCN&start=0&max_results=3` |
-| `2026-12-25T21:13:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.1109/icccn69946.2026.11662970` |
-| `2026-12-25T21:08:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.m.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2210.58%22%20%E7%83%8F%E5%85%8B%E8%98%AD%20%E6%99%82%E9%96%93%E8%BB%B8&srlimit=1&srprop=snippet&f` |
-| `2026-12-25T21:00:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=context%20compaction%20LLM%20memory%20summarization%20strategy&rows=3` |
-| `2026-12-25T20:59:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=openclaw%20install%20one%20command%20curl%20npm%20install%20-g%20hacker%20news&format=json&utf8=1&srlimit=5` |
-| `2026-12-25T20:59:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenClaw%20AI%20agent%20install%20CLI&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-25T20:59:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenClaw%20install%20openclaw.ai%20install.md%20gateway%20setup&rows=4` |
-| `2026-12-25T20:58:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenClaw%20install%20OpenAI%20CLI%20installation%20mechanism&start=0&max_results=3` |
