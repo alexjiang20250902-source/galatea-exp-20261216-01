@@ -2,62 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 2953,
+    "total": 2960,
     "search_count": 43,
-    "fetch_count": 2910,
-    "unique_sources": 2516
+    "fetch_count": 2917,
+    "unique_sources": 2523
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-25T05:48:13Z",
-      "at_utc8": "2026-12-25T13:48:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:docs.openclaw.ai%20sitemap%20llms.txt%20documentation&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-25T05:48:20Z",
-      "at_utc8": "2026-12-25T13:48:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://openclaw.ai/sitemap.xml"
-    },
-    {
-      "at_utc": "2026-12-25T05:54:30Z",
-      "at_utc8": "2026-12-25T13:54:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/1305.4890v1"
-    },
-    {
-      "at_utc": "2026-12-25T05:54:58Z",
-      "at_utc8": "2026-12-25T13:54:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22llms.txt%22%20%22Buzz%22%20channel&rows=4"
-    },
-    {
-      "at_utc": "2026-12-25T05:54:59Z",
-      "at_utc8": "2026-12-25T13:54:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:web.archive.org%20llms.txt%20%22Buzz%22&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-25T06:00:12Z",
-      "at_utc8": "2026-12-25T14:00:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=ResourceSync%20specification%20sitemap%20capability%20list%20change%20list%20protocol&rows=4"
-    },
-    {
-      "at_utc": "2026-12-25T06:00:21Z",
-      "at_utc8": "2026-12-25T14:00:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.openarchives.org/rs/1.1/resourcesync"
-    },
     {
       "at_utc": "2026-12-25T06:10:32Z",
       "at_utc8": "2026-12-25T14:10:32+08:00",
@@ -1758,6 +1709,55 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=Chinese%20New%20Year%20Wikipedia%202024%202025%20date&rows=4"
+    },
+    {
+      "at_utc": "2026-12-26T02:20:15Z",
+      "at_utc8": "2026-12-26T10:20:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Chinese%20New%20Year&rows=4"
+    },
+    {
+      "at_utc": "2026-12-26T02:20:16Z",
+      "at_utc8": "2026-12-26T10:20:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%E6%98%A5%E8%8A%82%20%E5%86%9C%E5%8E%86%E6%AD%A3%E6%9C%88%E5%88%9D%E4%B8%80%20%E6%97%A5%E6%9C%9F&per-page=4&select=id,display_name,publication"
+    },
+    {
+      "at_utc": "2026-12-26T02:20:20Z",
+      "at_utc8": "2026-12-26T10:20:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20date%20February%2010%202025%20January%2029%20zodiac%20Dragon%20Snake&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-26T02:20:21Z",
+      "at_utc8": "2026-12-26T10:20:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=Lunar%20New%20Year%202025%20January%2029%202024%20February%2010%20date&per_page=4"
+    },
+    {
+      "at_utc": "2026-12-26T02:21:45Z",
+      "at_utc8": "2026-12-26T10:21:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:donation_social_proof_co%20project_report&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-26T02:21:48Z",
+      "at_utc8": "2026-12-26T10:21:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=donation_social_proof_co%20project_report&rows=4"
+    },
+    {
+      "at_utc": "2026-12-26T02:21:49Z",
+      "at_utc8": "2026-12-26T10:21:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=donation_social_proof_co%20project_report&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
     }
   ]
 }

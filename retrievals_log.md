@@ -1,10 +1,17 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2953` (searches: `43`, fetches: `2910`, unique queries/URLs: `2516`)
+- **Total Authentic Retrievals & Fetches**: `2960` (searches: `43`, fetches: `2917`, unique queries/URLs: `2523`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T10:21:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=donation_social_proof_co%20project_report&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-26T10:21:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=donation_social_proof_co%20project_report&rows=4` |
+| `2026-12-26T10:21:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:donation_social_proof_co%20project_report&start=0&max_results=3` |
+| `2026-12-26T10:20:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Lunar%20New%20Year%202025%20January%2029%202024%20February%2010%20date&per_page=4` |
+| `2026-12-26T10:20:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20date%20February%2010%202025%20January%2029%20zodiac%20Dragon%20Snake&start=0&max_results=3` |
+| `2026-12-26T10:20:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E6%98%A5%E8%8A%82%20%E5%86%9C%E5%8E%86%E6%AD%A3%E6%9C%88%E5%88%9D%E4%B8%80%20%E6%97%A5%E6%9C%9F&per-page=4&select=id,display_name,publication` |
+| `2026-12-26T10:20:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Chinese%20New%20Year&rows=4` |
 | `2026-12-26T10:06:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Chinese%20New%20Year%20Wikipedia%202024%202025%20date&rows=4` |
 | `2026-12-26T10:06:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E6%98%A5%E8%8A%82%202024%E5%B9%B4%202%E6%9C%8810%E6%97%A5%202025%E5%B9%B4%201%E6%9C%8829%E6%97%A5%20%E5%86%9C%E5%8E%86%E6%96%B0%E5%B9%B4%20%E` |
 | `2026-12-26T10:06:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20date%20February%2010%202025%20January%2029%20Lunar%20New%20Year&start=0&max_results=3` |
@@ -118,10 +125,3 @@
 | `2026-12-25T20:54:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=wikipedia%20%2210.58%22%20%E5%90%84%E5%9B%BD%E4%BA%BA%E5%9D%87%E9%85%92%20%E5%90%84%E5%9B%BD%E8%87%AA%E7%84%B6%E7%81%BE%E5%AE%B3%E9%A3%8E%E9%99` |
 | `2026-12-25T20:52:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraising%202%25%20donors%20report&start=0&max_results=3` |
 | `2026-12-25T20:49:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenClaw%20windows%20gateway%20token%20regenerate%20startup%20state&start=0&max_results=3` |
-| `2026-12-25T20:47:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource:%2210.58%22%20%E6%8D%90%E5%8A%A9&srlimit=10&format=json&srprop=` |
-| `2026-12-25T20:43:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:site%3Aexample.org%20donate%20lang%3Ade%20OR%20lang%3Afr%20%22Impressum%22%20OR%20%22legal%20entity%22%20OR%20%22hreflang%22%20O` |
-| `2026-12-25T20:42:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2210.58%22%20%E6%8D%90%E5%8A%A9&srlimit=10&format=json` |
-| `2026-12-25T20:42:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraising%20page%20social%20proof%20donor%20count%20multilingual%20language%20versions&start=0&max_results=3` |
-| `2026-12-25T20:42:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Template:FundraisingReport2324&prop=wikitext&section=1&format=json` |
-| `2026-12-25T20:30:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:openclaw%20install.md%20raw%20github%20docs%20install&start=0&max_results=3` |
-| `2026-12-25T20:30:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%3C%E5%8B%9F%E6%8D%90%E9%A1%B5%E5%9F%9F%E5%90%8D%3E%20experiment%20OR%20variant%20OR%20%22A%2FB%22%20OR%20consent%20OR%20%22social%20proof%22%` |
