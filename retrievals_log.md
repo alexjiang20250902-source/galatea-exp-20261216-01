@@ -1,10 +1,22 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `3074` (searches: `43`, fetches: `3031`, unique queries/URLs: `2633`)
+- **Total Authentic Retrievals & Fetches**: `3086` (searches: `43`, fetches: `3043`, unique queries/URLs: `2645`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T15:22:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=per-core%20CPU%20usage%20metric%20name%20labels%20core%20cpu%20percentage%20host%20exporter%20documentation&rows=4` |
+| `2026-12-26T15:21:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=charitable%20donation%20social%20proof%20field%20experiment%20public%20dataset&rows=4` |
+| `2026-12-26T15:19:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%3C%E6%9D%A1%E7%9B%AE%E6%A0%87%E9%A2%98%3E%20site%3A%3Cbuzz%20%E9%80%9A%E9%81%93%E5%9F%9F%3E&rows=4` |
+| `2026-12-26T15:19:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22llms.txt%20%E9%A6%96%E6%9D%A1%20Buzz%20%E6%9D%A1%E7%9B%AE%E7%9A%84%E5%AE%8C%E6%95%B4%E6%A0%87%E9%A2%98%E6%88%96%20slug%22&rows=4` |
+| `2026-12-26T15:18:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3A%3Cbuzz%E9%80%9A%E9%81%93%E5%9F%9F%E5%90%8D%3E%20%22%3C%E7%9B%AE%E6%A0%87%E6%96%87%E7%AB%A0%E6%A0%87%E9%A2%98%E7%89%87%E6%AE%B5%3E%22&ro` |
+| `2026-12-26T15:17:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GIF%20rendering%20texture%20load%20failure%20black%20frame%201x1&start=0&max_results=3` |
+| `2026-12-26T15:16:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=Buzz%20%E9%80%9A%E9%81%93%20%E6%AD%A3%E6%96%87%20llms.txt%20%E8%BD%AC%E8%BD%BD%20%E9%95%9C%E5%83%8F&format=json` |
+| `2026-12-26T15:16:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Buzz%20%E9%80%9A%E9%81%93%20%E6%AD%A3%E6%96%87%20llms.txt%20%E8%BD%AC%E8%BD%BD%20%E9%95%9C%E5%83%8F&per-page=4&select=id,display_name,publicat` |
+| `2026-12-26T15:15:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Buzz%22%20%E7%AB%99%E5%86%85%E6%96%87%E7%AB%A0%E6%A0%87%E9%A2%98%E5%8E%9F%E6%96%87%E7%89%87%E6%AE%B5%20site%3A%3C%E8%AF%A5%E9%80%9A%E9%81%93` |
+| `2026-12-26T15:15:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MS-02334afc4f49%20changelog%20release%20notes%20update&rows=4` |
+| `2026-12-26T15:13:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GIF%20renders%20as%20solid%20black%20canvas%20cause&rows=3` |
+| `2026-12-26T15:10:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=deployment%20rollback%20readiness%20checklist%20artifacts%20version%20config%20snapshot&rows=3` |
 | `2026-12-26T15:09:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Buzz%20%E9%80%9A%E9%81%93%20llms.txt%20%E6%AD%A3%E6%96%87%20%E8%B7%AF%E5%BE%84%20%E6%94%B9%E7%89%88%20%E6%96%B0%E7%89%88%E6%9C%AC%20URL&rows=4` |
 | `2026-12-26T15:07:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024022500/2024030200` |
 | `2026-12-26T15:07:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024022300/2024022900` |
@@ -113,15 +125,3 @@
 | `2026-12-26T10:30:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3A%3C%E5%8B%9F%E6%8D%90%E9%A1%B5%E7%AB%99%E7%82%B9%E6%A0%B9%3E%20%22%E5%B7%B2%E7%AD%B9%E9%9B%86%22%20OR%20%22raised%22%20OR%20%22spendored` |
 | `2026-12-26T10:29:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20fell%20on%20February%2010%202024%20lunar%20new%20year%20date&start=0&max_results=3` |
 | `2026-12-26T10:29:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2024%E5%B9%B4%E6%98%A5%E8%8A%82%202%E6%9C%8810%E6%97%A5%20%E6%AD%A3%E6%9C%88%E5%88%9D%E4%B8%80%20%E5%86%9C%E5%8E%86%E7%94%B2%E8%BE%B0%E5%B9%B4&` |
-| `2026-12-26T10:21:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=donation_social_proof_co%20project_report&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-26T10:21:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=donation_social_proof_co%20project_report&rows=4` |
-| `2026-12-26T10:21:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:donation_social_proof_co%20project_report&start=0&max_results=3` |
-| `2026-12-26T10:20:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Lunar%20New%20Year%202025%20January%2029%202024%20February%2010%20date&per_page=4` |
-| `2026-12-26T10:20:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20date%20February%2010%202025%20January%2029%20zodiac%20Dragon%20Snake&start=0&max_results=3` |
-| `2026-12-26T10:20:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E6%98%A5%E8%8A%82%20%E5%86%9C%E5%8E%86%E6%AD%A3%E6%9C%88%E5%88%9D%E4%B8%80%20%E6%97%A5%E6%9C%9F&per-page=4&select=id,display_name,publication` |
-| `2026-12-26T10:20:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Chinese%20New%20Year&rows=4` |
-| `2026-12-26T10:06:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Chinese%20New%20Year%20Wikipedia%202024%202025%20date&rows=4` |
-| `2026-12-26T10:06:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E6%98%A5%E8%8A%82%202024%E5%B9%B4%202%E6%9C%8810%E6%97%A5%202025%E5%B9%B4%201%E6%9C%8829%E6%97%A5%20%E5%86%9C%E5%8E%86%E6%96%B0%E5%B9%B4%20%E` |
-| `2026-12-26T10:06:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20date%20February%2010%202025%20January%2029%20Lunar%20New%20Year&start=0&max_results=3` |
-| `2026-12-26T10:06:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Chinese%20New%20Year%20date%202024%20February%2010%202025%20January%2029&rows=3` |
-| `2026-12-26T09:59:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20fundraiser%20banner%20localization%20TranslateWiki%20languages%20priority%20queue&rows=4` |
