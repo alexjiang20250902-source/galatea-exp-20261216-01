@@ -1,10 +1,20 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `3064` (searches: `43`, fetches: `3021`, unique queries/URLs: `2623`)
+- **Total Authentic Retrievals & Fetches**: `3074` (searches: `43`, fetches: `3031`, unique queries/URLs: `2633`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T15:09:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Buzz%20%E9%80%9A%E9%81%93%20llms.txt%20%E6%AD%A3%E6%96%87%20%E8%B7%AF%E5%BE%84%20%E6%94%B9%E7%89%88%20%E6%96%B0%E7%89%88%E6%9C%AC%20URL&rows=4` |
+| `2026-12-26T15:07:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024022500/2024030200` |
+| `2026-12-26T15:07:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024022300/2024022900` |
+| `2026-12-26T15:06:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024022000/2024022900` |
+| `2026-12-26T15:06:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%3C%E7%9B%AE%E6%A0%87%20URL%20%E7%9A%84%E7%B2%BE%E7%A1%AE%E5%AD%97%E7%AC%A6%E4%B8%B2%20%E6%88%96%20site%3A%E7%9B%AE%E6%A0%87%E5%9F%9F%E5%90%8D` |
+| `2026-12-26T15:05:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Azh.wikipedia.org%20MediaWiki%20%E5%8B%9F%E6%8D%90%20%E6%A8%AA%E5%B9%85%20Centralnotice%20%E6%8D%90%E6%AC%BE%20%E5%85%AC%E7%A4%BA%20OR%20` |
+| `2026-12-26T15:05:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:public%20API%20rate%20limit%20host%20cooldown%20backoff&start=0&max_results=3` |
+| `2026-12-26T15:05:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=public%20sandbox%20host_cooldown%20rate%20limit%20status&rows=1` |
+| `2026-12-26T15:03:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%3Cllms.txt%20%E4%B8%AD%20Buzz%20%E9%80%9A%E9%81%93%E6%9D%A1%E7%9B%AE%E9%87%8C%E7%9A%84%E5%94%AF%E4%B8%80%E6%A0%87%E9%A2%98%E6%88%96%20ID%3E` |
+| `2026-12-26T15:02:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Buzz%22%20%22llms.txt%22%20channel&rows=4` |
 | `2026-12-26T14:58:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22public_sandbox_rate_limited%22%20%22host_cooldown%22%20foot.web_fetch&rows=3` |
 | `2026-12-26T14:58:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22public_sandbox_rate_limited%22%20%22host_cooldown%22%20foot.web_fetch&start=0&max_results=3` |
 | `2026-12-26T14:56:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024021700/2024022200` |
@@ -115,13 +125,3 @@
 | `2026-12-26T10:06:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20date%20February%2010%202025%20January%2029%20Lunar%20New%20Year&start=0&max_results=3` |
 | `2026-12-26T10:06:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Chinese%20New%20Year%20date%202024%20February%2010%202025%20January%2029&rows=3` |
 | `2026-12-26T09:59:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20fundraiser%20banner%20localization%20TranslateWiki%20languages%20priority%20queue&rows=4` |
-| `2026-12-26T09:58:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2024010100/2024070100` |
-| `2026-12-26T09:52:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20donate%20payment%20methods%20by%20country%20India%20UPI%20Brazil%20boleto%20Japan%20konbini%20fundraising%20localizati` |
-| `2026-12-26T09:52:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=allmessages&amprefix=centralnotice&amlang=es&amlimit=50&format=json` |
-| `2026-12-26T09:51:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22withdrawal%20brake%22%20OR%20%22lhb_withdrawal%22%20%E8%BF%9E%E7%BB%AD%E6%97%A0%E5%A2%9E%E9%87%8F%20%E7%86%94%E6%96%AD%20%E6%A3%80%E7%B4%A2%` |
-| `2026-12-26T09:45:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=node_exporter%20cpu%20collector%20per-core%20utilization%20metric%20cpu_seconds_total%20label%20cpu%20percentage%20rate&rows=4` |
-| `2026-12-26T09:43:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://ppf.org/projects/` |
-| `2026-12-26T09:43:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ppf.org%20projects%20list%20charitable%20giving%20social%20proof&rows=4` |
-| `2026-12-26T09:43:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:per-core%20cpu%20utilization%20metric%20missing%20core%20index%20cpu%20hotplug%20offline%20cpuset%20container%20visible%20cores%` |
-| `2026-12-26T09:43:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=per-core%20cpu%20utilization%20metric%20missing%20core%20index%20cpu%20hotplug%20offline%20cpuset%20container%20visible%20cores%20collector%20` |
-| `2026-12-26T09:37:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Prometheus%20recording%20rule%20host%3Acpu%3Acore%3AN_pct%20per-core%20missing%20label%20drop%20collector%20known%20issue&rows=4` |
