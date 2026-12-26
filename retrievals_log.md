@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `3058` (searches: `43`, fetches: `3015`, unique queries/URLs: `2617`)
+- **Total Authentic Retrievals & Fetches**: `3064` (searches: `43`, fetches: `3021`, unique queries/URLs: `2623`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T14:58:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22public_sandbox_rate_limited%22%20%22host_cooldown%22%20foot.web_fetch&rows=3` |
+| `2026-12-26T14:58:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22public_sandbox_rate_limited%22%20%22host_cooldown%22%20foot.web_fetch&start=0&max_results=3` |
+| `2026-12-26T14:56:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024021700/2024022200` |
+| `2026-12-26T14:56:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024021400/2024022200` |
+| `2026-12-26T14:55:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:translatewiki.net%20Fundraising%20banner%20messages%20translation%20statistics%20completion%20by%20language&start=0&max_results=` |
+| `2026-12-26T14:55:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%A8%AA%E5%B9%85%20%E4%B8%AD%E6%96%87%20%E7%A4%BE%E5%8C%BA%20%E8%AE%A8%E8%AE%BA%2` |
 | `2026-12-26T14:49:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=site%3Ameta.wikimedia.org%20%E4%B8%AD%E6%96%87%20%E6%8D%90%E6%AC%BE%20%E7%BF%BB%E8%AF%91%20%E6%94%B6%E6%8D%AE%20%E6%94%AF%E4%BB%98%20%E9%97%AE` |
 | `2026-12-26T14:49:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Ameta.wikimedia.org%20CentralNotice%20fundraiser%20banner%20zh%20language%20targeting%20Wikimedia%20fundraising&rows=4` |
 | `2026-12-26T14:48:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=audit-first-rollback%20README%20audit%20log%20before%20rollback&rows=3` |
@@ -119,9 +125,3 @@
 | `2026-12-26T09:43:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:per-core%20cpu%20utilization%20metric%20missing%20core%20index%20cpu%20hotplug%20offline%20cpuset%20container%20visible%20cores%` |
 | `2026-12-26T09:43:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=per-core%20cpu%20utilization%20metric%20missing%20core%20index%20cpu%20hotplug%20offline%20cpuset%20container%20visible%20cores%20collector%20` |
 | `2026-12-26T09:37:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Prometheus%20recording%20rule%20host%3Acpu%3Acore%3AN_pct%20per-core%20missing%20label%20drop%20collector%20known%20issue&rows=4` |
-| `2026-12-26T09:36:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2F%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%7C%E7%83%8F%E5%85%8B%E8%98%AD%E7%B5%B1%E6%B2%BB%E8%80%85%E5%` |
-| `2026-12-26T09:36:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.m.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2F10%5C.58%5Cs%2A%28%E7%BE%8E%E5%85%83%7C%E7%BE%8E%E9%87%91%29%2F&srprop=snippet&srlimit=3&format` |
-| `2026-12-26T09:26:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=nonprofit%20donation%20social%20proof%20benchmark%20conversion%20rate%20peer-to-peer%20fundraising%20report&rows=4` |
-| `2026-12-26T09:22:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%B7%B2%E7%AD%B9%22%20OR%20%22raised%22%20OR%20%22donors%22%20%E5%8B%9F%E6%8D%90%E9%A1%B5%20%E8%B7%A8%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%97%` |
-| `2026-12-26T09:14:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%3CTI-62d5ae6bde7c4a0f%20%E5%8E%9F%E6%9F%A5%E8%AF%A2%E8%AF%8D%3E&rows=4` |
-| `2026-12-26T09:13:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%90%8C%E4%B8%80%E4%B8%BB%E9%A2%98%E7%9A%84%E7%AD%89%E4%BB%B7%E6%94%B9%E5%86%99%E8%AF%8D%E3%80%81%E5%A4%96%E6%96%87%E5%90%8D%E5%92%8C%E7%BC%A` |
