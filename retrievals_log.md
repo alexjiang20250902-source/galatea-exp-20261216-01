@@ -1,10 +1,38 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `3086` (searches: `43`, fetches: `3043`, unique queries/URLs: `2645`)
+- **Total Authentic Retrievals & Fetches**: `3117` (searches: `43`, fetches: `3074`, unique queries/URLs: `2673`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T16:39:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2025040100/2025050100` |
+| `2026-12-26T16:39:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:connectivity%20ping&start=0&max_results=1` |
+| `2026-12-26T16:34:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%24BUZZ_CHANNEL_NAME%20llms.txt%20canonical%20OR%20%E8%BF%81%E7%A7%BB%20OR%20%E6%96%B0%E5%9F%9F%E5%90%8D%20OR%20feed&rows=4` |
+| `2026-12-26T16:33:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22public_sandbox_rate_limited%22%20OR%20%22host_cooldown%22%20rate%20limit%20cooldown%20seconds%20retry-after&start=0&max_resul` |
+| `2026-12-26T16:33:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3A%3C%E7%9B%AE%E6%A0%87host%3E%20%3C%E7%9B%AE%E6%A0%87URL%E7%8B%AC%E7%89%B9%E8%B7%AF%E5%BE%84%E6%88%96%E6%A0%87%E9%A2%98token%3E&rows=3` |
+| `2026-12-26T16:29:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=RFC%209110%20HTTP%20Semantics%20%E7%AC%94%E8%AE%B0%20rfc-editor&rows=4` |
+| `2026-12-26T16:14:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=RFC%209110%20%22https%20URI%20Scheme%22%20%22is%20defined%20by%20this%20document%22%20redefined%20TLS%204.2.2&per_page=4` |
+| `2026-12-26T16:14:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:RFC%209110%20section%204.2.2%20%22https%22%20URI%20scheme%20%22Uniform%20Resource%20Identifier%22&start=0&max_results=3` |
+| `2026-12-26T16:10:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20blob%20vs%20raw.githubusercontent%20content%20extraction&start=0&max_results=3` |
+| `2026-12-26T16:09:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://datatracker.ietf.org/api/v1/doc/document/rfc9110/?format=json` |
+| `2026-12-26T16:09:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.rfc-editor.org/rfc/rfc9110.txt` |
+| `2026-12-26T16:08:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://datatracker.ietf.org/doc/rfc9110/` |
+| `2026-12-26T16:08:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=RFC%209110%20section%204.2.2%20https%20scheme%20URI%20normalized%20absolute-form%20proxy%20request%20target&rows=4` |
+| `2026-12-26T16:05:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SBOM%20declared%20version%20deployed%20version%20provenance%20verification&rows=3` |
+| `2026-12-26T16:03:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.rfc-editor.org/rfc/rfc9110.html` |
+| `2026-12-26T15:59:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22foot_web_fetch%22%20skill%20verdict%20reliability%20benchmark%202026&rows=4` |
+| `2026-12-26T15:52:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=public_sandbox_rate_limited%20host_cooldown&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-26T15:52:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:public_sandbox_rate_limited%20host_cooldown&start=0&max_results=3` |
+| `2026-12-26T15:52:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=public_sandbox_rate_limited%20host_cooldown&rows=4` |
+| `2026-12-26T15:52:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.python.org/3/library/struct.html` |
+| `2026-12-26T15:49:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20vs%20HTML%20content%20extraction%20difference%20nav-only&rows=3` |
+| `2026-12-26T15:47:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://httpbin.org/cache` |
+| `2026-12-26T15:47:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://clawhub.ai` |
+| `2026-12-26T15:34:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=donation_social_proof_co%20%E9%A1%B9%E7%9B%AE%20%E6%8A%A5%E5%91%8A%20donation%20social%20proof&rows=4` |
+| `2026-12-26T15:34:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:per-core%20CPU%20utilization%20zero%20delta%20nohz_full%20tickless%20idle%20%2Fproc%2Fstat%20counters%20not%20advancing%20scrape` |
+| `2026-12-26T15:27:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:donation%20social%20proof%20project%20report%20structure%20key%20modules%20nonprofit&start=0&max_results=3` |
+| `2026-12-26T15:27:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=per-core%20cpu%20percent%20metric%20%22core%201%22%20missing%20cpu1%20not%20reported%20hyperthread%20sibling%20only%20physical%20cores%20expose` |
+| `2026-12-26T15:24:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=charity%20DOI%20metadata%20date%20created%20vs%20published%20active&rows=3` |
 | `2026-12-26T15:22:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=per-core%20CPU%20usage%20metric%20name%20labels%20core%20cpu%20percentage%20host%20exporter%20documentation&rows=4` |
 | `2026-12-26T15:21:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=charitable%20donation%20social%20proof%20field%20experiment%20public%20dataset&rows=4` |
 | `2026-12-26T15:19:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%3C%E6%9D%A1%E7%9B%AE%E6%A0%87%E9%A2%98%3E%20site%3A%3Cbuzz%20%E9%80%9A%E9%81%93%E5%9F%9F%3E&rows=4` |
@@ -97,31 +125,3 @@
 | `2026-12-26T13:08:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=body%20schema%20builtin%20organs%20reserve%20internal%20channel%20non-invocable%20placeholder%20runtime%2022%20%2B%201&per_page=4` |
 | `2026-12-26T13:08:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=body%20schema%20builtin%20organs%20reserve%20internal%20channel%20non-invocable%20placeholder%20runtime%2022%20%2B%201&per-page=4&select=id,di` |
 | `2026-12-26T13:08:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=body%20schema%20builtin%20organs%20reserve%20internal%20channel%20non-invocable%20placeholder%20runtime%2022%20%2B%201&rows=4` |
-| `2026-12-26T12:58:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%3C%E9%A1%B9%E7%9B%AE%E5%90%8D%2F%E5%8B%9F%E6%8D%90%E9%A1%B5%E5%93%81%E7%89%8C%E5%90%8D%3E%20donations%20open%20data%20OR%20%E6%8D%90%E8%B5%A0%` |
-| `2026-12-26T12:55:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22engine_builtin_organs%22%20OR%20%22lhb_withdrawal_brake%22%20receipt%20schema%20inspect_schema&rows=4` |
-| `2026-12-26T12:48:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=screenshot%20path%20whitelist%20validation%20traversal%20VLM&rows=3` |
-| `2026-12-26T12:47:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%8B%9F%E6%8D%90%E6%B4%BB%E5%8A%A8%20%E6%80%BB%E9%A2%9D%20%E6%8D%90%E8%B5%A0%E4%BA%BA%E6%95%B0%20%E5%B9%B4%E6%8A%A5%20%E9%80%8F%E6%98%8E%E5%B` |
-| `2026-12-26T12:45:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Playwright%20BrowserType.launch%20executable%20doesn%27t%20exist%20install%20chromium&rows=3` |
-| `2026-12-26T12:39:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=macOS%20memory_pressure%20%22swapfiles%22%20compressed%20memory%20pressure%20level%202%20warning%20meaning&rows=3` |
-| `2026-12-26T12:39:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22S%3AHA%22%20write%20receipt%20acknowledgment%20protocol&rows=4` |
-| `2026-12-26T12:23:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=XDG%20Base%20Directory%20specification%20XDG_CONFIG_HOME%20unset%20fallback%20behavior%20sandbox%20write%20blocked%20EACCES&hitsPerPage=5` |
-| `2026-12-26T12:23:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=XDG%20Base%20Directory%20specification%20XDG_CONFIG_HOME%20unset%20fallback%20behavior%20sandbox%20write%20blocked%20EACCES&per-page=4&select=` |
-| `2026-12-26T12:22:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PLAYWRIGHT_BROWSERS_PATH%20ms-playwright%20browsers%20path%20environment%20variable&rows=4` |
-| `2026-12-26T12:12:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=XDG%20Base%20Directory%20Specification%20XDG_CONFIG_HOME%20unset%20fallback%20default%20behavior&rows=4` |
-| `2026-12-26T12:11:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Playwright%20PLAYWRIGHT_BROWSERS_PATH%20macOS%20default%20cache%20path%20Library%2FCaches%2Fms-playwright%20XDG_CACHE_HOME%20ignored&rows=4` |
-| `2026-12-26T12:05:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3A%3Cdonation-domain%3E%20%22total%20raised%22%20OR%20%22donors%22%20widget%20iframe%20script%20embed%20counter&rows=4` |
-| `2026-12-26T11:54:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%A4%9A%E8%AF%AD%E8%A8%80%E5%8B%9F%E6%8D%90%E9%A1%B5%20locale%20%E5%8F%98%E4%BD%93%20hreflang%20lang%3D%20%E9%87%8D%E5%AE%9A%E5%90%91%20%E5%9` |
-| `2026-12-26T11:35:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=playwright%20%22Executable%20doesn%27t%20exist%22%20chromium%20build%20revision%20CDN%20404%20known%20issue%20release%20notes&rows=4` |
-| `2026-12-26T11:26:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=%22unsafe_screenshot%22%20%22path_outside_whitelist%22%20vlm_critique&hitsPerPage=4` |
-| `2026-12-26T11:26:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22unsafe_screenshot%22%20%22path_outside_whitelist%22%20vlm_critique&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted` |
-| `2026-12-26T11:26:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22unsafe_screenshot%22%20%22path_outside_whitelist%22%20vlm_critique&start=0&max_results=3` |
-| `2026-12-26T11:26:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22unsafe_screenshot%22%20%22path_outside_whitelist%22%20vlm_critique&rows=4` |
-| `2026-12-26T11:25:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=playwright%20%22BrowserType.launch%3A%20Executable%20doesn%27t%20exist%22%20chromium-headless-shell%20install%20chromium%201.4x%20release%20not` |
-| `2026-12-26T11:14:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22BrowserType.launch%3A%20Executable%20doesn%27t%20exist%20at%22%20playwright%20chromium_headless_shell%20version%20mismatch%201.49&rows=4` |
-| `2026-12-26T10:54:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=app.goal_tracker%20tasks%20payload.goal_id%20required%20goal_id_required%20how%20to%20obtain%20goal_id&rows=4` |
-| `2026-12-26T10:52:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024020500/2024021700` |
-| `2026-12-26T10:51:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%8A%A5%E5%91%8A%202023-2024%20800%E4%B8%87%20%E6%8D%90%E6%AC%BE%E8%80%85%20%E5%B` |
-| `2026-12-26T10:42:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=app.goal_tracker%20action%3Dlist%20payload.goal_id%20goal_id_required%20tasks%20%E5%8F%82%E6%95%B0%20%E6%96%87%E6%A1%A3&rows=4` |
-| `2026-12-26T10:30:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3A%3C%E5%8B%9F%E6%8D%90%E9%A1%B5%E7%AB%99%E7%82%B9%E6%A0%B9%3E%20%22%E5%B7%B2%E7%AD%B9%E9%9B%86%22%20OR%20%22raised%22%20OR%20%22spendored` |
-| `2026-12-26T10:29:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20fell%20on%20February%2010%202024%20lunar%20new%20year%20date&start=0&max_results=3` |
-| `2026-12-26T10:29:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2024%E5%B9%B4%E6%98%A5%E8%8A%82%202%E6%9C%8810%E6%97%A5%20%E6%AD%A3%E6%9C%88%E5%88%9D%E4%B8%80%20%E5%86%9C%E5%8E%86%E7%94%B2%E8%BE%B0%E5%B9%B4&` |
