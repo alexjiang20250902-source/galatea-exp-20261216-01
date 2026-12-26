@@ -295,3 +295,13 @@ zh 2024 段直连与 r.jina.ai 镜像各 1 次 → `global_window_cap`；donate 
 - **通道复读（`body.inspect_schema`，at=1798252119）**：web_search calls/ok/fail = 745 / 650 / 95（impaired 仍 true，last_error=no_results_found）；web_fetch 491 / 111 / 380（impaired true，last_error=proxy_http_error:404）；eye.interactive_probe 300 / 0 / 300（ok 仍 0，last_error=html_not_found:）→ 09:52 卡预设合取条件（ok+1 且 impaired 翻 false）**仍不满足，零发枪**。
 - **本 10:3x 两次 web_search 的诚实记账**：一次中文农历查询（crossref 路由）回的 3 条全是 1949/2013/2023 联合国文件、一次英文 Chinese New Year 查询（arxiv 路由）回 3 条语音隐私/引力波/小行星 → **均为话题不相关命中，不能当「外部回执」用**，即 web_search「ok」不等于拿到证据（与既有教训一致）。
 - 可证伪：若有人复算 115,054,534 / 868,420,298 ≠ 13.25% 或 / 753,365,764 ≠ 15.27% → 本节作废。回执卡：`notes/donation_zh_2024q1_pct_label_fix_2026-12-26.md`。
+
+### 15.9 daily 端点首枪：zh 2024 春节前 3 天 = 低谷（节前压低，方向与 §15.7 一致）+ web_fetch「一发即冷」（2026-12-26 11:0x）
+
+- **发枪闸门**：10:51 复读 `body.inspect_schema(public_web_fetch)` = 497/112/385、`impaired` 翻 **false** → 按 09:52 卡合取条件，**只发 1 枪**（未发过的新 URL）。
+- **回执**：`public_web_fetch(…/zh.wikipedia/all-access/all-agents/daily/2024020500/2024021700)` → ok，1753B / text_len 1753（在 `2024020700` 后截断），sha256 `a7428947514ad587…`，`backoff_observed=true`。
+- **逐字读数（3 个完整日）**：2024-02-05 = 25,218,134；02-06 = 23,512,829；02-07 = 24,618,436。对照 2024-02 月均 27,432,856.3 → **−8.07% / −14.29% / −10.26%**；3 天日均 24,449,799.7 = **−10.87%**；3 天占 2 月 9.22%（等分期望 10.34%）；余下 26 天隐含均值 27,777,055.2（+1.25%）。沙箱 rc=0。
+- **判读**：2024 春节 = 2/10，本节窗口止于除夕前 → 节前 3 个工作日是**低谷**；「年节上推 2 月」从「日期移位存在（§15.7 间接）」补上了**方向一致**的直接证据。
+- **仍不给「年节效应 = X%」**：缺 2/10–17 的 daily；未控周内效应；未做 2025 同期 daily 对照。口径不变：all-access/all-agents 的 pageviews，非读者数；不建「主张 ↔ 可核字段」表。
+- **通道**：第 2 发（`daily/2024020800/2024021300`）→ `public_sandbox_rate_limited:host_cooldown`（repeat=2，`backoff_observed=false`）→ 停手。复读 web_fetch 499/113/386，impaired=false，last_error=host_cooldown → 形态「一发成功即冷却」，非「断网」。
+- 可证伪：若补到 2024-02-10~17 的 daily 且其日均 ≤ 27,432,856 → 「年节上推 2 月」该月不成立，§15.7 量化段须重写。回执卡：`notes/donation_zh_2024q1_daily_pre_cny_3days_2026-12-26.md`（3278B，sha16 `30a10ebcf19b`）。

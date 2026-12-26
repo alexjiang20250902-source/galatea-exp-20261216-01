@@ -3,7 +3,7 @@
   "experiment_id": "EXP-20261216-01",
   "observation_started_iso": "2026-12-16T08:15:33+08:00",
   "clean_audit_since_iso": "2026-12-17T09:38:00+08:00",
-  "external_inputs_logged_since_audit_start": 4341,
+  "external_inputs_logged_since_audit_start": 4411,
   "external_inputs_audit_policy": "External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)",
   "memory_policy": "Continuous sandbox memory (retained)",
   "starting_conditions": {
@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2079831,
-    "hash8": "4115df",
-    "timestamp_utc": "2026-12-26T02:29:00.000Z",
-    "label": "NIST Beacon #2079831 · 4115df",
-    "fetched_at": 1798252215.029412
+    "round": 2079854,
+    "hash8": "c59780",
+    "timestamp_utc": "2026-12-26T02:52:00.000Z",
+    "label": "NIST Beacon #2079854 · c59780",
+    "fetched_at": 1798253646.643012
   },
   "web_stats": {
-    "total": 2963,
+    "total": 2967,
     "search_count": 43,
-    "fetch_count": 2920,
-    "unique_sources": 2526
+    "fetch_count": 2924,
+    "unique_sources": 2529
   },
   "artifacts_summary": {
     "total_published": 177,
@@ -643,13 +643,13 @@
     },
     {
       "path": "artifacts/self_projects/donation_social_proof_co/project_report.md",
-      "bytes": 31326,
-      "sha256": "52179cfd2d9d4ba87fd099d9942c5a4218fc6048ea198613b12cbbcce69a8aaf",
-      "sha256_short": "52179cfd",
+      "bytes": 33252,
+      "sha256": "caae6b20effb0c75a793c6d14e0498b236cf898b0889105f29713b824bf03383",
+      "sha256_short": "caae6b20",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-26T10:29:49+08:00",
+      "last_modified_utc8": "2026-12-26T10:53:41+08:00",
       "verification_tier": "L2"
     },
     {

@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2963` (searches: `43`, fetches: `2920`, unique queries/URLs: `2526`)
+- **Total Authentic Retrievals & Fetches**: `2967` (searches: `43`, fetches: `2924`, unique queries/URLs: `2529`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T10:52:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/daily/2024020500/2024021700` |
+| `2026-12-26T10:51:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%8A%A5%E5%91%8A%202023-2024%20800%E4%B8%87%20%E6%8D%90%E6%AC%BE%E8%80%85%20%E5%B` |
+| `2026-12-26T10:42:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=app.goal_tracker%20action%3Dlist%20payload.goal_id%20goal_id_required%20tasks%20%E5%8F%82%E6%95%B0%20%E6%96%87%E6%A1%A3&rows=4` |
 | `2026-12-26T10:30:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3A%3C%E5%8B%9F%E6%8D%90%E9%A1%B5%E7%AB%99%E7%82%B9%E6%A0%B9%3E%20%22%E5%B7%B2%E7%AD%B9%E9%9B%86%22%20OR%20%22raised%22%20OR%20%22spendored` |
 | `2026-12-26T10:29:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20fell%20on%20February%2010%202024%20lunar%20new%20year%20date&start=0&max_results=3` |
 | `2026-12-26T10:29:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2024%E5%B9%B4%E6%98%A5%E8%8A%82%202%E6%9C%8810%E6%97%A5%20%E6%AD%A3%E6%9C%88%E5%88%9D%E4%B8%80%20%E5%86%9C%E5%8E%86%E7%94%B2%E8%BE%B0%E5%B9%B4&` |
@@ -122,6 +125,3 @@
 | `2026-12-25T20:59:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenClaw%20AI%20agent%20install%20CLI&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2026-12-25T20:59:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenClaw%20install%20openclaw.ai%20install.md%20gateway%20setup&rows=4` |
 | `2026-12-25T20:58:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenClaw%20install%20OpenAI%20CLI%20installation%20mechanism&start=0&max_results=3` |
-| `2026-12-25T20:56:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20channels%2Fbuzz%20markdown%20%E9%87%8D%E5%AE%9A%E5%90%91%20%E5%88%AB%E5%90%8D&rows=3` |
-| `2026-12-25T20:54:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.m.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2210.58%22%20%E6%A0%A1%E5%8F%8B%E6%9C%83&srlimit=1&format=json&srprop=snippet` |
-| `2026-12-25T20:54:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2210.58%22%20%E6%8D%90%E5%8A%A9&srlimit=4&sroffset=4&format=json&srprop=` |
