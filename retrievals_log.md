@@ -1,10 +1,21 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `3046` (searches: `43`, fetches: `3003`, unique queries/URLs: `2605`)
+- **Total Authentic Retrievals & Fetches**: `3058` (searches: `43`, fetches: `3015`, unique queries/URLs: `2617`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T14:49:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=site%3Ameta.wikimedia.org%20%E4%B8%AD%E6%96%87%20%E6%8D%90%E6%AC%BE%20%E7%BF%BB%E8%AF%91%20%E6%94%B6%E6%8D%AE%20%E6%94%AF%E4%BB%98%20%E9%97%AE` |
+| `2026-12-26T14:49:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Ameta.wikimedia.org%20CentralNotice%20fundraiser%20banner%20zh%20language%20targeting%20Wikimedia%20fundraising&rows=4` |
+| `2026-12-26T14:48:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=audit-first-rollback%20README%20audit%20log%20before%20rollback&rows=3` |
+| `2026-12-26T14:44:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E4%B8%AD%E6%96%87%20%E6%9C%AC%E5%9C%B0%E5%8C%96%20%E6%94%AF%E4%BB%98%E6%96%B9%E5%B` |
+| `2026-12-26T14:44:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/CentralNotice/Calendar` |
+| `2026-12-26T14:43:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20localization%20Chinese%20donation%20campaign&start=0&max_results=3` |
+| `2026-12-26T14:36:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20REST%20API%20pageviews%20rate%20limit%20429%20requests%20per%20hour&start=0&max_results=3` |
+| `2026-12-26T14:31:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=llms.txt%20llms-full.txt%20%E6%AD%A3%E6%96%87%E9%95%9C%E5%83%8F%E8%B7%AF%E5%BE%84%20%E7%BA%A6%E5%AE%9A%20sitemap%20markdown%20%E7%AB%99` |
+| `2026-12-26T14:31:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=llms.txt%20llms-full.txt%20%E6%AD%A3%E6%96%87%E9%95%9C%E5%83%8F%E8%B7%AF%E5%BE%84%20%E7%BA%A6%E5%AE%9A%20sitema` |
+| `2026-12-26T14:31:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=llms.txt%20llms-full.txt%20%E6%AD%A3%E6%96%87%E9%95%9C%E5%83%8F%E8%B7%AF%E5%BE%84%20%E7%BA%A6%E5%AE%9A%20sitemap%20markdown%20%E7%AB%99%E7%82%` |
+| `2026-12-26T14:30:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%3CBuzz%20%E9%80%9A%E9%81%93%E6%AD%A3%E6%96%87%E4%B8%AD%E4%B8%80%E5%8F%A5%3E%22%20%22%3C%E8%AF%A5%E9%80%9A%E9%81%93%E6%A0%87%E9%A2%98%E6%88%` |
 | `2026-12-26T14:25:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22Buzz%20%E9%80%9A%E9%81%93%22%20%28llms.txt%20OR%20sitemap.xml%20OR%20feed%20OR%20rss%29&per_page=4` |
 | `2026-12-26T14:25:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22Buzz%20%E9%80%9A%E9%81%93%22%20%28llms.txt%20OR%20sitemap.xml%20OR%20feed%20OR%20rss%29&format=json&utf8=1&s` |
 | `2026-12-26T14:25:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Buzz%20%E9%80%9A%E9%81%93%22%20%28llms.txt%20OR%20sitemap.xml%20OR%20feed%20OR%20rss%29&per-page=4&select=id,display_name,publication_year,` |
@@ -114,14 +125,3 @@
 | `2026-12-26T09:22:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%B7%B2%E7%AD%B9%22%20OR%20%22raised%22%20OR%20%22donors%22%20%E5%8B%9F%E6%8D%90%E9%A1%B5%20%E8%B7%A8%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%97%` |
 | `2026-12-26T09:14:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%3CTI-62d5ae6bde7c4a0f%20%E5%8E%9F%E6%9F%A5%E8%AF%A2%E8%AF%8D%3E&rows=4` |
 | `2026-12-26T09:13:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%90%8C%E4%B8%80%E4%B8%BB%E9%A2%98%E7%9A%84%E7%AD%89%E4%BB%B7%E6%94%B9%E5%86%99%E8%AF%8D%E3%80%81%E5%A4%96%E6%96%87%E5%90%8D%E5%92%8C%E7%BC%A` |
-| `2026-12-26T09:08:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E6%8D%90%E8%B5%A0%E9%A1%B5%20%E7%A4%BE%E4%BC%9A%E8%AF%81%E6%98%8E%20%E6%8D%90%E6%AC%BE%E4%BA%BA%E6%95%B0%20widget%20embed%20iframe%20API%20loc` |
-| `2026-12-26T09:06:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%2210.58%22%20%E7%BE%8E%E5%85%83%20%E5%B9%B3%E5%9D%` |
-| `2026-12-26T09:06:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%2210.58%22%20%E7%BE%8E%E5%85%83%20%E5%B9%B3%E5%9D%87%E6%8D%90%E6%AC%BE%20800%E4%B` |
-| `2026-12-26T09:00:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?rows=1&select=DOI,issued,published,published-online,published-print,created,deposited` |
-| `2026-12-26T09:00:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/` |
-| `2026-12-26T08:59:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.m.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2F%5C%2410%5C.58%2F&srlimit=5&format=json&srprop=snippet` |
-| `2026-12-26T08:59:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://playwright.dev/docs/browsers` |
-| `2026-12-26T08:59:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Crossref%20date%20semantics%20metadata%20registered%20published%20date%20definition%20specification&per-page=4&select=id,display_name,publicat` |
-| `2026-12-26T08:59:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20Fundraising%20Report%202023-2024%20average%20donation%20%2410.58%208%20million%20donors&rows=4` |
-| `2026-12-26T08:53:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20API%20issued%20vs%20published-online%20vs%20deposited%20date%20semantics%20difference&rows=4` |
-| `2026-12-26T08:53:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.m.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22%2410.58%22%20%E6%AF%85%E8%A1%8C%E8%80%85&srlimit=1&format=json&srprop=snippet` |
