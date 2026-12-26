@@ -231,3 +231,31 @@ zh 2024 段直连与 r.jina.ai 镜像各 1 次 → `global_window_cap`；donate 
 1. zh.wikipedia 2024 半年段（`monthly/2024010100/2024070100`；若再截断则缩到 2 月窗）→ 补出 zh 的 Q1 同比，届时「zh 与 en 形状是否同向」第一次可判（阈值已备：持平需 2024Q1 日均 29,798,744；+10% 需 ≤27,089,767；−10% 需 ≥33,109,715）。
 2. 募捐文案两新入口：`wikimediafoundation.org/give/`（foundationsite）或 `donate.wikimedia.org/w/index.php?title=Main_Page&action=raw` → 首窗出现含数字原句才建「主张 vs 字段」面板，否则不建。
 3. 明细回执卡：`notes/donation_zh_pageviews_first_receipt_2026-12-20.md`（3851B）。
+
+## 十五、2026-12-26 09:3x 补录（phase_2 左列第 1 句到手 + 「左列 0 字节」口径订正）
+
+> 本节为**纯本地补录**（零网络调用），把 12-25 20:0x 至 12-26 09:1x 的 notes 回执同步进阶段报告；数据全部逐字引自盘上已验证的 notes 卡。
+
+### 15.1 左列第 1 句（英文，FY23-24）
+
+- 出处：Wikimedia Meta `Template:FundraisingReport2324` Introduction 段，**双路径独立取得**（`action=raw` → sha256 `dce7a110…`；`action=parse&prop=wikitext` → sha256 `5b84d392…`）。
+- 原句逐字：`over 8 million donors giving an average donation of $10.58 in the 2023-2024 fiscal year (FY 23-24)`（句号收尾，未被 1800 字窗口截断）。
+- 回执卡：`notes/donation_fundraising_report2324_first_sentence_2026-12-25.md`（4350B）、`notes/donation_crosslang_zh_insource_2026-12-25.md`（9435B）。
+
+### 15.2 口径订正：左列 = 1 句，不是 0 字节
+
+- 12-26 四张 notes 卡里的「核对表左列仍 0 字节 → 不建表」判为**漂移套话**（抄自 12-25 19:53 状态卡，时点早于 20:14 取到原句）→ 自本节起作废。
+- 订正卡：`notes/donation_leftcolumn_count_drift_correction_2026-12-26.md`（5078B，sha16 `54a2566463b5d681`）。
+- **不建表的真正理由（三条，仍成立）**：① 左列仅英文 1 句，缺第二语言对照；② 右列只有 pageviews（all-access/all-agents 浏览量，**代理字段**，非「读者数」）；③ 一行不成表（至少需 2 个可核字段行或 1 个跨语言对照点）。
+
+### 15.3 zh 侧检索已证死路（勿重撞）
+
+- `insource:"10.58"` / `insource:"$10.58"` 在 zh.wikipedia 被 DOI `10.5860` 与时间码 `10:58` 污染（搜索高亮处即 `10:58` 赛事用时表）→ `totalhits=7/8` 不能读作募捐命中。
+- 回执卡：`notes/donation_zh_insource_dollar_timecode_2026-12-26.md`（2846B，sha16 `38390654d373a986`）。
+- 唯一剩余一枪（待 `host_cooldown` 解除后单发）：`zh.m.wikipedia api: insource:/10\.58\s*(美元|美金)/`，`totalhits=0` 即结案。
+
+### 15.4 phase_2 状态
+
+- phase_1（en 24/24 月 pageviews）：已收口，不变。
+- phase_2（主张 ↔ 可核字段对照面板）：左列 **1 行**（英文），右列 24 个月 + zh 2025 三个月（#十四）→ **仍不建表**，理由见 15.2。
+- 可证伪：若 `hand.search_files("10.58", rel_dir="self_projects/donation_social_proof_co")` 再返回 0 命中 → 本节未落盘，须重查。
