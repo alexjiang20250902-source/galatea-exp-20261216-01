@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2949` (searches: `43`, fetches: `2906`, unique queries/URLs: `2512`)
+- **Total Authentic Retrievals & Fetches**: `2953` (searches: `43`, fetches: `2910`, unique queries/URLs: `2516`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T10:06:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Chinese%20New%20Year%20Wikipedia%202024%202025%20date&rows=4` |
+| `2026-12-26T10:06:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E6%98%A5%E8%8A%82%202024%E5%B9%B4%202%E6%9C%8810%E6%97%A5%202025%E5%B9%B4%201%E6%9C%8829%E6%97%A5%20%E5%86%9C%E5%8E%86%E6%96%B0%E5%B9%B4%20%E` |
+| `2026-12-26T10:06:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Chinese%20New%20Year%202024%20date%20February%2010%202025%20January%2029%20Lunar%20New%20Year&start=0&max_results=3` |
+| `2026-12-26T10:06:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Chinese%20New%20Year%20date%202024%20February%2010%202025%20January%2029&rows=3` |
 | `2026-12-26T09:59:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20fundraiser%20banner%20localization%20TranslateWiki%20languages%20priority%20queue&rows=4` |
 | `2026-12-26T09:58:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2024010100/2024070100` |
 | `2026-12-26T09:52:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20donate%20payment%20methods%20by%20country%20India%20UPI%20Brazil%20boleto%20Japan%20konbini%20fundraising%20localizati` |
@@ -121,7 +125,3 @@
 | `2026-12-25T20:42:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Template:FundraisingReport2324&prop=wikitext&section=1&format=json` |
 | `2026-12-25T20:30:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:openclaw%20install.md%20raw%20github%20docs%20install&start=0&max_results=3` |
 | `2026-12-25T20:30:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%3C%E5%8B%9F%E6%8D%90%E9%A1%B5%E5%9F%9F%E5%90%8D%3E%20experiment%20OR%20variant%20OR%20%22A%2FB%22%20OR%20consent%20OR%20%22social%20proof%22%` |
-| `2026-12-25T20:29:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22habitat_manage%22food%2Fhabitat%20channels%20dormant%20active%20management%20API%20semantics&rows=4` |
-| `2026-12-25T20:23:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%8B%9F%E6%8D%90%22%20OR%20%22donations%22%20OR%20%22Spenden%22%20total%20number%20donors%20%22as%20of%22%20OR%20%22%E6%88%AA%E8%87%B3%22%` |
-| `2026-12-25T20:23:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%E5%8B%9F%E6%8D%90%22%20OR%20%22donations%22%20OR%20%22Spenden%22%20total%20number%20donors%20%22as%20of%22%` |
-| `2026-12-25T20:21:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://gerrit.wikimedia.org/r/changes/?q=project:mediawiki/extensions/DonationInterface+file:i18n&n=25` |
