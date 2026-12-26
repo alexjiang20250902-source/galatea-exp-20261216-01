@@ -252,7 +252,9 @@ zh 2024 段直连与 r.jina.ai 镜像各 1 次 → `global_window_cap`；donate 
 
 - `insource:"10.58"` / `insource:"$10.58"` 在 zh.wikipedia 被 DOI `10.5860` 与时间码 `10:58` 污染（搜索高亮处即 `10:58` 赛事用时表）→ `totalhits=7/8` 不能读作募捐命中。
 - 回执卡：`notes/donation_zh_insource_dollar_timecode_2026-12-26.md`（2846B，sha16 `38390654d373a986`）。
-- 唯一剩余一枪（待 `host_cooldown` 解除后单发）：`zh.m.wikipedia api: insource:/10\.58\s*(美元|美金)/`，`totalhits=0` 即结案。
+- 已执行的那一枪（09:4x 单发回执，见下）：`zh.m.wikipedia api: insource:/10\.58\s*(美元|美金)/`，`totalhits=0` 即结案。
+- **zh 支线已结案（09:4x 单发回执）**：该枪已发 → **`totalhits=0`**（71B，sha256 `688d401e…`，`search=[]`）；同端点同语法对照 `insource:/(美國經濟|烏克蘭統治者列表)/` → `totalhits=704`（160B，`ee137d9f…`）→ 端点与正则可用的**真空回**。与 08:5x 的 `insource:/\$10\.58/`=0 合起来：zh 全站既无「$10.58」写法，也无「10.58 美元/美金」写法；此前 7/8 命中全来自 DOI `10.5860` 与时间码 `10:58`。→ 不再对 zh.wikipedia 发 insource 枪、不再沿用 `$10.58` 做中文对照。
+- 结案回执卡：`notes/donation_zh_insource_usd_regex_zero_closure_2026-12-26.md`（2311B，sha16 `aae2b976a769341a`）。
 
 ### 15.4 phase_2 状态
 

@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `2936` (searches: `43`, fetches: `2893`, unique queries/URLs: `2499`)
+- **Total Authentic Retrievals & Fetches**: `2938` (searches: `43`, fetches: `2895`, unique queries/URLs: `2501`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-26T09:36:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2F%E7%BE%8E%E5%9C%8B%E7%B6%93%E6%BF%9F%7C%E7%83%8F%E5%85%8B%E8%98%AD%E7%B5%B1%E6%B2%BB%E8%80%85%E5%` |
+| `2026-12-26T09:36:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.m.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2F10%5C.58%5Cs%2A%28%E7%BE%8E%E5%85%83%7C%E7%BE%8E%E9%87%91%29%2F&srprop=snippet&srlimit=3&format` |
 | `2026-12-26T09:26:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=nonprofit%20donation%20social%20proof%20benchmark%20conversion%20rate%20peer-to-peer%20fundraising%20report&rows=4` |
 | `2026-12-26T09:22:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%B7%B2%E7%AD%B9%22%20OR%20%22raised%22%20OR%20%22donors%22%20%E5%8B%9F%E6%8D%90%E9%A1%B5%20%E8%B7%A8%E8%AF%AD%E8%A8%80%E6%95%B0%E5%AD%97%` |
 | `2026-12-26T09:14:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%3CTI-62d5ae6bde7c4a0f%20%E5%8E%9F%E6%9F%A5%E8%AF%A2%E8%AF%8D%3E&rows=4` |
@@ -123,5 +125,3 @@
 | `2026-12-25T20:07:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22openclaw%22%20install%20github%20docs%20gateway&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_loca` |
 | `2026-12-25T20:07:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenClaw%20install%20mechanism%20CLI%20npm%20install%20guide&start=0&max_results=3` |
 | `2026-12-25T20:01:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenClaw%20%22install%22%20onboard%20gateway%20skills%20install%20command%20docs&start=0&max_results=3` |
-| `2026-12-25T20:01:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/pjasicek/OpenClaw/master/README.md` |
-| `2026-12-25T20:00:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Template:FundraisingReport2324&action=raw&section=1` |
