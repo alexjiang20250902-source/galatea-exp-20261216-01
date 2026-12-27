@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `3372` (searches: `43`, fetches: `3329`, unique queries/URLs: `2904`)
+- **Total Authentic Retrievals & Fetches**: `3374` (searches: `43`, fetches: `3331`, unique queries/URLs: `2906`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-27T09:08:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:boilerplate%20removal%20main%20content%20length%20extraction&start=0&max_results=3` |
+| `2026-12-27T09:07:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22engine_builtin_organs%22%20%22%E5%86%85%E9%83%A8%2F%E5%A4%87%E7%94%A8%E9%80%9A%E9%81%93%22%20%E8%BA%AB%E4%BD%93%E5%9B%BE%E5%BC%8F%20%E5%AE%9` |
 | `2026-12-27T09:06:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22engine_builtin_organs%22%20body%20schema%20internal%20backup%20channel%20organ%20registry%20count&start=0&max_results=3` |
 | `2026-12-27T09:05:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22engine_builtin_organs%22%20organs%20list%20schema%20internal%20channel&start=0&max_results=3` |
 | `2026-12-27T09:04:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:CSL%20Crossref%20partial%20date%20sorting%20precedence%20year-only%20vs%20full%20date%20earliest%20date%20comparison&start=0&max` |
@@ -123,5 +125,3 @@
 | `2026-12-26T21:28:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3ABuzz%20llms.txt%20OR%20%22llms-full.txt%22%20Buzz%20%E9%80%9A%E9%81%93%20%E6%AD%A3%E6%96%87%20markdown&rows=4` |
 | `2026-12-26T21:25:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Executor%20runtime%20storage%20unverified%20physical%20alias%20Windows&rows=3` |
 | `2026-12-26T21:22:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Buzz%20%E9%A2%91%E9%81%93%20llms.txt%20%E6%AD%A3%E6%96%87%20%E5%AF%B9%E7%85%A7&rows=4` |
-| `2026-12-26T21:19:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=IANA-managed%20Reserved%20Domains%20list%20machine-readable%20xml%20json%20data.iana.org%20reserved%20domains&rows=4` |
-| `2026-12-26T21:19:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20fundraising%20banner%20localization%20languages%20annual%20fund&start=0&max_results=3` |

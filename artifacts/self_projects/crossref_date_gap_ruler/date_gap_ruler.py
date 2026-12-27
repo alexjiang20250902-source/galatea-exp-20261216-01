@@ -330,3 +330,32 @@ if __name__ == "__main__":
     print("placeholder sample:", rph["deposit_lag_days"], rph["deposit_band"], rph["placeholder_fields"])
     assert rph["placeholder_suspect"] and rph["deposit_lag_days"] is None
 
+    # 2026-12-27 补：pick_earliest 回归（真样本 R1 + 合成 E1/E2）
+    print("-- pick_earliest selftest --")
+    r1 = {
+        "DOI": "10.1038/nature14539",
+        "published-print": {"date-parts": [[2015, 5, 28]]},
+        "published-online": {"date-parts": [[2015, 5, 27]]},
+        "issued": {"date-parts": [[2015, 5, 27]]},
+        "published": {"date-parts": [[2015, 5, 27]]},
+        "created": {"date-parts": [[2015, 5, 26]]},
+        "deposited": {"date-parts": [[2023, 8, 10]]},
+        "indexed": {"date-parts": [[2026, 12, 16]]},
+    }
+    rr = measure(r1)
+    print("R1:", rr["pub_field"], rr["pub_ymd"], rr["deposit_lag_days"], rr["total_span_days"], rr["deposited_lag_days"])
+    assert rr["pub_field"] == "published-online" and rr["pub_ymd"] == (2015, 5, 27)
+    assert rr["deposit_lag_days"] == -1 and rr["total_span_days"] == 4221 and rr["deposited_lag_days"] == 2997
+    e1 = {"DOI": "E1", "published-online": {"date-parts": [[2015, 5, 27]]},
+          "issued": {"date-parts": [[2014]]}, "created": {"date-parts": [[2015, 5, 26]]}}
+    re1 = measure(e1)
+    print("E1:", re1["pub_field"], re1["pub_ymd"], re1["deposit_lag_days"])
+    assert re1["pub_field"] == "published-online" and re1["deposit_lag_days"] == -1
+    e2 = {"DOI": "E2", "published-print": {"date-parts": [[2016]]},
+          "published-online": {"date-parts": [[2015, 5, 27]]}, "created": {"date-parts": [[2015, 5, 26]]}}
+    re2 = measure(e2)
+    print("E2:", re2["pub_field"], re2["pub_ymd"], re2["deposit_lag_days"], re2["gap_flags"]["deposit_lag"])
+    assert re2["pub_field"] == "published-online" and re2["deposit_lag_days"] == -1
+    assert re2["gap_flags"]["deposit_lag"] == "ok"
+    print("pick_earliest selftest: PASS")
+
