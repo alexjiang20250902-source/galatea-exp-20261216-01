@@ -127,6 +127,27 @@ def pick(msg, *names):
     return None, None
 
 
+def pick_earliest(msg, ref, *names):
+    """最早出版日：候选里先取与 ref（created）同精度的字段，再取 day_num 最小。
+
+    2026-12-27 修：原用 pick() 固定优先序（print → online → issued → published），
+    与「最早」语义矛盾（10.1038/nature14539：online 05-27 早于 print 05-28，旧版取 05-28）。
+    同精度优先可避免「年精度 issued 早于日精度 online」时被 F4 闸门打成 unknown（E1 反噬）。
+    无同精度候选时回退全部候选再取最早。
+    """
+    cands = [(n, msg[n]) for n in names if isinstance(msg, dict) and n in msg and msg[n] is not None]
+    if not cands:
+        return None, None
+    rp = precision(ref)
+    same = [(n, v) for n, v in cands if precision(to_ymd(v)) == rp]
+    pool = same if same else cands
+    best = pool[0]
+    for n, v in pool[1:]:
+        if day_num(to_ymd(v)) < day_num(to_ymd(best[1])):
+            best = (n, v)
+    return best
+
+
 def deposit_band(days):
     """刻度带（针对 created − 最早出版日）。负值单列「倒挂」。"""
     if days is None:
@@ -153,13 +174,14 @@ def measure(msg):
 
     out = {"doi": msg.get("DOI") if isinstance(msg, dict) else None, "fields": ymd}
 
-    # 1) 最早出版日（优先 published-print → published-online → issued → published）
-    pub_name, pub_val = pick(msg, "published-print", "published-online", "issued", "published")
+    created = to_ymd(msg.get("created")) if isinstance(msg, dict) else None
+
+    # 1) 最早出版日（候选 print/online/issued/published；同精度优先、再取 day_num 最小，2026-12-27 修）
+    pub_name, pub_val = pick_earliest(msg, created, "published-print", "published-online", "issued", "published")
     pub_ymd = to_ymd(pub_val) if pub_val is not None else None
     out["pub_field"] = pub_name
     out["pub_ymd"] = pub_ymd
 
-    created = to_ymd(msg.get("created")) if isinstance(msg, dict) else None
     indexed = to_ymd(msg.get("indexed")) if isinstance(msg, dict) else None
     deposited = to_ymd(msg.get("deposited")) if isinstance(msg, dict) else None
 
