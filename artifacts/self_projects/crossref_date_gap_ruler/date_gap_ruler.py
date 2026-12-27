@@ -133,14 +133,20 @@ def pick_earliest(msg, ref, *names):
     2026-12-27 修：原用 pick() 固定优先序（print → online → issued → published），
     与「最早」语义矛盾（10.1038/nature14539：online 05-27 早于 print 05-28，旧版取 05-28）。
     同精度优先可避免「年精度 issued 早于日精度 online」时被 F4 闸门打成 unknown（E1 反噬）。
-    无同精度候选时回退全部候选再取最早。
+    无同精度候选（如 created 缺失）时，回退「最高精度组」再取最早 —— 不做跨精度朴素 min
+    （C2 反例：issued=year、online=day，朴素 min 取到 year 把 total_span 打成 None）。
     """
     cands = [(n, msg[n]) for n in names if isinstance(msg, dict) and n in msg and msg[n] is not None]
     if not cands:
         return None, None
     rp = precision(ref)
     same = [(n, v) for n, v in cands if precision(to_ymd(v)) == rp]
-    pool = same if same else cands
+    if same:
+        pool = same
+    else:
+        rank = {"day": 3, "month": 2, "year": 1}
+        top = max(rank.get(precision(to_ymd(v)), 0) for _, v in cands)
+        pool = [(n, v) for n, v in cands if rank.get(precision(to_ymd(v)), 0) == top]
     best = pool[0]
     for n, v in pool[1:]:
         if day_num(to_ymd(v)) < day_num(to_ymd(best[1])):

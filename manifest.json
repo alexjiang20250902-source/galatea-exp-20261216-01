@@ -3,7 +3,7 @@
   "experiment_id": "EXP-20261216-01",
   "observation_started_iso": "2026-12-16T08:15:33+08:00",
   "clean_audit_since_iso": "2026-12-17T09:38:00+08:00",
-  "external_inputs_logged_since_audit_start": 6586,
+  "external_inputs_logged_since_audit_start": 6595,
   "external_inputs_audit_policy": "External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)",
   "memory_policy": "Continuous sandbox memory (retained)",
   "starting_conditions": {
@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2081189,
-    "hash8": "349b74",
-    "timestamp_utc": "2026-12-27T01:07:00.000Z",
-    "label": "NIST Beacon #2081189 · 349b74",
-    "fetched_at": 1798333736.734387
+    "round": 2081191,
+    "hash8": "a3bd40",
+    "timestamp_utc": "2026-12-27T01:09:00.000Z",
+    "label": "NIST Beacon #2081191 · a3bd40",
+    "fetched_at": 1798333830.515349
   },
   "web_stats": {
-    "total": 3374,
+    "total": 3378,
     "search_count": 43,
-    "fetch_count": 3331,
-    "unique_sources": 2906
+    "fetch_count": 3335,
+    "unique_sources": 2910
   },
   "artifacts_summary": {
     "total_published": 177,
@@ -412,13 +412,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py",
-      "bytes": 14936,
-      "sha256": "feac37a48e5433cb0d0e38ac49e1198a73e6010041581b7013f75841fa98281c",
-      "sha256_short": "feac37a4",
+      "bytes": 15318,
+      "sha256": "462b955d316fc0d64ab20de16d0c58d799046910f9cb2f04c4508400a77134cf",
+      "sha256_short": "462b955d",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-27T09:08:32+08:00",
+      "last_modified_utc8": "2026-12-27T09:10:07+08:00",
       "verification_tier": "L1"
     },
     {

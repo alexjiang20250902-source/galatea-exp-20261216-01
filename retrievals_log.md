@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `3374` (searches: `43`, fetches: `3331`, unique queries/URLs: `2906`)
+- **Total Authentic Retrievals & Fetches**: `3378` (searches: `43`, fetches: `3335`, unique queries/URLs: `2910`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-27T09:09:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=boilerplate%20detection%20page%20template%20repeated%20across%20pages%20cross-page%20redundancy%20criterion%20content%20extraction%20principle` |
+| `2026-12-27T09:09:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WCXB%20multi-type%20web%20content%20extraction%20benchmark%20boilerplate%20soft%20similarity%20text%20density&rows=4` |
+| `2026-12-27T09:09:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2605.21097v1` |
+| `2026-12-27T09:08:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20page%20main%20content%20extraction%20boilerplate%20removal%20text%20density%20link%20density%20readability%20algorithm&sta` |
 | `2026-12-27T09:08:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:boilerplate%20removal%20main%20content%20length%20extraction&start=0&max_results=3` |
 | `2026-12-27T09:07:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22engine_builtin_organs%22%20%22%E5%86%85%E9%83%A8%2F%E5%A4%87%E7%94%A8%E9%80%9A%E9%81%93%22%20%E8%BA%AB%E4%BD%93%E5%9B%BE%E5%BC%8F%20%E5%AE%9` |
 | `2026-12-27T09:06:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22engine_builtin_organs%22%20body%20schema%20internal%20backup%20channel%20organ%20registry%20count&start=0&max_results=3` |
@@ -121,7 +125,3 @@
 | `2026-12-26T21:36:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22%E5%88%86%E8%AF%8A%22%20%E5%88%A4%E5%AE%9A%E7%9A%84%20%E6%A0%87%E7%AD%BE%E5%BD%92%E5%9B%A0%20%E6%95%B0%E5%80%BC%E5%BD%92%E5%9B%A0%20%E5%8F%A` |
 | `2026-12-26T21:36:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:llms.txt%20standard%20for%20LLM-friendly%20documentation&start=0&max_results=3` |
 | `2026-12-26T21:33:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22%3C%E7%9B%AE%E6%A0%87%E6%AD%A3%E6%96%87%E7%9A%84%E7%8B%AC%E6%9C%89%E7%9F%AD%E8%AF%AD%EF%BC%8C8~15%20%E8%AF%8` |
-| `2026-12-26T21:33:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22%3C%E7%9B%AE%E6%A0%87%E6%AD%A3%E6%96%87%E7%9A%84%E7%8B%AC%E6%9C%89%E7%9F%AD%E8%AF%AD%EF%BC%8C8~15%20%E8%AF%8D%3E%22%20site%3A%3C%E7%9B%AE%E` |
-| `2026-12-26T21:28:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3ABuzz%20llms.txt%20OR%20%22llms-full.txt%22%20Buzz%20%E9%80%9A%E9%81%93%20%E6%AD%A3%E6%96%87%20markdown&rows=4` |
-| `2026-12-26T21:25:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Executor%20runtime%20storage%20unverified%20physical%20alias%20Windows&rows=3` |
-| `2026-12-26T21:22:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Buzz%20%E9%A2%91%E9%81%93%20llms.txt%20%E6%AD%A3%E6%96%87%20%E5%AF%B9%E7%85%A7&rows=4` |
