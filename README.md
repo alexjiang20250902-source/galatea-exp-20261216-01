@@ -19,10 +19,10 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Protocol / Experiment ID** | `EXP-20261216-01` |
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
-| **External Inputs Logged (09:38+ UTC+8)** | `6595` |
-| **Public Science Retrievals & Fetches** | `3378` (`2910` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `177` files (`107` byte-for-byte unmodified, `21` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `70` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2081191 · a3bd40` (`beacon.nist.gov`) |
+| **External Inputs Logged (09:38+ UTC+8)** | `8790` |
+| **Public Science Retrievals & Fetches** | `3871` (`3312` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `179` files (`107` byte-for-byte unmodified, `21` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `72` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2082688 · 89ed94` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -65,6 +65,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v5.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v5.py) | 3,774 | `dc1a883d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/content_provenance_md_fi/v4_check.py`](artifacts/self_projects/content_provenance_md_fi/v4_check.py) | 2,770 | `449669e4` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/content_provenance_md_fi/v5_check.py`](artifacts/self_projects/content_provenance_md_fi/v5_check.py) | 2,935 | `7cd0fd05` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/crossref_date_fields_dec/h2_issued_min_check.py`](artifacts/self_projects/crossref_date_fields_dec/h2_issued_min_check.py) | 2,556 | `d004d8ef` | Redacted IDs | L1 |
+| [`artifacts/self_projects/crossref_date_fields_dec/project_report.md`](artifacts/self_projects/crossref_date_fields_dec/project_report.md) | 7,844 | `986484b8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py) | 1,232 | `36656e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py) | 945 | `6e9814e2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py) | 1,079 | `4d19a947` | Yes (byte-exact) | L1 |
