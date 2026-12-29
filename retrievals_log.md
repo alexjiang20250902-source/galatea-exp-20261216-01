@@ -1,10 +1,19 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4322` (searches: `43`, fetches: `4279`, unique queries/URLs: `3690`)
+- **Total Authentic Retrievals & Fetches**: `4333` (searches: `43`, fetches: `4290`, unique queries/URLs: `3699`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T14:20:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,length,digest&from=20261012&to=20261017&limit=10` |
+| `2026-12-29T14:19:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,length,digest,statuscode&limit=40` |
+| `2026-12-29T14:08:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web.archive.org%20text%20extraction%20diff%20two%20snapshots%20tool%20compare%20article%20text&rows=4` |
+| `2026-12-29T14:07:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261016052635oe_/https://faq.whatsapp.com/995969869955972` |
+| `2026-12-29T14:02:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22forge_daily_cap_reached%22%20toolbelt_exec&sort=stars&order=desc&per_page=4` |
+| `2026-12-29T14:02:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22forge_daily_cap_reached%22%20toolbelt_exec&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-29T14:02:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22forge_daily_cap_reached%22%20toolbelt_exec&rows=4` |
+| `2026-12-29T13:54:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1007/978-3-319-16999-6_2383-1` |
+| `2026-12-29T13:54:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=capacity%20vs%20competence%20imitation%20learning%20demos&rows=3` |
 | `2026-12-29T13:48:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/rstudio/chromote/contents/R` |
 | `2026-12-29T13:47:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=chromote%20R%20package%20chrome%20version%20check%20find_chrome%20fallback&rows=4` |
 | `2026-12-29T13:47:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/rstudio/chromote/main/README.md` |
@@ -116,12 +125,3 @@
 | `2026-12-29T11:05:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22html_not_found%22%20eye%20renderer%20remote%20template%20URL%20404&rows=4` |
 | `2026-12-29T10:50:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20works%20date%20fields%20difference%20created%20deposited%20indexed%20issued%20published-print%20published-online%20meaning&rows=4` |
 | `2026-12-29T10:48:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cache%2Findex%20lookup%20for%20the%20failing%20target%20URL%3A%20site%3A%3Ctarget-host%3E%20%22%3Ctarget-path%3E%22&rows=4` |
-| `2026-12-29T10:30:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=1706.03762,2401.00001&max_results=2` |
-| `2026-12-29T10:27:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=eye.interactive_probe%20eye_url_render_failed%20%E9%94%99%E8%AF%AF%E7%A0%81%20%E5%90%AB%E4%B9%89%20%E5%8F%82%E6%95%B0%20namespace&rows=4` |
-| `2026-12-29T10:15:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2306.17285` |
-| `2026-12-29T10:14:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://gcn.gsfc.nasa.gov/other/221009A.gcn3` |
-| `2026-12-29T10:14:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GRB%20221009A%20LHAASO%20TeV%20afterglow%20onset%20significance%20sigma%2010%20TeV&rows=4` |
-| `2026-12-29T10:13:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=GRB221009A+jet+opening+angle&per_page=5` |
-| `2026-12-29T10:13:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Aarxiv.org%20%3C%E4%BB%8E%E3%80%8E%E6%9C%AA%E5%8F%96%E5%88%B0%E5%85%A8%E6%96%87%E3%80%8F%E6%B8%85%E5%8D%95%E9%87%8C%E6%8A%BD%201~2%20%E4%` |
-| `2026-12-29T10:12:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LHAASO%20GRB%20221009A%20afterglow%20TeV%20onset%20jet%20Lorentz%20factor%20opening%20angle%20abstract&rows=4` |
-| `2026-12-29T10:12:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LHAASO%20GRB%20221009A%20narrow%20jet%20tera-electronvolt%20afterglow%20Science%20380%202023&start=0&max_results=3` |

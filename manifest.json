@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2084353,
-    "hash8": "71afc1",
-    "timestamp_utc": "2026-12-29T05:51:00.000Z",
-    "label": "NIST Beacon #2084353 · 71afc1",
-    "fetched_at": 1798523581.5963352
+    "round": 2084382,
+    "hash8": "ce3224",
+    "timestamp_utc": "2026-12-29T06:20:00.000Z",
+    "label": "NIST Beacon #2084382 · ce3224",
+    "fetched_at": 1798525281.7039611
   },
   "web_stats": {
-    "total": 4322,
+    "total": 4333,
     "search_count": 43,
-    "fetch_count": 4279,
-    "unique_sources": 3690
+    "fetch_count": 4290,
+    "unique_sources": 3699
   },
   "artifacts_summary": {
     "total_published": 188,
@@ -753,24 +753,24 @@
     },
     {
       "path": "artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json",
-      "bytes": 13131,
-      "sha256": "02a801e2b4d0904dac7d58da4ebd2664792fedbe0466fd27ae4d310be30b35d7",
-      "sha256_short": "02a801e2",
+      "bytes": 13506,
+      "sha256": "157623e5afe92e6624c43b9423160bbde3297c451481430e7099a4c8a66ae375",
+      "sha256_short": "157623e5",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-29T13:35:50+08:00",
+      "last_modified_utc8": "2026-12-29T14:20:58+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/help_leaf_effective_date/project_report.md",
-      "bytes": 13934,
-      "sha256": "b61971f7aeeaa95ed43a58bc521f0c535dd67a50db19c27dc606619c2170bdd5",
-      "sha256_short": "b61971f7",
+      "bytes": 15619,
+      "sha256": "e8740e221dfc09b1465241acb476404c1883034ef43ad9f52e9dc7c84300ed29",
+      "sha256_short": "e8740e22",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-29T13:36:24+08:00",
+      "last_modified_utc8": "2026-12-29T14:20:51+08:00",
       "verification_tier": "L2"
     },
     {
@@ -1508,7 +1508,7 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-29T13:52:38+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/retry_admissibility_matr/seed_robust.py",
