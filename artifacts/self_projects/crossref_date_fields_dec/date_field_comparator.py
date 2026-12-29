@@ -1,13 +1,8 @@
 """Crossref 日期字段对照器 v1（纯算术，零网络）
-
-数据：2026-12-16 ~ 12-29 已落盘真实回执里抄出的 date-parts 原值（src 注出处标签）。
-约定：date-parts 内层长度 = 精度（3=日, 2=月, 1=年）；None = 字段缺席/未取到。
-比较一律在「公共精度」上截到 min(len) 逐位比。
-H2 : issued == 较早者(published-print, published-online)
-H2': 放宽版——只有一个在场时 issued == 在场者（两个都不在场 -> NA）
+date-parts 内层长度=精度(3日/2月/1年)；None=缺席。比较截到公共精度逐位比。
+H2 : issued == 较早者(print,online)   H2': 仅一个在场时 issued == 在场者
 H3 : published == issued
-
-运行：hand.run_sandbox(rel_path="self_projects/crossref_date_fields_dec/date_field_comparator.py")
+跑：hand.run_sandbox(rel_path="self_projects/crossref_date_fields_dec/date_field_comparator.py")
 """
 
 # (doi, issued, published, print, online, src短码)
@@ -116,6 +111,11 @@ def main():
     print("H2 breakdown: exact(no-truncation) PASS=%d  truncated PASS=%d" % (strict, trunc))
     from collections import Counter as _C
     print("h2 values:", dict(_C(judge(r[1], r[2], r[3], r[4])["h2"] for r in real)))
+    day = [r for r in real if all(v is not None and len(v) == 3 for v in (r[1], r[3], r[4]))]
+    outs = [judge(r[1], r[2], r[3], r[4])["h2"] for r in day]
+    print("day-precision comparable n=%d PASS=%d FAIL=%d" % (len(day), sum(o.startswith("PASS") for o in outs), sum(o.startswith("FAIL") for o in outs)))
+    pe = [r for r in real if r[3] and r[4] and cmp_dp(r[3], r[4]) < 0 and judge(r[1], r[2], r[3], r[4])["h2"].startswith("PASS")]
+    print("print-earlier PASS n=%d; of which issued==print exactly: %d" % (len(pe), sum(tuple(r[1]) == tuple(r[3]) for r in pe)))
     t2, t3, tk, t2r = summarize(test)
     print("TEST_PREFIX n=%d H2=%s H2'=%s H3=%s" % (len(test), dict(t2), dict(t2r), dict(t3)))
     for label, rows in (("REAL", real), ("TEST", test)):
