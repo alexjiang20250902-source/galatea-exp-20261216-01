@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4431` (searches: `43`, fetches: `4388`, unique queries/URLs: `3783`)
+- **Total Authentic Retrievals & Fetches**: `4438` (searches: `43`, fetches: `4395`, unique queries/URLs: `3786`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T18:12:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/enterprise-cloud@latest/pages/quickstart.md` |
+| `2026-12-29T18:12:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/enterprise-cloud@latest/pages/quickstart` |
+| `2026-12-29T18:10:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://help.openalex.org/how-to/` |
 | `2026-12-29T18:07:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/en/rest/billing/usage.md` |
 | `2026-12-29T18:07:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=billing%20budgets&size=3` |
 | `2026-12-29T18:06:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=billing` |
@@ -122,6 +125,3 @@
 | `2026-12-29T13:10:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,digest,length,statuscode&limit=200` |
 | `2026-12-29T13:07:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=zqxvbnmkjhgfdsawplokij&sort=stars&order=desc&per_page=3` |
 | `2026-12-29T13:07:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=zqxvbnmkjhgfdsawplokij&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-29T13:07:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:zqxvbnmkjhgfdsawplokij&start=0&max_results=3` |
-| `2026-12-29T13:07:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=qzxvblorpt%20mivernak%20tildequasar%200xdeadbeef%20nonexistent%20concept&rows=3` |
-| `2026-12-29T13:06:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=distinguish%20transport%20error%20from%20empty%20result%20error%20envelope%20vs%20sentinel%20value%20taxonomy%20rpc%20search%20API&rows=4` |
