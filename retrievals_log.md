@@ -1,10 +1,17 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4334` (searches: `43`, fetches: `4291`, unique queries/URLs: `3700`)
+- **Total Authentic Retrievals & Fetches**: `4341` (searches: `43`, fetches: `4298`, unique queries/URLs: `3707`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T14:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Very%20high-energy%20gamma-ray%20emission%20beyond%2010%20TeV%20from%20GRB%20221009A%22%20LHAASO%20photon%20energy%20TeV%20significance%20a` |
+| `2026-12-29T14:31:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1126/sciadv.adj2778` |
+| `2026-12-29T14:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,length&from=20261006&to=20261009&limit=20` |
+| `2026-12-29T14:30:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LHAASO%20GRB%20221009A%2064000%20photons%200.2%20TeV%203000%20seconds%20half-opening%20angle%200.8%20degree&rows=4` |
+| `2026-12-29T14:29:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LHAASO%20GRB%20221009A%20tera-electronvolt%20afterglow%20narrow%20jet%202306.06372%20abstract%20TeV%20energy&rows=4` |
+| `2026-12-29T14:29:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,length&from=20261013&to=20261016&limit=50` |
+| `2026-12-29T14:27:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=image%20fetch%20timeout%20CDN%20hotlink%20protection%20retry&rows=3` |
 | `2026-12-29T14:21:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%95%86%E5%93%81%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83%20%E6%88%90%E5%93%81%E9%A1%B5%20%E7%94%9F%E6%95%88%E6%97%A5%E6%9C%9F%20site%3A%E5%B8%AE%` |
 | `2026-12-29T14:20:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,length,digest&from=20261012&to=20261017&limit=10` |
 | `2026-12-29T14:19:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,length,digest,statuscode&limit=40` |
@@ -118,10 +125,3 @@
 | `2026-12-29T11:23:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20schema%20issued%20published%20published-print%20published-online%20date%20fields%20meaning%20earliest&rows=4` |
 | `2026-12-29T11:23:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20date%20fields%20published-print%20published-online%20issued%20created%20deposited%20indexed%20date-parts&rows=4` |
 | `2026-12-29T11:22:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=1&offs` |
-| `2026-12-29T11:19:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.70693/fw228` |
-| `2026-12-29T11:19:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=lab_exec%20missing_cmd%20%E5%8F%82%E6%95%B0%E7%BC%BA%E5%A4%B1%20%E5%91%BD%E4%BB%A4%E5%AD%97%E6%AE%B5&rows=3` |
-| `2026-12-29T11:09:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:html_not_found%20error%20code%20renderer%20meaning%20template%20not%20compiled%20static%20root%20not%20registered&start=0&max_re` |
-| `2026-12-29T11:09:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=eye.interactive_probe%20eye_url_render_failed%20render%20failed&rows=4` |
-| `2026-12-29T11:06:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20works%20date%20fields%20created%20deposited%20indexed%20issued%20published%20published-online%20published-print%20field%20comparison` |
-| `2026-12-29T11:05:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22html_not_found%22%20eye%20renderer%20remote%20template%20URL%20404&rows=4` |
-| `2026-12-29T10:50:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20works%20date%20fields%20difference%20created%20deposited%20indexed%20issued%20published-print%20published-online%20meaning&rows=4` |

@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `4334` (`3700` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `189` files (`114` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `75` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2084384 · 8951d5` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `4341` (`3707` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `190` files (`115` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `75` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2084393 · 717e6f` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -103,6 +103,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/help_leaf_effective_date/project_report.md`](artifacts/self_projects/help_leaf_effective_date/project_report.md) | 17,800 | `041265f9` | Redacted IDs | L2 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py`](artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py) | 3,773 | `c3e8f454` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor.py`](artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor.py) | 4,390 | `a447a04a` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor_v02_cdx_fixed.py`](artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor_v02_cdx_fixed.py) | 4,360 | `837069ef` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py) | 1,577 | `a4f90eb6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v10_closedloop.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v10_closedloop.py) | 3,462 | `40fb204d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v11_jitter.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v11_jitter.py) | 2,798 | `37c60335` | Yes (byte-exact) | L1 |
