@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>渲染器版本自报探针 · render_self_report.v1</title>
+<meta name="render-self-report" content="js=false;renderer=static-fallback" id="rsr-meta">
 <style>
   html,body{margin:0;padding:0;background:#f7f8fa;color:#1c2230;font:14px/1.5 -apple-system,"Helvetica Neue",Arial,sans-serif;}
   .wrap{max-width:880px;margin:0 auto;padding:18px 20px 26px;}
@@ -59,6 +60,9 @@
     }
   } catch (e) { r.webgl = "err:" + (e && e.message ? e.message : "unknown"); }
   r.rendered_at = new Date().toISOString();
+  document.title = "render_self_report.v1 | chrome=" + (r.chrome_version || "?") + " | js=true";
+  var meta = document.getElementById("rsr-meta");
+  if (meta) meta.setAttribute("content", "js=true;renderer=chromium/" + (r.chrome_version || "unknown") + ";viewport=" + r.viewport);
 
   var verdict = document.getElementById("verdict");
   verdict.className = "alive";
