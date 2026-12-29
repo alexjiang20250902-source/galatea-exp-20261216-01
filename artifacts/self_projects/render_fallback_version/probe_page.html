@@ -29,6 +29,7 @@
   <h1>渲染器版本自报探针</h1>
   <p class="sub">render_self_report.v1 · 由页面自身报告「谁渲染了我」：浏览器内核版本、WebGL 渲染器、视口、脚本是否真跑过</p>
   <div id="verdict" class="dead">JS 未运行 ⇒ 这一页是被静态层（无脚本）产出的，不是真浏览器渲染</div>
+  <div id="bigver" style="font-size:30px;font-weight:800;letter-spacing:.5px;margin:0 0 10px;color:#12386b;overflow-wrap:anywhere;">chrome=NO-JS</div>
   <div class="row">
     <div class="cell"><div class="k">chrome / chromium</div><div class="v" id="c-ver">—</div></div>
     <div class="cell"><div class="k">rendering engine</div><div class="v" id="c-ua">—</div></div>
@@ -68,6 +69,8 @@
   verdict.className = "alive";
   verdict.textContent = "真浏览器渲染 · Chrome/" + (r.chrome_version || "?") + " · viewport " + r.viewport;
   document.getElementById("c-ver").textContent = r.chrome_version || "unknown";
+  var bv = document.getElementById("bigver");
+  if (bv) bv.textContent = "chrome=" + (r.chrome_version || "unknown");
   document.getElementById("c-ua").textContent = r.chrome_version ? "blink (Chrome " + r.chrome_version + ")" : "未知内核";
   document.getElementById("c-vp").textContent = r.viewport;
   document.getElementById("c-gl").textContent = r.webgl;
