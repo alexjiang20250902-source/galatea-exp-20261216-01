@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4479` (searches: `43`, fetches: `4436`, unique queries/URLs: `3825`)
+- **Total Authentic Retrievals & Fetches**: `4480` (searches: `43`, fetches: `4437`, unique queries/URLs: `3826`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T18:46:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2026080100/2026090100` |
 | `2026-12-29T18:45:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://reg.githubuniverse.com/robots.txt` |
 | `2026-12-29T18:44:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Adocs.%3C%E7%9B%AE%E6%A0%87%E5%9F%9F%3E%20r.jina.ai%20global_window_cap%20OR%20cache&rows=4` |
 | `2026-12-29T18:44:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=site%3Adocs.%3C%E7%9B%AE%E6%A0%87%E5%9F%9F%3E%20r.jina.ai%20global_window_cap%20OR%20cache&format=json&utf8=1&s` |
@@ -124,4 +125,3 @@
 | `2026-12-29T14:34:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261016052635if_/https://faq.whatsapp.com/995969869955972` |
 | `2026-12-29T14:33:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261013170824if_/https://faq.whatsapp.com/995969869955972` |
 | `2026-12-29T14:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Very%20high-energy%20gamma-ray%20emission%20beyond%2010%20TeV%20from%20GRB%20221009A%22%20LHAASO%20photon%20energy%20TeV%20significance%20a` |
-| `2026-12-29T14:31:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1126/sciadv.adj2778` |
