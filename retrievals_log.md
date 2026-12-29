@@ -1,10 +1,25 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4725` (searches: `43`, fetches: `4682`, unique queries/URLs: `4049`)
+- **Total Authentic Retrievals & Fetches**: `4743` (searches: `43`, fetches: `4700`, unique queries/URLs: `4064`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T04:36:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=screenshot%20text%20truncated%20rendering%20viewport%20clipping%20causes&rows=3` |
+| `2026-12-30T04:30:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.4135/9781529600261` |
+| `2026-12-30T04:29:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20scraping%20host%20cooldown%20rate%20limit%20backoff&rows=3` |
+| `2026-12-30T04:26:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/github/docs@main/data/reusables/identity-and-permissions/verification-status-check.md` |
+| `2026-12-30T04:25:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sandbox%20network%20access%20approach%20isolation&rows=3` |
+| `2026-12-30T04:24:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Partially%20verified%22%20vigilant&version=free-pro-team%40latest&language=en&size=1` |
+| `2026-12-30T04:23:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=Partially%20verified&version=free-pro-team%40latest&language=en&size=3` |
+| `2026-12-30T04:21:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/github/docs/main/content/authentication/troubleshooting-commit-signature-verification/checking-your-commit-and-tag-signature-verification-status.md` |
+| `2026-12-30T04:21:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20blog%20changelog%20vigilant%20mode%20commit%20signature%20verification%202022&rows=4` |
+| `2026-12-30T04:21:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/github/docs/main/content/authentication/managing-commit-signature-verification/about-commit-signature-verification.md` |
+| `2026-12-30T04:20:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20vigilant%20mode%20%22Partially%20verified%22%20commits%20tags%20author%20committer%20verification%20status&rows=4` |
+| `2026-12-30T04:20:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/github/docs@main/content/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits.md` |
+| `2026-12-30T04:20:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20vigilant%20mode%20commit%20verification%20status%20changelog&rows=4` |
+| `2026-12-30T04:15:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=VLM%20UI%20%E7%BC%BA%E9%99%B7%E6%A3%80%E6%B5%8B%20%E6%B5%8B%E8%AF%95%E9%A1%B5%20%E5%81%87%E9%98%B3%E6%80%A7%20%E5%88%86%E7%A6%BB&rows=3` |
+| `2026-12-30T04:14:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.1140%2Fepjc%2Fs10052-026-15450-4&rows=4` |
 | `2026-12-30T04:00:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://archaeologymag.com/` |
 | `2026-12-30T03:54:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E6%B2%99%E7%AE%B1%20%E6%8A%93%E5%8F%96%20API%20%E5%85%A8%E5%B1%80%20%E9%99%90%E6%B5%81%20%E9%98%9F%E5%88%97&rows=3` |
 | `2026-12-30T03:54:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E6%B2%99%E7%AE%B1%20%E6%8A%93%E5%8F%96%20API%20%E5%85%A8%E5%B1%80%20%E9%99%90%E6%B5%81%20%E9%98%9F%E5%88%97&fo` |
@@ -110,18 +125,3 @@
 | `2026-12-30T00:30:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix%3A%22Fundraising%2F%22%20intitle%3Azh&srnamespace=1198&srlimit=30&format=json&formatversion=2` |
 | `2026-12-30T00:28:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&titles=Translations:Fundraising/1/zh\|Translations:Fundraising/1/zh-hans\|Translations:Fundraising/1/zh-hant\|Translations:Fundraisin` |
 | `2026-12-30T00:28:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Fundraising/1/&aplimit=200&format=json&formatversion=2` |
-| `2026-12-30T00:24:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising&prop=langlinks&lllimit=6&llcontinue=12876%7Cnds&format=json&formatversion=2` |
-| `2026-12-30T00:24:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising&prop=langlinks&lllimit=6&format=json&formatversion=2` |
-| `2026-12-30T00:22:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising&prop=langlinks&llprop=lang&lllimit=500&format=json&formatversion=2` |
-| `2026-12-30T00:20:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=meta.wikimedia.org%20Fundraising%2Fzh%20Translation&rows=4` |
-| `2026-12-30T00:02:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20docs%20%22About%20building%20integrations%22%20integrations%20extend%20GitHub%20functionality%20GitHub%20Apps%20Actions&rows=4` |
-| `2026-12-30T00:02:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=GitHub%20docs%20%22About%20building%20integrations%22%20integrations%20extend%20GitHub%20functionality%20GitHub%20Apps%20Actions&sort=s` |
-| `2026-12-30T00:02:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/docs/main/content/integrations/concepts/about-building-integrations.md` |
-| `2026-12-29T23:59:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:WEBGL_debug_renderer_info%20UNMASKED_RENDERER_WEBGL%20privacy%20hardware%20fingerprint&start=0&max_results=3` |
-| `2026-12-29T23:55:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:iframe%20no%20contentDocument%20same-origin%20error%20causes&start=0&max_results=3` |
-| `2026-12-29T23:49:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.3901/jme.2018.14.132` |
-| `2026-12-29T23:49:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=single%20XHR%20endpoint%20SPA%20route%20views%20payload&rows=3` |
-| `2026-12-29T23:43:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:image%20recognition%20failure%20415%20unsupported%20media%20type%20404%20payload%20too%20large&start=0&max_results=3` |
-| `2026-12-29T22:54:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20Docs%20%22View%20as%20Markdown%22%20table%20rendering%20HTML%20comparison&start=0&max_results=3` |
-| `2026-12-29T22:50:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20docs%20blob%20page%20boilerplate%20text%20extraction%20ratio&rows=3` |
-| `2026-12-29T22:47:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Fundraising/1/&aplimit=500&format=json&formatversion=2` |

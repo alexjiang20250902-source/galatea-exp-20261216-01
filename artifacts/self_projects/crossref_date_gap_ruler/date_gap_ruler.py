@@ -428,5 +428,17 @@ if __name__ == "__main__":
               "published-online": {"date-parts": [[2015, 12, 11]]}}
     assert derive_issued(h2_tie) == (None, None) and issued_agrees(h2_tie) is None
     assert derive_issued({}) == (None, None) and issued_agrees({}) is None
-    print("H2 derive_issued selftest: PASS (7 cases)")
+    # 2026-12-30 04:5x 补：并列/单在场补齐（同日全精度并列、月精度并列、仅 online 单在场）
+    h2_tie_day = {"issued": {"date-parts": [[2015, 5, 27]]},
+                  "published-print": {"date-parts": [[2015, 5, 27]]},
+                  "published-online": {"date-parts": [[2015, 5, 27]]}}
+    assert derive_issued(h2_tie_day) == (None, None) and issued_agrees(h2_tie_day) is None
+    h2_tie_month = {"issued": {"date-parts": [[2015, 12]]},
+                    "published-print": {"date-parts": [[2015, 12]]},
+                    "published-online": {"date-parts": [[2015, 12, 11]]}}
+    assert derive_issued(h2_tie_month) == (None, None) and issued_agrees(h2_tie_month) is None
+    h2_only_online = {"issued": {"date-parts": [[2015, 5, 27]]},
+                      "published-online": {"date-parts": [[2015, 5, 27]]}}
+    assert derive_issued(h2_only_online) == ("published-online", (2015, 5, 27)) and issued_agrees(h2_only_online) is True
+    print("H2 derive_issued selftest: PASS (10 cases)")
 

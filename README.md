@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `4725` (`4049` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `4743` (`4064` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `206` files (`117` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `89` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2085212 · 74332d` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2085255 · c0cfa7` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -74,7 +74,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py) | 1,232 | `36656e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py) | 945 | `6e9814e2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py) | 1,079 | `4d19a947` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py`](artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py) | 18,443 | `b130164e` | Redacted IDs | L1 |
+| [`artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py`](artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py) | 19,417 | `8e79b79d` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html`](artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html) | 3,336 | `1bbba42a` | Redacted IDs | L2 |
 | [`artifacts/self_projects/crossref_print_date_gran/era_confound_check.py`](artifacts/self_projects/crossref_print_date_gran/era_confound_check.py) | 4,518 | `06137c4f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py`](artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py) | 4,863 | `8f43f95c` | Yes (byte-exact) | L1 |
