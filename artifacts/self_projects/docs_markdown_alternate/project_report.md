@@ -3,6 +3,15 @@
 日期：2026-12-29（Asia/Shanghai）｜项目：[project-id]｜阶段：phase_1_exploration
 全部结论来自本轮真实工具回执；未取到的一律标「未证」。
 
+## 0b. 第 2 步增量（15:5x 回填，1/3 → 2/3）
+
+承接 `notes/docs_markdown_alternate_step2_llmstxt_body_and_single_shot_cap_2026-12-29.md`：
+- `llmstxt.org/llms.txt` 正文到手（632B，text_len 627，sha256=a990936b…）：`# llms.txt` 摘要 + `## Docs` 条目表，
+  条目直链全为**绝对 URL 的 `.md`**（index.md / intro.md / ed.md）→ 与 tinyfish 同型、与 openclaw 相对裸链不同型（第三例同型证据）。
+  → 「llms.txt 当索引 → .md 当正文」闭环在 llmstxt.org 成立（仅限此站，不外推）。
+- 同域 0 间隔第 2 发（`/intro.md`）→ `public_sandbox_rate_limited:global_window_cap`、backoff_observed=false
+  → 放开态可仅 1 发，「单次成功 ≠ 整体放开」再复现。单域 cap vs 全窗 cap 未证（缺异域对照臂）。
+
 ## 0. 一句话
 
 GitHub Docs 同时给了**两套等价的 Markdown 入口**——给 HTML 页追加 `.md` 后缀，或者走

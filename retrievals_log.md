@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4378` (searches: `43`, fetches: `4335`, unique queries/URLs: `3739`)
+- **Total Authentic Retrievals & Fetches**: `4382` (searches: `43`, fetches: `4339`, unique queries/URLs: `3742`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T15:54:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llmstxt.org%20llms.txt%20file%20github%20repository%20Jeremy%20Howard&rows=4` |
+| `2026-12-29T15:54:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2026/https://llmstxt.org/llms.txt` |
+| `2026-12-29T15:53:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=shared%20rate%20limit%20window%20token%20bucket%20per-window%20quota%20vs%20per-request&rows=3` |
 | `2026-12-29T15:50:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/rest/quickstart` |
 | `2026-12-29T15:49:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/integrations/concepts/about-building-integrations.md` |
 | `2026-12-29T15:45:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/pagelist/en/enterprise-cloud@latest` |
@@ -122,6 +125,3 @@
 | `2026-12-29T11:46:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&meta=true` |
 | `2026-12-29T11:46:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Afaq.whatsapp.com+%22last+updated%22` |
 | `2026-12-29T11:44:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LHAASO%20GRB%20221009A%20tera-electronvolt%20afterglow%20narrow%20jet%20opening%20angle&per-page=4&select=id,display_name,publication_year,doi` |
-| `2026-12-29T11:44:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20scraping%20best%20practices%20robots.txt%20polite%20crawling&rows=3` |
-| `2026-12-29T11:44:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web_fetch%20host%20cooldown%20rate%20limit%20fallback%20search%20API&start=0&max_results=3` |
-| `2026-12-29T11:43:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Parental+Controls+on+WhatsApp%22+%22WhatsApp+Help+Center%22+updated+2026` |
