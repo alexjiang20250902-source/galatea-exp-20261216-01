@@ -12,6 +12,10 @@
      单条跳一下就回弹的算「抖动/抓取差异」，不报；
   4) 输出候选修订窗=[上一个稳定快照, 第一个新水平快照]。
 
+注意（2026-12-29 更新）：20261007121700 的 length 已由 CDX API 实测裁定为 284941
+（本文件中 204941 = 视觉 OCR 误读，见 wayback_length_anchor_v02_cdx_fixed.py 与 project_report §8.7）。
+其余 13 条经 CDX 复核与 OCR 一致。本文件保留作历史版本，勿删，但勿以 204941 为真值引用。
+
 数据来源：web.archive.org CDX（faq.whatsapp.com/995969869955972，fl=timestamp,length,limit=40）
           经 image.thum.io 截屏 + 视觉通道转写（vision OCR），故对数字可靠性留边界。
           已知争议：20261007121700 的 length，脚本文本抓取曾读到 284941，

@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4341` (searches: `43`, fetches: `4298`, unique queries/URLs: `3707`)
+- **Total Authentic Retrievals & Fetches**: `4342` (searches: `43`, fetches: `4299`, unique queries/URLs: `3708`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T14:33:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261013170824if_/https://faq.whatsapp.com/995969869955972` |
 | `2026-12-29T14:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Very%20high-energy%20gamma-ray%20emission%20beyond%2010%20TeV%20from%20GRB%20221009A%22%20LHAASO%20photon%20energy%20TeV%20significance%20a` |
 | `2026-12-29T14:31:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1126/sciadv.adj2778` |
 | `2026-12-29T14:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,length&from=20261006&to=20261009&limit=20` |
@@ -124,4 +125,3 @@
 | `2026-12-29T11:23:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:crossref%20%22issued%22%20%22published-online%22%20%22published-print%22%20deposit%20schema%20definition%20date&start=0&max_resu` |
 | `2026-12-29T11:23:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20schema%20issued%20published%20published-print%20published-online%20date%20fields%20meaning%20earliest&rows=4` |
 | `2026-12-29T11:23:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20date%20fields%20published-print%20published-online%20issued%20created%20deposited%20indexed%20date-parts&rows=4` |
-| `2026-12-29T11:22:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=1&offs` |
