@@ -2,20 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 4206,
+    "total": 4207,
     "search_count": 43,
-    "fetch_count": 4163,
+    "fetch_count": 4164,
     "unique_sources": 3595
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-28T04:32:44Z",
-      "at_utc8": "2026-12-28T12:32:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arxiv.org%2Fabs%20math.AG%20new%20recent%20paper&rows=4"
-    },
     {
       "at_utc": "2026-12-28T04:32:50Z",
       "at_utc8": "2026-12-28T12:32:50+08:00",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=skip%20to%20content%20anchor%20prevalence%20commercial%20product%20pages%20boilerplate%20ratio&rows=3"
+    },
+    {
+      "at_utc": "2026-12-29T03:30:04Z",
+      "at_utc8": "2026-12-29T11:30:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=5&offs"
     }
   ]
 }

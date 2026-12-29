@@ -16,15 +16,15 @@
   },
   "snapshot_anchor": {
     "source": "drand",
-    "round": 6769465,
-    "hash8": "0f2e59",
-    "label": "drand #6769465 · 0f2e59",
-    "fetched_at": 1798514984.340671
+    "round": 6769466,
+    "hash8": "c71565",
+    "label": "drand #6769466 · c71565",
+    "fetched_at": 1798515019.130728
   },
   "web_stats": {
-    "total": 4206,
+    "total": 4207,
     "search_count": 43,
-    "fetch_count": 4163,
+    "fetch_count": 4164,
     "unique_sources": 3595
   },
   "artifacts_summary": {
@@ -378,13 +378,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py",
-      "bytes": 8508,
-      "sha256": "fc520d868c23cf70b84b7e31cbe27d2e6c7911c935e84ec0d3b1d089e93241ae",
-      "sha256_short": "fc520d86",
+      "bytes": 6293,
+      "sha256": "f5b81e283c137c097192d387a64b5aa6323c47f7f6453add6e049a47b5dd97de",
+      "sha256_short": "f5b81e28",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-29T11:29:37+08:00",
+      "last_modified_utc8": "2026-12-29T11:30:12+08:00",
       "verification_tier": "L1"
     },
     {

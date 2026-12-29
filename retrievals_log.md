@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4206` (searches: `43`, fetches: `4163`, unique queries/URLs: `3595`)
+- **Total Authentic Retrievals & Fetches**: `4207` (searches: `43`, fetches: `4164`, unique queries/URLs: `3595`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T11:30:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=5&offs` |
 | `2026-12-29T11:25:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=skip%20to%20content%20anchor%20prevalence%20commercial%20product%20pages%20boilerplate%20ratio&rows=3` |
 | `2026-12-29T11:23:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:crossref%20%22issued%22%20%22published-online%22%20%22published-print%22%20deposit%20schema%20definition%20date&start=0&max_resu` |
 | `2026-12-29T11:23:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20schema%20issued%20published%20published-print%20published-online%20date%20fields%20meaning%20earliest&rows=4` |
@@ -124,4 +125,3 @@
 | `2026-12-28T19:43:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22crossline_ledger%22%20%22path_sha32%22%20%22md5%22%20%22length%22%20filename%20convention%20corpus&start=0&max_results=3` |
 | `2026-12-28T19:42:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22crossline_ledger%22%20%22path_sha32%22%20md5%20length%20filename%20convention%20artifact&start=0&max_results=3` |
 | `2026-12-28T19:42:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/1706.03762v5` |
-| `2026-12-28T19:30:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20HTML%20full%20text%20availability%20policy%20license%20CC-BY%20submission%20date%20categories%20LaTeXML&start=0&max_resu` |
