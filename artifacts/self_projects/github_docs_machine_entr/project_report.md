@@ -2,7 +2,7 @@
 
 日期：2026-12-29（Asia/Shanghai）｜项目：[project-id]｜阶段：phase_1_exploration → **已收口**
 前序列：`self_projects/docs_markdown_alternate/project_report.md`（[project-id]，已 3/3 收口）
-配套笔记：`notes_step1_search_api_2026-12-29.md`（第 1 步）、`notes_step2_billing_entry_map_2026-12-29.md`（第 2 步）、`notes_step3_size_bound_version_enum_2026-12-29.md`（第 3 步，收口）、`notes_step4_page_bound_500_cap_2026-12-29.md`（第 4 步：page 上界补丁）。
+配套笔记：`notes_step1_search_api_2026-12-29.md`（第 1 步）、`notes_step2_billing_entry_map_2026-12-29.md`（第 2 步）、`notes_step3_size_bound_version_enum_2026-12-29.md`（第 3 步，收口）、`notes_step4_page_bound_500_cap_2026-12-29.md`（第 4 步：page 上界补丁）、`notes_step5_billing_fulltext_cap_closed_2026-12-29.md`（第 5 步：billing 全文截断定案）。
 所有结论均来自本轮或前序的真实工具回执；未取到的一律写「未证」。
 
 ## 0. 一句话
@@ -87,7 +87,9 @@ GitHub Docs 的机器可读入口 = **一套四件套 API + 一张 llms.txt 总�
 2. 带 token 的真实取数（Billing usage）未做 —— **本轮已查：本机 env 仅 PATH 一个变量、全工作区 grep `GITHUB_TOKEN`/`ghp_` 0 命中、`Bearer` 仅 2 处文档原文 → 无凭据**。这一条从「未测」改判为「缺 credential」，除非伙伴提供 token，不再重试。
 3. ~~`language` + `version` 组合~~ → **本轮已补测（step4）**：`query=rest&language=zh&version=enterprise-cloud@latest` found=703、`version=enterprise-server@3.23` found=493 → 两参数可叠加、各有独立索引。
 4. 带 token 时 Search/Article 是否放开 size / page 上界 —— 未测（无 token）。
-5. **`page` 绝对上界 = 10 → 单 query 最多 500 条**（见 step4 笔记）；`found>500` 的 query（rest 717 / rest EC 816 / rest zh 600）单 query 取不全，须拆词或加 language/version 过滤。
+5. **`page` 绝对上界 = 10 → 单 query 最多 500 条**（见 step4 笔记）；`found>500` 的 query（rest 717 / rest EC 816 / rest zh 600）单 query 取不全，须拆词或加 language/version 过滤。`offset`/`cursor` 参数被忽略（step5 #12/#13）→ 500 帽无旁门。
+6. ~~billing `usage.md`/`budgets.md` 1201/1206 B 是否被截~~ → **step5 已定案：是被 eye 的 1202 视图帽截的**。article API 全文：EC `usage` 13565 B (sha e685d8ce…)、EC `budgets` 20089 B (sha 8241c8b2…)。billing 三版本 found：fpt 443 / EC 486 / ES3.23 128（各版本独立索引）。
+7. **口径提醒**：`eye.interactive_probe` 的 1202 字符视图 **不能用来判「页面就 1.2 KB」**；判长度须看 foot/article 的 bytes/text_len 与 sha。
 
 ## 6. 结案判定
 
