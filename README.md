@@ -99,8 +99,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html`](artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html) | 12,190 | `cd9660b0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 22,519 | `77713a18` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
-| [`artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json`](artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json) | 13,506 | `157623e5` | Redacted IDs | L1 |
-| [`artifacts/self_projects/help_leaf_effective_date/project_report.md`](artifacts/self_projects/help_leaf_effective_date/project_report.md) | 15,619 | `e8740e22` | Redacted IDs | L2 |
+| [`artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json`](artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json) | 13,556 | `86b914ae` | Redacted IDs | L1 |
+| [`artifacts/self_projects/help_leaf_effective_date/project_report.md`](artifacts/self_projects/help_leaf_effective_date/project_report.md) | 17,800 | `041265f9` | Redacted IDs | L2 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py`](artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py) | 3,773 | `c3e8f454` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor.py`](artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor.py) | 4,390 | `a447a04a` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py) | 1,577 | `a4f90eb6` | Yes (byte-exact) | L1 |

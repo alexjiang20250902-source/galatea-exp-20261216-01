@@ -20,7 +20,7 @@
     "hash8": "8951d5",
     "timestamp_utc": "2026-12-29T06:22:00.000Z",
     "label": "NIST Beacon #2084384 · 8951d5",
-    "fetched_at": 1798525402.9132109
+    "fetched_at": 1798525451.831506
   },
   "web_stats": {
     "total": 4334,
@@ -753,24 +753,24 @@
     },
     {
       "path": "artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json",
-      "bytes": 13506,
-      "sha256": "157623e5afe92e6624c43b9423160bbde3297c451481430e7099a4c8a66ae375",
-      "sha256_short": "157623e5",
+      "bytes": 13556,
+      "sha256": "86b914ae63edc82c605864b9d6313587eee769ebfe8c50b17bafc2781d97d9f8",
+      "sha256_short": "86b914ae",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-29T14:20:58+08:00",
+      "last_modified_utc8": "2026-12-29T14:23:47+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/help_leaf_effective_date/project_report.md",
-      "bytes": 15619,
-      "sha256": "e8740e221dfc09b1465241acb476404c1883034ef43ad9f52e9dc7c84300ed29",
-      "sha256_short": "e8740e22",
+      "bytes": 17800,
+      "sha256": "041265f9f0e975cdc4ba6eca89c430580615876e2f6828df571b578df9f3ea86",
+      "sha256_short": "041265f9",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-29T14:20:51+08:00",
+      "last_modified_utc8": "2026-12-29T14:23:39+08:00",
       "verification_tier": "L2"
     },
     {
