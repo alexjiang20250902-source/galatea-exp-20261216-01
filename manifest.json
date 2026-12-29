@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2084395,
-    "hash8": "2fb316",
-    "timestamp_utc": "2026-12-29T06:33:00.000Z",
-    "label": "NIST Beacon #2084395 · 2fb316",
-    "fetched_at": 1798526109.9623098
+    "round": 2084405,
+    "hash8": "31c7b5",
+    "timestamp_utc": "2026-12-29T06:43:00.000Z",
+    "label": "NIST Beacon #2084405 · 31c7b5",
+    "fetched_at": 1798526706.869668
   },
   "web_stats": {
-    "total": 4343,
+    "total": 4347,
     "search_count": 43,
-    "fetch_count": 4300,
-    "unique_sources": 3709
+    "fetch_count": 4304,
+    "unique_sources": 3711
   },
   "artifacts_summary": {
     "total_published": 190,
     "unmodified_byte_exact": 115,
     "redacted_sandbox_tokens": 75,
-    "exact_broadcast_l2_matches": 21,
+    "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 13
   },
   "artifacts": [
@@ -801,10 +801,10 @@
       "sha256": "837069efbd718308a388773da16d6c318dc077c98e188967019ea13502aa027b",
       "sha256_short": "837069ef",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-29T14:32:02+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py",
@@ -1523,13 +1523,13 @@
     },
     {
       "path": "artifacts/self_projects/render_fallback_version/project_report.md",
-      "bytes": 8841,
-      "sha256": "f2fb47489b8d911091dd1e8d2d5588b997378e5e5ac6ddfe26a25050c97a5562",
-      "sha256_short": "f2fb4748",
+      "bytes": 12644,
+      "sha256": "2f57d4244413e22773ef2092055b5e194e22edf72a00c9a0024df96485965a46",
+      "sha256_short": "2f57d424",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-29T13:52:38+08:00",
+      "last_modified_utc8": "2026-12-29T14:44:42+08:00",
       "verification_tier": "L2"
     },
     {

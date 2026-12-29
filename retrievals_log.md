@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4343` (searches: `43`, fetches: `4300`, unique queries/URLs: `3709`)
+- **Total Authentic Retrievals & Fetches**: `4347` (searches: `43`, fetches: `4304`, unique queries/URLs: `3711`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T14:43:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Chromium_(web_browser)` |
+| `2026-12-29T14:40:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%95%86%E5%93%81%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83%20%E7%94%9F%E6%95%88%E6%97%A5%E6%9C%9F%20%E6%A8%A1%E6%9D%BF%20%E6%AD%A3%E6%96%87%20%E9%A` |
 | `2026-12-29T14:34:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261016052635if_/https://faq.whatsapp.com/995969869955972` |
 | `2026-12-29T14:33:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261013170824if_/https://faq.whatsapp.com/995969869955972` |
 | `2026-12-29T14:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Very%20high-energy%20gamma-ray%20emission%20beyond%2010%20TeV%20from%20GRB%20221009A%22%20LHAASO%20photon%20energy%20TeV%20significance%20a` |
@@ -123,5 +125,3 @@
 | `2026-12-29T11:31:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WhatsApp%20Help%20Center%20%22Parental%20Controls%20on%20WhatsApp%22%20faq&rows=4` |
 | `2026-12-29T11:30:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=5&offs` |
 | `2026-12-29T11:25:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=skip%20to%20content%20anchor%20prevalence%20commercial%20product%20pages%20boilerplate%20ratio&rows=3` |
-| `2026-12-29T11:23:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:crossref%20%22issued%22%20%22published-online%22%20%22published-print%22%20deposit%20schema%20definition%20date&start=0&max_resu` |
-| `2026-12-29T11:23:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20schema%20issued%20published%20published-print%20published-online%20date%20fields%20meaning%20earliest&rows=4` |

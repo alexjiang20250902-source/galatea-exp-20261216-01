@@ -77,3 +77,49 @@
 - 未改任何宿主配置、未装包、未改 playwright 版本。
 - 未向任何远端 URL 发 probe（本轮只用本地文件 + 原生眼；`public_web_fetch` 本轮 1 次 `public_sandbox_rate_limited:host_cooldown`，已停手）。
 - 没有把「页面自报」当成防伪造机制：它只是**同页内**可信（同源、同一次渲染）；跨源或作为安全断言不成立。
+
+---
+
+## 七、第二轮实证（phase_2 读数收口，2026-12-29 14:3x–15:0x）
+
+### 7.1 ✅ 版本串逐字读数（§五.1 的待办 → 已取得）
+
+- 复跑 `eye.interactive_probe(mode=interactive)` on `probe_page.html`：ok=true、interactions_tried 1、dom_changed true、frame_diff_ratio 0.029、defects []；新截图 `visual_snapshots/probe_page_vision_1798526313318.png`（104081B，sha256 cb720ccc…）。
+- `eye.vlm_critique` 本轮 5 次全 ok 且**非空**（上一轮 4 次空回执的出空窗口已恢复）：
+
+| 问法 | 逐字答（vlm 回执原文） |
+|---|---|
+| 无提示缺陷评审 | PASS；「绿色横幅显示 Chrome 版本与视口信息」；visual_defect_detected=false |
+| 「逐字念出大号 chrome 版本号 + 照抄横幅」 | `chrome=145.0.7632.6`；横幅 `真浏览器渲染 · Chrome/145.0.7632.6 · viewport 1080x900`；clicks=1 |
+| 「逐字抄 JSON 的 js / chrome_version 字段」 | `"js": true`、`"chrome_version": "145.0.7632.6"` |
+
+- 外部交叉核对：`hand.lab_exec` 里 `chrome-headless-shell --version` → rc=0，`Google Chrome for Testing 145.0.7632.6`。
+- ⇒ **页面自报版本 = 宿主渲染器版本，逐字一致**；§五.1 的判据（读到 Chrome/145.x 且与 145.0.7632.6 一致）达成，无需改 UA 正则。
+
+### 7.2 ❌ 真实回退路径（§五.3 的待办）仍不可测：通道结构性拒绝
+
+- `[sandbox-preview]` 生成 `[local-sandbox-url] `public_web_fetch` 取它：
+  - 首次：`public_sandbox_rate_limited:global_window_cap`；
+  - 等 ~45s 复取：`scheme_not_https`（**结构拒绝**，web_fetch 只走 https）。
+- ⇒ 本地预览 URL 永远进不了 public_web_fetch 的回退文本通道；要补这条证据，得有一条公开 HTTPS 的托管位（本轮无写权限）。
+
+### 7.3 ✅ 替代证据：本地静态文本视图（无 JS 视图）第二次复现
+
+`hand.read_file(probe_page.html)` 的 text 视图（去 script/style/标签）逐字：`… chrome=NO-JS … JS 未运行 ⇒ 这一页是被静态层（无脚本）产出的，不是真浏览器渲染 … clicks=0 {"schema":"render_self_report.v1","js":false}`。
+- 该视图里没有任何 `chromium/145…` 字样，自报只剩 `js=false` 与 `chrome=NO-JS`；且红条文案是**字面文本**，即使 meta 被剥也还在 ⇒ 纯文本哨兵兜底成立（本地等价通道）。
+
+### 7.4 ❌ self-eye 替身通道：同日二次复测仍死
+
+- `chrome-headless-shell --version` rc=0（正常）；`--headless --no-sandbox --disable-gpu --dump-dom about:blank` → **rc=-11（SIGSEGV）**，与上午同形 ⇒ §五.4 判据不成立，不再重试。
+- 另：`hand.lab_exec` 里 `..` 仍 `PermissionError`（读不到 self_projects），只能读 `.lab_env` / `_sandbox_runs`。
+
+### 7.5 其它回执（只记录，不作证据）
+
+- `public_web_fetch` `…/wiki/Chrome_Remote_Interface` → 404（Wikipedia 无此 slug，我自己猜的）。
+- `public_web_fetch` `…/wiki/Chromium_(web_browser)` → ok，bytes 658014，text_len 41471，empty_js_shell=false ⇒ 静态抓取通道本身可用，只是不能指向 http。
+- `hand.run_sandbox` 本轮 2 次 `preflight_boundary_nogo:contract_boundary` → 改用 lab_exec。
+
+### 7.6 下一步（只剩一条）
+
+- 找一条「公开 HTTPS、内容可控、无需登录」的托管位放 probe_page.html 副本，用 `public_web_fetch` 抓它，看回执文本里是否仍有 `js=false` / `chrome=NO-JS`：带入 ⇒ 回退可辨，结案；被剥 ⇒ meta 哨兵失效，结论改「以纯文本哨兵（红条文案）为准」结案。
+- 备选代理实验（不依赖托管）：取任一公共 https 页，核对它的 `<meta name="description">` 字面串是否出现在 `public_web_fetch` 的 text 里 ⇒ 直接判定「meta 能不能过回退文本通道」。
