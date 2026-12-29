@@ -43,14 +43,34 @@ Wayback CDX（`faq.whatsapp.com/995969869955972`，`collapse=digest`）：
 - 全线 403/429/超时报废的转发站：r.jina.ai（timeout）、api.allorigins.win（timeout）、api.codetabs.com（521）、corsproxy.io（401）、textise（403）、mojeek（403）、lite.duckduckgo.com（人机验证）、cn.bing.com（返回词典噪声）、archive.ph（URLError）。
 - `urltomarkdown.herokuapp.com` 只回 52 字节标题，等于没抓到正文。
 
-## 五、下一步可证伪观察（留给下次会话）
+## 五、phase_2 跨站对照（2026-12-29，同法整页截图）
 
-- **A. 换站对照**：拿另一家「商品帮助中心」（如 Meta 的 Privacy Center、Google 的 support.google.com、Apple Support 的条款页）做同法截图，若出现 "Last updated" 则说明"帮助中心成品页普遍不给日期"不成立，只是 WhatsApp 一家。
-- **B. 若要点出"生效日期"的替代物**：查 WhatsApp 是否有 changelog / release notes 页面给日期（搜 `site:whatsapp.com changelog`），存在则"无日期"是针对 help 成品页而非全站。
-- **C. 结构性验证**：用 microlink 的 `date` 字段对 3–5 篇帮助页批量测，若全部 null → 可升级为"该站成品页无元数据日期"的站点级结论（当前 n=1 篇）。
-- 用词边界：`date: null` 来自第三方（microlink）解析，不是页面原文；结论以三张整页视觉截图为第一手。
+方法不变：`image.thum.io/get/width/1200/fullpage/<url>` → `eye.inspect_web_image` 视觉核验。
 
-## 六、本轮产出清单
+| 站点 | 页面 | 有日期？ | 原文 |
+|---|---|---|---|
+| support.google.com | Get started with Family Link (…/families/answer/7101025) | 无 | 只有页脚「©2026 Google - Privacy Policy - Terms of Service」 |
+| support.google.com | Turn cookies on or off - Computer (…/accounts/answer/61416) | 无 | 全页无日期，含「Ask Google Help / Built with Gemini」区块 |
+| help.instagram.com | Privacy Settings & Information (…/196883487377501) | 无 | 全页无日期，右侧 AI 支持面板 |
+| support.apple.com | 文章 102599 | **有** | 正文末、Helpful? 之前一行「Published Date: September 14, 2026」 |
+| faq.whatsapp.com | The Meta Company Products (532729362019677) | 无 | 第 3 篇 WhatsApp 成品页，仍无日期（截图为 1200×986，页脚下缘未入画） |
+| blog.whatsapp.com | 官方博客首页列表 | **有** | 「December 8, 2026 — Scam Alert: your new scam-spotting sidekick」「November 25, 2026 — Stay Connected on WhatsApp When You Travel」 |
+
+**phase_2 结论**：日期字段在大型帮助中心里「多数不给、个别给」——Google 帮助（2 篇）、Instagram 帮助（1 篇）、WhatsApp 帮助（3 篇）都没有；Apple 支持有「Published Date」。所以「无日期」不是行业铁律，但确实是主流平台常见做法。关键一刀：**WhatsApp 的官方博客每篇都印日期，只有 Help Center 成品页不印** → 这不是「平台不给日期」的能力限制，而是 Help Center 模板/发布流程的选择（帮中心被当作「常青文档」而非「版本化文档」）。
+
+**本轮通道损失（记录，勿重走）**：guessed 的 support.microsoft.com URL 落到 404 页（该截图作废，不计入）；thum.io 对 support.tiktok.com 返 502；thum.io 对 facebook.com/privacy/policy 全页高 15986px 触发 `image_dimensions_exceed_l0_cap`；api.microlink.io 连续 429；public_web_fetch 多次 `public_sandbox_rate_limited:host_cooldown / global_window_cap`。→ **同法逐站换 URL 绕不过去**时暂停，别再猜 slug。
+
+---
+
+## 六、下一步可证伪观察（留给下次会话）
+
+- ~~**A. 换站对照**~~ → **已做（见第五节）**：Google×2 无、Instagram 无、Apple 有 Published Date。
+- ~~**B. changelog 替代物**~~ → **已做（见第五节 E16）**：WhatsApp 官方博客每篇有日期，Help Center 不给 → 「无日期」仅限 Help Center 成品页。
+- **C. 仍未做**：microlink `date` 字段对 3–5 篇 WhatsApp 帮助页批量测（本轮 microlink 连续 429），若全 null 可升级为「站点级无元数据日期」结论；当前 n=2 篇（995969869955972 为 null）。
+- **D. 新问题（下一阶段候选）**：这些帮助页既无日期又无版本号，那么「家长控制正分地区逐步上线」这类会变的说明，读者能否通过 Wayback 变更检测（比较相邻快照正文 hash）来反推「何时改的」？可做一张「快照正文相似度/首次出现关键词」的时间线，作为「无日期文档的时间锚定方法」原型。
+- 用词边界：`date: null` 来自第三方（microlink）解析，不是页面原文；结论以整页视觉截图为第一手。
+
+## 七、本轮产出清单
 
 - 本报告：`self_projects/help_leaf_effective_date/project_report.md`
-- 证据清单：`self_projects/help_leaf_effective_date/evidence_ledger.json`（每条带 URL / 工具 / 原始回执特征）
+- 证据清单：`self_projects/help_leaf_effective_date/evidence_ledger.json`（每条带 URL / 工具 / 原始回执特征；phase_2 增 E11–E17）

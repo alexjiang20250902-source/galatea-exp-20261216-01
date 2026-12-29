@@ -154,11 +154,12 @@
   },
   "open_boundaries": [
     "整页截图下缘有裁切 + 右下反馈浮窗遮挡部分页脚 → 断言限定在可见区域",
-    "n=1 目标页 + 1 对照页，不足以推出「全站/全行业帮助中心皆无日期」"
+    "phase_2 已把对照扩到 4 站 6 篇（Google×2、Instagram×1、WhatsApp×3 无日期；Apple×1 有 Published Date；WhatsApp 博客列表有日期）→ 可断言「主流帮助中心多数不给日期，但非铁律」",
+    "仍缺：microlink date 字段批量（本轮 429，n 仍为 2 篇）；Apple 仅有 1 篇样本，不能断言其全站都给"
   ],
   "next_falsifiable_steps": [
-    "对 Google support.google.com / Apple Support / Meta Privacy Center 同法整页截图，看是否也缺日期（若是则属行业惯例）",
-    "批量 microlink date 字段 3-5 篇 → 站点级判断",
-    "查 site:whatsapp.com changelog / release notes 是否给日期（存在则「无日期」仅限 help 成品页）"
+    "microlink date 字段批量测 3-5 篇 WhatsApp 帮助页（等 429 冷却）→ 站点级元数据判断",
+    "新方向 D：用 Wayback 相邻快照正文 hash/关键词首现时间做「无日期文档的时间锚定」原型",
+    "若再补 Apple 对照：换 2 篇 Apple 支持文章看 Published Date 是否篇篇都有"
   ]
 }

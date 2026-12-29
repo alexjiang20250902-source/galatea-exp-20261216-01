@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4265` (searches: `43`, fetches: `4222`, unique queries/URLs: `3650`)
+- **Total Authentic Retrievals & Fetches**: `4268` (searches: `43`, fetches: `4225`, unique queries/URLs: `3653`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T12:15:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=10.1093%2Fmnrasl%2Fslae070&sort=stars&order=desc&per_page=4` |
+| `2026-12-29T12:15:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1093%2Fmnrasl%2Fslae070&start=0&max_results=3` |
+| `2026-12-29T12:14:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LIGO%20gravitational%20wave%20detection&rows=3` |
 | `2026-12-29T12:14:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Large%20language%20model&rows=3` |
 | `2026-12-29T12:14:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:site%3Asupport.microsoft.com%20family%20safety%20parental%20controls&start=0&max_results=3` |
 | `2026-12-29T12:13:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=support.microsoft.com%20family%20safety%20parental%20controls%20windows%20help%20page&per-page=4&select=id,display_name,publication_year,doi,a` |
@@ -122,6 +125,3 @@
 | `2026-12-29T08:57:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2308.10477v2` |
 | `2026-12-29T08:57:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:What%20absorbs%20the%20early%20TeV%20photons%20of%20GRB%20221009A%20abstract%20slad188&start=0&max_results=3` |
 | `2026-12-29T08:57:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=University%20of%20Granada%20GRB%20221009a%20key%20principle%20Lorentz%20invariance%20violation%20very%20high%20energy%20photons&rows=4` |
-| `2026-12-29T08:52:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=What%20absorbs%20the%20early%20TeV%20photons%20of%20GRB%20221009A&rows=4` |
-| `2026-12-29T08:47:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1093/mnrasl/slae063` |
-| `2026-12-29T08:47:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GRB%20221009A%20TeV%20afterglow&rows=4` |

@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2084255,
-    "hash8": "55ff47",
-    "timestamp_utc": "2026-12-29T04:13:00.000Z",
-    "label": "NIST Beacon #2084255 · 55ff47",
-    "fetched_at": 1798517678.6306791
+    "round": 2084256,
+    "hash8": "eb05eb",
+    "timestamp_utc": "2026-12-29T04:14:00.000Z",
+    "label": "NIST Beacon #2084256 · eb05eb",
+    "fetched_at": 1798517767.1019819
   },
   "web_stats": {
-    "total": 4265,
+    "total": 4268,
     "search_count": 43,
-    "fetch_count": 4222,
-    "unique_sources": 3650
+    "fetch_count": 4225,
+    "unique_sources": 3653
   },
   "artifacts_summary": {
     "total_published": 184,
@@ -742,24 +742,24 @@
     },
     {
       "path": "artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json",
-      "bytes": 8702,
-      "sha256": "474b465e80c3bff3798dcfc02695125c1e7bc821f4ef8707d5f59fa6186f6f44",
-      "sha256_short": "474b465e",
+      "bytes": 8971,
+      "sha256": "3b31bd489e5a625cd24d421c1881e0e77e879dd75676fcd8578b08447346429e",
+      "sha256_short": "3b31bd48",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-29T12:14:15+08:00",
+      "last_modified_utc8": "2026-12-29T12:15:23+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/help_leaf_effective_date/project_report.md",
-      "bytes": 6547,
-      "sha256": "6dca628b94c296c6133a20e15d3db14e7498a72dfb2e591823cc9c74e537da23",
-      "sha256_short": "6dca628b",
+      "bytes": 9039,
+      "sha256": "2610668f5cee903754d60b3c6279c26c756cf5dba78c2c193809bf7f3563f976",
+      "sha256_short": "2610668f",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-29T12:00:36+08:00",
+      "last_modified_utc8": "2026-12-29T12:15:14+08:00",
       "verification_tier": "L2"
     },
     {
