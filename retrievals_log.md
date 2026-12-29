@@ -1,10 +1,27 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4295` (searches: `43`, fetches: `4252`, unique queries/URLs: `3668`)
+- **Total Authentic Retrievals & Fetches**: `4317` (searches: `43`, fetches: `4274`, unique queries/URLs: `3685`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T13:30:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Asupport.apple.com%20en-us%20article&rows=4` |
+| `2026-12-29T13:30:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Apple%20Support%20%22Published%20Date%22%20help%20article&start=0&max_results=3` |
+| `2026-12-29T13:29:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,digest,length&collapse=digest&limit=40` |
+| `2026-12-29T13:29:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Apple%20Support%20article%20%22Published%20Date%22%20en-us%20102599%20OR%20%22apple%20support%22%20account%20password%20change%2` |
+| `2026-12-29T13:26:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://arquivo.pt/wayback/cdx?url=faq.whatsapp.com/995969869955972&output=json` |
+| `2026-12-29T13:25:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,digest,length,statuscode&collapse=digest&from=2025` |
+| `2026-12-29T13:20:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20scraping%20rate%20limit%20backoff%20caching%20strategy&start=0&max_results=3` |
+| `2026-12-29T13:17:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:headless%20browser%20screenshot%20timeout%20causes%20mitigation&start=0&max_results=3` |
+| `2026-12-29T13:16:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,digest&filter=statuscode:200&limit=-5` |
+| `2026-12-29T13:16:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:support.apple.com%20%22Published%20Date%22%20article&start=0&max_results=3` |
+| `2026-12-29T13:15:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.whatsapp.com/legal/privacy-policy` |
+| `2026-12-29T13:15:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,statuscode,length&limit=5` |
+| `2026-12-29T13:14:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261001121201oe_/https://faq.whatsapp.com/995969869955972` |
+| `2026-12-29T13:14:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.whatsapp.com/legal/terms-of-service` |
+| `2026-12-29T13:13:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&filter=statuscode:200&fl=timestamp,length,digest&limit=40` |
+| `2026-12-29T13:11:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=zqxvbnmkjhgfdsawplokij&rows=3` |
+| `2026-12-29T13:10:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,digest,length,statuscode&limit=200` |
 | `2026-12-29T13:07:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=zqxvbnmkjhgfdsawplokij&sort=stars&order=desc&per_page=3` |
 | `2026-12-29T13:07:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=zqxvbnmkjhgfdsawplokij&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2026-12-29T13:07:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:zqxvbnmkjhgfdsawplokij&start=0&max_results=3` |
@@ -108,20 +125,3 @@
 | `2026-12-29T10:11:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://inspirehep.net/api/arxiv/2306.06372` |
 | `2026-12-29T10:11:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2306.06372` |
 | `2026-12-29T10:10:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22crossline%20ledger%22%20sha32%20path_bytes%20items%20%E6%A0%A1%E9%AA%8C%20%E5%91%BD%E5%90%8D%E7%BA%A6%E5%AE%` |
-| `2026-12-29T10:09:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LHAASO%20GRB%20221009A%20TeV%20afterglow%20jet%20opening%20angle%20degrees%20timescale%202306.06372%20numbers&per-page=4&select=id,display_nam` |
-| `2026-12-29T10:09:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LHAASO%20GRB%20221009A%20afterglow%20narrow%20jet%20arXiv%202306.06372%20abstract%20TeV%20jet%20opening%20angle&start=0&max_resu` |
-| `2026-12-29T10:03:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2306.06372` |
-| `2026-12-29T10:03:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2306.06372` |
-| `2026-12-29T09:58:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20%22No%20PDF%20available%22%20withdrawn%20submission%20HTML%20only%20no%20PDF%20policy&start=0&max_results=3` |
-| `2026-12-29T09:56:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=site%3Adigibug.ugr.es%20OR%20%28%22Universidad%20de%20Granada%22%20%22GRB%20221009A%22%20tesis%20OR%20%22trabajo%20fin%20de%20m%C3%A1ster%22%2` |
-| `2026-12-29T09:56:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=10.1140%2Fepjc%2Fs10052-026-15450-4&per_page=4` |
-| `2026-12-29T09:56:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1140%2Fepjc%2Fs10052-026-15450-4&start=0&max_results=3` |
-| `2026-12-29T09:56:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2306.06372&rows=4` |
-| `2026-12-29T09:49:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.1140%2Fepjc%2Fs10052-026-15450-4%20TeV%20emission%20GRB%20221009A%20LACT%20SWGO&rows=4` |
-| `2026-12-29T09:49:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2603.07429v1` |
-| `2026-12-29T09:48:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2101.00001,2101.00002,2101.00003,2101.00004,2101.00005` |
-| `2026-12-29T09:44:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2603.07429%20TeV%20emission%20LHAASO%20LACT%20SWGO&rows=4` |
-| `2026-12-29T09:44:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=2603.07429%20TeV%20emission%20LHAASO%20LACT%20SWGO&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_loca` |
-| `2026-12-29T09:43:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2603.07429` |
-| `2026-12-29T09:43:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GRB%20221009A%20tera-electronvolt%20extinction%20arXiv%202026&start=0&max_results=3` |
-| `2026-12-29T09:37:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv.org%20bulk%20access%20policy%20rate%20limit%20PDF%20downloads%203%20second%20delay%20429%20throttling%20export.arxiv.org&s` |
