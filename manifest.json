@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2084343,
-    "hash8": "ac938f",
-    "timestamp_utc": "2026-12-29T05:41:00.000Z",
-    "label": "NIST Beacon #2084343 · ac938f",
-    "fetched_at": 1798522955.422513
+    "round": 2084346,
+    "hash8": "ab3c21",
+    "timestamp_utc": "2026-12-29T05:44:00.000Z",
+    "label": "NIST Beacon #2084346 · ab3c21",
+    "fetched_at": 1798523126.742615
   },
   "web_stats": {
     "total": 4319,
@@ -29,8 +29,8 @@
     "unique_sources": 3687
   },
   "artifacts_summary": {
-    "total_published": 185,
-    "unmodified_byte_exact": 111,
+    "total_published": 186,
+    "unmodified_byte_exact": 112,
     "redacted_sandbox_tokens": 74,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 13
@@ -430,6 +430,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-29T13:38:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/crossref_date_fields_dec/time_basis_audit_v2.py",
+      "bytes": 4322,
+      "sha256": "bb3f4d86ac80174061cc316ce3ed9ff20457dc38168122496a52671b504e18f2",
+      "sha256_short": "bb3f4d86",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-29T13:44:49+08:00",
       "verification_tier": "L1"
     },
     {
