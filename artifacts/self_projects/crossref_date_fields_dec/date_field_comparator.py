@@ -51,6 +51,8 @@ F = [
     ("10.1093/oxfordhb/9780199662128.013.0020", [2015,1,22], None, [2015,1,22], [2015,11,12], "o20"),
     ("10.1080/00305316.2015.1101721", [2015,1,2], None, [2015,1,2], [2015,11,10], "o22"),
     ("10.1080/13200968.2015.1045111", [2015,1,2], None, [2015,1,2], [2015,11,15], "o22"),
+    ("10.3402/ijch.v74.29482", [2015,1,31], None, [2015,1,31], [2015,12,9], "o27"),
+    ("10.1080/17494060.2015.1125939", [2015,1,2], None, [2015,1,2], [2015,12,29], "o27"),
 ]
 TEST_PREFIX = "10.5555/"
 
@@ -109,6 +111,11 @@ def main():
     print("H2' PASS=%d FAIL=%d NA=%d -> alive=%s" % (c2r.get("PASS",0), c2r.get("FAIL",0), c2r.get("NA",0), c2r.get("FAIL",0)==0))
     print("H3  PASS=%d FAIL=%d NA=%d" % (c3.get("PASS",0), c3.get("FAIL",0), c3.get("NA",0)))
     print("gap:", dict(kind))
+    strict = sum(1 for r in real if judge(r[1], r[2], r[3], r[4])["h2"] == "PASS")
+    trunc = sum(1 for r in real if judge(r[1], r[2], r[3], r[4])["h2"].startswith("PASS("))
+    print("H2 breakdown: exact(no-truncation) PASS=%d  truncated PASS=%d" % (strict, trunc))
+    from collections import Counter as _C
+    print("h2 values:", dict(_C(judge(r[1], r[2], r[3], r[4])["h2"] for r in real)))
     t2, t3, tk, t2r = summarize(test)
     print("TEST_PREFIX n=%d H2=%s H2'=%s H3=%s" % (len(test), dict(t2), dict(t2r), dict(t3)))
     for label, rows in (("REAL", real), ("TEST", test)):
