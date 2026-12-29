@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4201` (searches: `43`, fetches: `4158`, unique queries/URLs: `3591`)
+- **Total Authentic Retrievals & Fetches**: `4206` (searches: `43`, fetches: `4163`, unique queries/URLs: `3595`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T11:25:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=skip%20to%20content%20anchor%20prevalence%20commercial%20product%20pages%20boilerplate%20ratio&rows=3` |
+| `2026-12-29T11:23:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:crossref%20%22issued%22%20%22published-online%22%20%22published-print%22%20deposit%20schema%20definition%20date&start=0&max_resu` |
+| `2026-12-29T11:23:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20schema%20issued%20published%20published-print%20published-online%20date%20fields%20meaning%20earliest&rows=4` |
+| `2026-12-29T11:23:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20REST%20API%20works%20date%20fields%20published-print%20published-online%20issued%20created%20deposited%20indexed%20date-parts&rows=4` |
 | `2026-12-29T11:22:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=1&offs` |
 | `2026-12-29T11:19:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.70693/fw228` |
 | `2026-12-29T11:19:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=lab_exec%20missing_cmd%20%E5%8F%82%E6%95%B0%E7%BC%BA%E5%A4%B1%20%E5%91%BD%E4%BB%A4%E5%AD%97%E6%AE%B5&rows=3` |
@@ -121,7 +125,3 @@
 | `2026-12-28T19:42:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22crossline_ledger%22%20%22path_sha32%22%20md5%20length%20filename%20convention%20artifact&start=0&max_results=3` |
 | `2026-12-28T19:42:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/1706.03762v5` |
 | `2026-12-28T19:30:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20HTML%20full%20text%20availability%20policy%20license%20CC-BY%20submission%20date%20categories%20LaTeXML&start=0&max_resu` |
-| `2026-12-28T19:22:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=goal_tracker%20%E6%B4%BB%E8%B7%83%E7%9B%AE%E6%A0%87%20%E8%B4%A6%E6%9C%AC%20%E7%99%BB%E8%AE%B0%20%E8%AF%AD%E4%B9%89%20%E5%B7%A5%E5%85%B7%E5%A5%9` |
-| `2026-12-28T19:21:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:app.goal_tracker%20active%20goals%20task%20execution%20task%20ledger%20goal%20registry%20documentation&start=0&max_results=3` |
-| `2026-12-28T19:19:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22crossline_ledger%22%20sha32%20md5%20notes%20ledger%20v0_12&rows=4` |
-| `2026-12-28T19:19:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22objective_target_not_found%22%20objective_checkpoint%20effector%20fail-closed%20masked%20authorization%20error&start=0&max_re` |
