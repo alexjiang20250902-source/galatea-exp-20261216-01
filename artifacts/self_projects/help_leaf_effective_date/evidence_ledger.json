@@ -1,0 +1,98 @@
+{
+  "project_id": "[project-id]",
+  "project": "商品帮助中心的成品页是否提供生效日期",
+  "date": "2026-12-29",
+  "primary_question": "WhatsApp Help Center 成品页（Parental Controls on WhatsApp）是否显示生效/更新日期？",
+  "answer": "无任何可见的 Last updated / 生效日期 字段（英文、zh_CN、对照文章三路一致）",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "search_discovery",
+      "tool": "public_web_fetch (search.brave.com)",
+      "url": "https://search.brave.com/search?q=%22parental+controls+on+whatsapp%22",
+      "finding": "Brave 结果给出目标页真实地址：https://faq.whatsapp.com/995969869955972 ，标题 Parental Controls on WhatsApp | WhatsApp Help Center",
+      "status": "ok"
+    },
+    {
+      "id": "E2",
+      "kind": "route_negative",
+      "tool": "public_web_fetch",
+      "url": "https://faq.whatsapp.com/general/security-and-privacy/parental-controls-on-whatsapp",
+      "finding": "final_url=https://faq.whatsapp.com/error/?locale=en_US；canonical=https://faq.whatsapp.com/error → slug 路由不存在，该站用纯数字 ID",
+      "status": "negative"
+    },
+    {
+      "id": "E3",
+      "kind": "route_negative",
+      "tool": "public_web_fetch",
+      "url": "https://faq.whatsapp.com/sitemap.xml ; https://faq.whatsapp.com/robots.txt",
+      "finding": "两者均被重定向到 /error → 站方不提供 sitemap/robots",
+      "status": "negative"
+    },
+    {
+      "id": "E4",
+      "kind": "direct_fetch",
+      "tool": "public_web_fetch",
+      "url": "https://faq.whatsapp.com/995969869955972",
+      "finding": "ok；bytes=1479422, text_len=2655, sha256=13b1f92ff0fe70d58c30e135293ff855f75ac29f0599863bde271a224a92e07f；正文开头为站内大纲导航（Get Started / ... / Parent-Managed Accounts / Parental Controls on WhatsApp ...）",
+      "status": "ok"
+    },
+    {
+      "id": "E5",
+      "kind": "fullpage_screenshot_visual",
+      "tool": "eye.inspect_web_image -> image.thum.io",
+      "url": "https://image.thum.io/get/width/1200/fullpage/https://faq.whatsapp.com/995969869955972",
+      "finding": "整页可见范围内未出现 Last updated / Updated on / 任何日期；页脚三栏无日期；右下浮窗 'Does this answer your question?'",
+      "status": "ok"
+    },
+    {
+      "id": "E6",
+      "kind": "fullpage_screenshot_visual",
+      "tool": "eye.inspect_web_image -> image.thum.io",
+      "url": "https://image.thum.io/get/width/1200/fullpage/https://faq.whatsapp.com/995969869955972/?locale=zh_CN",
+      "finding": "中文标题「关于 WhatsApp 家长监护设置」；无「最后更新/更新于/生效日期」；唯一日期字符串是页脚「© 2026 WhatsApp」",
+      "status": "ok"
+    },
+    {
+      "id": "E7",
+      "kind": "control_article_visual",
+      "tool": "eye.inspect_web_image -> image.thum.io",
+      "url": "https://image.thum.io/get/width/1200/fullpage/https://faq.whatsapp.com/6780014865351544",
+      "finding": "同站另一篇 About sharing your device's location：同样无日期字段；正文只有 'for 24 hours' 这类时长文字",
+      "status": "ok"
+    },
+    {
+      "id": "E8",
+      "kind": "metadata_api",
+      "tool": "public_web_fetch -> api.microlink.io",
+      "url": "https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&meta=true",
+      "finding": "title='Parental Controls on WhatsApp | WhatsApp Help Center'; publisher=whatsapp.com; lang=en; date=null",
+      "status": "ok",
+      "note": "第三方解析，非页面原文；date=null 只能作旁证"
+    },
+    {
+      "id": "E9",
+      "kind": "wayback_cdx",
+      "tool": "public_web_fetch -> web.archive.org cdx",
+      "url": "https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,digest,length&collapse=digest&limit=100",
+      "finding": "2026-10-01..2026-12-18 共 28 个不同 digest（collapse=digest 后仍 28 条）；长度多在 214731-218486，20261007121700=284941 为离群",
+      "status": "ok",
+      "note": "digest 不同 ≠ 正文改了（页面有动态元素）；只能弱化读作「无版本标识」"
+    },
+    {
+      "id": "E10",
+      "kind": "channel_notes",
+      "finding": "public_web_fetch 频繁 public_sandbox_rate_limited:global_window_cap / host_cooldown 但隔几分钟同 URL 可再成功；web.archive id_/if_ 变体 url_binary_unreadable:garbled_binary 而 oe_ 变体正常；eye.interactive_probe 3 次 eye_url_render_failed；r.jina.ai/allorigins/codetabs/corsproxy/textise/mojeek/lite.ddg/archive.ph/cn.bing 全失败",
+      "status": "meta"
+    }
+  ],
+  "open_boundaries": [
+    "整页截图下缘有裁切 + 右下反馈浮窗遮挡部分页脚 → 断言限定在可见区域",
+    "n=1 目标页 + 1 对照页，不足以推出「全站/全行业帮助中心皆无日期」"
+  ],
+  "next_falsifiable_steps": [
+    "对 Google support.google.com / Apple Support / Meta Privacy Center 同法整页截图，看是否也缺日期（若是则属行业惯例）",
+    "批量 microlink date 字段 3-5 篇 → 站点级判断",
+    "查 site:whatsapp.com changelog / release notes 是否给日期（存在则「无日期」仅限 help 成品页）"
+  ]
+}
