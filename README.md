@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `4319` (`3687` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `185` files (`110` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `75` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2084337 · 4284a9` (`beacon.nist.gov`) |
+| **Published Artifacts** | `185` files (`111` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `74` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2084339 · 1b3490` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -69,7 +69,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/crossref_date_fields_dec/h2_batch_probe.html`](artifacts/self_projects/crossref_date_fields_dec/h2_batch_probe.html) | 3,312 | `abff630d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_fields_dec/h2_issued_min_check.py`](artifacts/self_projects/crossref_date_fields_dec/h2_issued_min_check.py) | 2,556 | `d004d8ef` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_date_fields_dec/h2_scan.py`](artifacts/self_projects/crossref_date_fields_dec/h2_scan.py) | 2,804 | `d99fdfb3` | Redacted IDs | L1 |
-| [`artifacts/self_projects/crossref_date_fields_dec/project_report.md`](artifacts/self_projects/crossref_date_fields_dec/project_report.md) | 18,216 | `fd7f4ca2` | Redacted IDs | L2 |
+| [`artifacts/self_projects/crossref_date_fields_dec/time_basis_audit.py`](artifacts/self_projects/crossref_date_fields_dec/time_basis_audit.py) | 2,809 | `e5c1d85e` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py) | 1,232 | `36656e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py) | 945 | `6e9814e2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py) | 1,079 | `4d19a947` | Yes (byte-exact) | L1 |
