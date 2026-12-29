@@ -51,6 +51,23 @@ F = [
 ]
 TEST_PREFIX = "10.5555/"
 
+# 时间基准标注（规范：notes/crossref_date_column_time_basis_spec_2026-12-29.md）
+# 格式: 语义|基准|备注 ；pipeline 类 date-parts = 同字段 date-time 的 UTC 日历位
+BASIS = {
+    "issued": "derived|无时区·声明日|min(print,online)",
+    "published": "derived|无时区·声明日|合并口径",
+    "print": "event|无时区·声明日|无 date-time",
+    "online": "event|无时区·声明日|无 date-time",
+    "pipeline": "created/deposited/indexed: pipeline|UTC|禁止转本地后比",
+}
+
+
+def print_basis():
+    print("COLUMN BASIS: issued=%s | published=%s | print=%s | online=%s | %s"
+          % (BASIS["issued"], BASIS["published"], BASIS["print"], BASIS["online"], BASIS["pipeline"]))
+    print("  src列=source_only(回执 intent/sha256/通道)；未标注列=%s"
+          % [c for c in ("issued", "published", "print", "online") if c not in BASIS])
+
 
 def cmp_dp(a, b):
     m = min(len(a), len(b))
@@ -101,6 +118,7 @@ def main():
     real = [r for r in F if not r[0].startswith(TEST_PREFIX)]
     test = [r for r in F if r[0].startswith(TEST_PREFIX)]
     c2, c3, kind, c2r = summarize(real)
+    print_basis()
     print("=== VERDICT (REAL n=%d) ===" % len(real))
     print("H2  PASS=%d FAIL=%d NA=%d -> alive=%s" % (c2.get("PASS",0), c2.get("FAIL",0), c2.get("NA",0), c2.get("FAIL",0)==0))
     print("H2' PASS=%d FAIL=%d NA=%d -> alive=%s" % (c2r.get("PASS",0), c2r.get("FAIL",0), c2r.get("NA",0), c2r.get("FAIL",0)==0))
