@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>渲染器版本自报探针 · render_self_report.v1</title>
+<style>
+  html,body{margin:0;padding:0;background:#f7f8fa;color:#1c2230;font:14px/1.5 -apple-system,"Helvetica Neue",Arial,sans-serif;}
+  .wrap{max-width:880px;margin:0 auto;padding:18px 20px 26px;}
+  h1{font-size:19px;margin:0 0 4px;letter-spacing:.2px;}
+  .sub{font-size:12px;color:#5b6475;margin:0 0 12px;}
+  #verdict{border-radius:8px;padding:10px 12px;margin:0 0 10px;font-weight:600;font-size:14px;
+           background:#e8f1ff;border:1px solid #b9d0ff;color:#12386b;overflow-wrap:anywhere;}
+  #verdict.dead{background:#ffecec;border-color:#f0b4b4;color:#7a1414;}
+  #verdict.alive{background:#e8f7ee;border-color:#a9dcbd;color:#14512d;}
+  .row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;}
+  .cell{flex:1 1 210px;background:#fff;border:1px solid #dde1e8;border-radius:6px;padding:8px 10px;min-width:0;}
+  .k{font-size:11px;color:#6b7485;letter-spacing:.3px;text-transform:uppercase;}
+  .v{font-size:13px;font-weight:600;overflow-wrap:anywhere;}
+  pre{background:#0f1622;color:#c9e2ff;border-radius:8px;padding:12px;font-size:12px;line-height:1.45;
+      white-space:pre-wrap;word-break:break-all;margin:0;border:1px solid #1f2b3f;}
+  button{font:inherit;font-size:13px;padding:6px 12px;border-radius:6px;border:1px solid #9bb7e0;background:#fff;color:#12386b;cursor:pointer;}
+  #clicks{margin-left:8px;font-weight:600;color:#14512d;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>渲染器版本自报探针</h1>
+  <p class="sub">render_self_report.v1 · 由页面自身报告「谁渲染了我」：浏览器内核版本、WebGL 渲染器、视口、脚本是否真跑过</p>
+  <div id="verdict" class="dead">JS 未运行 ⇒ 这一页是被静态层（无脚本）产出的，不是真浏览器渲染</div>
+  <div class="row">
+    <div class="cell"><div class="k">chrome / chromium</div><div class="v" id="c-ver">—</div></div>
+    <div class="cell"><div class="k">rendering engine</div><div class="v" id="c-ua">—</div></div>
+    <div class="cell"><div class="k">viewport</div><div class="v" id="c-vp">—</div></div>
+    <div class="cell"><div class="k">webgl renderer</div><div class="v" id="c-gl">—</div></div>
+  </div>
+  <div class="row"><button id="inc" type="button">自报一次（点击计数）</button><span id="clicks">clicks=0</span></div>
+  <pre id="report">{"schema":"render_self_report.v1","js":false}</pre>
+</div>
+<script>
+(function () {
+  var r = { schema: "render_self_report.v1", js: true };
+  var ua = navigator.userAgent || "";
+  r.user_agent = ua;
+  var m = ua.match(/Chrome\/([\d.]+)/);
+  r.chrome_version = m ? m[1] : null;
+  r.platform = navigator.platform || "";
+  r.language = navigator.language || "";
+  r.device_pixel_ratio = window.devicePixelRatio || 1;
+  r.hardware_concurrency = navigator.hardwareConcurrency || null;
+  r.viewport = window.innerWidth + "x" + window.innerHeight;
+  r.webgl = "no-webgl";
+  try {
+    var c = document.createElement("canvas");
+    var gl = c.getContext("webgl") || c.getContext("experimental-webgl");
+    if (gl) {
+      var ext = gl.getExtension("WEBGL_debug_renderer_info");
+      r.webgl = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)) : String(gl.getParameter(gl.RENDERER));
+    }
+  } catch (e) { r.webgl = "err:" + (e && e.message ? e.message : "unknown"); }
+  r.rendered_at = new Date().toISOString();
+
+  var verdict = document.getElementById("verdict");
+  verdict.className = "alive";
+  verdict.textContent = "真浏览器渲染 · Chrome/" + (r.chrome_version || "?") + " · viewport " + r.viewport;
+  document.getElementById("c-ver").textContent = r.chrome_version || "unknown";
+  document.getElementById("c-ua").textContent = r.chrome_version ? "blink (Chrome " + r.chrome_version + ")" : "未知内核";
+  document.getElementById("c-vp").textContent = r.viewport;
+  document.getElementById("c-gl").textContent = r.webgl;
+  document.body.setAttribute("data-renderer", "chromium/" + (r.chrome_version || "unknown"));
+  var clicks = 0;
+  document.getElementById("inc").addEventListener("click", function () {
+    clicks += 1;
+    document.getElementById("clicks").textContent = "clicks=" + clicks;
+    r.clicks = clicks;
+    document.getElementById("report").textContent = JSON.stringify(r, null, 2);
+  });
+  document.getElementById("report").textContent = JSON.stringify(r, null, 2);
+})();
+</script>
+</body>
+</html>

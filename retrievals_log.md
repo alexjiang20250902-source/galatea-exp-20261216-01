@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4319` (searches: `43`, fetches: `4276`, unique queries/URLs: `3687`)
+- **Total Authentic Retrievals & Fetches**: `4322` (searches: `43`, fetches: `4279`, unique queries/URLs: `3690`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T13:48:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/rstudio/chromote/contents/R` |
+| `2026-12-29T13:47:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=chromote%20R%20package%20chrome%20version%20check%20find_chrome%20fallback&rows=4` |
+| `2026-12-29T13:47:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/rstudio/chromote/main/README.md` |
 | `2026-12-29T13:35:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261013170824oe_/https://faq.whatsapp.com/995969869955972` |
 | `2026-12-29T13:34:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261016052635/https://faq.whatsapp.com/995969869955972` |
 | `2026-12-29T13:30:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Asupport.apple.com%20en-us%20article&rows=4` |
@@ -122,6 +125,3 @@
 | `2026-12-29T10:13:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Aarxiv.org%20%3C%E4%BB%8E%E3%80%8E%E6%9C%AA%E5%8F%96%E5%88%B0%E5%85%A8%E6%96%87%E3%80%8F%E6%B8%85%E5%8D%95%E9%87%8C%E6%8A%BD%201~2%20%E4%` |
 | `2026-12-29T10:12:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LHAASO%20GRB%20221009A%20afterglow%20TeV%20onset%20jet%20Lorentz%20factor%20opening%20angle%20abstract&rows=4` |
 | `2026-12-29T10:12:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LHAASO%20GRB%20221009A%20narrow%20jet%20tera-electronvolt%20afterglow%20Science%20380%202023&start=0&max_results=3` |
-| `2026-12-29T10:12:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/api/rest_v1/page/summary/GRB_221009A` |
-| `2026-12-29T10:11:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.1126/science.adg9328` |
-| `2026-12-29T10:11:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://inspirehep.net/api/arxiv/2306.06372` |
