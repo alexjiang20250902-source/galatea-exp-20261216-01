@@ -53,6 +53,17 @@ GitHub Docs 面向机器的入口是 **一套四件套 API + 一张 llms.txt 总
 - **`r.jina.ai/<url>` 前置代理**：本域被 cap 时能读回正文（llms.txt 28604 B / sitemap 404 页）；但它加 `Title: URL Source: … Markdown Content:` 包装 → **只可用于读文，绝不能拿它的 sha 做字节等同对照**。
 - `public_web_search` 对本问题无效（返回 crossref 论文噪声）→ 勿再试。
 
+## 3.5 Billing 子图（2026-12-29 18:0x，本轮增量）
+
+详见 `notes/github_billing_machine_readable_entry_map_2026-12-29.md`（全回执表）。
+
+- **`.md` 后缀万能**：`/en/rest/billing.md`（261 B）→ `/en/rest/billing/budgets.md`、`/en/rest/billing/usage.md`，均为 markdown 全文页，匿名可取；这是本域最优的「文档层」入口。
+- **Search API 定位层**：`query=billing` → found 443（sha b0f23537…）；`query=billing budgets&size=3` → found 463（sha 9167eb81…）。
+- **API 层需 token**：`api.github.com/orgs/{org}/settings/billing/usage` 匿名 → `proxy_http_error:401`（非 404，端点存在）。
+- **匿名元数据**：`api.github.com/rate_limit` → core 60/h remaining 48；search 10；graphql 0。
+- **限流两层**：`host_cooldown`（钉 host）+ `global_window_cap`（全局限，本轮 wikimedia 上首见）→ 多 host 轮换只能解第一层。
+- **替代通道**：本 host 被闸时 `eye.interactive_probe` 仍可读 `.md`（5/5 ok，~1202 字符帽）；但 JSON API 会 `non_html_content_type`，只对 HTML/md 有效。
+
 ## 4. 未证 / 下一轮可证伪项
 
 1. `size` 的**合法上界**未定：3、10 有效，100 无效（400）；50 试了一次被 host_cooldown 挡掉 → **未证**。

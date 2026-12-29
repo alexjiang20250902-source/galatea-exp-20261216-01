@@ -1,10 +1,22 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4415` (searches: `43`, fetches: `4372`, unique queries/URLs: `3771`)
+- **Total Authentic Retrievals & Fetches**: `4431` (searches: `43`, fetches: `4388`, unique queries/URLs: `3783`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T18:07:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/en/rest/billing/usage.md` |
+| `2026-12-29T18:07:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=billing%20budgets&size=3` |
+| `2026-12-29T18:06:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=billing` |
+| `2026-12-29T18:03:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/api/pagelist/en/free-pro-team@latest` |
+| `2026-12-29T18:03:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/enterprise-cloud@latest/contributing/style-guide-and-content-model/quickstart-content-type.md` |
+| `2026-12-29T18:02:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/enterprise-cloud@latest/contributing/style-guide-and-content-model/quickstart-content-type` |
+| `2026-12-29T18:01:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/api/search/v1?query=quickstart&size=30` |
+| `2026-12-29T18:01:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&version=enterprise-cloud@latest&size=3` |
+| `2026-12-29T18:00:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/api/search/v1?query=quickstart&size=25` |
+| `2026-12-29T18:00:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=docs.github.com%20sitemap.xml%20llms.txt%20openapi%20graphql%20schema%20machine%20readable&rows=4` |
+| `2026-12-29T17:59:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/api/search/v1?query=quickstart&size=50` |
+| `2026-12-29T17:59:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&size=20` |
 | `2026-12-29T17:46:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2026090100/2026120100` |
 | `2026-12-29T17:43:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=token%20bucket%20%E6%AF%8F%E6%97%A5%E9%85%8D%E9%A2%9D%20%E9%87%8D%E7%BD%AE%E7%AD%96%E7%95%A5%20%E9%99%90%E6%B5%81%20%E6%81%A2%E5%A4%8D%E5%91%A8` |
 | `2026-12-29T17:33:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&language=zh` |
@@ -113,15 +125,3 @@
 | `2026-12-29T13:07:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:zqxvbnmkjhgfdsawplokij&start=0&max_results=3` |
 | `2026-12-29T13:07:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=qzxvblorpt%20mivernak%20tildequasar%200xdeadbeef%20nonexistent%20concept&rows=3` |
 | `2026-12-29T13:06:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=distinguish%20transport%20error%20from%20empty%20result%20error%20envelope%20vs%20sentinel%20value%20taxonomy%20rpc%20search%20API&rows=4` |
-| `2026-12-29T13:05:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=durable%20execution%20workflow%20checkpointing%20temporal&rows=2` |
-| `2026-12-29T12:50:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=2&offs` |
-| `2026-12-29T12:46:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=4&offs` |
-| `2026-12-29T12:38:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Event%20Horizon%20Telescope%20black%20hole%20image&start=0&max_results=3` |
-| `2026-12-29T12:38:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=large%20language%20model%20wikipedia&rows=3` |
-| `2026-12-29T12:29:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=octocaptcha.com%20github.zendesk.com%20octocaptchaUrl&rows=3` |
-| `2026-12-29T12:26:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Event%20Horizon%20Telescope%20black%20hole%20image&rows=3` |
-| `2026-12-29T12:25:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ZFS%20end%20to%20end%20checksum%20silent%20data%20corruption&rows=3` |
-| `2026-12-29T12:22:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LIGO%20gravitational%20waves%20detector&rows=3` |
-| `2026-12-29T12:20:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1007/springerreference_13995` |
-| `2026-12-29T12:20:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=429%20rate%20limit%20retry%20after%20exponential%20backoff%20best%20practices&rows=3` |
-| `2026-12-29T12:17:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=headless%20browser%20HTTP%20fetch%20render%20failed%20dynamic%20page%20SPA&rows=3` |
