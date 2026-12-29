@@ -28,6 +28,8 @@
 | 13 | `public_web_fetch https://api.github.com/repos/github/rest-api-description/contents/` | ok, application/json, 12187 B（一次成功后同域即 cooldown） |
 | 14 | `public_web_fetch https://raw.githubusercontent.com/github/docs/main/README.md` | ok, 2329 B, sha=898c5e08…（docs 源仓说明，含指向 docs-content 仓） |
 | 15 | `public_web_search "docs.github.com llms.txt API search v1 endpoint…"` | 返回 crossref 论文噪声 4 条 → **该通道对本问题无效，勿再试** |
+| 16 | `public_web_fetch /api/search/v1?query=quickstart&size=100` | fail `proxy_http_error:400`；再用 `r.jina.ai` 前置代理取回**原错体**：`{"error":"Not a valid value (100) for key 'size'","key":"size"}` → **size 有上界，100 非法** |
+| 17 | `public_web_fetch /api/search/v1?query=quickstart&size=50` 与 `r.jina.ai` 同参 | 均 `host_cooldown` → **未证**（下轮再试） |
 
 **失败帧（仅记形状，未取到）**：本轮 `docs.github.com` 共 14 次 `public_sandbox_rate_limited:host_cooldown`、`api.github.com` 2 次同型；`eye.interactive_probe` 本轮 **0 失败**（`/llms.txt`、2 条 `.md` 均 success）。
 另见：`public_web_fetch` 的**同一 intent_id 重放**可后成功（#10 首试失败、次试同一 TI-55b9329d44c7a4db 成功）→ 限流是**时间窗**不是「封死该 URL」。

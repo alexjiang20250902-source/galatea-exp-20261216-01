@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `4412` (`3768` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `193` files (`115` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `78` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2084574 · bcb09a` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `4413` (`3769` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `194` files (`115` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `79` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2084575 · 16bab3` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -100,7 +100,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html`](artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html) | 12,190 | `cd9660b0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 22,519 | `77713a18` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
-| [`artifacts/self_projects/github_docs_machine_entr/notes_step1_search_api_2026-12-29.md`](artifacts/self_projects/github_docs_machine_entr/notes_step1_search_api_2026-12-29.md) | 6,304 | `54f7a25a` | Redacted IDs | L1 |
+| [`artifacts/self_projects/github_docs_machine_entr/notes_step1_search_api_2026-12-29.md`](artifacts/self_projects/github_docs_machine_entr/notes_step1_search_api_2026-12-29.md) | 6,706 | `43e91f9e` | Redacted IDs | L1 |
+| [`artifacts/self_projects/github_docs_machine_entr/project_report.md`](artifacts/self_projects/github_docs_machine_entr/project_report.md) | 6,142 | `513d2199` | Redacted IDs | L1 |
 | [`artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json`](artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json) | 13,556 | `86b914ae` | Redacted IDs | L1 |
 | [`artifacts/self_projects/help_leaf_effective_date/project_report.md`](artifacts/self_projects/help_leaf_effective_date/project_report.md) | 20,185 | `a253e705` | Redacted IDs | L2 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py`](artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py) | 3,773 | `c3e8f454` | Yes (byte-exact) | L1 |
