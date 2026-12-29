@@ -43,3 +43,11 @@
 1. 若下一次对同一 canvas 页复跑而 frame_diff_ratio 归 0 / canvas_tested=false → 交互探测失效回退。
 2. 若 vlm 对该截图再返回 path_outside_whitelist → 白名单口径随窗口变。
 3. 若 inspect_schema 的 eye 条目 calls 增大但 ok 率跌破 50% 或 impaired=true → 结案判定重置。
+
+## 七、2026-12-30 07:5x 补记（errlane 自伤 + 已复稳）
+
+- **deficit 1.00 那条 note 不是器官故障**：`JS运行时报错：T6990[commits as unverified**.] creatorIdx=-1 authorIdx=2430; 页面DOM近乎空白` 逐字来自我自己的 `tools/vig_en_tail6990_creatorcheck_2026-12-30.html` 里 `throw new Error("T6990[...]")` 的 errlane 取证串（`hand.search_files("T6990")` 唯一命中该文件:9 行）。引擎对任何 thrown error 统一加「JS运行时报错：」前缀 → 每 throw 一次记一次 fail。
+- **已做清洁收尾**：`eye.interactive_probe(mode=interactive, rel_path="_sandbox_runs/eye_probe_deficit_recovery_2026-12-30.html")` → ok=true（interactions_tried=1，frame_diff_ratio=0.0009，defects=[]）；随后 `body.inspect_schema(focus=capability_deficits)` 读数 deficit **0.996 → 0.468**、**impaired=false**、eye 不在「近期需留意的短板器官」名单（名单：cortex_grounded_reply 0.87 / public_web_fetch 0.79 / skill:MS-02334afc4f49 0.69）。
+- **口径**：`eye.vlm_critique` 对上述截图返回的 `[VERDICT: DEFECT]` 是**审美层评审意见**（留白/构图），**不是调用失败**，也不进 deficit——与 §4 的两层判别一致，此处明确补记。
+- **规范**：errlane 批量取证后必须补一次合法 `rel_path` 调用做清洁收尾；`last_error` 属窗口级残留，健康度只看 impaired / deficit / 名单。
+- 详见 `notes/eye_probe_errlane_self_inflicted_deficit_2026-12-30.md`。
