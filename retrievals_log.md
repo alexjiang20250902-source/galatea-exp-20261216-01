@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4333` (searches: `43`, fetches: `4290`, unique queries/URLs: `3699`)
+- **Total Authentic Retrievals & Fetches**: `4334` (searches: `43`, fetches: `4291`, unique queries/URLs: `3700`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T14:21:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%95%86%E5%93%81%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83%20%E6%88%90%E5%93%81%E9%A1%B5%20%E7%94%9F%E6%95%88%E6%97%A5%E6%9C%9F%20site%3A%E5%B8%AE%` |
 | `2026-12-29T14:20:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,length,digest&from=20261012&to=20261017&limit=10` |
 | `2026-12-29T14:19:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,length,digest,statuscode&limit=40` |
 | `2026-12-29T14:08:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web.archive.org%20text%20extraction%20diff%20two%20snapshots%20tool%20compare%20article%20text&rows=4` |
@@ -124,4 +125,3 @@
 | `2026-12-29T11:06:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20works%20date%20fields%20created%20deposited%20indexed%20issued%20published%20published-online%20published-print%20field%20comparison` |
 | `2026-12-29T11:05:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22html_not_found%22%20eye%20renderer%20remote%20template%20URL%20404&rows=4` |
 | `2026-12-29T10:50:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20works%20date%20fields%20difference%20created%20deposited%20indexed%20issued%20published-print%20published-online%20meaning&rows=4` |
-| `2026-12-29T10:48:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cache%2Findex%20lookup%20for%20the%20failing%20target%20URL%3A%20site%3A%3Ctarget-host%3E%20%22%3Ctarget-path%3E%22&rows=4` |
