@@ -1,10 +1,31 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4438` (searches: `43`, fetches: `4395`, unique queries/URLs: `3786`)
+- **Total Authentic Retrievals & Fetches**: `4460` (searches: `43`, fetches: `4417`, unique queries/URLs: `3807`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T18:27:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=githubuniverse&per_page=5&sort=updated` |
+| `2026-12-29T18:26:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=rainfocus+attendee+portal&per_page=5` |
+| `2026-12-29T18:25:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2026/https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog` |
+| `2026-12-29T18:25:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=rest&size=50&page=10` |
+| `2026-12-29T18:25:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20docs%20%22fine-grained%20token%22%20permission%20%22administration%22%20read%20billing%20usage%20endpoint%20%22billing%` |
+| `2026-12-29T18:23:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=billing&size=50&version=enterprise-cloud@latest` |
+| `2026-12-29T18:23:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:RainFocus%20attendee%20portal%20JSON%20API%20sessions%20endpoint&start=0&max_results=3` |
+| `2026-12-29T18:22:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:RainFocus%20flow%20attendee%20portal%20sessioncatalog%20API%20JSON&start=0&max_results=3` |
+| `2026-12-29T18:21:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.allorigins.win/raw?url=https%3A%2F%2Freg.githubuniverse.com%2Fflow%2Fgithub%2Funiverse26%2Fattendee-portal%2Fpage%2Fsessioncatalog` |
+| `2026-12-29T18:20:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=github%20universe%202026&hitsPerPage=5` |
+| `2026-12-29T18:20:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:RainFocus%20attendee%20portal%20%22flow%22%20sessioncatalog%20API%20json%20endpoint&start=0&max_results=3` |
+| `2026-12-29T18:19:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20Universe%20schedule%20JSON%20API%20sessionize.com%2Fapi%2Fv2%20sessions&start=0&max_results=3` |
+| `2026-12-29T18:18:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:rainfocus%20api%20documentation%20session%20catalog%20endpoint%20json&start=0&max_results=3` |
+| `2026-12-29T18:18:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://urlscan.io/api/v1/search/?q=domain:reg.githubuniverse.com&size=10` |
+| `2026-12-29T18:17:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://githubuniverse.com/` |
+| `2026-12-29T18:16:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=rainfocus%20%22sessioncatalog%22%20json%20api%20endpoint%20attendee%20portal&sort=stars&order=desc&per_page=6` |
+| `2026-12-29T18:15:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22reg.githubuniverse.com%22%20session%20catalog%20api&start=0&max_results=3` |
+| `2026-12-29T18:15:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://reg.githubuniverse.com/flow/github/universe26/attendee-portal/page/sessioncatalog` |
+| `2026-12-29T18:15:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:RainFocus%20reg%20session%20catalog%20json%20api%20endpoint%20flow%20attendee%20portal&start=0&max_results=3` |
+| `2026-12-29T18:15:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://githubuniverse.com/` |
+| `2026-12-29T18:14:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Universe%202026%20session%20catalog%20attendee%20portal%20reg.githubuniverse.com&rows=4` |
 | `2026-12-29T18:12:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/enterprise-cloud@latest/pages/quickstart.md` |
 | `2026-12-29T18:12:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/enterprise-cloud@latest/pages/quickstart` |
 | `2026-12-29T18:10:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://help.openalex.org/how-to/` |
@@ -104,24 +125,3 @@
 | `2026-12-29T13:48:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/rstudio/chromote/contents/R` |
 | `2026-12-29T13:47:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=chromote%20R%20package%20chrome%20version%20check%20find_chrome%20fallback&rows=4` |
 | `2026-12-29T13:47:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/rstudio/chromote/main/README.md` |
-| `2026-12-29T13:35:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261013170824oe_/https://faq.whatsapp.com/995969869955972` |
-| `2026-12-29T13:34:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261016052635/https://faq.whatsapp.com/995969869955972` |
-| `2026-12-29T13:30:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Asupport.apple.com%20en-us%20article&rows=4` |
-| `2026-12-29T13:30:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Apple%20Support%20%22Published%20Date%22%20help%20article&start=0&max_results=3` |
-| `2026-12-29T13:29:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,digest,length&collapse=digest&limit=40` |
-| `2026-12-29T13:29:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Apple%20Support%20article%20%22Published%20Date%22%20en-us%20102599%20OR%20%22apple%20support%22%20account%20password%20change%2` |
-| `2026-12-29T13:26:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://arquivo.pt/wayback/cdx?url=faq.whatsapp.com/995969869955972&output=json` |
-| `2026-12-29T13:25:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,digest,length,statuscode&collapse=digest&from=2025` |
-| `2026-12-29T13:20:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20scraping%20rate%20limit%20backoff%20caching%20strategy&start=0&max_results=3` |
-| `2026-12-29T13:17:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:headless%20browser%20screenshot%20timeout%20causes%20mitigation&start=0&max_results=3` |
-| `2026-12-29T13:16:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,digest&filter=statuscode:200&limit=-5` |
-| `2026-12-29T13:16:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:support.apple.com%20%22Published%20Date%22%20article&start=0&max_results=3` |
-| `2026-12-29T13:15:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.whatsapp.com/legal/privacy-policy` |
-| `2026-12-29T13:15:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&fl=timestamp,statuscode,length&limit=5` |
-| `2026-12-29T13:14:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261001121201oe_/https://faq.whatsapp.com/995969869955972` |
-| `2026-12-29T13:14:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.whatsapp.com/legal/terms-of-service` |
-| `2026-12-29T13:13:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&filter=statuscode:200&fl=timestamp,length,digest&limit=40` |
-| `2026-12-29T13:11:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=zqxvbnmkjhgfdsawplokij&rows=3` |
-| `2026-12-29T13:10:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,digest,length,statuscode&limit=200` |
-| `2026-12-29T13:07:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=zqxvbnmkjhgfdsawplokij&sort=stars&order=desc&per_page=3` |
-| `2026-12-29T13:07:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=zqxvbnmkjhgfdsawplokij&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |

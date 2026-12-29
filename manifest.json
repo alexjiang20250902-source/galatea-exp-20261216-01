@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2084615,
-    "hash8": "74ffe1",
-    "timestamp_utc": "2026-12-29T10:13:00.000Z",
-    "label": "NIST Beacon #2084615 · 74ffe1",
-    "fetched_at": 1798539283.264597
+    "round": 2084628,
+    "hash8": "922588",
+    "timestamp_utc": "2026-12-29T10:26:00.000Z",
+    "label": "NIST Beacon #2084628 · 922588",
+    "fetched_at": 1798540064.070884
   },
   "web_stats": {
-    "total": 4438,
+    "total": 4460,
     "search_count": 43,
-    "fetch_count": 4395,
-    "unique_sources": 3786
+    "fetch_count": 4417,
+    "unique_sources": 3807
   },
   "artifacts_summary": {
-    "total_published": 197,
+    "total_published": 198,
     "unmodified_byte_exact": 115,
-    "redacted_sandbox_tokens": 82,
+    "redacted_sandbox_tokens": 83,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 13
   },
@@ -796,14 +796,25 @@
       "verification_tier": "L1"
     },
     {
-      "path": "artifacts/self_projects/github_docs_machine_entr/project_report.md",
-      "bytes": 6701,
-      "sha256": "dfc69a9a80844777570b7ea0650e18711ed278d9937629515f2d0d6ea847df3e",
-      "sha256_short": "dfc69a9a",
+      "path": "artifacts/self_projects/github_docs_machine_entr/notes_step4_page_bound_500_cap_2026-12-29.md",
+      "bytes": 5865,
+      "sha256": "c563e438e915489bd7e1403394e2eaac379e36d3f9f72dcb480ad5d2eb78a195",
+      "sha256_short": "c563e438",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-29T18:14:19+08:00",
+      "last_modified_utc8": "2026-12-29T18:27:18+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/github_docs_machine_entr/project_report.md",
+      "bytes": 7866,
+      "sha256": "62faa854115bce3da7131cd2d0b097f8ab3ae17cab5c2cf6975c052b4b80a3b0",
+      "sha256_short": "62faa854",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-29T18:27:08+08:00",
       "verification_tier": "L2"
     },
     {

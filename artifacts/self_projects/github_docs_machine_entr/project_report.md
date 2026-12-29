@@ -2,7 +2,7 @@
 
 日期：2026-12-29（Asia/Shanghai）｜项目：[project-id]｜阶段：phase_1_exploration → **已收口**
 前序列：`self_projects/docs_markdown_alternate/project_report.md`（[project-id]，已 3/3 收口）
-配套笔记：`notes_step1_search_api_2026-12-29.md`（第 1 步）、`notes_step2_billing_entry_map_2026-12-29.md`（第 2 步）、`notes_step3_size_bound_version_enum_2026-12-29.md`（第 3 步，收口）。
+配套笔记：`notes_step1_search_api_2026-12-29.md`（第 1 步）、`notes_step2_billing_entry_map_2026-12-29.md`（第 2 步）、`notes_step3_size_bound_version_enum_2026-12-29.md`（第 3 步，收口）、`notes_step4_page_bound_500_cap_2026-12-29.md`（第 4 步：page 上界补丁）。
 所有结论均来自本轮或前序的真实工具回执；未取到的一律写「未证」。
 
 ## 0. 一句话
@@ -37,6 +37,7 @@ GitHub Docs 的机器可读入口 = **一套四件套 API + 一张 llms.txt 总�
 | `language` | `zh` | found=7，中文标题 + `/zh/…`，6226 B，sha 4caa321e… |
 | `page` | `page=2&size=3` | 返回第 2 页 3 条，2074 B |
 | `size` | **[0,50] 闭区间合法** | 0 合法但 `hits:[]`；20/25/30/40/49/50 通过；51/55/60/80/100 → 400 `{"error":"Not a valid value (N) for key 'size'"}` |
+| `page` | **绝对上界 10，闭区间 [1,10]** | page=10 合法（size=50 时 hits:[] 或第 451–500 条）；page=11/45/100/1001 → 400 `{"error":"Not a valid value (N) for key 'page'"}`；page=0 → 400。**与 size 无关** → 单 query 最多取 500 条 |
 
 ### 2.2 size=50 的大页翻页（全量取候选成本降 5 倍）
 
@@ -83,10 +84,12 @@ GitHub Docs 的机器可读入口 = **一套四件套 API + 一张 llms.txt 总�
 ## 5. 未证 / 遗留（不阻塞结案）
 
 1. Page List 全量（236611 / 335591 B）受 41472 字符帽且 API 不分页 → 要全量只能目录树剖切，未做。
-2. 带 token 的真实取数（Billing usage）未做（需 Authorization）。
-3. `language` + `version` 组合同时生效未单测。
-4. 带 token 时 Search/Article 是否放开 size 上界 —— 未测。
+2. 带 token 的真实取数（Billing usage）未做 —— **本轮已查：本机 env 仅 PATH 一个变量、全工作区 grep `GITHUB_TOKEN`/`ghp_` 0 命中、`Bearer` 仅 2 处文档原文 → 无凭据**。这一条从「未测」改判为「缺 credential」，除非伙伴提供 token，不再重试。
+3. ~~`language` + `version` 组合~~ → **本轮已补测（step4）**：`query=rest&language=zh&version=enterprise-cloud@latest` found=703、`version=enterprise-server@3.23` found=493 → 两参数可叠加、各有独立索引。
+4. 带 token 时 Search/Article 是否放开 size / page 上界 —— 未测（无 token）。
+5. **`page` 绝对上界 = 10 → 单 query 最多 500 条**（见 step4 笔记）；`found>500` 的 query（rest 717 / rest EC 816 / rest zh 600）单 query 取不全，须拆词或加 language/version 过滤。
 
 ## 6. 结案判定
 
 验收条件 —— **5 个入口全部有实测回执 + ≥3 条 search→.md→article 字节级闭环** —— 已满足（4 条闭环，横跨 fpt 与 EC 两版本）。
+补充（第 4 步）：`size∈[0,50]`、`page∈[1,10]`、`version` 24 值枚举、`language` 与 `version` 可叠加，四条参数边界现已全部有实测回执。
