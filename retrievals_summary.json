@@ -2,356 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 4207,
+    "total": 4256,
     "search_count": 43,
-    "fetch_count": 4164,
-    "unique_sources": 3595
+    "fetch_count": 4213,
+    "unique_sources": 3644
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-28T04:32:50Z",
-      "at_utc8": "2026-12-28T12:32:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22A%20further%20improvement%20of%20a%20minimax%20theorem%20of%20Borenshtein%20and%20Shulman%22%20abstract&per-page=4&select=id,display_name,p"
-    },
-    {
-      "at_utc": "2026-12-28T04:32:50Z",
-      "at_utc8": "2026-12-28T12:32:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=%22A%20further%20improvement%20of%20a%20minimax%20theorem%20of%20Borenshtein%20and%20Shulman%22%20abstract&per_page=4"
-    },
-    {
-      "at_utc": "2026-12-28T04:34:17Z",
-      "at_utc8": "2026-12-28T12:34:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%202401.%20math%20paper%20abstract%20%22arXiv%3A2401%22&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T04:34:55Z",
-      "at_utc8": "2026-12-28T12:34:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=algebraic%20geometry%20arxiv%202024%20paper%20abstract%20modular%20forms&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T04:35:14Z",
-      "at_utc8": "2026-12-28T12:35:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Erdos%20discrepancy%20problem%20Terence%20Tao%20arXiv%201509.05363&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_in"
-    },
-    {
-      "at_utc": "2026-12-28T04:35:26Z",
-      "at_utc8": "2026-12-28T12:35:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://arxiv.org/abs/1509.05363"
-    },
-    {
-      "at_utc": "2026-12-28T04:41:42Z",
-      "at_utc8": "2026-12-28T12:41:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/1509.05363"
-    },
-    {
-      "at_utc": "2026-12-28T04:47:38Z",
-      "at_utc8": "2026-12-28T12:47:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://arxiv.org/abs/1512.03385"
-    },
-    {
-      "at_utc": "2026-12-28T04:48:10Z",
-      "at_utc8": "2026-12-28T12:48:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/math/0211159"
-    },
-    {
-      "at_utc": "2026-12-28T04:54:12Z",
-      "at_utc8": "2026-12-28T12:54:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/hep-th/9711200"
-    },
-    {
-      "at_utc": "2026-12-28T04:54:32Z",
-      "at_utc8": "2026-12-28T12:54:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22math%2F0211159%22%20arXiv&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:02:06Z",
-      "at_utc8": "2026-12-28T13:02:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/1512.03385"
-    },
-    {
-      "at_utc": "2026-12-28T05:02:24Z",
-      "at_utc8": "2026-12-28T13:02:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Deep%20Residual%20Learning%20for%20Image%20Recognition%22%20ResNet%20152-layer%20residual%20connections%20abstract&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:03:07Z",
-      "at_utc8": "2026-12-28T13:03:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://ar5iv.labs.arxiv.org/html/math/0211159"
-    },
-    {
-      "at_utc": "2026-12-28T05:03:27Z",
-      "at_utc8": "2026-12-28T13:03:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22Deep%20Residual%20Learning%20for%20Image%20Recognition%22%20abstract%20%22residual%20functions%22&per-page=4&select=id,display_name,publica"
-    },
-    {
-      "at_utc": "2026-12-28T05:03:45Z",
-      "at_utc8": "2026-12-28T13:03:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arxiv%20abs%20page%20%22shell%20ratio%22%20listing%20number%20of%20entries%20264%20abs%20links&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:10:26Z",
-      "at_utc8": "2026-12-28T13:10:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=app.goal_tracker%20goal%20ledger%20list%20active%20goals%20empty%20include_archived%20cursor%20pagination%20semantics%20idempotency%20replay&ro"
-    },
-    {
-      "at_utc": "2026-12-28T05:22:01Z",
-      "at_utc8": "2026-12-28T13:22:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Ways_to_Give"
-    },
-    {
-      "at_utc": "2026-12-28T05:22:07Z",
-      "at_utc8": "2026-12-28T13:22:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Foundation%20fundraising%20conversion%20rate%20by%20country%20payment%20method%20banner%20report&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:35:25Z",
-      "at_utc8": "2026-12-28T13:35:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22isolated_lab_exec.v1%22%20schema%20fields%20disk_used&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:35:50Z",
-      "at_utc8": "2026-12-28T13:35:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%20%E8%AE%BA%E6%96%87%20%E5%85%A8%E6%96%87%E5%8F%AF%E5%BE%97%E6%80%A7%20arXiv%20abs%20pdf%20availability%20site%3Aarxiv.org&rows=3"
-    },
-    {
-      "at_utc": "2026-12-28T05:36:07Z",
-      "at_utc8": "2026-12-28T13:36:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Wikimedia%20Foundation%20fundraising%20banner%20click-through%20rate%20country%20season%20annual%20report&per-page=3&select=id,display_name,pu"
-    },
-    {
-      "at_utc": "2026-12-28T05:37:15Z",
-      "at_utc8": "2026-12-28T13:37:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20issued%20published-print%20published-online%20date%20fields%20semantics%20change&rows=3"
-    },
-    {
-      "at_utc": "2026-12-28T05:37:54Z",
-      "at_utc8": "2026-12-28T13:37:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22quantitative%22&max_results=1"
-    },
-    {
-      "at_utc": "2026-12-28T05:38:39Z",
-      "at_utc8": "2026-12-28T13:38:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20API%20deposited%20date%20vs%20published%20date%20semantics%20official%20specification&rows=3"
-    },
-    {
-      "at_utc": "2026-12-28T05:39:17Z",
-      "at_utc8": "2026-12-28T13:39:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22isolated_lab_exec.v1%22%20lab_exec%20output%20truncated%20summary%20disk_used&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:39:56Z",
-      "at_utc8": "2026-12-28T13:39:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?rows=3&sort=deposited&order=desc&select=DOI,deposited,indexed,issued,published,created,type"
-    },
-    {
-      "at_utc": "2026-12-28T05:41:38Z",
-      "at_utc8": "2026-12-28T13:41:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Foundation%20fundraising%20banner%20A%2FB%20test%20social%20proof%20matching%20donor%20count%20urgency%20conversion%20report&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:41:39Z",
-      "at_utc8": "2026-12-28T13:41:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Wikimedia%20fundraising%20banner%20fatigue%20email%20frequency%20donor%20retention%20unsubscribe%20repeat%20donor%20report&per-page=4&select=i"
-    },
-    {
-      "at_utc": "2026-12-28T05:41:41Z",
-      "at_utc8": "2026-12-28T13:41:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraising%20banner%20fatigue%20email%20frequency%20donor%20retention%20unsubscribe%20repeat%20donor%20report&start"
-    },
-    {
-      "at_utc": "2026-12-28T05:41:41Z",
-      "at_utc8": "2026-12-28T13:41:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=Wikimedia%20Foundation%20fundraising%20criticism%20transparency%20donor%20trust%20spending%20compensation%20controversy%20donation%20im"
-    },
-    {
-      "at_utc": "2026-12-28T05:43:25Z",
-      "at_utc8": "2026-12-28T13:43:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22isolated_lab_exec.v1%22%20lab_dir%20venv_ready%20installed_packages%20disk_used%20schema&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:43:57Z",
-      "at_utc8": "2026-12-28T13:43:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%20quant-ph%202024%202025%20new%20paper%20volume%20page%20Crossref%20record%20published&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:44:10Z",
-      "at_utc8": "2026-12-28T13:44:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/wiki/Wikimedia_Foundation#Finances"
-    },
-    {
-      "at_utc": "2026-12-28T05:45:07Z",
-      "at_utc8": "2026-12-28T13:45:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Foundation%20fundraising%20banner%20localization%20languages%20donate%20wiki&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:45:20Z",
-      "at_utc8": "2026-12-28T13:45:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/user/monthly/2026050100/2026080100"
-    },
-    {
-      "at_utc": "2026-12-28T05:51:18Z",
-      "at_utc8": "2026-12-28T13:51:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/user/monthly/2025010100/2026010100"
-    },
-    {
-      "at_utc": "2026-12-28T05:54:19Z",
-      "at_utc8": "2026-12-28T13:54:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22isolated_lab_exec.v1%22%20schema%20disk_used%20output%20summary%20truncation%20full%20receipt%20artifact&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T05:59:56Z",
-      "at_utc8": "2026-12-28T13:59:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22isolated_lab_exec.v1%22%20schema%20lab_dir%20venv_ready%20installed_packages%20disk_used&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T06:16:33Z",
-      "at_utc8": "2026-12-28T14:16:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=30&sel"
-    },
-    {
-      "at_utc": "2026-12-28T06:19:50Z",
-      "at_utc8": "2026-12-28T14:19:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=cat:cs.CL&start=0&max_results=20"
-    },
-    {
-      "at_utc": "2026-12-28T06:23:12Z",
-      "at_utc8": "2026-12-28T14:23:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Chichen%20Itza%20archaeology%20Wikipedia&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T06:23:13Z",
-      "at_utc8": "2026-12-28T14:23:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%20abstract%20page%20HTML%20main%20text%20ratio&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T06:23:17Z",
-      "at_utc8": "2026-12-28T14:23:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/1304.1836v2"
-    },
-    {
-      "at_utc": "2026-12-28T06:23:19Z",
-      "at_utc8": "2026-12-28T14:23:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/wiki/Chichen_Itza"
-    },
-    {
-      "at_utc": "2026-12-28T06:27:29Z",
-      "at_utc8": "2026-12-28T14:27:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=parse&page=Transformer_(deep_learning_architecture)&prop=text&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-28T06:32:04Z",
-      "at_utc8": "2026-12-28T14:32:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/wiki/Puuc"
-    },
-    {
-      "at_utc": "2026-12-28T06:32:15Z",
-      "at_utc8": "2026-12-28T14:32:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://httpbin.org/html"
-    },
-    {
-      "at_utc": "2026-12-28T06:32:15Z",
-      "at_utc8": "2026-12-28T14:32:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.w3.org/TR/html4/intro/intro.html"
-    },
     {
       "at_utc": "2026-12-28T06:39:36Z",
       "at_utc8": "2026-12-28T14:39:36+08:00",
@@ -1758,6 +1415,349 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=5&offs"
+    },
+    {
+      "at_utc": "2026-12-29T03:31:14Z",
+      "at_utc8": "2026-12-29T11:31:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=WhatsApp%20Help%20Center%20%22Parental%20Controls%20on%20WhatsApp%22%20faq&rows=4"
+    },
+    {
+      "at_utc": "2026-12-29T03:31:16Z",
+      "at_utc8": "2026-12-29T11:31:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:help%20center%20article%20%22last%20updated%22%20date%20displayed%20support%20page%20effective%20date&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-29T03:31:24Z",
+      "at_utc8": "2026-12-29T11:31:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://faq.whatsapp.com/"
+    },
+    {
+      "at_utc": "2026-12-29T03:31:26Z",
+      "at_utc8": "2026-12-29T11:31:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22faq.whatsapp.com%22%20parental%20controls%20WhatsApp%20help%20center&per-page=4&select=id,display_name,publication_year,doi,abstract_invert"
+    },
+    {
+      "at_utc": "2026-12-29T03:33:25Z",
+      "at_utc8": "2026-12-29T11:33:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://faq.whatsapp.com/general/security-and-privacy/parental-controls-on-whatsapp"
+    },
+    {
+      "at_utc": "2026-12-29T03:33:50Z",
+      "at_utc8": "2026-12-29T11:33:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:WhatsApp%20help%20center%20parental%20controls%20teen%20account%20supervise&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-29T03:33:56Z",
+      "at_utc8": "2026-12-29T11:33:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=WhatsApp%20parental%20controls%20launch%20help%20center%20announcement&rows=4"
+    },
+    {
+      "at_utc": "2026-12-29T03:34:11Z",
+      "at_utc8": "2026-12-29T11:34:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://faq.whatsapp.com/sitemap.xml"
+    },
+    {
+      "at_utc": "2026-12-29T03:35:03Z",
+      "at_utc8": "2026-12-29T11:35:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://faq.whatsapp.com/robots.txt"
+    },
+    {
+      "at_utc": "2026-12-29T03:35:27Z",
+      "at_utc8": "2026-12-29T11:35:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://lite.duckduckgo.com/lite/?q=%22Parental+Controls+on+WhatsApp%22"
+    },
+    {
+      "at_utc": "2026-12-29T03:36:24Z",
+      "at_utc8": "2026-12-29T11:36:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://help.whatsapp.com/"
+    },
+    {
+      "at_utc": "2026-12-29T03:36:31Z",
+      "at_utc8": "2026-12-29T11:36:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.whatsapp.com/faq"
+    },
+    {
+      "at_utc": "2026-12-29T03:37:32Z",
+      "at_utc8": "2026-12-29T11:37:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=WhatsApp%20parental%20controls%20teenagers%20supervision%20launch&rows=4"
+    },
+    {
+      "at_utc": "2026-12-29T03:37:33Z",
+      "at_utc8": "2026-12-29T11:37:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://searx.be/search?q=%22parental+controls+on+whatsapp%22+faq.whatsapp.com"
+    },
+    {
+      "at_utc": "2026-12-29T03:37:46Z",
+      "at_utc8": "2026-12-29T11:37:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.bing.com/search?q=%22parental+controls+on+whatsapp%22+faq"
+    },
+    {
+      "at_utc": "2026-12-29T03:37:59Z",
+      "at_utc8": "2026-12-29T11:37:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://faq.whatsapp.com/search/?q=parental%20controls"
+    },
+    {
+      "at_utc": "2026-12-29T03:38:58Z",
+      "at_utc8": "2026-12-29T11:38:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://archive.org/wayback/available?url=help.whatsapp.com"
+    },
+    {
+      "at_utc": "2026-12-29T03:39:42Z",
+      "at_utc8": "2026-12-29T11:39:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://cn.bing.com/search?q=%22parental+controls+on+whatsapp%22&ensearch=1&setlang=en"
+    },
+    {
+      "at_utc": "2026-12-29T03:40:56Z",
+      "at_utc8": "2026-12-29T11:40:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=parental%20controls%20whatsapp&rows=4"
+    },
+    {
+      "at_utc": "2026-12-29T03:41:13Z",
+      "at_utc8": "2026-12-29T11:41:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://faq-whatsapp-com.translate.goog/search/?q=parental%20controls&_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en"
+    },
+    {
+      "at_utc": "2026-12-29T03:41:59Z",
+      "at_utc8": "2026-12-29T11:41:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=%22parental+controls+on+whatsapp%22"
+    },
+    {
+      "at_utc": "2026-12-29T03:41:59Z",
+      "at_utc8": "2026-12-29T11:41:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://cn.bing.com/search?q=site%3Afaq.whatsapp.com+parental+controls&setmkt=en-US&cc=US"
+    },
+    {
+      "at_utc": "2026-12-29T03:42:20Z",
+      "at_utc8": "2026-12-29T11:42:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://archive.org/wayback/available?url=faq.whatsapp.com/995969869955972"
+    },
+    {
+      "at_utc": "2026-12-29T03:42:28Z",
+      "at_utc8": "2026-12-29T11:42:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/web/20261218031021/https://faq.whatsapp.com/995969869955972"
+    },
+    {
+      "at_utc": "2026-12-29T03:43:06Z",
+      "at_utc8": "2026-12-29T11:43:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=faq.whatsapp.com%2F995969869955972+parental+controls+updated"
+    },
+    {
+      "at_utc": "2026-12-29T03:43:44Z",
+      "at_utc8": "2026-12-29T11:43:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&limit=50"
+    },
+    {
+      "at_utc": "2026-12-29T03:43:45Z",
+      "at_utc8": "2026-12-29T11:43:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=%22Parental+Controls+on+WhatsApp%22+%22WhatsApp+Help+Center%22+updated+2026"
+    },
+    {
+      "at_utc": "2026-12-29T03:44:30Z",
+      "at_utc8": "2026-12-29T11:44:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:web_fetch%20host%20cooldown%20rate%20limit%20fallback%20search%20API&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-29T03:44:32Z",
+      "at_utc8": "2026-12-29T11:44:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=web%20scraping%20best%20practices%20robots.txt%20polite%20crawling&rows=3"
+    },
+    {
+      "at_utc": "2026-12-29T03:44:46Z",
+      "at_utc8": "2026-12-29T11:44:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=LHAASO%20GRB%20221009A%20tera-electronvolt%20afterglow%20narrow%20jet%20opening%20angle&per-page=4&select=id,display_name,publication_year,doi"
+    },
+    {
+      "at_utc": "2026-12-29T03:46:19Z",
+      "at_utc8": "2026-12-29T11:46:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=site%3Afaq.whatsapp.com+%22last+updated%22"
+    },
+    {
+      "at_utc": "2026-12-29T03:46:53Z",
+      "at_utc8": "2026-12-29T11:46:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&meta=true"
+    },
+    {
+      "at_utc": "2026-12-29T03:47:35Z",
+      "at_utc8": "2026-12-29T11:47:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&text=true"
+    },
+    {
+      "at_utc": "2026-12-29T03:47:36Z",
+      "at_utc8": "2026-12-29T11:47:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=site%3Afaq.whatsapp.com+%22Last+updated%22+%222026%22"
+    },
+    {
+      "at_utc": "2026-12-29T03:47:55Z",
+      "at_utc8": "2026-12-29T11:47:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&limit=60&fl=timestamp,digest,length,statuscode"
+    },
+    {
+      "at_utc": "2026-12-29T03:48:29Z",
+      "at_utc8": "2026-12-29T11:48:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://urlscan.io/api/v1/search/?q=page.url%3A%22faq.whatsapp.com%2F995969869955972%22&size=10"
+    },
+    {
+      "at_utc": "2026-12-29T03:49:08Z",
+      "at_utc8": "2026-12-29T11:49:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&screenshot=true&meta=false"
+    },
+    {
+      "at_utc": "2026-12-29T03:49:58Z",
+      "at_utc8": "2026-12-29T11:49:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&screenshot=true&meta=false&fullPage=true"
+    },
+    {
+      "at_utc": "2026-12-29T03:50:29Z",
+      "at_utc8": "2026-12-29T11:50:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F6780014865351544&meta=true"
+    },
+    {
+      "at_utc": "2026-12-29T03:51:01Z",
+      "at_utc8": "2026-12-29T11:51:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&collapse=digest&fl=timestamp,digest,length&limit=40"
+    },
+    {
+      "at_utc": "2026-12-29T03:51:31Z",
+      "at_utc8": "2026-12-29T11:51:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=site%3Afaq.whatsapp.com+%22updated+on%22"
+    },
+    {
+      "at_utc": "2026-12-29T03:52:31Z",
+      "at_utc8": "2026-12-29T11:52:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/web/20261218031021oe_/https://faq.whatsapp.com/995969869955972"
+    },
+    {
+      "at_utc": "2026-12-29T03:53:12Z",
+      "at_utc8": "2026-12-29T11:53:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,length&limit=100"
+    },
+    {
+      "at_utc": "2026-12-29T03:54:25Z",
+      "at_utc8": "2026-12-29T11:54:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://faq.whatsapp.com/995969869955972"
+    },
+    {
+      "at_utc": "2026-12-29T03:54:26Z",
+      "at_utc8": "2026-12-29T11:54:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=site%3Afaq.whatsapp.com+%22was+updated%22"
+    },
+    {
+      "at_utc": "2026-12-29T03:55:48Z",
+      "at_utc8": "2026-12-29T11:55:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp&collapse=digest&limit=100"
+    },
+    {
+      "at_utc": "2026-12-29T03:56:29Z",
+      "at_utc8": "2026-12-29T11:56:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://urltomarkdown.herokuapp.com/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972"
+    },
+    {
+      "at_utc": "2026-12-29T03:57:48Z",
+      "at_utc8": "2026-12-29T11:57:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.dub.co/metatags?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972"
+    },
+    {
+      "at_utc": "2026-12-29T03:59:37Z",
+      "at_utc8": "2026-12-29T11:59:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,length,digest&collapse=digest&limit=100"
     }
   ]
 }
