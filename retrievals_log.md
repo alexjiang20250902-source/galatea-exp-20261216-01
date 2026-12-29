@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4382` (searches: `43`, fetches: `4339`, unique queries/URLs: `3742`)
+- **Total Authentic Retrievals & Fetches**: `4391` (searches: `43`, fetches: `4348`, unique queries/URLs: `3750`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T17:00:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/rest/quickstart.md` |
+| `2026-12-29T17:00:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=A%20New%20Strategy%20for%20the%20Exploration%20of%20Venus%20VEXAG%20arXiv%202412.06830&rows=4` |
+| `2026-12-29T16:59:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2412.06830` |
+| `2026-12-29T16:58:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=docs.github.com%20llms.txt%20article%20body%20api%20markdown&sort=stars&order=desc&per_page=5` |
+| `2026-12-29T16:58:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:llms.txt%20markdown%20alternate%20entry%20docs%20site%20.md%20suffix%20API&start=0&max_results=3` |
+| `2026-12-29T15:59:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1126/science.adg9328%22&resultType=core&format=json` |
+| `2026-12-29T15:59:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.1126/science.adg9328?select=id,title,publication_year,primary_location,abstract_inverted_index` |
+| `2026-12-29T15:58:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/science.adg9328?fields=title,abstract,venue,year` |
 | `2026-12-29T15:54:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llmstxt.org%20llms.txt%20file%20github%20repository%20Jeremy%20Howard&rows=4` |
 | `2026-12-29T15:54:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2026/https://llmstxt.org/llms.txt` |
 | `2026-12-29T15:53:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=shared%20rate%20limit%20window%20token%20bucket%20per-window%20quota%20vs%20per-request&rows=3` |
@@ -117,11 +125,3 @@
 | `2026-12-29T11:51:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&collapse=digest&fl=timestamp,digest,length&limit=40` |
 | `2026-12-29T11:50:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F6780014865351544&meta=true` |
 | `2026-12-29T11:49:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&screenshot=true&meta=false&fullPage=true` |
-| `2026-12-29T11:49:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&screenshot=true&meta=false` |
-| `2026-12-29T11:48:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://urlscan.io/api/v1/search/?q=page.url%3A%22faq.whatsapp.com%2F995969869955972%22&size=10` |
-| `2026-12-29T11:47:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&limit=60&fl=timestamp,digest,length,statuscode` |
-| `2026-12-29T11:47:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Afaq.whatsapp.com+%22Last+updated%22+%222026%22` |
-| `2026-12-29T11:47:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&text=true` |
-| `2026-12-29T11:46:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&meta=true` |
-| `2026-12-29T11:46:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Afaq.whatsapp.com+%22last+updated%22` |
-| `2026-12-29T11:44:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LHAASO%20GRB%20221009A%20tera-electronvolt%20afterglow%20narrow%20jet%20opening%20angle&per-page=4&select=id,display_name,publication_year,doi` |

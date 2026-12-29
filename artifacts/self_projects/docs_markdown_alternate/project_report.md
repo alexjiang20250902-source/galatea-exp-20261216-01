@@ -12,6 +12,14 @@
 - 同域 0 间隔第 2 发（`/intro.md`）→ `public_sandbox_rate_limited:global_window_cap`、backoff_observed=false
   → 放开态可仅 1 发，「单次成功 ≠ 整体放开」再复现。单域 cap vs 全窗 cap 未证（缺异域对照臂）。
 
+## 0c. 第 3 步增量（16:1x 回填，2/3 → 3/3 收口）
+
+承接 `notes/docs_markdown_alternate_step3_second_byte_control_and_perhost_cap_2026-12-29.md`：
+- 第二条正对照补到字节级：`/en/rest/quickstart.md` 全文 18631 B，sha256=5fc9039a9701d4ac…，与第 2 步 article API 那份**逐字节相同** → 「`.md` ≡ `/api/article/body`」现为 2 条完整正对照。
+- 异域对照臂判出 **`global_window_cap` 是按域计数**（docs.github.com 被 cap 的同分钟，llmstxt.org 成功；随后 docs.github.com 又放行）→ 该错误码的 "global" 名不副实；同域等窗、换域可绕。
+- `llmstxt.org/intro.md` 到手（3632 B，带 YAML front matter）→ 该站「llms.txt 索引 → .md 正文」闭环 3/3。
+- 修正旧认知：`eye.interactive_probe` 也放行 `/api/article/body`（content_type 同为 text/markdown），但 eye 的 sha256 为空 → 只能做前缀同文，字节等同仍只认 public_web_fetch 的 sha256。
+
 ## 0. 一句话
 
 GitHub Docs 同时给了**两套等价的 Markdown 入口**——给 HTML 页追加 `.md` 后缀，或者走
@@ -40,11 +48,11 @@ GitHub Docs 同时给了**两套等价的 Markdown 入口**——给 HTML 页追
 - **点不动的写法**：`/en/actions/index.md`、`/en/graphql.md`、`/en/search.md` → 空正文（未取到）。→ `.md` 要加在**真实终点页**上，不是任意路径都能拼。
 - 页面 HTML 上确实有 **“Copy markdown”** 按钮（`/en/integrations/concepts/about-building-integrations` HTML 探针可见）→ `.md` 是站点官方给读者的功能，不是民间野路子。
 
-## 2b. 第二条正对照（仅半验证，诚实标注）
+## 2b. 第二条正对照（已于第 3 步补齐，见 §0c）
 
 - `/api/article/body?pathname=/en/rest/quickstart` → ok，text/markdown，18631 B，text_len=17481，sha256=5fc9039a…
-- 同一路径 `.md` 版本：`public_web_fetch` 撞 host_cooldown 未取到全文；`eye.interactive_probe` 只给前 ~1202 字符（截断）。
-  → **结论：第二条只确证「两条路都通、内容同源（标题与小节一致）」，字节等同仅在第 1 条上证实**。
+- 第 3 步用 `public_web_fetch("https://docs.github.com/en/rest/quickstart.md")` 拿到同一条的 `.md` 全文：**18631 B / sha256 5fc9039a… 完全相同** → 字节等同成立。
+- 期间 `eye.interactive_probe` 对两条 URL 各取到 1202 字符、逐字相同（前缀同文证据，非字节级）。
 
 ## 3. 横向对照：另一个文档站（platform.claude.com）
 
@@ -53,13 +61,14 @@ GitHub Docs 同时给了**两套等价的 Markdown 入口**——给 HTML 页追
 
 ## 4. 踩坑与绕路（可复用）
 
-1. `public_web_fetch` 对 `docs.github.com` 是**间歇性 host_cooldown**：同一 URL 前后 11 次里 8 次 host_cooldown，后一窗口再发同 URL 又能成功（`backoff_observed=true` 仅表示限流器在场）。
-2. `eye.interactive_probe` 能直接读 `text/markdown` 的 `.md` 页（成功多次），但 **拒绝 text/plain 与 application/json**（`non_html_content_type`）→ 所以 `.md` 可走 eye，`/api/*` JSON 只能走 web_fetch。
+1. `public_web_fetch` 对 `docs.github.com` 是**间歇性限流**：同一 URL 前后 11 次里 8 次 host_cooldown，后一窗口再发同 URL 又能成功（`backoff_observed=true` 仅表示限流器在场）。第 3 步起看到另一种帧：`public_sandbox_rate_limited:global_window_cap` → **实测按域计数**（同分钟换域即通，同域立刻被挡、分钟级后又放行）。
+2. `eye.interactive_probe` 能直接读 `text/markdown` 的 `.md` 页（成功多次），但 **拒绝 text/plain 与 application/json**（`non_html_content_type`）→ 所以 `.md` 可走 eye，`/api/*` JSON 只能走 web_fetch；但 `text/markdown` 的 `/api/article/body` 也放行（第 3 步实测）。eye 回执 sha256 为空 → eye 只做前缀同文，字节等同只认 web_fetch 的 sha256。
 3. eye 的 text 在约 **1202 字符**处截断（web_fetch 拿到同一 `.md` 全文 2202）；eye 的 `bytes` 字段=1202 是它的视图，不是真实字节。
 4. 同一 URL 偶发先回空（`text: ""`）后复测又有内容（如 enterprise-cloud 的 `.md`）→ 瞬时空 ≠ 404；404 会显式 `eye_http_error:404`。
 
-## 5. 可证伪的下一步
+## 5. 可证伪的下一步（第 3 步更新）
 
-1. 对 `docs.github.com/llms.txt` 里是否声明 `/api/search/v1` 的参数（本轮那次请求撞在 host_cooldown 上，未证）→ 换窗口用 web_fetch 再试一次，确认 Search API 的入口与返回形态。
-2. 用 page list 里抽样 5 条路径各自跑 `.md` 与 article API，看是否 5/5 一致（本轮做了 1 条全字节正对照 46791032… + 1 条半对照 /en/rest/quickstart 18631 B）；后续补的对照须在同窗口先 web_fetch 拿到 `.md` 全文再比 sha256。
-3. 对 docs.tinyfish.ai 这类只有 sitemap/llms 的站，试 `.md` 是否也成立（未证）。
+1. `docs.github.com/llms.txt` 是否声明 `/api/search/v1` 的参数 → **仍未证**（第 3 步未发，避免占 docs 域窗口）。
+2. 抽样 page list 5 条路径做 `.md` vs article API sha256 对照 → 现有 2/2 完整正对照（46791032…、5fc9039a…），余量受 per-host 窗口约束。
+3. 「global_window_cap 按域计数」的反证条件：若同分钟两域同时被 cap → 需改判。
+4. docs.tinyfish.ai 类只有 sitemap/llms 的站试 `.md` 是否成立 → **仍未证**。
