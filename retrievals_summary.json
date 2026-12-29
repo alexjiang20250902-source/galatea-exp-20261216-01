@@ -2,55 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 4258,
+    "total": 4265,
     "search_count": 43,
-    "fetch_count": 4215,
-    "unique_sources": 3644
+    "fetch_count": 4222,
+    "unique_sources": 3650
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-28T06:39:36Z",
-      "at_utc8": "2026-12-28T14:39:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://httpbin.org/robots.txt"
-    },
-    {
-      "at_utc": "2026-12-28T06:40:42Z",
-      "at_utc8": "2026-12-28T14:40:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Crossref%20REST%20API%20filter%20from-pub-date%20until-pub-date%20which%20date%20field%20published-print%20published-online%20is"
-    },
-    {
-      "at_utc": "2026-12-28T06:45:23Z",
-      "at_utc8": "2026-12-28T14:45:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Landscapes%20of%20the%20Itza%22%20archaeology%20Itza%20DOI%2010.5744&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T06:45:31Z",
-      "at_utc8": "2026-12-28T14:45:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22The%20Least%20Earth%22%20archaeology%20Maya&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T06:45:39Z",
-      "at_utc8": "2026-12-28T14:45:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Landscapes%20of%20the%20Itza&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-28T06:45:40Z",
-      "at_utc8": "2026-12-28T14:45:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=10.2307%2Fj.ctvx073pf&per_page=4"
-    },
     {
       "at_utc": "2026-12-28T06:46:47Z",
       "at_utc8": "2026-12-28T14:46:47+08:00",
@@ -1758,6 +1716,48 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,length,digest&collapse=digest&limit=100"
+    },
+    {
+      "at_utc": "2026-12-29T04:11:40Z",
+      "at_utc8": "2026-12-29T12:11:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=WhatsApp%20Help%20Center%20changelog%20release%20notes%20last%20updated%20date&rows=4"
+    },
+    {
+      "at_utc": "2026-12-29T04:11:47Z",
+      "at_utc8": "2026-12-29T12:11:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:faq.whatsapp.com%20help%20center%20article%20privacy%20settings&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-29T04:11:50Z",
+      "at_utc8": "2026-12-29T12:11:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=WhatsApp%20changelog%20release%20notes%20new%20features%20date%20blog&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted"
+    },
+    {
+      "at_utc": "2026-12-29T04:13:41Z",
+      "at_utc8": "2026-12-29T12:13:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=support.microsoft.com%20family%20safety%20parental%20controls%20windows%20help%20page&per-page=4&select=id,display_name,publication_year,doi,a"
+    },
+    {
+      "at_utc": "2026-12-29T04:14:03Z",
+      "at_utc8": "2026-12-29T12:14:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:site%3Asupport.microsoft.com%20family%20safety%20parental%20controls&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-29T04:14:23Z",
+      "at_utc8": "2026-12-29T12:14:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Large%20language%20model&rows=3"
     }
   ]
 }

@@ -86,6 +86,72 @@
       "status": "meta"
     }
   ],
+  "phase_2_cross_site": {
+    "date": "2026-12-29",
+    "method": "同一通道 image.thum.io 整页截图 → eye.inspect_web_image 视觉核验",
+    "evidence": [
+      {
+        "id": "E11",
+        "site": "support.google.com",
+        "url": "https://support.google.com/families/answer/7101025",
+        "title": "Get started with Family Link (Google For Families Help)",
+        "has_date": false,
+        "finding": "整页未见 Last updated / Updated on 或任何文章日期；页脚左下 '©2026 Google - Privacy Policy - Terms of Service'",
+        "status": "ok"
+      },
+      {
+        "id": "E12",
+        "site": "support.google.com",
+        "url": "https://support.google.com/accounts/answer/61416",
+        "title": "Turn cookies on or off - Computer",
+        "has_date": false,
+        "finding": "整页未见任何日期；页面带 'Ask Google Help / Built with Gemini' 区块",
+        "status": "ok"
+      },
+      {
+        "id": "E13",
+        "site": "support.apple.com",
+        "url": "https://support.apple.com/en-us/102599",
+        "title": "Apple Support 文章",
+        "has_date": true,
+        "finding": "正文末、Helpful? 反馈区上方单独一行 'Published Date: September 14, 2026'；页脚 'Copyright © 2026 Apple Inc. All rights reserved.'",
+        "status": "ok"
+      },
+      {
+        "id": "E14",
+        "site": "help.instagram.com",
+        "url": "https://help.instagram.com/196883487377501",
+        "title": "Privacy Settings & Information",
+        "has_date": false,
+        "finding": "整页未见 Last updated 或任何日期；布局为左导航/中文章/右 AI 支持面板",
+        "status": "ok"
+      },
+      {
+        "id": "E15",
+        "site": "faq.whatsapp.com",
+        "url": "https://faq.whatsapp.com/532729362019677",
+        "title": "The Meta Company Products | WhatsApp Help Center",
+        "has_date": false,
+        "finding": "第 3 篇 WhatsApp 成品页，同样无任何日期字段（截图为 1200x986，页脚更下方未入画）",
+        "status": "ok"
+      },
+      {
+        "id": "E16",
+        "site": "blog.whatsapp.com",
+        "url": "https://blog.whatsapp.com/",
+        "has_date": true,
+        "finding": "官方博客文章列表每篇都显示日期，原文如 'December 8, 2026 — Scam Alert: your new scam-spotting sidekick'、'November 25, 2026 — Stay Connected on WhatsApp When You Travel' → WhatsApp 全站并非无日期，是 Help Center 成品页不给日期",
+        "status": "ok"
+      },
+      {
+        "id": "E17",
+        "kind": "channel_negative",
+        "finding": "本轮损失：support.microsoft.com 猜测 URL 落 404 页（该截图作废，不得计入）；thum.io 对 support.tiktok.com 返回 502；thum.io 对 facebook.com/privacy/policy 全页高 15986px 触发 image_dimensions_exceed_l0_cap；microlink 连续 429；public_web_fetch 多次 public_sandbox_rate_limited:host_cooldown / global_window_cap",
+        "status": "negative"
+      }
+    ],
+    "conclusion": "跨 4 站对照：Google 帮助（2 篇）、Instagram 帮助（1 篇）、WhatsApp 帮助（3 篇）均无日期；Apple 支持（1 篇）有 'Published Date'；WhatsApp 官方博客列表有日期。→ 「帮助中心成品页不给生效日期」是大平台常见做法（不是行业铁律），WhatsApp 不是孤例；但 WhatsApp 连博客都用日期，说明是 Help Center 产品模板的选择，而非能力缺失。"
+  },
   "open_boundaries": [
     "整页截图下缘有裁切 + 右下反馈浮窗遮挡部分页脚 → 断言限定在可见区域",
     "n=1 目标页 + 1 对照页，不足以推出「全站/全行业帮助中心皆无日期」"

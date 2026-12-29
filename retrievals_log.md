@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4258` (searches: `43`, fetches: `4215`, unique queries/URLs: `3644`)
+- **Total Authentic Retrievals & Fetches**: `4265` (searches: `43`, fetches: `4222`, unique queries/URLs: `3650`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T12:14:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Large%20language%20model&rows=3` |
+| `2026-12-29T12:14:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:site%3Asupport.microsoft.com%20family%20safety%20parental%20controls&start=0&max_results=3` |
+| `2026-12-29T12:13:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=support.microsoft.com%20family%20safety%20parental%20controls%20windows%20help%20page&per-page=4&select=id,display_name,publication_year,doi,a` |
+| `2026-12-29T12:11:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=WhatsApp%20changelog%20release%20notes%20new%20features%20date%20blog&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted` |
+| `2026-12-29T12:11:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:faq.whatsapp.com%20help%20center%20article%20privacy%20settings&start=0&max_results=3` |
+| `2026-12-29T12:11:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WhatsApp%20Help%20Center%20changelog%20release%20notes%20last%20updated%20date&rows=4` |
 | `2026-12-29T11:59:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,length,digest&collapse=digest&limit=100` |
 | `2026-12-29T11:57:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.dub.co/metatags?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972` |
 | `2026-12-29T11:56:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://urltomarkdown.herokuapp.com/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972` |
@@ -119,9 +125,3 @@
 | `2026-12-29T08:52:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=What%20absorbs%20the%20early%20TeV%20photons%20of%20GRB%20221009A&rows=4` |
 | `2026-12-29T08:47:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1093/mnrasl/slae063` |
 | `2026-12-29T08:47:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GRB%20221009A%20TeV%20afterglow&rows=4` |
-| `2026-12-29T08:47:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2302.07761v2` |
-| `2026-12-29T08:47:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GRB%20221009A&start=0&max_results=3` |
-| `2026-12-29T08:43:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22GRB%20221009A%22%20%22Universidad%20de%20Granada%22%20tesis%20principio%20mecanismo%20rayos%20gamma&start=0&max_results=3` |
-| `2026-12-29T08:42:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22GRB%20221009a%22%20%22Universidad%20de%20Granada%22%20principio%20OR%20fundamento%20OR%20pr%C3%A1ctica%20OR%20asignatura&per-page=4&select=` |
-| `2026-12-29T08:42:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2302.07761` |
-| `2026-12-29T08:42:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GRB%20221009a%20RA%20Dec%202022%20October%209%2013%3A17%20UT%20visibility%20Granada%20Spain%20altitude&start=0&max_results=3` |
