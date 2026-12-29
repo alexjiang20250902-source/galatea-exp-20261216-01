@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4537` (searches: `43`, fetches: `4494`, unique queries/URLs: `3877`)
+- **Total Authentic Retrievals & Fetches**: `4539` (searches: `43`, fetches: `4496`, unique queries/URLs: `3879`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T19:37:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22reg.githubuniverse.com%22&per_page=5` |
+| `2026-12-29T19:37:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://dns.google/resolve?name=api.githubuniverse.com&type=A` |
 | `2026-12-29T19:34:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20scraping%20429%20Retry-After%20rate%20limit%20best%20practices&rows=3` |
 | `2026-12-29T19:33:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22flow%2Fapi%2Fv1%2Fsession%22&per_page=10` |
 | `2026-12-29T19:33:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=docs.github.com%20%22View%20as%20Markdown%22%20article%20endpoint&rows=4` |
@@ -123,5 +125,3 @@
 | `2026-12-29T17:27:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/contributing/writing-for-github-docs/templates` |
 | `2026-12-29T17:27:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&page=2&size=3` |
 | `2026-12-29T17:25:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&version=free-pro-team@latest&language=en` |
-| `2026-12-29T17:25:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=docs.github.com%20llms.txt%20API%20search%20v1%20endpoint%20search%20documentation%20GitHub&rows=4` |
-| `2026-12-29T17:24:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/github/rest-api-description/contents/` |
