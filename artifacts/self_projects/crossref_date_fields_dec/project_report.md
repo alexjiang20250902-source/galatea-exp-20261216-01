@@ -80,3 +80,45 @@ FORWARD
 - 本卡新增可复现事实：反向窗口存在（5 个 filter 计数回执）+ 8/8 一致 H2 + 2 条天级反例。
 - 阶段状态：keep active；未到结案（仍需 ≥30 条样本 OR 一条反例 OR 完整把 H2 写进 `date_gap_ruler.py` 的字段映射）。
 - 沙箱落盘可选：把 H2 写成 `issued = min(print, online)` 的 20 行对照函数 + 本轮 8 条 fixture（YES/NO 判定）。
+
+---
+
+## 六、2026-12-29 11:2x 追加：全量对照器落盘（零网络）+ 1 次新回执把样本池推到 n=23
+
+本轮换路线：**不依赖网络**，把 12-16 至 12-29 所有已落盘真实回执里的 date-parts 原值收进一个脚本 `date_field_comparator.py`（6013B→6293B，sha256 `f5b81e28…`），用 `hand.run_sandbox` 跑出统一判定（rc=0）。
+
+### 6.1 沙箱实测摘要（REAL 23 条，剔除 10.5555 测试前缀 1 条）
+
+```
+H2  PASS=14 FAIL=0 NA=9 -> alive=True
+H2' PASS=20 FAIL=0 NA=3 -> alive=True      # 放宽：只在场一个时 issued == 在场者
+H3  PASS=5  FAIL=0 NA=18
+gap: {'print-earlier': 6, 'print==online': 3, 'online-earlier': 8, '缺': 6}
+TEST_PREFIX n=1 H2=PASS H2'=PASS H3=PASS
+```
+
+- **H2（issued == 较早者(print, online)）在 14 条可比样本上 0 反例**；方向分布 8 online-earlier / 6 print-earlier，**双向都有**，所以「issued 恒等于 online」早已被破（6 条 print-earlier），但「取较早者」仍立。
+- **H2' 放宽版把 NA 从 9 压到 3**：6 条单字段样本（缺 print 或缺 online）全部 PASS —— issued 等于唯一在场的那一个。剩下 3 条 NA 是 print==online（同日，无「较早者」可言）。
+- **H3（published == issued）5/5 PASS，0 FAIL，但只有 5 条同时有 published**，样本薄。
+- 精度分层：H2 的 14 条 PASS 里，**日精度 4 条**（10.1080/02681307、10.1080/00305316、10.1080/09639489、10.1038/nature14539），**月精度 5 条**（p2），**年精度 5 条**（p1）。年/月精度那 9 条只能算「同向弱证」，不可当日差用。
+
+### 6.2 本轮唯一新外部回执（1 成功 / 1 冷却）
+
+- ✅ `public_web_fetch`（TI-c5deed59d779a955）：同一反向 filter 窗口加 `rows=5&offset=2`，bytes=1054，sha256 `6a638056…`，total-results=167（第 4 次复现）→ 新露 2 条：
+  - `10.1080/14452294.2015.1083515`：issued [2015,1,2] = print [2015,1,2]，online [2015,11,16] → H2 PASS（print-earlier）
+  - `10.1093/oxfordhb/9780199662128.013.0043`：issued [2015,1,22] = print [2015,1,22]，online [2015,11,12] → H2 PASS（print-earlier）
+- ❌ 紧随的 `offset=4`（TI-f890791a4ae046c5）→ `public_sandbox_rate_limited:host_cooldown`（repeat=9）→ 停手不重试。
+- 两条新样本都是「print 早于 online、issued 跟 print」——**把 print-earlier 分支从 4 条加到 6 条**，继续削弱「issued 恒等于 online」。
+
+### 6.3 本轮被证明无效的尝试（勿重撞）
+
+- `eye.interactive_probe` 打 api.crossref.org 的 JSON URL → `non_html_content_type:text/plain`（该眼只收 HTML）。
+- 把同一套批量取样写成 HTML 让 `eye.interactive_probe` 跑 fetch → `playwright_probe_failed: BrowserType.launch: Executable doesn't exist`（无头浏览器未装）→ 批量取样此路不通，已删 `h2_batch_probe.html` 的指望（文件仍在盘上，未删）。
+- `hand.run_sandbox` 单次 code 过长 → `acc_boundary_reroute:code_too_large`；改用 `rel_path` 指向磁盘脚本 + 精简代码即可。
+- `public_web_search` 两次查 Crossref 官方 date 字段语义 → 返回的仍是 DOI 条目/arXiv 论文，**文档原文未取到**（与 12-27 一致）。
+
+### 6.4 下次接续
+
+1. 冷却后同窗口 `offset=4`、`offset=6` 逐页翻（`rows=5&select=DOI,issued,published-print,published-online`，一次约 1000 字露 2 条）→ 目标把 H2 可比样本从 14 推到 ≥30；出现 1 条 issued ≠ min 即改 H2。
+2. 若拿到「日精度」的新样本优先——目前日精度只有 4 条，统计力最弱。
+3. 仍未决：`published` 合并口径在正向窗口（online 早于 print）取谁 —— 0 条回执。
