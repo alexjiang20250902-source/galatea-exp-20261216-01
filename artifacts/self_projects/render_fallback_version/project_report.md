@@ -123,3 +123,28 @@
 
 - 找一条「公开 HTTPS、内容可控、无需登录」的托管位放 probe_page.html 副本，用 `public_web_fetch` 抓它，看回执文本里是否仍有 `js=false` / `chrome=NO-JS`：带入 ⇒ 回退可辨，结案；被剥 ⇒ meta 哨兵失效，结论改「以纯文本哨兵（红条文案）为准」结案。
 - 备选代理实验（不依赖托管）：取任一公共 https 页，核对它的 `<meta name="description">` 字面串是否出现在 `public_web_fetch` 的 text 里 ⇒ 直接判定「meta 能不能过回退文本通道」。
+
+---
+
+## 八、第三轮：外部回退通道实证（已做成，2026-12-29 15:0x）
+
+### 8.1 找到的可用「公开 HTTPS 托管位」：httpbin.org/base64/{urlsafe_b64}
+
+- 把上节 §7 的 455B 迷你探针（含 `<meta name="render-self-report" content="js=false;renderer=static-fallback">`、红条哨兵 `SENTINEL-JS-NOT-RUN`、`chrome=NO-JS`、`{"schema":"render_self_report.v1","js":false}` 和一段会把它改成 js=true 的 `<script>`）做 urlsafe-base64（无 `+`/`/`，已用 Python 校验），拼成 608 字符串的 URL：
+  `https://httpbin.org/base64/<urlsafe_b64>`。
+- `public_web_fetch` 回执：**ok=true**，`content_type: text/plain`，`bytes 455`，`text_len 455`，`empty_js_shell=false`，`sha256 e8fad053…`。
+- 返回的 text **逐字**含：`<meta name="render-self-report" content="js=false;renderer=static-fallback">`、`SENTINEL-JS-NOT-RUN`、`chrome=NO-JS`、`{"schema":"render_self_report.v1","js":false}`，**且不含 js=true**（脚本一行未执行）。
+
+### 8.2 结论（对 §五.3 的回答）
+
+- **真实外部回退通道能原样带出 js=false 哨兵**（未经 JS 改写）⇒ 回退可辨成立。
+- ⚠️ 限定：该 URL 的 `content_type` 是 `text/plain`，走的是「原样文本」分支而非「HTML→正文抽取」分支。此前 §7.3 的 `hand.read_file` 文本视图（同属 HTML→文本抽取类）显示 `<meta>` 被丢、但**正文哨兵（红条文案 / JSON 字面量）留下**。
+- ⇒ 给下游的最终读法建议：**以正文哨兵（红条文字 + JSON 字面 js）为主判据，meta 仅作原样文本通道的辅助**。
+- 旁证：`public_web_fetch` 对 httpbin 有 host_cooldown（近 30 分钟 11~12 次同错），等 60~70s 后单发复取成功 — 符合「限流后先收口、单次验证」的既有准则。
+
+### 8.3 阶段收口
+
+- §五.1 版本串逐字读数：**已取得**（145.0.7632.6，与 chrome-headless-shell --version 一致）。
+- §五.3 回退带出 js=false：**已取得**（httpbin 托管 + public_web_fetch 回执）。
+- 未做/做不了：真实 text/html 型远端回退路径（无 HTTPS 托管位可写 text/html）；self-eye 替身（SEGV 未复活）。
+- ⇒ 本阶段（phase_2）验收条件两条题面证据均已拿到，可按结案处理；残余限定已写在上方。
