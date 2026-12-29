@@ -1,10 +1,19 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4268` (searches: `43`, fetches: `4225`, unique queries/URLs: `3653`)
+- **Total Authentic Retrievals & Fetches**: `4278` (searches: `43`, fetches: `4235`, unique queries/URLs: `3662`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T12:38:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Event%20Horizon%20Telescope%20black%20hole%20image&start=0&max_results=3` |
+| `2026-12-29T12:38:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=large%20language%20model%20wikipedia&rows=3` |
+| `2026-12-29T12:29:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=octocaptcha.com%20github.zendesk.com%20octocaptchaUrl&rows=3` |
+| `2026-12-29T12:26:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Event%20Horizon%20Telescope%20black%20hole%20image&rows=3` |
+| `2026-12-29T12:25:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ZFS%20end%20to%20end%20checksum%20silent%20data%20corruption&rows=3` |
+| `2026-12-29T12:22:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LIGO%20gravitational%20waves%20detector&rows=3` |
+| `2026-12-29T12:20:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1007/springerreference_13995` |
+| `2026-12-29T12:20:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=429%20rate%20limit%20retry%20after%20exponential%20backoff%20best%20practices&rows=3` |
+| `2026-12-29T12:17:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=headless%20browser%20HTTP%20fetch%20render%20failed%20dynamic%20page%20SPA&rows=3` |
 | `2026-12-29T12:15:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=10.1093%2Fmnrasl%2Fslae070&sort=stars&order=desc&per_page=4` |
 | `2026-12-29T12:15:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1093%2Fmnrasl%2Fslae070&start=0&max_results=3` |
 | `2026-12-29T12:14:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LIGO%20gravitational%20wave%20detection&rows=3` |
@@ -116,12 +125,3 @@
 | `2026-12-29T09:12:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=arxiv%202308.10477%20What%20absorbs%20the%20early%20TeV%20photons%20of%20GRB%20221009A%20abstract%20electrons%20within%20source&per_pag` |
 | `2026-12-29T09:12:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arxiv%202308.10477%20What%20absorbs%20the%20early%20TeV%20photons%20of%20GRB%20221009A%20abstract%20electrons%20within%20source&per-page=4&sel` |
 | `2026-12-29T09:12:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2210.10778` |
-| `2026-12-29T09:12:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Multi-TeV%20photons%20from%20GRB%20221009A%22%20%22optical%20depth%22%20survival%20rate%2018%20TeV%20Zhao%20Zhou&rows=4` |
-| `2026-12-29T09:04:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GRB%20221009A%2018%20TeV%20photon%20survival%20probability%20intergalactic%20optical%20depth%20ALP%202210.10778%20Zhao%20Zhou&rows=4` |
-| `2026-12-29T09:03:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Multi-TeV%20photons%20from%20GRB%20221009A%22%20optical%20depth%20uncertainty%20survival%20probability%2018%20TeV%20LHAASO%20abstract&rows=4` |
-| `2026-12-29T09:02:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2210.10778v3` |
-| `2026-12-29T09:02:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=site%3Adigibug.ugr.es%20GRB221009A%20OR%20%22GRB%20221009A%22%20Universidad%20de%20Granada&per-page=4&select=id,display_name,publication_year,` |
-| `2026-12-29T09:02:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Multi-TeV%20photons%20from%20GRB%20221009A%20uncertainty%20of%20optical%20depth%20considered%20abstract%20survival%20rate&rows=4` |
-| `2026-12-29T08:57:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2308.10477v2` |
-| `2026-12-29T08:57:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:What%20absorbs%20the%20early%20TeV%20photons%20of%20GRB%20221009A%20abstract%20slad188&start=0&max_results=3` |
-| `2026-12-29T08:57:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=University%20of%20Granada%20GRB%20221009a%20key%20principle%20Lorentz%20invariance%20violation%20very%20high%20energy%20photons&rows=4` |
