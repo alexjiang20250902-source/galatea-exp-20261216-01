@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4413` (searches: `43`, fetches: `4370`, unique queries/URLs: `3769`)
+- **Total Authentic Retrievals & Fetches**: `4415` (searches: `43`, fetches: `4372`, unique queries/URLs: `3771`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T17:46:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2026090100/2026120100` |
+| `2026-12-29T17:43:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=token%20bucket%20%E6%AF%8F%E6%97%A5%E9%85%8D%E9%A2%9D%20%E9%87%8D%E7%BD%AE%E7%AD%96%E7%95%A5%20%E9%99%90%E6%B5%81%20%E6%81%A2%E5%A4%8D%E5%91%A8` |
 | `2026-12-29T17:33:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&language=zh` |
 | `2026-12-29T17:33:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/api/search/v1?query=quickstart&size=100` |
 | `2026-12-29T17:31:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&language=ja` |
@@ -123,5 +125,3 @@
 | `2026-12-29T12:20:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1007/springerreference_13995` |
 | `2026-12-29T12:20:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=429%20rate%20limit%20retry%20after%20exponential%20backoff%20best%20practices&rows=3` |
 | `2026-12-29T12:17:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=headless%20browser%20HTTP%20fetch%20render%20failed%20dynamic%20page%20SPA&rows=3` |
-| `2026-12-29T12:15:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=10.1093%2Fmnrasl%2Fslae070&sort=stars&order=desc&per_page=4` |
-| `2026-12-29T12:15:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1093%2Fmnrasl%2Fslae070&start=0&max_results=3` |
