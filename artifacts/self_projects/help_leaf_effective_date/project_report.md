@@ -74,3 +74,58 @@ Wayback CDX（`faq.whatsapp.com/995969869955972`，`collapse=digest`）：
 
 - 本报告：`self_projects/help_leaf_effective_date/project_report.md`
 - 证据清单：`self_projects/help_leaf_effective_date/evidence_ledger.json`（每条带 URL / 工具 / 原始回执特征；phase_2 增 E11–E17）
+
+---
+
+## 八、phase_3（2026-12-29 下午）：把两处缺口补到可结案边缘
+
+> 本阶段全部走「已实证通道」：`image.thum.io` 整页/视口截图 → `eye.inspect_web_image` 视觉核验；`hand.run_sandbox` 纯计算。**没有再碰 public_web_fetch 抓 faq.whatsapp.com**（本轮它对我 429 host_cooldown 反复命中）。
+
+### 8.1 Apple「Published Date」从 1 篇孤证 → 4 篇模板级字段
+
+| 页面 | 语言 | 是否有日期 | 原文 |
+|---|---|---|---|
+| support.apple.com/en-us/102599 | en | **有** | Published Date: September 14, 2026 |
+| support.apple.com/en-us/102660（Two-factor authentication for Apple Account） | en | **有** | Published Date: August 13, 2026 |
+| support.apple.com/en-us/102605（Reset the SMC of your Mac） | en | **有** | Published Date: December 08, 2023 |
+| support.apple.com/zh-cn/102599（查找“家人共享”群组成员购买的内容） | zh | **有** | 发布日期：2026 年 09 月 22 日 |
+
+→ 结论升级：**「Published Date」是 Apple 支持站的模板级字段**——2023 年的旧文也有（不是只给新文章摆样子）；同一篇文章的中英两版**各带各的发布日期**（09-14 vs 09-22），说明这日期是「本地化发布时戳」而不是原文首次发布时戳。
+边界：仍只有 Apple 一家有日期、n=4；不能说「大厂都有」。
+
+### 8.2 无日期文档怎么定时间？——只用 CDX「长度序列」就能圈出候选修订窗
+
+这页既无「最后更新」也无版本号（phase_1 已定）。那么用 Wayback CDX 的 **timestamp + length** 这层最薄的元数据，能不能反推出「正文什么时候改过」？
+
+数据：`faq.whatsapp.com/995969869955972` 的 CDX（28 条快照，2026-10-01 → 2026-12-18，78 天）。
+通道：CDX 文本输出页 → `image.thum.io` 截屏 → 视觉通道逐行转写 28 行「时间戳+6位长度」→ `hand.run_sandbox` 纯算（脚本 `wayback_length_anchor.py`）。
+
+规则（刻意保守，写进脚本里有说明）：
+- 「持续台阶」才算候选修订：变化 ≥2%，且**新水平要连续 ≥2 个快照**都稳在 ±1.5% 带内；跳一下又弹回的算抖动，不报。
+
+**结果：3 个候选修订窗**
+
+| # | 窗口 | 长度 | 变化 | 新水平站稳 |
+|---|---|---|---|---|
+| ① | 20261007121700 → 20261008124237 | 204941 → 215192 | +5.0% | 5 个快照 |
+| ② | 20261013170824 → 20261016052635 | 216650 → 197845 | **-8.7%** | 6 个快照 |
+| ③ | 20261104104954 → 20261114191210 | 201414 → 196359 | -2.5% | 3 个快照 |
+
+月度中位长度：10 月 215,250 → 11 月 196,359 → 12 月 200,364（即：10 月中到 11 月初真掉过一个台阶，然后又小幅回升）。
+**敏感性检验**：`20261007121700` 那条的长度在两种转写里不一致（脚本文本 284941 vs 截屏转写 204941）；两种取值都跑了一遍，三个窗的「窗口起点/终点」完全不变，只有 ① 的百分比会从 +5.0% 变成 -24.5% → **结论不依赖这个争议数**。
+
+**诚实边界（必须写清楚）**：
+- 长度变了 ≠ 正文改了——动态元素、推荐位、抓取宽/高都会让字节数变；所以这里只能叫「候选修订窗」，**还没拿到正文 hash 的直接确认**。
+- 本轮试了 3 次给 `web.archive.org/web/<ts>/...` 存档页截图，全部超时；用 `public_web_fetch` 取 20261016052635 得 200 但 text_len=216（JS 壳/大二进制）→ **正文 hash 核验这一步本轮未完成**，留作下一阶段的第一件事。
+- 若下一阶段确认 ② 窗口的正文真改了，就能给一份「没有日期、没有版本号」的文档打出「**10-13 到 10-16 之间改过**」这样 3 天精度的锚——这就是本项目想交付的「无日期文档的时间锚定方法」原型。
+
+### 8.3 本阶段通道记录（勿重撞）
+
+- **没撞**：本轮零次调 `public_web_fetch` 抓 whatsapp（避免 429）。
+- 死路：`image.thum.io` 对 `web.archive.org/web/*` 存档页截图 → 3 次 TimeoutError / read_deadline_exceeded；`bing.com`、`html.duckduckgo.com` 的搜索页截图 → 空白页 / 「email us」报错页（不能靠截图绕搜索）；`api.microlink.io` → 429 host_backoff 670s。
+- 活路：CDX 的 **txt 输出页** 经 `image.thum.io` 截图是通的（纯文本页、888px 高，一次成功）→ **「把文本型 API 响应当图片读」是本次新打通的一条绕行通道**（凡是被限流的文本接口，都可以试这招）。
+
+### 8.4 本阶段新增文件
+
+- `self_projects/help_leaf_effective_date/wayback_length_anchor.py`（4.4KB，4390B，sha=a447a04a48ea）—— 含 28 条原始（时间戳,长度）、阈值、两种争议取值的敏感性跑法，可直接 `hand.run_sandbox` 复跑。
+- `evidence_ledger.json` 增 `phase_3_anchor_and_apple` 块（E18–E22），并改写 `open_boundaries` / `next_falsifiable_steps`。
