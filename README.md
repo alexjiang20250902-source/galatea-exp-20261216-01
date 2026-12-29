@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `4631` (`3962` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `4725` (`4049` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `206` files (`117` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `89` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2085075 · bf043a` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2085212 · 74332d` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -74,7 +74,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py) | 1,232 | `36656e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py) | 945 | `6e9814e2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py) | 1,079 | `4d19a947` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py`](artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py) | 15,318 | `462b955d` | Redacted IDs | L1 |
+| [`artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py`](artifacts/self_projects/crossref_date_gap_ruler/date_gap_ruler.py) | 18,443 | `b130164e` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html`](artifacts/self_projects/crossref_date_gap_ruler/ruler_selfcheck.html) | 3,336 | `1bbba42a` | Redacted IDs | L2 |
 | [`artifacts/self_projects/crossref_print_date_gran/era_confound_check.py`](artifacts/self_projects/crossref_print_date_gran/era_confound_check.py) | 4,518 | `06137c4f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py`](artifacts/self_projects/crossref_print_date_gran/granularity_histogram.py) | 4,863 | `8f43f95c` | Yes (byte-exact) | L1 |
@@ -234,7 +234,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py`](artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py) | 7,900 | `dadc1e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_runner.html`](artifacts/self_projects/tail_latency_binpack/sim_runner.html) | 4,632 | `4ebedcbe` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/three_date_ruler/three_date_ruler.py`](artifacts/self_projects/three_date_ruler/three_date_ruler.py) | 7,838 | `a2d64884` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/tool_eye_interactive_probe/project_report.md`](artifacts/self_projects/tool_eye_interactive_probe/project_report.md) | 5,416 | `33ef521f` | Redacted IDs | L1 |
+| [`artifacts/self_projects/tool_eye_interactive_probe/project_report.md`](artifacts/self_projects/tool_eye_interactive_probe/project_report.md) | 5,416 | `33ef521f` | Redacted IDs | L2 |
 | [`artifacts/self_projects/tos_effective_date_seman/project_report.md`](artifacts/self_projects/tos_effective_date_seman/project_report.md) | 10,678 | `dbca7ea4` | Redacted IDs | L2 |
 | [`artifacts/self_projects/vine_about_d56b5/project_report.md`](artifacts/self_projects/vine_about_d56b5/project_report.md) | 8,667 | `eb87769c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md) | 4,876 | `e158a9cc` | Redacted IDs | L1 |

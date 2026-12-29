@@ -154,6 +154,50 @@ def pick_earliest(msg, ref, *names):
     return best
 
 
+def _plen(ymd):
+    """date-parts 内层长度=精度：3 日 / 2 月 / 1 年；None→0。"""
+    if ymd is None:
+        return 0
+    if ymd[2]:
+        return 3
+    if ymd[1]:
+        return 2
+    return 1
+
+
+def derive_issued(msg):
+    """H2 派生 issued（2026-12-30 补，来源 self_projects/crossref_date_fields_dec 定稿 n=40）：
+    issued == 较早者(published-print, published-online)，比较截到公共精度。
+    返回 (源字段名, ymd)；两者同在且公共精度下相等 → (None, None)（无「较早」可言）。
+    缺 print 或 online 时取唯一在场者（H2' 单在场）。
+    """
+    pp = to_ymd(msg.get("published-print")) if isinstance(msg, dict) else None
+    po = to_ymd(msg.get("published-online")) if isinstance(msg, dict) else None
+    if pp is None and po is None:
+        return None, None
+    if pp is None:
+        return "published-online", po
+    if po is None:
+        return "published-print", pp
+    m = min(_plen(pp), _plen(po))
+    a, b = pp[:m], po[:m]
+    if a == b:
+        return None, None
+    if a < b:
+        return "published-print", a
+    return "published-online", b
+
+
+def issued_agrees(msg):
+    """H2 判定：实际 issued 与 derive_issued 是否一致；任一缺失→None（不记 0）。"""
+    name, d = derive_issued(msg)
+    iss = to_ymd(msg.get("issued")) if isinstance(msg, dict) else None
+    if d is None or iss is None:
+        return None
+    m = min(_plen(iss), len(d))
+    return tuple(iss[:m]) == tuple(d[:m])
+
+
 def deposit_band(days):
     """刻度带（针对 created − 最早出版日）。负值单列「倒挂」。"""
     if days is None:
@@ -364,4 +408,25 @@ if __name__ == "__main__":
     assert re2["pub_field"] == "published-online" and re2["deposit_lag_days"] == -1
     assert re2["gap_flags"]["deposit_lag"] == "ok"
     print("pick_earliest selftest: PASS")
+
+    # 2026-12-30 补：H2 派生 issued（issued == 较早者(print, online)，比较截到公共精度）回归
+    print("-- H2 derive_issued selftest --")
+    assert derive_issued(r1) == ("published-online", (2015, 5, 27)) and issued_agrees(r1) is True
+    assert derive_issued(e1) == ("published-online", (2015, 5, 27)) and issued_agrees(e1) is False
+    assert derive_issued(e2) == ("published-online", (2015,)) and issued_agrees(e2) is None
+    h2_pe = {"issued": {"date-parts": [[2015, 1, 2]]},
+             "published-print": {"date-parts": [[2015, 1, 2]]},
+             "published-online": {"date-parts": [[2015, 12, 14]]}}
+    assert derive_issued(h2_pe) == ("published-print", (2015, 1, 2)) and issued_agrees(h2_pe) is True
+    h2_trunc = {"issued": {"date-parts": [[2015, 1, 19]]},
+                "published-print": {"date-parts": [[2015, 12]]},
+                "published-online": {"date-parts": [[2015, 1, 19]]}}
+    assert derive_issued(h2_trunc) == ("published-online", (2015, 1)) and issued_agrees(h2_trunc) is True
+    h2_single = {"issued": {"date-parts": [[2015]]}, "published-print": {"date-parts": [[2015]]}}
+    assert derive_issued(h2_single) == ("published-print", (2015, 0, 0)) and issued_agrees(h2_single) is True
+    h2_tie = {"issued": {"date-parts": [[2015]]}, "published-print": {"date-parts": [[2015]]},
+              "published-online": {"date-parts": [[2015, 12, 11]]}}
+    assert derive_issued(h2_tie) == (None, None) and issued_agrees(h2_tie) is None
+    assert derive_issued({}) == (None, None) and issued_agrees({}) is None
+    print("H2 derive_issued selftest: PASS (7 cases)")
 
