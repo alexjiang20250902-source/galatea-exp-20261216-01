@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>flow-api fetch probe</title>
+<style>body{font:13px/1.4 monospace;white-space:pre-wrap}</style></head>
+<body>
+<div id="out">running...</div>
+<script>
+const base = "https://reg.githubuniverse.com";
+const cands = [
+  base + "/flow/api/v1/session/list",
+  base + "/flow/api/v1/session/list?orgId=github",
+  base + "/flow/api/v1/session/list?orgId=github&eventId=universe26",
+  base + "/flow/api/v1/session/list?orgId=github&eventId=universe26&workflowId=attendee-portal",
+  base + "/flow/api/v1/session/list?organizationId=github&eventId=universe26&workflowId=attendee-portal",
+  base + "/flow/github/universe26/attendee-portal/page/sessioncatalog",
+  base + "/flow/api/v1/session/list?orgId=1783449560443001ldrh",
+];
+const out = document.getElementById("out");
+let lines = [];
+async function run(){
+  for (const u of cands){
+    try{
+      const r = await fetch(u, {credentials:"omit"});
+      const t = await r.text();
+      lines.push("OK "+r.status+" "+u+"\n   "+t.slice(0,200).replace(/\n/g," "));
+    }catch(e){
+      lines.push("ERR "+u+"  :: "+e.name+": "+e.message);
+    }
+    out.textContent = lines.join("\n");
+  }
+  document.title = "done:"+lines.length;
+}
+run();
+</script>
+</body></html>

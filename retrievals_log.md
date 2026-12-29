@@ -1,10 +1,46 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4480` (searches: `43`, fetches: `4437`, unique queries/URLs: `3826`)
+- **Total Authentic Retrievals & Fetches**: `4522` (searches: `43`, fetches: `4479`, unique queries/URLs: `3862`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T19:25:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22reg.githubuniverse.com%2Fflow%2Fapi%22&rows=4` |
+| `2026-12-29T19:25:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22reg.githubuniverse.com%2Fflow%2Fapi%22&start=0&max_results=3` |
+| `2026-12-29T19:21:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=interactive_probe%20HTTP%20400%20%E5%B8%B8%E8%A7%81%E5%8E%9F%E5%9B%A0&format=json&utf8=1&srlimit=3` |
+| `2026-12-29T19:21:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://urlscan.io/api/v1/search/?q=page.domain%3Areg.githubuniverse.com&size=20` |
+| `2026-12-29T19:20:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=github+universe+session+catalog&per_page=10` |
+| `2026-12-29T19:20:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=GitHub%20Universe%202025%20sessioncatalog%20rainfocus%20api%20endpoint%20github%20repo%20scraper&sort=stars&order=desc&per_page=6` |
+| `2026-12-29T19:20:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GitHub%20Universe%202025%20sessioncatalog%20rainfocus%20api%20endpoint%20github%20repo%20scraper&per-page=4&select=id,display_name,publication` |
+| `2026-12-29T19:20:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20universe%202026%20sessions%20list%20json%20repo&start=0&max_results=3` |
+| `2026-12-29T19:19:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22flow%2Fapi%2Fv1%2Fsession%22%20rainfocus%20attendee%20portal%20sessioncatalog%20example&rows=4` |
+| `2026-12-29T19:19:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=meta.wikimedia.org%20%22Fundraising%20Translation%20Hub%22%20languages&rows=4` |
+| `2026-12-29T19:19:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22Workflow%20was%20not%20defined%22%20%22flow%2Fapi%22%20rainfocus&sort=stars&order=desc&per_page=6` |
+| `2026-12-29T19:19:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Workflow%20was%20not%20defined%22%20%22flow%2Fapi%22%20rainfocus&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_i` |
+| `2026-12-29T19:18:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:RainFocus%20Flow%20API%20documentation%20session%20list%20endpoint%20eventId&start=0&max_results=3` |
+| `2026-12-29T19:17:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:githubuniverse%20universe26%20sessioncatalog%20tab.allsessions%20deliveryformat&start=0&max_results=3` |
+| `2026-12-29T19:17:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=proxy%20404%20web%20fetch%20URL%20path%20prefix%20error&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary` |
+| `2026-12-29T19:17:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/orgs/github` |
+| `2026-12-29T19:17:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20Universe%20session%20catalog%20JSON%20API%20endpoint%20schedule.json&start=0&max_results=3` |
+| `2026-12-29T19:15:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://reg.githubuniverse.com/flow/api/v1/session/list?orgId=github&eventCode=universe26&workflowId=attendee-portal` |
+| `2026-12-29T19:14:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=rainfocus%20api%20session%20list&hitsPerPage=20` |
+| `2026-12-29T19:12:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20Meta%20Fundraising%20Translation%20banner%20localization%20translatewiki&per-page=4&select=id,display_name,publication_year,doi,ab` |
+| `2026-12-29T19:12:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Meta%20Fundraising%20Translation%20banner%20localization%20translatewiki&start=0&max_results=3` |
+| `2026-12-29T19:11:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%A8%AA%E5%B9%85%20%E4%B8%AD%E6%96%87%E6%9C%AC%E5%9C%B0%E5%8C%96%20%E7%BF%BB%E8%` |
+| `2026-12-29T19:11:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%A8%AA%E5%B9%85%20%E4%B8%AD%E6%96%87%E6%9C%AC%E5` |
+| `2026-12-29T19:11:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20fundraising%20banner%20localization%20translation%20community%20meta&start=0&max_results=3` |
+| `2026-12-29T19:09:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://diff.wikimedia.org/2025/10/17/new-user-trends-on-wikipedia/` |
+| `2026-12-29T19:09:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22New%20User%20Trends%20on%20Wikipedia%22%20diff%202025%20update%20user%20traffic%20data&start=0&max_results=3` |
+| `2026-12-29T19:08:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikitech.wikimedia.org/wiki/Data_Platform/AQS/Devices_Analytics` |
+| `2026-12-29T19:06:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://diff.wikimedia.org/2025/10/17/new-user-trends-on-wikipedia/` |
+| `2026-12-29T19:03:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20pageviews%20decline%202026%20unique%20devices%20methodology%20change%20traffic%20drop&start=0&max_results=3` |
+| `2026-12-29T19:02:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Research:Unique_Devices` |
+| `2026-12-29T19:02:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikitech.wikimedia.org/wiki/Data_Platform/Data_Lake/Traffic/Unique_Devices` |
+| `2026-12-29T19:02:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20pageview%20API%20agent%20user%20spider%20automated%20classification%20change%20announcement&rows=4` |
+| `2026-12-29T19:01:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia%20pageviews%20drop%202026%20AI%20search%20referrals&rows=4` |
+| `2026-12-29T19:01:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20monthly%20pageviews%20decline%202026%20traffic%20drop%20readers&start=0&max_results=3` |
+| `2026-12-29T18:59:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20pageviews%20API%20user%20agent%20definition%20change%202026&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
+| `2026-12-29T18:59:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20pageviews%20decline%202026%20AI%20chatbots%20traffic%20drop&start=0&max_results=3` |
 | `2026-12-29T18:46:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/all-agents/monthly/2026080100/2026090100` |
 | `2026-12-29T18:45:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://reg.githubuniverse.com/robots.txt` |
 | `2026-12-29T18:44:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Adocs.%3C%E7%9B%AE%E6%A0%87%E5%9F%9F%3E%20r.jina.ai%20global_window_cap%20OR%20cache&rows=4` |
@@ -89,39 +125,3 @@
 | `2026-12-29T15:59:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1126/science.adg9328%22&resultType=core&format=json` |
 | `2026-12-29T15:59:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.1126/science.adg9328?select=id,title,publication_year,primary_location,abstract_inverted_index` |
 | `2026-12-29T15:58:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/science.adg9328?fields=title,abstract,venue,year` |
-| `2026-12-29T15:54:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llmstxt.org%20llms.txt%20file%20github%20repository%20Jeremy%20Howard&rows=4` |
-| `2026-12-29T15:54:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/2026/https://llmstxt.org/llms.txt` |
-| `2026-12-29T15:53:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=shared%20rate%20limit%20window%20token%20bucket%20per-window%20quota%20vs%20per-request&rows=3` |
-| `2026-12-29T15:50:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/rest/quickstart` |
-| `2026-12-29T15:49:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/integrations/concepts/about-building-integrations.md` |
-| `2026-12-29T15:45:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/pagelist/en/enterprise-cloud@latest` |
-| `2026-12-29T15:44:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/pagelist/versions` |
-| `2026-12-29T15:41:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://platform.claude.com/docs/llms-full.txt` |
-| `2026-12-29T15:40:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/integrations/concepts/about-building-integrations` |
-| `2026-12-29T15:39:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/llms.txt` |
-| `2026-12-29T15:38:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20standard%20documentation%20site%20markdown%20alternative%20for%20LLMs%20llmstxt.org&rows=4` |
-| `2026-12-29T15:36:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/pagelist/languages` |
-| `2026-12-29T15:36:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=tinyfish%20docs%20llms.txt%20markdown%20source%20documentation&rows=4` |
-| `2026-12-29T15:34:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=building%20integrations&version=free-pro-team@latest&language=en` |
-| `2026-12-29T15:32:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/pagelist/en/free-pro-team@latest` |
-| `2026-12-29T15:31:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/integrations/concepts/about-building-integrations` |
-| `2026-12-29T15:30:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/docs/main/README.md` |
-| `2026-12-29T15:30:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en` |
-| `2026-12-29T15:30:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22About%20building%20integrations%22%20GitHub%20Docs&rows=4` |
-| `2026-12-29T15:29:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=docs.github.com%20markdown%20version%20of%20page%20append%20.md&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index` |
-| `2026-12-29T15:29:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Docs%20llms.txt%20markdown%20alternate%20page&rows=4` |
-| `2026-12-29T15:05:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.tinyfish.ai/sitemap.xml` |
-| `2026-12-29T15:05:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/sciadv.adj2778?fields=abstract` |
-| `2026-12-29T15:04:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2310.08845` |
-| `2026-12-29T15:02:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/sciadv.adj2778?fields=title,abstract` |
-| `2026-12-29T15:01:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GRB%20221009A%20very%20high%20energy%20gamma%20rays%20LHAASO%20TeV%20arXiv&per-page=4&select=id,display_name,publication_year,doi,abstract_inv` |
-| `2026-12-29T15:00:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22highest-energy%20gamma-rays%20from%20gamma-ray%20bursts%22%20Science%20Advances%202023%20sciadv.adj2778%20abstract%20TeV&rows=4` |
-| `2026-12-29T15:00:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works/10.1126/sciadv.adj2778/transform` |
-| `2026-12-29T14:54:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=image%20fetch%20timeout%20causes%20retries&rows=3` |
-| `2026-12-29T14:47:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://httpbin.org/base64/PCFkb2N0eXBlIGh0bWw-PGh0bWw-PGhlYWQ-PG1ldGEgY2hhcnNldD0idXRmLTgiPjxtZXRhIG5hbWU9InJlbmRlci1zZWxmLXJlcG9ydCIgY29udGVudD0ianM9ZmFsc2U7cmVuZGVyZXI9c3RhdGljL` |
-| `2026-12-29T14:46:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://httpbin.org/base64/PGgxPmhpPzwvaDE-` |
-| `2026-12-29T14:43:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Chromium_(web_browser)` |
-| `2026-12-29T14:40:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%95%86%E5%93%81%E5%B8%AE%E5%8A%A9%E4%B8%AD%E5%BF%83%20%E7%94%9F%E6%95%88%E6%97%A5%E6%9C%9F%20%E6%A8%A1%E6%9D%BF%20%E6%AD%A3%E6%96%87%20%E9%A` |
-| `2026-12-29T14:34:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261016052635if_/https://faq.whatsapp.com/995969869955972` |
-| `2026-12-29T14:33:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261013170824if_/https://faq.whatsapp.com/995969869955972` |
-| `2026-12-29T14:32:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Very%20high-energy%20gamma-ray%20emission%20beyond%2010%20TeV%20from%20GRB%20221009A%22%20LHAASO%20photon%20energy%20TeV%20significance%20a` |
