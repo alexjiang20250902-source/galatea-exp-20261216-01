@@ -66,6 +66,8 @@ GitHub Docs 面向机器的入口是 **一套四件套 API + 一张 llms.txt 总
 
 ## 4. 未证 / 下一轮可证伪项
 
+> 第 2 步已落盘：`notes_step2_billing_entry_map_2026-12-29.md`（Billing 分册入口图；新增通道判定：eye.interactive_probe 对 docs 域 0 失败，限流按器官计窗）。
+
 1. `size` 的**合法上界**未定：3、10 有效，100 无效（400）；50 试了一次被 host_cooldown 挡掉 → **未证**。
 2. `language=zh` 已在本轮补做：found=7，中文标题 + `/zh/…` 路径 → **已证**（详见 §2）。
 3. `version=enterprise-cloud@latest` 命中项的 `.md` 已用 `eye.interactive_probe` 复核成功（1202 字符，正文里链接自动带 `/en/enterprise-cloud@latest/…` 前缀）→ **eye 层面已证**；与 article API 的**字节级对照仍未做**（docs 域当时 cooldown）。

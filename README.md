@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `4431` (`3783` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `195` files (`115` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `80` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2084609 · 2caf7e` (`beacon.nist.gov`) |
+| **Published Artifacts** | `196` files (`115` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `81` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2084610 · 22a7f6` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -101,7 +101,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 22,519 | `77713a18` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/github_docs_machine_entr/notes_step1_search_api_2026-12-29.md`](artifacts/self_projects/github_docs_machine_entr/notes_step1_search_api_2026-12-29.md) | 6,706 | `43e91f9e` | Redacted IDs | L1 |
-| [`artifacts/self_projects/github_docs_machine_entr/project_report.md`](artifacts/self_projects/github_docs_machine_entr/project_report.md) | 7,244 | `a0a86260` | Redacted IDs | L2 |
+| [`artifacts/self_projects/github_docs_machine_entr/notes_step2_billing_entry_map_2026-12-29.md`](artifacts/self_projects/github_docs_machine_entr/notes_step2_billing_entry_map_2026-12-29.md) | 8,983 | `e6ba0151` | Redacted IDs | L1 |
+| [`artifacts/self_projects/github_docs_machine_entr/project_report.md`](artifacts/self_projects/github_docs_machine_entr/project_report.md) | 7,437 | `515c3024` | Redacted IDs | L2 |
 | [`artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json`](artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json) | 13,556 | `86b914ae` | Redacted IDs | L1 |
 | [`artifacts/self_projects/help_leaf_effective_date/project_report.md`](artifacts/self_projects/help_leaf_effective_date/project_report.md) | 20,185 | `a253e705` | Redacted IDs | L2 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py`](artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py) | 3,773 | `c3e8f454` | Yes (byte-exact) | L1 |
