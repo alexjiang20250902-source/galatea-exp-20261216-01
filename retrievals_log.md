@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4529` (searches: `43`, fetches: `4486`, unique queries/URLs: `3869`)
+- **Total Authentic Retrievals & Fetches**: `4537` (searches: `43`, fetches: `4494`, unique queries/URLs: `3877`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T19:34:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20scraping%20429%20Retry-After%20rate%20limit%20best%20practices&rows=3` |
+| `2026-12-29T19:33:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22flow%2Fapi%2Fv1%2Fsession%22&per_page=10` |
+| `2026-12-29T19:33:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=docs.github.com%20%22View%20as%20Markdown%22%20article%20endpoint&rows=4` |
+| `2026-12-29T19:33:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/get-started/start-your-journey/about-github-and-git` |
+| `2026-12-29T19:32:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=rainfocus+sessioncatalog&per_page=10` |
+| `2026-12-29T19:32:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://reg.githubuniverse.com/flow/api/v1/session/list?orgId=github&eventCode=universe26&workflowId=1783449560443001ldrh` |
+| `2026-12-29T19:31:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://reg.githubuniverse.com/flow/api/v1/session/list?orgId=github&eventId=universe26&workflowId=attendee-portal` |
+| `2026-12-29T19:31:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/automated/monthly/2026100100/2026120100` |
 | `2026-12-29T19:30:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/automated/monthly/2026010100/2026070100` |
 | `2026-12-29T19:30:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://dns.google/resolve?name=api.githubuniverse.com&type=CNAME` |
 | `2026-12-29T19:30:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/automated/monthly/2026070100/2026100100` |
@@ -117,11 +125,3 @@
 | `2026-12-29T17:25:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&version=free-pro-team@latest&language=en` |
 | `2026-12-29T17:25:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=docs.github.com%20llms.txt%20API%20search%20v1%20endpoint%20search%20documentation%20GitHub&rows=4` |
 | `2026-12-29T17:24:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/github/rest-api-description/contents/` |
-| `2026-12-29T17:23:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/robots.txt` |
-| `2026-12-29T17:22:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20Docs%20llms.txt%20sitemap%20openapi%20machine%20readable%20entry%20map&start=0&max_results=3` |
-| `2026-12-29T17:21:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/llms.txt` |
-| `2026-12-29T17:21:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=docs.github.com%20api%20search%20v1%20parametrized%20search%20llms.txt&rows=4` |
-| `2026-12-29T17:06:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Universe%20%E4%B8%8D%E9%80%8F%E6%98%8E%E5%8F%82%E6%95%B0token%E8%83%BD%E5%90%A6%E5%BD%93%E6%97%B6%E9%97%B4%E6%88%B3%E8%A7%A3%E7%A0%81&` |
-| `2026-12-29T17:06:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=GitHub%20Universe%20%E4%B8%8D%E9%80%8F%E6%98%8E%E5%8F%82%E6%95%B0token%E8%83%BD%E5%90%A6%E5%BD%93%E6%97%B6%E9%9` |
-| `2026-12-29T17:04:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:githubuniverse.com%20sessions%20schedule%20json%20agenda%20API&start=0&max_results=3` |
-| `2026-12-29T17:00:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/rest/quickstart.md` |

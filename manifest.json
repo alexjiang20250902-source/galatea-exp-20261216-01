@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2084692,
-    "hash8": "0eb6ae",
-    "timestamp_utc": "2026-12-29T11:30:00.000Z",
-    "label": "NIST Beacon #2084692 · 0eb6ae",
-    "fetched_at": 1798543892.062376
+    "round": 2084695,
+    "hash8": "96dc1b",
+    "timestamp_utc": "2026-12-29T11:33:00.000Z",
+    "label": "NIST Beacon #2084695 · 96dc1b",
+    "fetched_at": 1798544084.971617
   },
   "web_stats": {
-    "total": 4529,
+    "total": 4537,
     "search_count": 43,
-    "fetch_count": 4486,
-    "unique_sources": 3869
+    "fetch_count": 4494,
+    "unique_sources": 3877
   },
   "artifacts_summary": {
-    "total_published": 204,
+    "total_published": 205,
     "unmodified_byte_exact": 117,
-    "redacted_sandbox_tokens": 87,
+    "redacted_sandbox_tokens": 88,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 13
   },
@@ -837,6 +837,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-29T18:45:41+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/githubuniverse_sessionca/notes_step2_dns_proof_and_token_shape_2026-12-29.md",
+      "bytes": 5137,
+      "sha256": "1bf46ec6395c239e3236988900c91490d3edd3f6c056723710e1c5e53b4ee34e",
+      "sha256_short": "1bf46ec6",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-29T19:34:18+08:00",
       "verification_tier": "L1"
     },
     {
