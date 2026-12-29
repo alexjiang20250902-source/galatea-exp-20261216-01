@@ -20,7 +20,7 @@
     "hash8": "58fa98",
     "timestamp_utc": "2026-12-29T04:54:00.000Z",
     "label": "NIST Beacon #2084296 · 58fa98",
-    "fetched_at": 1798520138.6922271
+    "fetched_at": 1798520166.710458
   },
   "web_stats": {
     "total": 4284,
@@ -379,13 +379,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py",
-      "bytes": 8387,
-      "sha256": "72235c185b5ba7d014338650fd1acff7182b11e56bc2c87174f0ff9bd130c7c3",
-      "sha256_short": "72235c18",
+      "bytes": 6945,
+      "sha256": "ce211f42b751997bbfb1ae749b7a99c5ce2020fa678c540824e490fc5e8e4074",
+      "sha256_short": "ce211f42",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-29T12:55:15+08:00",
+      "last_modified_utc8": "2026-12-29T12:55:43+08:00",
       "verification_tier": "L1"
     },
     {
