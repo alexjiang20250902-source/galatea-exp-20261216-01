@@ -1,10 +1,36 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4349` (searches: `43`, fetches: `4306`, unique queries/URLs: `3713`)
+- **Total Authentic Retrievals & Fetches**: `4378` (searches: `43`, fetches: `4335`, unique queries/URLs: `3739`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T15:50:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/rest/quickstart` |
+| `2026-12-29T15:49:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/integrations/concepts/about-building-integrations.md` |
+| `2026-12-29T15:45:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/pagelist/en/enterprise-cloud@latest` |
+| `2026-12-29T15:44:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/pagelist/versions` |
+| `2026-12-29T15:41:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://platform.claude.com/docs/llms-full.txt` |
+| `2026-12-29T15:40:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/integrations/concepts/about-building-integrations` |
+| `2026-12-29T15:39:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/llms.txt` |
+| `2026-12-29T15:38:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=llms.txt%20standard%20documentation%20site%20markdown%20alternative%20for%20LLMs%20llmstxt.org&rows=4` |
+| `2026-12-29T15:36:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/pagelist/languages` |
+| `2026-12-29T15:36:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=tinyfish%20docs%20llms.txt%20markdown%20source%20documentation&rows=4` |
+| `2026-12-29T15:34:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=building%20integrations&version=free-pro-team@latest&language=en` |
+| `2026-12-29T15:32:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/pagelist/en/free-pro-team@latest` |
+| `2026-12-29T15:31:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/integrations/concepts/about-building-integrations` |
+| `2026-12-29T15:30:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/docs/main/README.md` |
+| `2026-12-29T15:30:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en` |
+| `2026-12-29T15:30:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22About%20building%20integrations%22%20GitHub%20Docs&rows=4` |
+| `2026-12-29T15:29:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=docs.github.com%20markdown%20version%20of%20page%20append%20.md&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index` |
+| `2026-12-29T15:29:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Docs%20llms.txt%20markdown%20alternate%20page&rows=4` |
+| `2026-12-29T15:05:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.tinyfish.ai/sitemap.xml` |
+| `2026-12-29T15:05:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/sciadv.adj2778?fields=abstract` |
+| `2026-12-29T15:04:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2310.08845` |
+| `2026-12-29T15:02:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/sciadv.adj2778?fields=title,abstract` |
+| `2026-12-29T15:01:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GRB%20221009A%20very%20high%20energy%20gamma%20rays%20LHAASO%20TeV%20arXiv&per-page=4&select=id,display_name,publication_year,doi,abstract_inv` |
+| `2026-12-29T15:00:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22highest-energy%20gamma-rays%20from%20gamma-ray%20bursts%22%20Science%20Advances%202023%20sciadv.adj2778%20abstract%20TeV&rows=4` |
+| `2026-12-29T15:00:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works/10.1126/sciadv.adj2778/transform` |
+| `2026-12-29T14:54:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=image%20fetch%20timeout%20causes%20retries&rows=3` |
 | `2026-12-29T14:47:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://httpbin.org/base64/PCFkb2N0eXBlIGh0bWw-PGh0bWw-PGhlYWQ-PG1ldGEgY2hhcnNldD0idXRmLTgiPjxtZXRhIG5hbWU9InJlbmRlci1zZWxmLXJlcG9ydCIgY29udGVudD0ianM9ZmFsc2U7cmVuZGVyZXI9c3RhdGljL` |
 | `2026-12-29T14:46:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://httpbin.org/base64/PGgxPmhpPzwvaDE-` |
 | `2026-12-29T14:43:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Chromium_(web_browser)` |
@@ -99,29 +125,3 @@
 | `2026-12-29T11:44:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20scraping%20best%20practices%20robots.txt%20polite%20crawling&rows=3` |
 | `2026-12-29T11:44:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web_fetch%20host%20cooldown%20rate%20limit%20fallback%20search%20API&start=0&max_results=3` |
 | `2026-12-29T11:43:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Parental+Controls+on+WhatsApp%22+%22WhatsApp+Help+Center%22+updated+2026` |
-| `2026-12-29T11:43:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&limit=50` |
-| `2026-12-29T11:43:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=faq.whatsapp.com%2F995969869955972+parental+controls+updated` |
-| `2026-12-29T11:42:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261218031021/https://faq.whatsapp.com/995969869955972` |
-| `2026-12-29T11:42:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=faq.whatsapp.com/995969869955972` |
-| `2026-12-29T11:41:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=site%3Afaq.whatsapp.com+parental+controls&setmkt=en-US&cc=US` |
-| `2026-12-29T11:41:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22parental+controls+on+whatsapp%22` |
-| `2026-12-29T11:41:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://faq-whatsapp-com.translate.goog/search/?q=parental%20controls&_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en` |
-| `2026-12-29T11:40:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=parental%20controls%20whatsapp&rows=4` |
-| `2026-12-29T11:39:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=%22parental+controls+on+whatsapp%22&ensearch=1&setlang=en` |
-| `2026-12-29T11:38:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=help.whatsapp.com` |
-| `2026-12-29T11:37:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://faq.whatsapp.com/search/?q=parental%20controls` |
-| `2026-12-29T11:37:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22parental+controls+on+whatsapp%22+faq` |
-| `2026-12-29T11:37:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://searx.be/search?q=%22parental+controls+on+whatsapp%22+faq.whatsapp.com` |
-| `2026-12-29T11:37:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WhatsApp%20parental%20controls%20teenagers%20supervision%20launch&rows=4` |
-| `2026-12-29T11:36:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.whatsapp.com/faq` |
-| `2026-12-29T11:36:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://help.whatsapp.com/` |
-| `2026-12-29T11:35:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Parental+Controls+on+WhatsApp%22` |
-| `2026-12-29T11:35:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://faq.whatsapp.com/robots.txt` |
-| `2026-12-29T11:34:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://faq.whatsapp.com/sitemap.xml` |
-| `2026-12-29T11:33:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WhatsApp%20parental%20controls%20launch%20help%20center%20announcement&rows=4` |
-| `2026-12-29T11:33:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:WhatsApp%20help%20center%20parental%20controls%20teen%20account%20supervise&start=0&max_results=3` |
-| `2026-12-29T11:33:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://faq.whatsapp.com/general/security-and-privacy/parental-controls-on-whatsapp` |
-| `2026-12-29T11:31:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22faq.whatsapp.com%22%20parental%20controls%20WhatsApp%20help%20center&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
-| `2026-12-29T11:31:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://faq.whatsapp.com/` |
-| `2026-12-29T11:31:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:help%20center%20article%20%22last%20updated%22%20date%20displayed%20support%20page%20effective%20date&start=0&max_results=3` |
-| `2026-12-29T11:31:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WhatsApp%20Help%20Center%20%22Parental%20Controls%20on%20WhatsApp%22%20faq&rows=4` |

@@ -2,195 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 4349,
+    "total": 4378,
     "search_count": 43,
-    "fetch_count": 4306,
-    "unique_sources": 3713
+    "fetch_count": 4335,
+    "unique_sources": 3739
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-28T11:03:29Z",
-      "at_utc8": "2026-12-28T19:03:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arxiv%20API%20rate%20limit%203%20seconds%20single%20connection%20robots%20polite%20bulk%20download%20policy&start=0&max_results="
-    },
-    {
-      "at_utc": "2026-12-28T11:03:36Z",
-      "at_utc8": "2026-12-28T19:03:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%E5%A3%B3%E5%B7%A5%E5%85%B7%E5%90%8D%20CLI%20reference%20--help%20parameters%20usage%20example%20minimal%20verification%20script&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T11:10:07Z",
-      "at_utc8": "2026-12-28T19:10:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OpenAlex%20work%20API%20arXiv%20id%20open_access%20is_oa%20oa_url%20best_oa_location%20%E5%AD%97%E6%AE%B5%E8%AF%B4%E6%98%8E&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T11:17:17Z",
-      "at_utc8": "2026-12-28T19:17:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22crossline_ledger%22%20v0_12%20items%20path_sha32%20md5%20length%20schema&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T11:18:02Z",
-      "at_utc8": "2026-12-28T19:18:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22objective_target_not_found%22%20OR%20%22objective_checkpoint%22%20%22thr_%22%20error%20code%20deprecated%20target%20namespace"
-    },
-    {
-      "at_utc": "2026-12-28T11:19:05Z",
-      "at_utc8": "2026-12-28T19:19:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22objective_target_not_found%22%20objective_checkpoint%20effector%20fail-closed%20masked%20authorization%20error&start=0&max_re"
-    },
-    {
-      "at_utc": "2026-12-28T11:19:26Z",
-      "at_utc8": "2026-12-28T19:19:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22crossline_ledger%22%20sha32%20md5%20notes%20ledger%20v0_12&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T11:21:07Z",
-      "at_utc8": "2026-12-28T19:21:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:app.goal_tracker%20active%20goals%20task%20execution%20task%20ledger%20goal%20registry%20documentation&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T11:22:30Z",
-      "at_utc8": "2026-12-28T19:22:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=goal_tracker%20%E6%B4%BB%E8%B7%83%E7%9B%AE%E6%A0%87%20%E8%B4%A6%E6%9C%AC%20%E7%99%BB%E8%AE%B0%20%E8%AF%AD%E4%B9%89%20%E5%B7%A5%E5%85%B7%E5%A5%9"
-    },
-    {
-      "at_utc": "2026-12-28T11:30:05Z",
-      "at_utc8": "2026-12-28T19:30:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%20HTML%20full%20text%20availability%20policy%20license%20CC-BY%20submission%20date%20categories%20LaTeXML&start=0&max_resu"
-    },
-    {
-      "at_utc": "2026-12-28T11:42:10Z",
-      "at_utc8": "2026-12-28T19:42:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/html/1706.03762v5"
-    },
-    {
-      "at_utc": "2026-12-28T11:42:28Z",
-      "at_utc8": "2026-12-28T19:42:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22crossline_ledger%22%20%22path_sha32%22%20md5%20length%20filename%20convention%20artifact&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T11:43:36Z",
-      "at_utc8": "2026-12-28T19:43:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22crossline_ledger%22%20%22path_sha32%22%20%22md5%22%20%22length%22%20filename%20convention%20corpus&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T12:12:48Z",
-      "at_utc8": "2026-12-28T20:12:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI&start=0&max_results=1"
-    },
-    {
-      "at_utc": "2026-12-28T12:19:20Z",
-      "at_utc8": "2026-12-28T20:19:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arxiv%20%22%3Csample_shell_flagged_id%3E%22%20withdrawn%20OR%20%22no%20source%22%20OR%20%22full%20text%20not%20available%22&star"
-    },
-    {
-      "at_utc": "2026-12-28T12:21:55Z",
-      "at_utc8": "2026-12-28T20:21:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:goal%20progress%20verifiability%20acceptance%20criteria%20milestone%20evidence%20outcome%20vs%20output&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T12:22:45Z",
-      "at_utc8": "2026-12-28T20:22:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:effector%20receipt%20atomic%20write%20digest%20duration_ms%20goal%20progress%20verifiability%20step%20attribution%20convention&s"
-    },
-    {
-      "at_utc": "2026-12-28T12:23:39Z",
-      "at_utc8": "2026-12-28T20:23:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22TI-25ba2f65f348e035%22&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T12:23:48Z",
-      "at_utc8": "2026-12-28T20:23:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22TI-25ba2f65f348e035%22&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T12:30:36Z",
-      "at_utc8": "2026-12-28T20:30:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22TI-25ba2f65f348e035%22%20%E8%B7%A8%E7%BA%BF%E5%85%B1%E6%8C%AF%20%E7%9B%AE%E6%A0%87%E8%BF%9B%E5%BA%A6&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T12:31:21Z",
-      "at_utc8": "2026-12-28T20:31:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Linux%20loadavg%20not%20decaying%20isolated%20core%20nohz_full%20tickless%20idle%20load%20average%20per-core%20contribution%20st"
-    },
-    {
-      "at_utc": "2026-12-28T12:32:03Z",
-      "at_utc8": "2026-12-28T20:32:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22%E7%9B%AE%E6%A0%87%E8%BF%9B%E5%BA%A6%E5%8F%AF%E9%AA%8C%E8%AF%81%E6%80%A7%22%20%E9%87%8C%E7%A8%8B%E7%A2%91%20%E9%AA%8C%E6%94%B6%E5%87%86%E5%8"
-    },
-    {
-      "at_utc": "2026-12-28T12:34:13Z",
-      "at_utc8": "2026-12-28T20:34:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Mann-Kendall%20trend%20test%20minimum%20sample%20size%20significance%20n%3D9%20critical%20value%20monotone%208%20of%209%20points"
-    },
-    {
-      "at_utc": "2026-12-28T12:35:12Z",
-      "at_utc8": "2026-12-28T20:35:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Hebrew%20University%20Primo%20collectionDiscovery%20digital%20collections%20manuscripts&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T12:40:02Z",
-      "at_utc8": "2026-12-28T20:40:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Hebrew%20University%20theses%20repository%20open%20access%20scope&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T13:27:25Z",
-      "at_utc8": "2026-12-28T21:27:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22crossline_ledger%22%20items%20path_bytes%20sha32%20baseline&start=0&max_results=3"
-    },
     {
       "at_utc": "2026-12-28T13:28:12Z",
       "at_utc8": "2026-12-28T21:28:12+08:00",
@@ -1758,6 +1576,188 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://httpbin.org/base64/PCFkb2N0eXBlIGh0bWw-PGh0bWw-PGhlYWQ-PG1ldGEgY2hhcnNldD0idXRmLTgiPjxtZXRhIG5hbWU9InJlbmRlci1zZWxmLXJlcG9ydCIgY29udGVudD0ianM9ZmFsc2U7cmVuZGVyZXI9c3RhdGljL"
+    },
+    {
+      "at_utc": "2026-12-29T06:54:08Z",
+      "at_utc8": "2026-12-29T14:54:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=image%20fetch%20timeout%20causes%20retries&rows=3"
+    },
+    {
+      "at_utc": "2026-12-29T07:00:06Z",
+      "at_utc8": "2026-12-29T15:00:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/v1/works/10.1126/sciadv.adj2778/transform"
+    },
+    {
+      "at_utc": "2026-12-29T07:00:48Z",
+      "at_utc8": "2026-12-29T15:00:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22highest-energy%20gamma-rays%20from%20gamma-ray%20bursts%22%20Science%20Advances%202023%20sciadv.adj2778%20abstract%20TeV&rows=4"
+    },
+    {
+      "at_utc": "2026-12-29T07:01:02Z",
+      "at_utc8": "2026-12-29T15:01:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=GRB%20221009A%20very%20high%20energy%20gamma%20rays%20LHAASO%20TeV%20arXiv&per-page=4&select=id,display_name,publication_year,doi,abstract_inv"
+    },
+    {
+      "at_utc": "2026-12-29T07:02:21Z",
+      "at_utc8": "2026-12-29T15:02:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/sciadv.adj2778?fields=title,abstract"
+    },
+    {
+      "at_utc": "2026-12-29T07:04:12Z",
+      "at_utc8": "2026-12-29T15:04:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arxiv.org/abs/2310.08845"
+    },
+    {
+      "at_utc": "2026-12-29T07:05:01Z",
+      "at_utc8": "2026-12-29T15:05:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/sciadv.adj2778?fields=abstract"
+    },
+    {
+      "at_utc": "2026-12-29T07:05:23Z",
+      "at_utc8": "2026-12-29T15:05:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.tinyfish.ai/sitemap.xml"
+    },
+    {
+      "at_utc": "2026-12-29T07:29:30Z",
+      "at_utc8": "2026-12-29T15:29:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Docs%20llms.txt%20markdown%20alternate%20page&rows=4"
+    },
+    {
+      "at_utc": "2026-12-29T07:29:31Z",
+      "at_utc8": "2026-12-29T15:29:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=docs.github.com%20markdown%20version%20of%20page%20append%20.md&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index"
+    },
+    {
+      "at_utc": "2026-12-29T07:30:01Z",
+      "at_utc8": "2026-12-29T15:30:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22About%20building%20integrations%22%20GitHub%20Docs&rows=4"
+    },
+    {
+      "at_utc": "2026-12-29T07:30:10Z",
+      "at_utc8": "2026-12-29T15:30:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/en"
+    },
+    {
+      "at_utc": "2026-12-29T07:30:25Z",
+      "at_utc8": "2026-12-29T15:30:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/github/docs/main/README.md"
+    },
+    {
+      "at_utc": "2026-12-29T07:31:07Z",
+      "at_utc8": "2026-12-29T15:31:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/api/article/body?pathname=/en/integrations/concepts/about-building-integrations"
+    },
+    {
+      "at_utc": "2026-12-29T07:32:02Z",
+      "at_utc8": "2026-12-29T15:32:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/api/pagelist/en/free-pro-team@latest"
+    },
+    {
+      "at_utc": "2026-12-29T07:34:51Z",
+      "at_utc8": "2026-12-29T15:34:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/api/search/v1?query=building%20integrations&version=free-pro-team@latest&language=en"
+    },
+    {
+      "at_utc": "2026-12-29T07:36:11Z",
+      "at_utc8": "2026-12-29T15:36:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=tinyfish%20docs%20llms.txt%20markdown%20source%20documentation&rows=4"
+    },
+    {
+      "at_utc": "2026-12-29T07:36:12Z",
+      "at_utc8": "2026-12-29T15:36:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/api/pagelist/languages"
+    },
+    {
+      "at_utc": "2026-12-29T07:38:08Z",
+      "at_utc8": "2026-12-29T15:38:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=llms.txt%20standard%20documentation%20site%20markdown%20alternative%20for%20LLMs%20llmstxt.org&rows=4"
+    },
+    {
+      "at_utc": "2026-12-29T07:39:25Z",
+      "at_utc8": "2026-12-29T15:39:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/llms.txt"
+    },
+    {
+      "at_utc": "2026-12-29T07:40:03Z",
+      "at_utc8": "2026-12-29T15:40:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/en/integrations/concepts/about-building-integrations"
+    },
+    {
+      "at_utc": "2026-12-29T07:41:15Z",
+      "at_utc8": "2026-12-29T15:41:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://platform.claude.com/docs/llms-full.txt"
+    },
+    {
+      "at_utc": "2026-12-29T07:44:30Z",
+      "at_utc8": "2026-12-29T15:44:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/api/pagelist/versions"
+    },
+    {
+      "at_utc": "2026-12-29T07:45:57Z",
+      "at_utc8": "2026-12-29T15:45:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/api/pagelist/en/enterprise-cloud@latest"
+    },
+    {
+      "at_utc": "2026-12-29T07:49:24Z",
+      "at_utc8": "2026-12-29T15:49:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/en/integrations/concepts/about-building-integrations.md"
+    },
+    {
+      "at_utc": "2026-12-29T07:50:21Z",
+      "at_utc8": "2026-12-29T15:50:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/api/article/body?pathname=/en/rest/quickstart"
     }
   ]
 }
