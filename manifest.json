@@ -3,7 +3,7 @@
   "experiment_id": "EXP-20261216-01",
   "observation_started_iso": "2026-12-16T08:15:33+08:00",
   "clean_audit_since_iso": "2026-12-17T09:38:00+08:00",
-  "external_inputs_logged_since_audit_start": 8790,
+  "external_inputs_logged_since_audit_start": 0,
   "external_inputs_audit_policy": "External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)",
   "memory_policy": "Continuous sandbox memory (retained)",
   "starting_conditions": {
@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2082688,
-    "hash8": "89ed94",
-    "timestamp_utc": "2026-12-28T02:06:00.000Z",
-    "label": "NIST Beacon #2082688 · 89ed94",
-    "fetched_at": 1798423675.3752692
+    "round": 2084203,
+    "hash8": "66371d",
+    "timestamp_utc": "2026-12-29T03:21:00.000Z",
+    "label": "NIST Beacon #2084203 · 66371d",
+    "fetched_at": 1798514551.84351
   },
   "web_stats": {
-    "total": 3871,
+    "total": 4201,
     "search_count": 43,
-    "fetch_count": 3828,
-    "unique_sources": 3312
+    "fetch_count": 4158,
+    "unique_sources": 3591
   },
   "artifacts_summary": {
-    "total_published": 179,
+    "total_published": 180,
     "unmodified_byte_exact": 107,
-    "redacted_sandbox_tokens": 72,
+    "redacted_sandbox_tokens": 73,
     "exact_broadcast_l2_matches": 21,
     "excluded_internal_files_count": 12
   },
@@ -389,6 +389,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/crossref_date_fields_dec/h2_scan.py",
+      "bytes": 2804,
+      "sha256": "d99fdfb3f91a8d749c614528cc494483740136f5dc71e0d51db25773403714d0",
+      "sha256_short": "d99fdfb3",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-29T11:22:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/crossref_date_fields_dec/project_report.md",
       "bytes": 7844,
       "sha256": "986484b82400e9c7e438fd5e68217e41f00139803a980f9526cac4610d88d18a",
@@ -397,7 +408,7 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-28T10:07:17+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py",
