@@ -45,6 +45,12 @@
 | v2 | 加 `document.title` 自报 | 同上指标，截图 `…_1798523417468.png`（97930B） |
 | v3（现版 4898B） | 加 `meta#rsr-meta` 双哨兵 + `meta` 回写 | 同上指标，截图 `…_1798523438415.png`（97889B） |
 
+**v4（现版 5167B，sha c78e5219c03a）**：在页顶加一行 30px 大字 `#bigver`，静态字面 `chrome=NO-JS`，脚本跑后改为 `chrome=<chrome_version>`。`eye.interactive_probe(mode=interactive)` 回执 ok=true：`interactions_tried 1`、`dom_changed true`、`frame_diff_ratio 0.029`、`defects []`，截图 `visual_snapshots/probe_page_vision_1798523500187.png`（104097B）。
+→ 目的：把「版本号」做成**可被视觉逐字读出**的大字（上一版只有 13px 卡片小字）。
+- ⚠️ 本轮对 v4 截图连发 4 次 `eye.vlm_critique`，**全部 `ok=true` 但 `output=""`（空回执）**；`body.inspect_schema` 显示近 1h `eye.vlm_critique(process_or_host_sleep_orphaned ×5)`。
+  ⇒ 判定：**宿主的视觉描述通道此刻出空**，不是图的问题（v1/v3 同一张白名单 PNG 路径曾正常回 PASS）。**已停手，不再重发**。
+  ⇒ 因此「v4 大字版本号的逐字读数」**未取得**，留作下轮第一件事（判据见 §五.1）。
+
 `eye.vlm_critique` 对 v1、v3 两张截图各 1 次：**都 `[VERDICT: PASS]`**，`visual_defect_detected=false`，描述中明确读到「绿色状态条、三列浏览器/引擎/视口卡片、WebGL 渲染器卡片、自报按钮与计数、底部深色 JSON 框」= 与脚本层改后的 DOM 一致，而静态版是红条。
 ⇒ **「自报」两条通路都被真实眼睛读到：静态语「JS 未运行」，跑过 JS 说「真浏览器渲染」。**
 

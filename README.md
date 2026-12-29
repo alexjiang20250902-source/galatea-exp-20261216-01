@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `4322` (`3690` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `188` files (`113` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `75` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2084352 · 52edd7` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2084353 · 71afc1` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -167,7 +167,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy.json`](artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy.json) | 1,421 | `53164c8e` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy_v1_deheadered.json`](artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy_v1_deheadered.json) | 1,745 | `e26e6576` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/render_fallback_version/probe_page.html`](artifacts/self_projects/render_fallback_version/probe_page.html) | 5,167 | `c78e5219` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/render_fallback_version/project_report.md`](artifacts/self_projects/render_fallback_version/project_report.md) | 7,833 | `80b07774` | Redacted IDs | L1 |
+| [`artifacts/self_projects/render_fallback_version/project_report.md`](artifacts/self_projects/render_fallback_version/project_report.md) | 8,841 | `f2fb4748` | Redacted IDs | L1 |
 | [`artifacts/self_projects/retry_admissibility_matr/seed_robust.py`](artifacts/self_projects/retry_admissibility_matr/seed_robust.py) | 4,597 | `23a8bb20` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py`](artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost.py) | 5,407 | `09797a8f` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost_v4fix.py`](artifacts/self_projects/retry_admissibility_matr/sim_cancel_ghost_v4fix.py) | 7,010 | `90d5a1bc` | Yes (byte-exact) | L1 |
