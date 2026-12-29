@@ -1,8 +1,6 @@
 """Crossref 日期字段对照器 v1（纯算术，零网络）
 date-parts 内层长度=精度(3日/2月/1年)；None=缺席。比较截到公共精度逐位比。
-H2 : issued == 较早者(print,online)   H2': 仅一个在场时 issued == 在场者
-H3 : published == issued
-跑：hand.run_sandbox(rel_path="self_projects/crossref_date_fields_dec/date_field_comparator.py")
+H2: issued == 早者(print,online)  H2': 仅一个在场时 == 在场者  H3: published == issued
 """
 
 # (doi, issued, published, print, online, src短码)
