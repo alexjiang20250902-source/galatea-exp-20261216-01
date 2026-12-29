@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4278` (searches: `43`, fetches: `4235`, unique queries/URLs: `3662`)
+- **Total Authentic Retrievals & Fetches**: `4279` (searches: `43`, fetches: `4236`, unique queries/URLs: `3662`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T12:46:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/v1/works?filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=4&offs` |
 | `2026-12-29T12:38:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Event%20Horizon%20Telescope%20black%20hole%20image&start=0&max_results=3` |
 | `2026-12-29T12:38:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=large%20language%20model%20wikipedia&rows=3` |
 | `2026-12-29T12:29:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=octocaptcha.com%20github.zendesk.com%20octocaptchaUrl&rows=3` |
@@ -124,4 +125,3 @@
 | `2026-12-29T09:16:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20withdrawn%20paper%20%22no%20PDF%22%20%2F%20%22abstract%20only%22%20%2F%20%22source%20not%20available%22%20%E5%AE%98%E6%96%B9%E5%B8%AE%E` |
 | `2026-12-29T09:12:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=arxiv%202308.10477%20What%20absorbs%20the%20early%20TeV%20photons%20of%20GRB%20221009A%20abstract%20electrons%20within%20source&per_pag` |
 | `2026-12-29T09:12:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arxiv%202308.10477%20What%20absorbs%20the%20early%20TeV%20photons%20of%20GRB%20221009A%20abstract%20electrons%20within%20source&per-page=4&sel` |
-| `2026-12-29T09:12:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2210.10778` |
