@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4391` (searches: `43`, fetches: `4348`, unique queries/URLs: `3750`)
+- **Total Authentic Retrievals & Fetches**: `4394` (searches: `43`, fetches: `4351`, unique queries/URLs: `3753`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T17:06:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Universe%20%E4%B8%8D%E9%80%8F%E6%98%8E%E5%8F%82%E6%95%B0token%E8%83%BD%E5%90%A6%E5%BD%93%E6%97%B6%E9%97%B4%E6%88%B3%E8%A7%A3%E7%A0%81&` |
+| `2026-12-29T17:06:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=GitHub%20Universe%20%E4%B8%8D%E9%80%8F%E6%98%8E%E5%8F%82%E6%95%B0token%E8%83%BD%E5%90%A6%E5%BD%93%E6%97%B6%E9%9` |
+| `2026-12-29T17:04:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:githubuniverse.com%20sessions%20schedule%20json%20agenda%20API&start=0&max_results=3` |
 | `2026-12-29T17:00:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/rest/quickstart.md` |
 | `2026-12-29T17:00:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=A%20New%20Strategy%20for%20the%20Exploration%20of%20Venus%20VEXAG%20arXiv%202412.06830&rows=4` |
 | `2026-12-29T16:59:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2412.06830` |
@@ -122,6 +125,3 @@
 | `2026-12-29T11:53:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,length&limit=100` |
 | `2026-12-29T11:52:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261218031021oe_/https://faq.whatsapp.com/995969869955972` |
 | `2026-12-29T11:51:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Afaq.whatsapp.com+%22updated+on%22` |
-| `2026-12-29T11:51:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=json&collapse=digest&fl=timestamp,digest,length&limit=40` |
-| `2026-12-29T11:50:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F6780014865351544&meta=true` |
-| `2026-12-29T11:49:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972&screenshot=true&meta=false&fullPage=true` |

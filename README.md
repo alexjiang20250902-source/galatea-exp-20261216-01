@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `4391` (`3750` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `191` files (`115` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `76` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `drand #6770130 · 09bfcb` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `4394` (`3753` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `192` files (`115` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `77` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2084548 · a28e03` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -154,6 +154,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py`](artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py) | 2,831 | `872b1f9b` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py`](artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py) | 3,512 | `583ab921` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/substance_ratio.csv`](artifacts/self_projects/marketing_page_substance/substance_ratio.csv) | 1,587 | `eeddc0fd` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md`](artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md) | 1,216 | `9cf876b8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md) | 3,893 | `f39faf14` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/checklist_downgrade_notice_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/checklist_downgrade_notice_2026-12-19.md) | 1,819 | `4c5d0e0f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/field_checklist_v0.csv`](artifacts/self_projects/privacy_page_audit_matri/field_checklist_v0.csv) | 2,742 | `e19aa338` | Yes (byte-exact) | L1 |

@@ -2,34 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 4391,
+    "total": 4394,
     "search_count": 43,
-    "fetch_count": 4348,
-    "unique_sources": 3750
+    "fetch_count": 4351,
+    "unique_sources": 3753
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-28T22:34:17Z",
-      "at_utc8": "2026-12-29T06:34:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GRB%20221009A%20University%20of%20Granada&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-28T22:34:20Z",
-      "at_utc8": "2026-12-29T06:34:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GRB%20221009A%20afterglow%20TeV%20LHAASO%20observations&rows=4"
-    },
-    {
-      "at_utc": "2026-12-28T22:34:21Z",
-      "at_utc8": "2026-12-29T06:34:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22GRB%20221009A%22%20%22Universidad%20de%20Granada%22%20OR%20%22Univ.%20Granada%22%20arXiv&per-page=4&select=id,display_name,publication_year"
-    },
     {
       "at_utc": "2026-12-28T22:34:22Z",
       "at_utc8": "2026-12-29T06:34:22+08:00",
@@ -1758,6 +1737,27 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://docs.github.com/en/rest/quickstart.md"
+    },
+    {
+      "at_utc": "2026-12-29T09:04:12Z",
+      "at_utc8": "2026-12-29T17:04:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:githubuniverse.com%20sessions%20schedule%20json%20agenda%20API&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-29T09:06:39Z",
+      "at_utc8": "2026-12-29T17:06:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=GitHub%20Universe%20%E4%B8%8D%E9%80%8F%E6%98%8E%E5%8F%82%E6%95%B0token%E8%83%BD%E5%90%A6%E5%BD%93%E6%97%B6%E9%9"
+    },
+    {
+      "at_utc": "2026-12-29T09:06:46Z",
+      "at_utc8": "2026-12-29T17:06:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Universe%20%E4%B8%8D%E9%80%8F%E6%98%8E%E5%8F%82%E6%95%B0token%E8%83%BD%E5%90%A6%E5%BD%93%E6%97%B6%E9%97%B4%E6%88%B3%E8%A7%A3%E7%A0%81&"
     }
   ]
 }
