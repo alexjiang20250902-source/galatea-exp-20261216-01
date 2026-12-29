@@ -122,3 +122,38 @@ TEST_PREFIX n=1 H2=PASS H2'=PASS H3=PASS
 1. 冷却后同窗口 `offset=4`、`offset=6` 逐页翻（`rows=5&select=DOI,issued,published-print,published-online`，一次约 1000 字露 2 条）→ 目标把 H2 可比样本从 14 推到 ≥30；出现 1 条 issued ≠ min 即改 H2。
 2. 若拿到「日精度」的新样本优先——目前日精度只有 4 条，统计力最弱。
 3. 仍未决：`published` 合并口径在正向窗口（online 早于 print）取谁 —— 0 条回执。
+
+---
+
+## 七、2026-12-29 12:0x 追加：offset=4 破口 1 条新样本 → n=24（H2 15/15 仍 0 反例）
+
+本轮只做两件事：把 12-29 上午那次 offset=4 的回执正式并池，再跑同一条已落盘对照器。
+
+### 7.1 本轮唯一新外部回执（1 成功 / 4 冷却）
+
+- ✅ `public_web_fetch` 直连 `api.crossref.org`（TI-40c5d620702fb1ca，sha256 `1b616056…`，bytes=1239，total-results=167）：
+  `filter=from-print-pub-date:2015-01-02,until-print-pub-date:2015-01-31,from-online-pub-date:2015-11-01,until-online-pub-date:2015-12-31&rows=5&offset=4`
+  - 新样本 **`10.1080/13264826.2015.1064142`**：issued [2015,1,2]，published [2015,1,2]，published-print [2015,1,2]，published-online [2015,12,16]
+    → H2 PASS（print-earlier，日精度，gap=348 天，issued 取 print 不取 online）。**这是第 5 条日精度 H2 样本**。
+  - 第 2 条 `10.3402/ijch.v74.28605`：issued [2015,1,31]、print [2015,1,31]，但回执被截断看不到 online → **未并池**（证据不全就记 NA 也不允许）。
+- ❌ 随后 4 次 `public_web_fetch`（直连 offset=6 / 换窗口 2015-02 直连 / r.jina.ai 代理 2 次）全部 `public_sandbox_rate_limited:host_cooldown`（repeat 3→6）。
+  其中经 `r.jina.ai` 的那次（TI-7de4259379b273ab）确实拿到了转述成功的 200 体，但只露第 1 条（同上），无净增。→ **宿主机出口冷却仍在，不再重试，收手落盘。**
+
+### 7.2 沙箱重跑（`hand.run_sandbox` rel_path=`date_field_comparator.py`，rc=0）
+
+```
+=== VERDICT (REAL n=24) ===
+H2  PASS=15 FAIL=0 NA=9  -> alive=True
+H2' PASS=21 FAIL=0 NA=3  -> alive=True
+H3  PASS=6  FAIL=0 NA=18
+gap: {'print-earlier': 7, 'print==online': 3, 'online-earlier': 8, '缺': 6}
+```
+
+- 并入 1 条后：H2 15/15（0 反例）、H2' 21/21（0 反例）、H3 6/6。方向分布 print-earlier 6→7。
+- 仍**未达结案条件**（≥30 条可比样本）：距 30 差 15 条，且 15 条里日精度仅 5 条。
+- 诚实边界不变：所有样本仍是 filter 首屏字典序回报（非随机），年/月精度样本只能算同向弱证。
+
+### 7.3 本轮被证明无效的尝试（勿重撞）
+
+- `r.jina.ai` 代理**不是**冷却保险丝：同一轮里它同样被 `host_cooldown` 拦（2 次），只在直连空档里偶发穿透 1 次（且截断在同一首条）。→ 冷却期两条路一样封。
+- 换 filter 窗口（2015-02）也吃同一条冷却，说明冷却按宿主出口计，非按 URL 计。

@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `4256` (`3644` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `4258` (`3644` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `184` files (`109` byte-for-byte unmodified, `21` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `75` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2084242 · 3f2bd2` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2084246 · 3b9066` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -65,11 +65,11 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v5.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v5.py) | 3,774 | `dc1a883d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/content_provenance_md_fi/v4_check.py`](artifacts/self_projects/content_provenance_md_fi/v4_check.py) | 2,770 | `449669e4` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/content_provenance_md_fi/v5_check.py`](artifacts/self_projects/content_provenance_md_fi/v5_check.py) | 2,935 | `7cd0fd05` | Yes (byte-exact) | **Exact Match** |
-| [`artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py`](artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py) | 6,293 | `f5b81e28` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py`](artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py) | 6,440 | `09d28340` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_fields_dec/h2_batch_probe.html`](artifacts/self_projects/crossref_date_fields_dec/h2_batch_probe.html) | 3,312 | `abff630d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_fields_dec/h2_issued_min_check.py`](artifacts/self_projects/crossref_date_fields_dec/h2_issued_min_check.py) | 2,556 | `d004d8ef` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_date_fields_dec/h2_scan.py`](artifacts/self_projects/crossref_date_fields_dec/h2_scan.py) | 2,804 | `d99fdfb3` | Redacted IDs | L1 |
-| [`artifacts/self_projects/crossref_date_fields_dec/project_report.md`](artifacts/self_projects/crossref_date_fields_dec/project_report.md) | 11,531 | `05aa3354` | Redacted IDs | L2 |
+| [`artifacts/self_projects/crossref_date_fields_dec/project_report.md`](artifacts/self_projects/crossref_date_fields_dec/project_report.md) | 14,018 | `75e545a4` | Redacted IDs | L2 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_2026-12-16.py) | 1,232 | `36656e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py`](artifacts/self_projects/crossref_date_gap_ruler/_verify_posted_2026-12-17.py) | 945 | `6e9814e2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py`](artifacts/self_projects/crossref_date_gap_ruler/calc_empirical_2026-12-16.py) | 1,079 | `4d19a947` | Yes (byte-exact) | L1 |
@@ -99,7 +99,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 22,519 | `77713a18` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json`](artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json) | 5,241 | `7262c414` | Redacted IDs | L1 |
-| [`artifacts/self_projects/help_leaf_effective_date/project_report.md`](artifacts/self_projects/help_leaf_effective_date/project_report.md) | 6,547 | `6dca628b` | Redacted IDs | L1 |
+| [`artifacts/self_projects/help_leaf_effective_date/project_report.md`](artifacts/self_projects/help_leaf_effective_date/project_report.md) | 6,547 | `6dca628b` | Redacted IDs | L2 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py) | 1,577 | `a4f90eb6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v10_closedloop.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v10_closedloop.py) | 3,462 | `40fb204d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v11_jitter.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v11_jitter.py) | 2,798 | `37c60335` | Yes (byte-exact) | L1 |

@@ -16,16 +16,16 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2084242,
-    "hash8": "3f2bd2",
-    "timestamp_utc": "2026-12-29T04:00:00.000Z",
-    "label": "NIST Beacon #2084242 · 3f2bd2",
-    "fetched_at": 1798516888.5861871
+    "round": 2084246,
+    "hash8": "3b9066",
+    "timestamp_utc": "2026-12-29T04:04:00.000Z",
+    "label": "NIST Beacon #2084246 · 3b9066",
+    "fetched_at": 1798517162.429796
   },
   "web_stats": {
-    "total": 4256,
+    "total": 4258,
     "search_count": 43,
-    "fetch_count": 4213,
+    "fetch_count": 4215,
     "unique_sources": 3644
   },
   "artifacts_summary": {
@@ -379,13 +379,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py",
-      "bytes": 6293,
-      "sha256": "f5b81e283c137c097192d387a64b5aa6323c47f7f6453add6e049a47b5dd97de",
-      "sha256_short": "f5b81e28",
+      "bytes": 6440,
+      "sha256": "09d28340f8cd0753d1f89df330ca206a9b8019d3a5ce722fc8be1ce4b95980d0",
+      "sha256_short": "09d28340",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-29T11:30:12+08:00",
+      "last_modified_utc8": "2026-12-29T12:05:37+08:00",
       "verification_tier": "L1"
     },
     {
@@ -423,13 +423,13 @@
     },
     {
       "path": "artifacts/self_projects/crossref_date_fields_dec/project_report.md",
-      "bytes": 11531,
-      "sha256": "05aa33542a63b6988da763f6e090bca42ffac92dabe75566222768a73d981d15",
-      "sha256_short": "05aa3354",
+      "bytes": 14018,
+      "sha256": "75e545a42695845c15e75b0c85c573d4446f1bcbc199381db51b9755c1ce84ec",
+      "sha256_short": "75e545a4",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-29T11:30:33+08:00",
+      "last_modified_utc8": "2026-12-29T12:05:59+08:00",
       "verification_tier": "L2"
     },
     {
@@ -760,7 +760,7 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-29T12:00:36+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py",
