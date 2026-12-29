@@ -52,5 +52,5 @@ GitHub Docs 同时给了**两套等价的 Markdown 入口**——给 HTML 页追
 ## 5. 可证伪的下一步
 
 1. 对 `docs.github.com/llms.txt` 里是否声明 `/api/search/v1` 的参数（本轮那次请求撞在 host_cooldown 上，未证）→ 换窗口用 web_fetch 再试一次，确认 Search API 的入口与返回形态。
-2. 用 page list 里抽样 5 条路径各自跑 `.md` 与 article API，看是否 5/5 一致（本轮只做了 1 条正对照）。
+2. 用 page list 里抽样 5 条路径各自跑 `.md` 与 article API，看是否 5/5 一致（本轮做了 1 条全字节正对照 46791032… + 1 条半对照 /en/rest/quickstart 18631 B）；后续补的对照须在同窗口先 web_fetch 拿到 `.md` 全文再比 sha256。
 3. 对 docs.tinyfish.ai 这类只有 sitemap/llms 的站，试 `.md` 是否也成立（未证）。
