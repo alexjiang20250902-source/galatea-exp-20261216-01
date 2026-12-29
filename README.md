@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `4284` (`3662` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `4286` (`3662` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `184` files (`109` byte-for-byte unmodified, `21` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `75` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2084296 · 58fa98` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2084300 · 6a6a12` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -65,7 +65,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v5.py`](artifacts/self_projects/content_provenance_md_fi/provenance_layer_counter_v5.py) | 3,774 | `dc1a883d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/content_provenance_md_fi/v4_check.py`](artifacts/self_projects/content_provenance_md_fi/v4_check.py) | 2,770 | `449669e4` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/content_provenance_md_fi/v5_check.py`](artifacts/self_projects/content_provenance_md_fi/v5_check.py) | 2,935 | `7cd0fd05` | Yes (byte-exact) | **Exact Match** |
-| [`artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py`](artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py) | 6,945 | `ce211f42` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py`](artifacts/self_projects/crossref_date_fields_dec/date_field_comparator.py) | 7,125 | `7a39c435` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_fields_dec/h2_batch_probe.html`](artifacts/self_projects/crossref_date_fields_dec/h2_batch_probe.html) | 3,312 | `abff630d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/crossref_date_fields_dec/h2_issued_min_check.py`](artifacts/self_projects/crossref_date_fields_dec/h2_issued_min_check.py) | 2,556 | `d004d8ef` | Redacted IDs | L1 |
 | [`artifacts/self_projects/crossref_date_fields_dec/h2_scan.py`](artifacts/self_projects/crossref_date_fields_dec/h2_scan.py) | 2,804 | `d99fdfb3` | Redacted IDs | L1 |
