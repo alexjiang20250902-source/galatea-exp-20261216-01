@@ -1,10 +1,25 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4394` (searches: `43`, fetches: `4351`, unique queries/URLs: `3753`)
+- **Total Authentic Retrievals & Fetches**: `4412` (searches: `43`, fetches: `4369`, unique queries/URLs: `3768`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T17:33:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/api/search/v1?query=quickstart&size=100` |
+| `2026-12-29T17:31:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&language=ja` |
+| `2026-12-29T17:31:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/contributing/writing-for-github-docs/templates.md` |
+| `2026-12-29T17:30:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&version=enterprise-cloud@latest` |
+| `2026-12-29T17:29:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart` |
+| `2026-12-29T17:28:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/sitemap.xml` |
+| `2026-12-29T17:27:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/contributing/writing-for-github-docs/templates` |
+| `2026-12-29T17:27:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&page=2&size=3` |
+| `2026-12-29T17:25:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=quickstart&version=free-pro-team@latest&language=en` |
+| `2026-12-29T17:25:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=docs.github.com%20llms.txt%20API%20search%20v1%20endpoint%20search%20documentation%20GitHub&rows=4` |
+| `2026-12-29T17:24:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/github/rest-api-description/contents/` |
+| `2026-12-29T17:23:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/robots.txt` |
+| `2026-12-29T17:22:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20Docs%20llms.txt%20sitemap%20openapi%20machine%20readable%20entry%20map&start=0&max_results=3` |
+| `2026-12-29T17:21:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://docs.github.com/llms.txt` |
+| `2026-12-29T17:21:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=docs.github.com%20api%20search%20v1%20parametrized%20search%20llms.txt&rows=4` |
 | `2026-12-29T17:06:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Universe%20%E4%B8%8D%E9%80%8F%E6%98%8E%E5%8F%82%E6%95%B0token%E8%83%BD%E5%90%A6%E5%BD%93%E6%97%B6%E9%97%B4%E6%88%B3%E8%A7%A3%E7%A0%81&` |
 | `2026-12-29T17:06:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=GitHub%20Universe%20%E4%B8%8D%E9%80%8F%E6%98%8E%E5%8F%82%E6%95%B0token%E8%83%BD%E5%90%A6%E5%BD%93%E6%97%B6%E9%9` |
 | `2026-12-29T17:04:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:githubuniverse.com%20sessions%20schedule%20json%20agenda%20API&start=0&max_results=3` |
@@ -110,18 +125,3 @@
 | `2026-12-29T12:15:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=10.1093%2Fmnrasl%2Fslae070&sort=stars&order=desc&per_page=4` |
 | `2026-12-29T12:15:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1093%2Fmnrasl%2Fslae070&start=0&max_results=3` |
 | `2026-12-29T12:14:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=LIGO%20gravitational%20wave%20detection&rows=3` |
-| `2026-12-29T12:14:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Large%20language%20model&rows=3` |
-| `2026-12-29T12:14:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:site%3Asupport.microsoft.com%20family%20safety%20parental%20controls&start=0&max_results=3` |
-| `2026-12-29T12:13:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=support.microsoft.com%20family%20safety%20parental%20controls%20windows%20help%20page&per-page=4&select=id,display_name,publication_year,doi,a` |
-| `2026-12-29T12:11:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=WhatsApp%20changelog%20release%20notes%20new%20features%20date%20blog&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted` |
-| `2026-12-29T12:11:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:faq.whatsapp.com%20help%20center%20article%20privacy%20settings&start=0&max_results=3` |
-| `2026-12-29T12:11:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WhatsApp%20Help%20Center%20changelog%20release%20notes%20last%20updated%20date&rows=4` |
-| `2026-12-29T11:59:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,length,digest&collapse=digest&limit=100` |
-| `2026-12-29T11:57:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.dub.co/metatags?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972` |
-| `2026-12-29T11:56:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://urltomarkdown.herokuapp.com/?url=https%3A%2F%2Ffaq.whatsapp.com%2F995969869955972` |
-| `2026-12-29T11:55:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp&collapse=digest&limit=100` |
-| `2026-12-29T11:54:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Afaq.whatsapp.com+%22was+updated%22` |
-| `2026-12-29T11:54:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://faq.whatsapp.com/995969869955972` |
-| `2026-12-29T11:53:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,length&limit=100` |
-| `2026-12-29T11:52:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261218031021oe_/https://faq.whatsapp.com/995969869955972` |
-| `2026-12-29T11:51:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Afaq.whatsapp.com+%22updated+on%22` |
