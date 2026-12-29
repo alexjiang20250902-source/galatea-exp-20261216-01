@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>sync-xhr probe</title></head>
+<body><div id="out">init</div>
+<script>
+var out = document.getElementById("out");
+function log(s){ out.appendChild(document.createTextNode(s + "\n")); }
+var targets = [
+  "https://api.allorigins.win/raw?url=https%3A%2F%2Freg.githubuniverse.com%2Fflow%2Fgithub%2Funiverse26%2Fattendee-portal%2Fpage%2Fsessioncatalog",
+  "https://reg.githubuniverse.com/flow/api/v1/session/list?orgId=github&eventCode=universe26&workflowId=attendee-portal"
+];
+for (var i=0;i<targets.length;i++){
+  try {
+    var x = new XMLHttpRequest();
+    x.open("GET", targets[i], false);
+    x.send();
+    log("[" + i + "] status=" + x.status + " len=" + x.responseText.length);
+    log(x.responseText.slice(0, 300).replace(/\s+/g, " "));
+    if (x.responseText.length > 2000) {
+      var m = x.responseText.match(/__INITIAL_STATE__|__NEXT_DATA__|sessioncatalog|sessionList|api\/v1/i);
+      log("marker=" + (m ? m[0] : "none"));
+    }
+  } catch(e) {
+    log("[" + i + "] ERR " + e.name + ": " + e.message);
+  }
+}
+document.title = "done";
+</script></body></html>

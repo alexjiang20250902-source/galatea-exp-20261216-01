@@ -1,10 +1,17 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4522` (searches: `43`, fetches: `4479`, unique queries/URLs: `3862`)
+- **Total Authentic Retrievals & Fetches**: `4529` (searches: `43`, fetches: `4486`, unique queries/URLs: `3869`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T19:30:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/automated/monthly/2026010100/2026070100` |
+| `2026-12-29T19:30:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://dns.google/resolve?name=api.githubuniverse.com&type=CNAME` |
+| `2026-12-29T19:30:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/automated/monthly/2026070100/2026100100` |
+| `2026-12-29T19:29:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/automated/monthly/2025100100/2026040100` |
+| `2026-12-29T19:28:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org/api/rest_v1/metrics/pageviews/aggregate/zh.wikipedia/all-access/automated/monthly/2025070100/2026120100` |
+| `2026-12-29T19:28:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://dns.google/resolve?name=reg.githubuniverse.com&type=CNAME` |
+| `2026-12-29T19:27:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://reg.githubuniverse.com/flow/api/v1/workflow/list?orgId=github&eventCode=universe26` |
 | `2026-12-29T19:25:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22reg.githubuniverse.com%2Fflow%2Fapi%22&rows=4` |
 | `2026-12-29T19:25:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22reg.githubuniverse.com%2Fflow%2Fapi%22&start=0&max_results=3` |
 | `2026-12-29T19:21:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=interactive_probe%20HTTP%20400%20%E5%B8%B8%E8%A7%81%E5%8E%9F%E5%9B%A0&format=json&utf8=1&srlimit=3` |
@@ -118,10 +125,3 @@
 | `2026-12-29T17:06:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=GitHub%20Universe%20%E4%B8%8D%E9%80%8F%E6%98%8E%E5%8F%82%E6%95%B0token%E8%83%BD%E5%90%A6%E5%BD%93%E6%97%B6%E9%9` |
 | `2026-12-29T17:04:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:githubuniverse.com%20sessions%20schedule%20json%20agenda%20API&start=0&max_results=3` |
 | `2026-12-29T17:00:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/rest/quickstart.md` |
-| `2026-12-29T17:00:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=A%20New%20Strategy%20for%20the%20Exploration%20of%20Venus%20VEXAG%20arXiv%202412.06830&rows=4` |
-| `2026-12-29T16:59:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2412.06830` |
-| `2026-12-29T16:58:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=docs.github.com%20llms.txt%20article%20body%20api%20markdown&sort=stars&order=desc&per_page=5` |
-| `2026-12-29T16:58:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:llms.txt%20markdown%20alternate%20entry%20docs%20site%20.md%20suffix%20API&start=0&max_results=3` |
-| `2026-12-29T15:59:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1126/science.adg9328%22&resultType=core&format=json` |
-| `2026-12-29T15:59:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.1126/science.adg9328?select=id,title,publication_year,primary_location,abstract_inverted_index` |
-| `2026-12-29T15:58:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/science.adg9328?fields=title,abstract,venue,year` |
