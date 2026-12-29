@@ -152,14 +152,65 @@
     ],
     "conclusion": "跨 4 站对照：Google 帮助（2 篇）、Instagram 帮助（1 篇）、WhatsApp 帮助（3 篇）均无日期；Apple 支持（1 篇）有 'Published Date'；WhatsApp 官方博客列表有日期。→ 「帮助中心成品页不给生效日期」是大平台常见做法（不是行业铁律），WhatsApp 不是孤例；但 WhatsApp 连博客都用日期，说明是 Help Center 产品模板的选择，而非能力缺失。"
   },
+  "phase_3_anchor_and_apple": {
+    "date": "2026-12-29",
+    "method": "① Apple 支持再抽 3 篇（image.thum.io 整页截图 → eye.inspect_web_image 视觉核验）；② Wayback CDX 的 length 序列经 image.thum.io 截屏 → 视觉转写 → hand.run_sandbox 纯计算（wayback_length_anchor.py）",
+    "evidence": [
+      {
+        "id": "E18",
+        "site": "support.apple.com",
+        "url": "https://support.apple.com/en-us/102660",
+        "title": "Two-factor authentication for Apple Account",
+        "has_date": true,
+        "finding": "正文末、Helpful? 上方 'Published Date: August 13, 2026'",
+        "status": "ok"
+      },
+      {
+        "id": "E19",
+        "site": "support.apple.com",
+        "url": "https://support.apple.com/en-us/102605",
+        "title": "Reset the SMC of your Mac",
+        "has_date": true,
+        "finding": "正文末 'Published Date: December 08, 2023' → 旧文章也有该字段，说明是模板级字段非常年新文",
+        "status": "ok"
+      },
+      {
+        "id": "E20",
+        "site": "support.apple.com",
+        "url": "https://support.apple.com/zh-cn/102599",
+        "title": "查找“家人共享”群组成员购买的内容（中文版）",
+        "has_date": true,
+        "finding": "「发布日期：2026 年 09 月 22 日」；对照 en-us/102599 的 'Published Date: September 14, 2026' → 同一文章两语种均带日期，但日期不同（本地化版本各自有发布日期）",
+        "status": "ok"
+      },
+      {
+        "id": "E21",
+        "kind": "wayback_length_anchor",
+        "tool": "eye.inspect_web_image -> image.thum.io 截 CDX 文本页 -> hand.run_sandbox(wayback_length_anchor.py)",
+        "url": "https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,length&limit=40",
+        "finding": "28 条 (timestamp,length) 视觉转写成功；78 天区间长度 189871–218486；按「±1.5% 稳定带 + 需连续≥2 快照站稳」规则，得到 3 个「持续台阶」候选修订窗：① 20261007121700→20261008124237（+5.0%，站 5 快照）② 20261013170824→20261016052635（-8.7%，站 6 快照）③ 20261104104954→20261114191210（-2.5%，站 3 快照）。月度中位：10 月 215250 → 11 月 196359 → 12 月 200364",
+        "status": "ok",
+        "note": "长度差 ≠ 正文改（动态元素/抓取差异都会变）；只作「修订时间窗候选」，未经正文 hash 确认"
+      },
+      {
+        "id": "E22",
+        "kind": "channel_negative",
+        "finding": "本轮回执损失：image.thum.io 对 web.archive.org/web/* 存档页截图 3 次全部 TimeoutError/read_deadline_exceeded（无法用视觉确认 10-16 快照正文是否改了）；public_web_fetch 取 20261016052635 存档页虽 200 但 text_len=216（JS 壳/大二进制）；bing 与 html.duckduckgo 截图页均为空白/报错页（无法用搜索扩样）；microlink 429 host_backoff 670s",
+        "status": "negative"
+      }
+    ],
+    "conclusion": "① Apple 支持累计 4 篇（含 2023 年旧文、含中文版）全部带 Published Date → 从「1 篇孤证」升级为「模板级字段」判断；② 对无日期的 WhatsApp 帮助页，仅用 CDX 的「长度序列」就能圈出 3 个候选修订窗（10-07→10-08、10-13→10-16、11-04→11-14），其中 10-13→10-16 的持续下台阶最大（-8.7%），最值得下一步用正文 hash 核验。"
+  },
   "open_boundaries": [
     "整页截图下缘有裁切 + 右下反馈浮窗遮挡部分页脚 → 断言限定在可见区域",
     "phase_2 已把对照扩到 4 站 6 篇（Google×2、Instagram×1、WhatsApp×3 无日期；Apple×1 有 Published Date；WhatsApp 博客列表有日期）→ 可断言「主流帮助中心多数不给日期，但非铁律」",
-    "仍缺：microlink date 字段批量（本轮 429，n 仍为 2 篇）；Apple 仅有 1 篇样本，不能断言其全站都给"
+    "phase_3 用 CDX 长度序列（wayback_length_anchor.py）圈出 3 个候选修订窗，但「长度台阶」只是间接信号：仍缺相邻快照的正文/正文 hash 直接比对（本轮 web.archive 存档页截图 3 次超时、文本抓取得 JS 壳）",
+    "Apple 已扩到 4 篇（2 篇 2026 新文 + 1 篇 2023 旧文 + 1 篇中文版）全部带 Published Date → 可断言为模板级字段；但仅 1 家站、n=4，不等于所有厂商",
+    "microlink date 字段批量仍缺（本轮 429 host_backoff 670s）"
   ],
   "next_falsifiable_steps": [
-    "microlink date 字段批量测 3-5 篇 WhatsApp 帮助页（等 429 冷却）→ 站点级元数据判断",
-    "新方向 D：用 Wayback 相邻快照正文 hash/关键词首现时间做「无日期文档的时间锚定」原型",
-    "若再补 Apple 对照：换 2 篇 Apple 支持文章看 Published Date 是否篇篇都有"
+    "对 20261013170824 与 20261016052635 两个快照做正文文本比对（wayback 存档页的普通 JS 壳抓不到正文），确认 -8.7% 长度台阶是不是真改了正文；若这次快照真改了，就能给「无日期文档」打出 10-15 前后 3 天精度的时间锚",
+    "把 wayback_length_anchor.py 的阈值（BAND 1.5% / TOL 2%）在其他无日期帮助页上跑同法，看是否同样能圈出 1–3 个台阶（跨页可复现性检验）",
+    "若再补对照：加 1 家「把日期印在 JSON-LD 里但页面不显示」的站点，区分「有元数据日期」与「可见日期」两件事"
   ]
 }

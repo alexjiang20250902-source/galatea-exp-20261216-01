@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `4317` (searches: `43`, fetches: `4274`, unique queries/URLs: `3685`)
+- **Total Authentic Retrievals & Fetches**: `4319` (searches: `43`, fetches: `4276`, unique queries/URLs: `3687`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-29T13:35:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261013170824oe_/https://faq.whatsapp.com/995969869955972` |
+| `2026-12-29T13:34:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20261016052635/https://faq.whatsapp.com/995969869955972` |
 | `2026-12-29T13:30:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Asupport.apple.com%20en-us%20article&rows=4` |
 | `2026-12-29T13:30:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Apple%20Support%20%22Published%20Date%22%20help%20article&start=0&max_results=3` |
 | `2026-12-29T13:29:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=faq.whatsapp.com/995969869955972&output=txt&fl=timestamp,digest,length&collapse=digest&limit=40` |
@@ -123,5 +125,3 @@
 | `2026-12-29T10:12:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/api/rest_v1/page/summary/GRB_221009A` |
 | `2026-12-29T10:11:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.1126/science.adg9328` |
 | `2026-12-29T10:11:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://inspirehep.net/api/arxiv/2306.06372` |
-| `2026-12-29T10:11:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2306.06372` |
-| `2026-12-29T10:10:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22crossline%20ledger%22%20sha32%20path_bytes%20items%20%E6%A0%A1%E9%AA%8C%20%E5%91%BD%E5%90%8D%E7%BA%A6%E5%AE%` |
