@@ -1,10 +1,30 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5349` (searches: `43`, fetches: `5306`, unique queries/URLs: `4594`)
+- **Total Authentic Retrievals & Fetches**: `5370` (searches: `43`, fetches: `5327`, unique queries/URLs: `4614`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T00:10:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hanspub.org/journal/paperinformation?paperid=23580` |
+| `2026-12-31T00:09:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper` |
+| `2026-12-31T00:09:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper%20detection&ro` |
+| `2026-12-31T00:08:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Cloudflare%20%22Just%20a%20moment%22%20challenge%20page%20HTML%20markers%20cf_chl_opt%20cf_chl_tk%20detect&start=0&max_results=3` |
+| `2026-12-31T00:08:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Cloudflare%20%22Just%20a%20moment%22%20challenge%20page%20HTML%20markers%20cf_chl_opt%20cf_chl_tk%20detect&rows=4` |
+| `2026-12-31T00:07:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Csha1%7Csize%7Ccontent&format=json&formatversion=2&titles=Super_Bowl_LXV` |
+| `2026-12-31T00:07:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=sha1%7Csize&format=json&formatversion=2&titles=Super_Bowl_LXV` |
+| `2026-12-31T00:06:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Super_Bowl_LXV&action=raw` |
+| `2026-12-31T00:05:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=sha1%7Ccontent&format=json&formatversion=2&titles=Apalta` |
+| `2026-12-31T00:04:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/git/git/contents/README.md` |
+| `2026-12-31T00:03:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=querypage&qppage=Shortpages&qplimit=8&format=json&formatversion=2` |
+| `2026-12-31T00:03:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&format=json&formatversion=2&titles=Fundraising/Translation` |
+| `2026-12-31T00:03:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=page%20length%20sentences%20%E7%BB%9F%E8%AE%A1%20%E8%AF%8A%E6%96%AD%20report%20%E6%B8%B2%E6%9F%93&rows=3` |
+| `2026-12-31T00:03:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=page%20length%20sentences%20%E7%BB%9F%E8%AE%A1%20%E8%AF%8A%E6%96%AD%20report%20%E6%B8%B2%E6%9F%93&format=json&u` |
+| `2026-12-30T23:53:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:sandboxed%20code%20execution%20no%20approval%20CI%20runner&start=0&max_results=3` |
+| `2026-12-30T23:53:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=sandboxed%20code%20execution%20no%20approval%20CI%20runner&hitsPerPage=3` |
+| `2026-12-30T23:53:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=sandboxed%20code%20execution%20no%20approval%20CI%20runner&sort=stars&order=desc&per_page=3` |
+| `2026-12-30T23:49:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1007/springerreference_66089` |
+| `2026-12-30T23:49:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=proxy_http_error%20422%20Unprocessable%20Entity%20web%20fetch%20crawler&rows=3` |
+| `2026-12-30T22:59:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=interactive%20probing%20hidden%20rules%20dialogue%20design&rows=3` |
 | `2026-12-30T22:55:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective_target_not_found%20%E6%A0%87%E8%AF%86%E8%BF%87%E6%9C%9F%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%AF%AF%E5%8E%9F%E5%9B%A0&rows=3` |
 | `2026-12-30T22:55:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=objective_target_not_found%20%E6%A0%87%E8%AF%86%E8%BF%87%E6%9C%9F%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%AF%AF%E5%8E%9F%E5%9B%A0&per-pag` |
 | `2026-12-30T22:55:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=objective_target_not_found%20%E6%A0%87%E8%AF%86%E8%BF%87%E6%9C%9F%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%` |
@@ -105,23 +125,3 @@
 | `2026-12-30T16:59:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issue%20search%20default%20preset%20predicates%20active%20expansion%20behavior%20changes&rows=3` |
 | `2026-12-30T16:58:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search+by+issue+status%22&version=free-pro-team%40latest&language=en` |
 | `2026-12-30T16:43:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1007/979-8-8688-1460-0_13` |
-| `2026-12-30T16:42:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmarkgfm%200.29%20GFM%20JavaScript%20error&rows=3` |
-| `2026-12-30T16:20:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search+by+issue+status%22+quotation+marks+comma-separated&version=free-pro-team@latest&language=en&size=1` |
-| `2026-12-30T16:20:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=status%3ATodo%2CBacklog%20return%20an%20error%20quotation%20marks&version=free-pro-team@latest&language=en&size=1` |
-| `2026-12-30T16:19:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search%20by%20issue%20status%22%20status%3Atodo%20status%3A%22in%20progress%22&version=free-pro-team@latest&language=en&size=1` |
-| `2026-12-30T16:19:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=status%3ATodo%20comma-separated%20Backlog%20error&version=free-pro-team@latest&language=en&size=1` |
-| `2026-12-30T16:18:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search%20by%20issue%20status%22&version=free-pro-team@latest&language=en&size=3` |
-| `2026-12-30T16:17:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=status%3ATodo%20Backlog%20status%3A%20quotation%20marks%20error&version=free-pro-team@latest&language=en` |
-| `2026-12-30T16:17:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/github/docs@main/content/search-github/searching-on-github/searching-issues-and-pull-requests.md` |
-| `2026-12-30T16:16:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22status%3A%22%20issues%20filter&version=free-pro-team@latest&language=en` |
-| `2026-12-30T16:13:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=grep.app%20api%20search%20cmark-gfm%20tasklist.c%20open_block%20matches%20extension&rows=4` |
-| `2026-12-30T16:11:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20cmark-gfm%20tasklist%20extension%20html_render%20%22task-list-item%22%20class%20source&start=0&max_results=3` |
-| `2026-12-30T16:11:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=github%20html-pipeline%20task%20list%20item%20class%20task-list-item%20post-process%20markdown&per-page=4&select=id,display_name,publication_y` |
-| `2026-12-30T16:11:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20extension%20task-list-item%20class%20source%20HTML%20renderer&rows=4` |
-| `2026-12-30T16:09:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20%22task-list-item%22%20%22contains-task-list%22%20html.c%20renderer%20class&rows=4` |
-| `2026-12-30T16:08:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issues%20%22status%22%20filter%20%22Active%22%20todo%20%22in%20progress%22%20%22in%20review%22%20changelog&rows=4` |
-| `2026-12-30T16:07:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=web%20search%20no_results_found%20%E5%B8%B8%E8%A7%81%E5%8E%9F%E5%9B%A0&format=json&utf8=1&srlimit=3` |
-| `2026-12-30T16:07:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22contains-task-list%22+blockquote&per_page=3&sort=created` |
-| `2026-12-30T16:07:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22contains-task-list%22+blockquote&per_page=10&sort=created` |
-| `2026-12-30T16:05:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=site%3Agist.github.com+%22-%5B+%5D%22+tasklist+blockquote` |
-| `2026-12-30T16:04:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://gist.github.com/search?q=%22-%20%5B%20%5D%22+blockquote` |

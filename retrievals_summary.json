@@ -2,153 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5349,
+    "total": 5370,
     "search_count": 43,
-    "fetch_count": 5306,
-    "unique_sources": 4594
+    "fetch_count": 5327,
+    "unique_sources": 4614
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T05:19:01Z",
-      "at_utc8": "2026-12-30T13:19:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=rahanker%C3%A4yslaki%20863%2F2019&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T05:21:18Z",
-      "at_utc8": "2026-12-30T13:21:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.github.com/gfm/"
-    },
-    {
-      "at_utc": "2026-12-30T05:21:32Z",
-      "at_utc8": "2026-12-30T13:21:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/github/cmark-gfm/master/test/spec.txt"
-    },
-    {
-      "at_utc": "2026-12-30T05:23:14Z",
-      "at_utc8": "2026-12-30T13:23:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20"
-    },
-    {
-      "at_utc": "2026-12-30T05:23:58Z",
-      "at_utc8": "2026-12-30T13:23:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category:Wikimedia_chapters&cmlimit=100&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-30T05:24:42Z",
-      "at_utc8": "2026-12-30T13:24:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,parent,author_name,date,content"
-    },
-    {
-      "at_utc": "2026-12-30T05:25:24Z",
-      "at_utc8": "2026-12-30T13:25:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/github/cmark-gfm/master/test/extensions.txt"
-    },
-    {
-      "at_utc": "2026-12-30T05:25:27Z",
-      "at_utc8": "2026-12-30T13:25:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=github%20flavored%20markdown%20spec%20examples%20json%20test%20suite%20spec.json%20download&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T05:25:56Z",
-      "at_utc8": "2026-12-30T13:25:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/2014/02/08/rahankeruusta/?replytocom=16"
-    },
-    {
-      "at_utc": "2026-12-30T05:27:33Z",
-      "at_utc8": "2026-12-30T13:27:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,parent,author_name,date"
-    },
-    {
-      "at_utc": "2026-12-30T05:30:27Z",
-      "at_utc8": "2026-12-30T13:30:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Finlex%20kumottu%20laki%20vanha%20lainnumero%202014%20%C3%85n%C3%A4s%20wikimedia.fi&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T05:34:13Z",
-      "at_utc8": "2026-12-30T13:34:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,date,author_name,content&page=1"
-    },
-    {
-      "at_utc": "2026-12-30T05:35:41Z",
-      "at_utc8": "2026-12-30T13:35:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=1&page=1&order=asc&orderby=date&_fields=id,date,author_name,content"
-    },
-    {
-      "at_utc": "2026-12-30T05:38:26Z",
-      "at_utc8": "2026-12-30T13:38:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,date,author_name,parent"
-    },
-    {
-      "at_utc": "2026-12-30T05:40:24Z",
-      "at_utc8": "2026-12-30T13:40:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,date,author_name"
-    },
-    {
-      "at_utc": "2026-12-30T05:41:34Z",
-      "at_utc8": "2026-12-30T13:41:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute/2006/255/fin@"
-    },
-    {
-      "at_utc": "2026-12-30T05:47:24Z",
-      "at_utc8": "2026-12-30T13:47:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id"
-    },
-    {
-      "at_utc": "2026-12-30T05:48:15Z",
-      "at_utc8": "2026-12-30T13:48:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments/16?_fields=date,author_name,content"
-    },
-    {
-      "at_utc": "2026-12-30T05:51:06Z",
-      "at_utc8": "2026-12-30T13:51:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.finlex.fi/fi/lainsaadanto/2006/255"
-    },
-    {
-      "at_utc": "2026-12-30T05:53:23Z",
-      "at_utc8": "2026-12-30T13:53:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=GitHub%20Flavored%20Markdown%20spec%20block%20structure%20fenced%20code%20block%20parsing&per-page=4&select=id,display_name,publication_year,d"
-    },
     {
       "at_utc": "2026-12-30T05:53:24Z",
       "at_utc8": "2026-12-30T13:53:24+08:00",
@@ -1758,6 +1618,146 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=objective_target_not_found%20%E6%A0%87%E8%AF%86%E8%BF%87%E6%9C%9F%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%AF%AF%E5%8E%9F%E5%9B%A0&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T14:59:34Z",
+      "at_utc8": "2026-12-30T22:59:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=interactive%20probing%20hidden%20rules%20dialogue%20design&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T15:49:40Z",
+      "at_utc8": "2026-12-30T23:49:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=proxy_http_error%20422%20Unprocessable%20Entity%20web%20fetch%20crawler&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T15:49:50Z",
+      "at_utc8": "2026-12-30T23:49:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://doi.org/10.1007/springerreference_66089"
+    },
+    {
+      "at_utc": "2026-12-30T15:53:18Z",
+      "at_utc8": "2026-12-30T23:53:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=sandboxed%20code%20execution%20no%20approval%20CI%20runner&sort=stars&order=desc&per_page=3"
+    },
+    {
+      "at_utc": "2026-12-30T15:53:19Z",
+      "at_utc8": "2026-12-30T23:53:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/search?query=sandboxed%20code%20execution%20no%20approval%20CI%20runner&hitsPerPage=3"
+    },
+    {
+      "at_utc": "2026-12-30T15:53:20Z",
+      "at_utc8": "2026-12-30T23:53:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:sandboxed%20code%20execution%20no%20approval%20CI%20runner&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T16:03:06Z",
+      "at_utc8": "2026-12-31T00:03:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=page%20length%20sentences%20%E7%BB%9F%E8%AE%A1%20%E8%AF%8A%E6%96%AD%20report%20%E6%B8%B2%E6%9F%93&format=json&u"
+    },
+    {
+      "at_utc": "2026-12-30T16:03:08Z",
+      "at_utc8": "2026-12-31T00:03:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=page%20length%20sentences%20%E7%BB%9F%E8%AE%A1%20%E8%AF%8A%E6%96%AD%20report%20%E6%B8%B2%E6%9F%93&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T16:03:31Z",
+      "at_utc8": "2026-12-31T00:03:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&format=json&formatversion=2&titles=Fundraising/Translation"
+    },
+    {
+      "at_utc": "2026-12-30T16:03:58Z",
+      "at_utc8": "2026-12-31T00:03:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=querypage&qppage=Shortpages&qplimit=8&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T16:04:09Z",
+      "at_utc8": "2026-12-31T00:04:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/git/git/contents/README.md"
+    },
+    {
+      "at_utc": "2026-12-30T16:05:13Z",
+      "at_utc8": "2026-12-31T00:05:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=sha1%7Ccontent&format=json&formatversion=2&titles=Apalta"
+    },
+    {
+      "at_utc": "2026-12-30T16:06:09Z",
+      "at_utc8": "2026-12-31T00:06:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/index.php?title=Super_Bowl_LXV&action=raw"
+    },
+    {
+      "at_utc": "2026-12-30T16:07:06Z",
+      "at_utc8": "2026-12-31T00:07:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=sha1%7Csize&format=json&formatversion=2&titles=Super_Bowl_LXV"
+    },
+    {
+      "at_utc": "2026-12-30T16:07:48Z",
+      "at_utc8": "2026-12-31T00:07:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Csha1%7Csize%7Ccontent&format=json&formatversion=2&titles=Super_Bowl_LXV"
+    },
+    {
+      "at_utc": "2026-12-30T16:08:09Z",
+      "at_utc8": "2026-12-31T00:08:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Cloudflare%20%22Just%20a%20moment%22%20challenge%20page%20HTML%20markers%20cf_chl_opt%20cf_chl_tk%20detect&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T16:08:11Z",
+      "at_utc8": "2026-12-31T00:08:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Cloudflare%20%22Just%20a%20moment%22%20challenge%20page%20HTML%20markers%20cf_chl_opt%20cf_chl_tk%20detect&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T16:09:02Z",
+      "at_utc8": "2026-12-31T00:09:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper%20detection&ro"
+    },
+    {
+      "at_utc": "2026-12-30T16:09:03Z",
+      "at_utc8": "2026-12-31T00:09:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper"
+    },
+    {
+      "at_utc": "2026-12-30T16:10:29Z",
+      "at_utc8": "2026-12-31T00:10:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.hanspub.org/journal/paperinformation?paperid=23580"
     }
   ]
 }

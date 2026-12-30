@@ -1,0 +1,16 @@
+{
+  "captured_at_local": "2026-12-31 00:10 Asia/Shanghai",
+  "channel": "public_web_fetch",
+  "intent_id": "TI-9596ba8436828010",
+  "url": "https://www.hanspub.org/journal/paperinformation?paperid=23580",
+  "final_url": "https://www.hanspub.org/journal/paperinformation?paperid=23580",
+  "ok": true,
+  "content_type": "text/html",
+  "bytes": 4321,
+  "text_len": 4321,
+  "sha256": "e2fa9736d5f18ad73be5eba2930e7f7d2f78499ccc7c11ad7ce0b4cf52df1a77",
+  "empty_js_shell": false,
+  "backoff_observed": true,
+  "note": "text 字段是显示层有损渲染（约450字符后省略号截断）；以下 prefix 为回执逐字前缀",
+  "text_prefix": "<html><script>var arg1='970882855485815B06670215AF293ECE33B6858B';(function(a,c){var G=a0j,d=a();while(!![]){try{var e=-parseInt(G(0x117))/0x1*(parseInt(G(0x111))/0x2)+-parseInt(G(0xfb))/0x3*(parseInt(G(0x10e))/0x4)+-parseInt(G(0x101))/0x5*(-parseInt(G(0xfd))/0x6)+-parseInt(G(0x102))/0x7*(parseInt(G(0x122))/0x8)+parseInt(G(0x112))/0x9+parseInt(G(0x11d))/0xa*(parseInt(G(0x11c))/0xb)+parseInt(G(0x114))/0xc;if(e===c)break;else d['push'](d['shift']());}catch(f){d['push'](d['shif..."
+}
