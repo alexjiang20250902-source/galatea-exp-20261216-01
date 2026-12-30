@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>fee cell equality check</title>
+<style>body{margin:0;padding:12px;font:26px/1.4 system-ui,sans-serif}#b div{border-bottom:2px solid #333;padding:6px 0;font-size:30px}</style></head>
+<body><div id="b">…</div>
+<script>
+(async()=>{
+ try{
+  const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md';
+  const r=await fetch(u,{cache:'no-store'});const t=await r.text();
+  const rows=t.split(/\r?\n/).map(s=>s.trim()).filter(s=>s.startsWith('|')&&s.split('|').length>3).filter(s=>!/^\|[\s\-:|]+\|$/.test(s));
+  const cells=rows.map(s=>s.replace(/^\||\|$/g,'').split('|').map(x=>x.trim()));
+  const out=[];
+  out.push('nrows='+rows.length);
+  cells.forEach((c,i)=>{ out.push('r'+i+' = '+JSON.stringify(c)); });
+  // candidate equality checks (deterministic, no VLM read)
+  const cand=[['$3,000','$3,250','$3,500'],['$2,500'],['$1,400','$1,000','$1,250'],['$6,500'],['$5,000']];
+  const flat=cells.flat();
+  cand.forEach(group=>group.forEach(s=>out.push('has '+s+' : '+(flat.includes(s)?'TRUE':'FALSE'))));
+  document.getElementById('b').innerHTML = out.map(x=>'<div>'+x+'</div>').join('');
+ }catch(e){document.getElementById('b').textContent='ERR '+e;}
+})();
+</script></body></html>
