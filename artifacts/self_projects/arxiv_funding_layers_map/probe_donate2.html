@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/donate.md';
+ const r=await fetch(u,{cache:'no-store'});
+ const t=(await r.text()).replace(/\s+/g,' ');
+ throw new Error('D2|'+t.slice(80,320));
+}catch(e){throw new Error(e.message)}})();
+</script></body></html>

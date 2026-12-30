@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/donate.md';
+ const r=await fetch(u,{cache:'no-store'});
+ const t=await r.text();
+ const n=(t.match(/\$/g)||[]).length;
+ const h=(t.match(/^#+ .*$/gm)||[]).map(s=>s.replace(/^#+ /,'').slice(0,20)).join('/');
+ throw new Error('D0 st='+r.status+' len='+t.length+' $='+n+' H['+h.slice(0,40)+']');
+}catch(e){throw new Error(e.message)}})();
+</script></body></html>
