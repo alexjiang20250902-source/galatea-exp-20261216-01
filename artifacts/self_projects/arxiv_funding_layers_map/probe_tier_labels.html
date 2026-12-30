@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>tier labels</title>
+<style>body{margin:10px;font:40px/1.6 system-ui,sans-serif}div{border-bottom:3px solid #000;padding:6px 0}</style></head>
+<body>
+<div id="box">loading…</div>
+<script>
+(async () => {
+  const u = 'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md';
+  try {
+    const r = await fetch(u, {cache: 'no-store'});
+    const t = await r.text();
+    const rows = t.split(/\r?\n/).map(s => s.trim())
+      .filter(s => s.startsWith('|') && s.split('|').length > 3)
+      .filter(s => !/^\|[\s\-:|]+\|$/.test(s));
+    const box = document.getElementById('box'); box.textContent = '';
+    rows.forEach(s => {
+      const c = s.replace(/^\||\|$/g, '').split('|').map(x => x.trim());
+      const d = document.createElement('div');
+      d.textContent = '[' + c[0] + '] [' + c[1] + '] [' + c[2] + '] [' + c[3] + ']';
+      box.appendChild(d);
+    });
+  } catch (e) { document.getElementById('box').textContent = 'ERR ' + e; }
+})();
+</script>
+</body>
+</html>
