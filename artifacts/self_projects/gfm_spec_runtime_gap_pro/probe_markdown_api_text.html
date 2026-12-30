@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm-markdown-api text probe</title></head>
+<body><pre id="out">init</pre>
+<script>
+var out = document.getElementById("out");
+var TEXT = [
+"## C1 alert",
+"> [!NOTE]",
+"> Useful info",
+"",
+"## C2 footnote",
+"Here[^1]",
+"",
+"[^1]: note text",
+"",
+"## C3 math",
+"$$",
+"a^2",
+"$$",
+"",
+"## C4 table",
+"| a | b |",
+"|---|---|",
+"| 1 | 2 |",
+"",
+"## C5 tasklist",
+"- [ ] todo",
+"- [x] done",
+"",
+"## C6 tilde",
+"~~del~~ and ~single~",
+"",
+"## C7 tagfilter",
+"<scr" + "ipt>alert(1)</scr" + "ipt>",
+"",
+"## C8 autolink",
+"www.example.com and https://example.com",
+"",
+"## C9 issue",
+"fixed #123 @user",
+""
+].join("\n");
+
+var res = "";
+try {
+  var x = new XMLHttpRequest();
+  x.open("POST", "https://api.github.com/markdown", false);
+  x.setRequestHeader("Content-Type", "application/json");
+  x.setRequestHeader("Accept", "application/vnd.github+json");
+  x.send(JSON.stringify({text: TEXT, mode: "gfm", context: "github/docs"}));
+  res = "STATUS=" + x.status + "\n" + x.responseText;
+} catch(e) { res = "ERR " + e.name + ": " + e.message; }
+out.textContent = res;
+document.title = "done";
+</script></body></html>
