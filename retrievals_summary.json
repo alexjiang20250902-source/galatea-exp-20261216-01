@@ -2,1539 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 4836,
+    "total": 5074,
     "search_count": 43,
-    "fetch_count": 4793,
-    "unique_sources": 4153
+    "fetch_count": 5031,
+    "unique_sources": 4368
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-29T12:26:58Z",
-      "at_utc8": "2026-12-29T20:26:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising&prop=langlinks&lllang=zh&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T12:27:41Z",
-      "at_utc8": "2026-12-29T20:27:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising&prop=langlinks&lllimit=500&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T12:28:28Z",
-      "at_utc8": "2026-12-29T20:28:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apprefix=Fundraising%2F&aplimit=500&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T12:28:47Z",
-      "at_utc8": "2026-12-29T20:28:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&titles=Wikipedia:%E6%8D%90%E8%B5%A0&prop=info&format=json&formatversion=2&redirects=1"
-    },
-    {
-      "at_utc": "2026-12-29T12:30:28Z",
-      "at_utc8": "2026-12-29T20:30:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&titles=Wikipedia:%E6%8D%90%E8%B5%A0&redirects=1&prop=info|revisions&rvprop=content&rvslots=main&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T12:30:49Z",
-      "at_utc8": "2026-12-29T20:30:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/w/api.php?action=query&titles=Main_Page&prop=langlinks&lllimit=500&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T12:31:47Z",
-      "at_utc8": "2026-12-29T20:31:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising&prop=langlinks&lllimit=500&llprop=lang&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T12:48:01Z",
-      "at_utc8": "2026-12-29T20:48:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/en/get-started/learning-about-github/githubs-plans.md"
-    },
-    {
-      "at_utc": "2026-12-29T13:32:18Z",
-      "at_utc8": "2026-12-29T21:32:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:iostat%20disk%20throughput%20macOS&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T13:32:21Z",
-      "at_utc8": "2026-12-29T21:32:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=transformers%20attention%20mechanism&sort=stars&order=desc&per_page=4"
-    },
-    {
-      "at_utc": "2026-12-29T13:33:41Z",
-      "at_utc8": "2026-12-29T21:33:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:web%20search%20no%20results%20found%20troubleshooting%20query%20syntax&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T13:36:51Z",
-      "at_utc8": "2026-12-29T21:36:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GitHub%20Universe%20session%20catalog%20JSON%20endpoint&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T13:39:43Z",
-      "at_utc8": "2026-12-29T21:39:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:photosynthesis%20light%20reactions&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T13:39:53Z",
-      "at_utc8": "2026-12-29T21:39:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=retrieval%20augmented%20generation%20survey&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T14:32:05Z",
-      "at_utc8": "2026-12-29T22:32:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising&prop=wikitext&section=0&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:33:05Z",
-      "at_utc8": "2026-12-29T22:33:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Fundraising&aplimit=100&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:33:46Z",
-      "at_utc8": "2026-12-29T22:33:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Translations:Fundraising/1/zh&aplimit=50&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:34:40Z",
-      "at_utc8": "2026-12-29T22:34:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising&prop=wikitext&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:36:26Z",
-      "at_utc8": "2026-12-29T22:36:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising&prop=sections&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:38:07Z",
-      "at_utc8": "2026-12-29T22:38:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Translations:Fundraising/&aplimit=500&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:39:07Z",
-      "at_utc8": "2026-12-29T22:39:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Fundraising/1/&aplimit=500&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:39:53Z",
-      "at_utc8": "2026-12-29T22:39:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Fundraising/1/zh&aplimit=50&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:41:41Z",
-      "at_utc8": "2026-12-29T22:41:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Fundraising&aplimit=500&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:42:38Z",
-      "at_utc8": "2026-12-29T22:42:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Fundraising&aplimit=50&apdir=descending&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:44:51Z",
-      "at_utc8": "2026-12-29T22:44:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix:Translations:Fundraising/%20intitle:zh&srnamespace=1198&srlimit=20&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:45:41Z",
-      "at_utc8": "2026-12-29T22:45:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix:Translations:Fundraising/%20intitle:de&srnamespace=1198&srlimit=5&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T14:47:10Z",
-      "at_utc8": "2026-12-29T22:47:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Fundraising/1/&aplimit=500&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T14:50:35Z",
-      "at_utc8": "2026-12-29T22:50:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=github%20docs%20blob%20page%20boilerplate%20text%20extraction%20ratio&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T14:54:00Z",
-      "at_utc8": "2026-12-29T22:54:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GitHub%20Docs%20%22View%20as%20Markdown%22%20table%20rendering%20HTML%20comparison&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T15:43:31Z",
-      "at_utc8": "2026-12-29T23:43:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:image%20recognition%20failure%20415%20unsupported%20media%20type%20404%20payload%20too%20large&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T15:49:33Z",
-      "at_utc8": "2026-12-29T23:49:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=single%20XHR%20endpoint%20SPA%20route%20views%20payload&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T15:49:38Z",
-      "at_utc8": "2026-12-29T23:49:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://doi.org/10.3901/jme.2018.14.132"
-    },
-    {
-      "at_utc": "2026-12-29T15:55:52Z",
-      "at_utc8": "2026-12-29T23:55:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:iframe%20no%20contentDocument%20same-origin%20error%20causes&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T15:59:02Z",
-      "at_utc8": "2026-12-29T23:59:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:WEBGL_debug_renderer_info%20UNMASKED_RENDERER_WEBGL%20privacy%20hardware%20fingerprint&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T16:02:04Z",
-      "at_utc8": "2026-12-30T00:02:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/github/docs/main/content/integrations/concepts/about-building-integrations.md"
-    },
-    {
-      "at_utc": "2026-12-29T16:02:05Z",
-      "at_utc8": "2026-12-30T00:02:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=GitHub%20docs%20%22About%20building%20integrations%22%20integrations%20extend%20GitHub%20functionality%20GitHub%20Apps%20Actions&sort=s"
-    },
-    {
-      "at_utc": "2026-12-29T16:02:13Z",
-      "at_utc8": "2026-12-30T00:02:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20docs%20%22About%20building%20integrations%22%20integrations%20extend%20GitHub%20functionality%20GitHub%20Apps%20Actions&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T16:20:06Z",
-      "at_utc8": "2026-12-30T00:20:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=meta.wikimedia.org%20Fundraising%2Fzh%20Translation&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T16:22:21Z",
-      "at_utc8": "2026-12-30T00:22:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising&prop=langlinks&llprop=lang&lllimit=500&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T16:24:11Z",
-      "at_utc8": "2026-12-30T00:24:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising&prop=langlinks&lllimit=6&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T16:24:53Z",
-      "at_utc8": "2026-12-30T00:24:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising&prop=langlinks&lllimit=6&llcontinue=12876%7Cnds&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T16:28:01Z",
-      "at_utc8": "2026-12-30T00:28:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=1198&apprefix=Fundraising/1/&aplimit=200&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T16:28:48Z",
-      "at_utc8": "2026-12-30T00:28:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&titles=Translations:Fundraising/1/zh|Translations:Fundraising/1/zh-hans|Translations:Fundraising/1/zh-hant|Translations:Fundraisin"
-    },
-    {
-      "at_utc": "2026-12-29T16:30:06Z",
-      "at_utc8": "2026-12-30T00:30:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix%3A%22Fundraising%2F%22%20intitle%3Azh&srnamespace=1198&srlimit=30&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T16:43:47Z",
-      "at_utc8": "2026-12-30T00:43:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=agent%20goal%20persistence%20checkpoint%20ledger%20missing%20target&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T17:14:45Z",
-      "at_utc8": "2026-12-30T01:14:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=checkpoint%20recovery%20orphaned%20target%20id%20resume%20strategy&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T17:17:16Z",
-      "at_utc8": "2026-12-30T01:17:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:translatewiki%20ext-di-gc%20zh%20translation%20completion&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T17:23:00Z",
-      "at_utc8": "2026-12-30T01:23:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/wikimedia/mediawiki-extensions-DonationInterface@master/gateway_common/i18n/interface/zh-hans.json"
-    },
-    {
-      "at_utc": "2026-12-29T17:24:08Z",
-      "at_utc8": "2026-12-30T01:24:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/wikimedia/mediawiki-extensions-DonationInterface@master/gateway_common/i18n/interface/en.json"
-    },
-    {
-      "at_utc": "2026-12-29T17:24:50Z",
-      "at_utc8": "2026-12-30T01:24:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://data.jsdelivr.com/v1/packages/gh/wikimedia/mediawiki-extensions-DonationInterface@master?structure=flat"
-    },
-    {
-      "at_utc": "2026-12-29T17:29:03Z",
-      "at_utc8": "2026-12-30T01:29:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/wikimedia/mediawiki-extensions-DonationInterface@master/gateway_common/i18n/interface/"
-    },
-    {
-      "at_utc": "2026-12-29T17:35:21Z",
-      "at_utc8": "2026-12-30T01:35:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/wikimedia/mediawiki-extensions-DonationInterface@master/email_forms/i18n/"
-    },
-    {
-      "at_utc": "2026-12-29T17:38:28Z",
-      "at_utc8": "2026-12-30T01:38:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/wikimedia/mediawiki-extensions-DonationInterface@master/email_forms/i18n/zh-hans.json"
-    },
-    {
-      "at_utc": "2026-12-29T17:38:54Z",
-      "at_utc8": "2026-12-30T01:38:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://archive.org/wayback/available?url=translatewiki.net/wiki/Special:Translate%3Fgroup%3Dext-di-gc%26language%3Dzh%26action%3Dstats"
-    },
-    {
-      "at_utc": "2026-12-29T17:39:42Z",
-      "at_utc8": "2026-12-30T01:39:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/wikimedia/mediawiki-extensions-FundraisingEmailUnsubscribe@master/i18n/"
-    },
-    {
-      "at_utc": "2026-12-29T17:40:46Z",
-      "at_utc8": "2026-12-30T01:40:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/wikimedia/mediawiki-extensions-FundraisingEmailUnsubscribe@master/i18n/zh-hans.json"
-    },
-    {
-      "at_utc": "2026-12-29T17:51:31Z",
-      "at_utc8": "2026-12-30T01:51:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=invalid_workspace_dir%20%E8%B7%AF%E5%BE%84%E6%A0%A1%E9%AA%8C%20%E6%96%87%E4%BB%B6%E6%A3%80%E7%B4%A2%20%E6%8E%92"
-    },
-    {
-      "at_utc": "2026-12-29T17:51:37Z",
-      "at_utc8": "2026-12-30T01:51:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=invalid_workspace_dir%20%E8%B7%AF%E5%BE%84%E6%A0%A1%E9%AA%8C%20%E6%96%87%E4%BB%B6%E6%A3%80%E7%B4%A2%20%E6%8E%92%E6%9F%A5&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T17:51:41Z",
-      "at_utc8": "2026-12-30T01:51:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://doi.org/10.64216/3104-9672.26.01.023"
-    },
-    {
-      "at_utc": "2026-12-29T17:57:40Z",
-      "at_utc8": "2026-12-30T01:57:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apprefix=Fundraising%2F&aplimit=200&apnamespace=0&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T17:59:01Z",
-      "at_utc8": "2026-12-30T01:59:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising&section=2&prop=wikitext&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T17:59:55Z",
-      "at_utc8": "2026-12-30T01:59:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.m.wikimedia.org/w/api.php?action=parse&page=Fundraising&section=2&prop=wikitext&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:02:09Z",
-      "at_utc8": "2026-12-30T02:02:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22End%20of%20year%20fundraising%20campaign%20pilot%22&srlimit=5&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:03:30Z",
-      "at_utc8": "2026-12-30T02:03:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.m.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22one%20coin%22%20fundraising&srlimit=10&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:03:43Z",
-      "at_utc8": "2026-12-30T02:03:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22China%22%20insource%3A%22small%20amount%20of%20money%22&srlimit=10&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:05:02Z",
-      "at_utc8": "2026-12-30T02:05:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.m.wikimedia.org/w/api.php?action=parse&page=Fundraising&prop=sections&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:05:12Z",
-      "at_utc8": "2026-12-30T02:05:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix%3A%22Fundraising%2F%22%20insource%3A%2FChina%7CChinese%7CTaiwan%7CHong%20Kong%7C%22zh%22%2F&srlimit=20"
-    },
-    {
-      "at_utc": "2026-12-29T18:05:34Z",
-      "at_utc8": "2026-12-30T02:05:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.m.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix%3AFundraising%20insource%3A%22China%22&srlimit=20&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:06:04Z",
-      "at_utc8": "2026-12-30T02:06:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Norway%2C%20Sweden%2C%20Japan%2C%20and%20Spain%22&srlimit=3&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:10:09Z",
-      "at_utc8": "2026-12-30T02:10:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22fundraising%20campaign%20pilot%20project%20in%20Norway%22%20insource%3A%22Banners%20on%22&srlim"
-    },
-    {
-      "at_utc": "2026-12-29T18:11:58Z",
-      "at_utc8": "2026-12-30T02:11:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Financial%20year%202026%2F27%22%20insource%3A%22campaign%22&srlimit=4&format=json&srprop=snippe"
-    },
-    {
-      "at_utc": "2026-12-29T18:13:06Z",
-      "at_utc8": "2026-12-30T02:13:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix%3AFundraising%20insource%3A%22Norway%22&srlimit=10&format=json&srprop=snippet"
-    },
-    {
-      "at_utc": "2026-12-29T18:14:02Z",
-      "at_utc8": "2026-12-30T02:14:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:CSS%20text-align%20center%20monospace%20layout%20avoid%20whitespace&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T18:15:29Z",
-      "at_utc8": "2026-12-30T02:15:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22ideas%20and%20suggestions%22%20insource%3A%22Chinese%22&srlimit=10&format=json&srprop=snippet"
-    },
-    {
-      "at_utc": "2026-12-29T18:16:44Z",
-      "at_utc8": "2026-12-30T02:16:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Chinese%22%20insource%3A%22fundraising%20campaign%20in%20Australia%22&srlimit=5&format=json&srp"
-    },
-    {
-      "at_utc": "2026-12-29T18:17:43Z",
-      "at_utc8": "2026-12-30T02:17:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=rendering%20blank%20layout%20collapse%20viewport%20auto%20fit%20strategy&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T18:17:57Z",
-      "at_utc8": "2026-12-30T02:17:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://doi.org/10.1007/978-1-4842-5899-6_9"
-    },
-    {
-      "at_utc": "2026-12-29T18:18:05Z",
-      "at_utc8": "2026-12-30T02:18:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Financial%20year%202026%2F27%22%20insource%3A%2FChina%7CTaiwan%7C%22Hong%20Kong%22%7CChinese%7C"
-    },
-    {
-      "at_utc": "2026-12-29T18:20:45Z",
-      "at_utc8": "2026-12-30T02:20:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:text%20wrapping%20word%20boundary%20avoid%20mid-word%20break&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T18:23:53Z",
-      "at_utc8": "2026-12-30T02:23:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:MediaWiki%20translate%20tag%20T%3A22%20rendering%20hidden&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T18:36:01Z",
-      "at_utc8": "2026-12-30T02:36:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://foundation.wikimedia.org/w/api.php?action=query&titles=Donate&prop=revisions&rvslots=main&rvprop=content&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:36:02Z",
-      "at_utc8": "2026-12-30T02:36:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=interwikimap&iwfilter=wmf&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:36:18Z",
-      "at_utc8": "2026-12-30T02:36:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=MediaWiki%20FundraiserRedirector%20Special%3AFundraiserRedirector%20language%20country%20redirect&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T18:36:33Z",
-      "at_utc8": "2026-12-30T02:36:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=interwikimap&iwprefix=wmf&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:49:06Z",
-      "at_utc8": "2026-12-30T02:49:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/w/api.php?action=query&titles=Special:FundraiserRedirector&prop=revisions&rvslots=main&rvprop=content&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T18:54:43Z",
-      "at_utc8": "2026-12-30T02:54:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=FundraiserRedirector%20MediaWiki%20extension%20source&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:03:57Z",
-      "at_utc8": "2026-12-30T03:03:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh"
-    },
-    {
-      "at_utc": "2026-12-29T19:04:34Z",
-      "at_utc8": "2026-12-30T03:04:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikimedia%20interwiki%20map%20%22wmf%22%20prefix%20foundation.wikimedia.org%20interwiki&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:04:35Z",
-      "at_utc8": "2026-12-30T03:04:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&meta=siteinfo&siprop=interwikimap&iwprefix=wmf&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:06:24Z",
-      "at_utc8": "2026-12-30T03:06:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&meta=siteinfo&siprop=interwikimap&iwfilter=wmf&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:06:25Z",
-      "at_utc8": "2026-12-30T03:06:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikimedia%20%22Interwiki%20map%22%20wmf%20prefix%20foundation.wikimedia.org&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:07:12Z",
-      "at_utc8": "2026-12-30T03:07:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/wiki/Special:Interwiki?prefix=wmf"
-    },
-    {
-      "at_utc": "2026-12-29T19:08:56Z",
-      "at_utc8": "2026-12-30T03:08:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/wiki/Special:Interwiki?prefix=wmf"
-    },
-    {
-      "at_utc": "2026-12-29T19:09:24Z",
-      "at_utc8": "2026-12-30T03:09:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.wikimedia.org/core/v1/wikipedia/zh/page/Wikipedia%3A%E6%8D%90%E8%B5%A0"
-    },
-    {
-      "at_utc": "2026-12-29T19:10:24Z",
-      "at_utc8": "2026-12-30T03:10:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.mediawiki.org/wiki/Special:Interwiki?prefix=wmf"
-    },
-    {
-      "at_utc": "2026-12-29T19:10:25Z",
-      "at_utc8": "2026-12-30T03:10:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22wmf%22%20interwiki%20%22foundation.wikimedia.org%2Fwiki%2F%241%22&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:10:34Z",
-      "at_utc8": "2026-12-30T03:10:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=iwsearch&iwsearch=wmf&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-29T19:10:48Z",
-      "at_utc8": "2026-12-30T03:10:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.wikimedia.org/core/v1/meta/page/Interwiki_map"
-    },
-    {
-      "at_utc": "2026-12-29T19:11:51Z",
-      "at_utc8": "2026-12-30T03:11:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/wikimedia/mediawiki-config/master/wmf-config/interwiki.php"
-    },
-    {
-      "at_utc": "2026-12-29T19:11:54Z",
-      "at_utc8": "2026-12-30T03:11:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://noc.wikimedia.org/conf/interwiki.php.txt"
-    },
-    {
-      "at_utc": "2026-12-29T19:12:29Z",
-      "at_utc8": "2026-12-30T03:12:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.m.wikimedia.org/wiki/Special:Interwiki?prefix=wmf"
-    },
-    {
-      "at_utc": "2026-12-29T19:13:48Z",
-      "at_utc8": "2026-12-30T03:13:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.wikimedia.org/core/v1/wikipedia/zh/page/Wikipedia%3A%E6%8D%90%E8%B5%A0/html"
-    },
-    {
-      "at_utc": "2026-12-29T19:14:13Z",
-      "at_utc8": "2026-12-30T03:14:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:CSS%20text%20truncation%20word%20boundary%20page%20break%20avoid%20clipping&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:14:59Z",
-      "at_utc8": "2026-12-30T03:14:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.wikidata.org/wiki/Special:Interwiki?prefix=wmf"
-    },
-    {
-      "at_utc": "2026-12-29T19:16:22Z",
-      "at_utc8": "2026-12-30T03:16:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:interwiki%20map%20%22wmf%22%20prefix%20foundation.wikimedia.org&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:17:16Z",
-      "at_utc8": "2026-12-30T03:17:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/wiki/Interwiki_map"
-    },
-    {
-      "at_utc": "2026-12-29T19:18:05Z",
-      "at_utc8": "2026-12-30T03:18:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Foundation%20donate.wikimedia.org%20%E4%B8%AD%E6%96%87%20%E6%8D%90%E6%AC%BE%20%E9%A1%B5%E9%9D%A2%20FundraiserRedirector&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T19:18:18Z",
-      "at_utc8": "2026-12-30T03:18:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=interwikimap&iwfilter=wmf&iwprop=url&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:18:53Z",
-      "at_utc8": "2026-12-30T03:18:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.mediawiki.org/w/api.php?action=parse&text=%5B%5Bwmf%3Adonate%5D%5D&prop=externallinks&format=json&contentmodel=wikitext"
-    },
-    {
-      "at_utc": "2026-12-29T19:19:31Z",
-      "at_utc8": "2026-12-30T03:19:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh-hans"
-    },
-    {
-      "at_utc": "2026-12-29T19:19:32Z",
-      "at_utc8": "2026-12-30T03:19:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Interwiki%20map%20wmf%20prefix%20foundation.wikimedia.org%20Special%3AInterwiki&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:20:05Z",
-      "at_utc8": "2026-12-30T03:20:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/wiki/Special:Interwiki"
-    },
-    {
-      "at_utc": "2026-12-29T19:20:30Z",
-      "at_utc8": "2026-12-30T03:20:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=interwikimap&iwfilter=wmf&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:20:39Z",
-      "at_utc8": "2026-12-30T03:20:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=parse&page=Wikipedia:%E6%8D%90%E8%B5%A0&prop=externallinks&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:20:54Z",
-      "at_utc8": "2026-12-30T03:20:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://fr.wikipedia.org/w/api.php?action=parse&text=%5B%5Bwmf%3Adonate%5D%5D&contentmodel=wikitext&format=json&prop=text"
-    },
-    {
-      "at_utc": "2026-12-29T19:21:29Z",
-      "at_utc8": "2026-12-30T03:21:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=parse&page=Wikipedia:%E6%8D%90%E8%B5%A0&prop=text&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:21:58Z",
-      "at_utc8": "2026-12-30T03:21:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.wikimedia.org/core/v1/wikipedia/zh/page/Wikipedia:%E6%8D%90%E8%B5%A0"
-    },
-    {
-      "at_utc": "2026-12-29T19:22:35Z",
-      "at_utc8": "2026-12-30T03:22:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.mediawiki.org/w/api.php?action=query&meta=siteinfo&siprop=interwikimap&iwfilter=wmf&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:22:42Z",
-      "at_utc8": "2026-12-30T03:22:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:api.wikimedia.org%20core%2Fv1%2Fwikipedia%20page%20endpoint%20title%20wikitext%20REST%20API&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:23:24Z",
-      "at_utc8": "2026-12-30T03:23:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.m.wikipedia.org/wiki/Special:Interwiki?prefix=wmf"
-    },
-    {
-      "at_utc": "2026-12-29T19:24:11Z",
-      "at_utc8": "2026-12-30T03:24:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.wikimedia.org/core/v1/wikipedia/zh/page/Wikipedia:%E6%8D%90%E8%B5%A0/html"
-    },
-    {
-      "at_utc": "2026-12-29T19:24:12Z",
-      "at_utc8": "2026-12-30T03:24:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&titles=Wikipedia:%E6%8D%90%E8%B5%A0&prop=iwlinks&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:24:39Z",
-      "at_utc8": "2026-12-30T03:24:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Interwiki_map&action=raw"
-    },
-    {
-      "at_utc": "2026-12-29T19:24:52Z",
-      "at_utc8": "2026-12-30T03:24:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikipedia%20Special%3AFundraiserRedirector%20how%20it%20works&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:25:48Z",
-      "at_utc8": "2026-12-30T03:25:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&titles=Wikipedia:%E6%8D%90%E8%B5%A0&prop=iwlinks&iwurl=&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:27:13Z",
-      "at_utc8": "2026-12-30T03:27:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=parse&text=%7B%7Bsoftredirect%7Cwmf%3Adonate%7D%7D&contentmodel=wikitext&prop=text&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:27:55Z",
-      "at_utc8": "2026-12-30T03:27:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=parse&text=%7B%7Bsoftredirect%7Cwmf%3Adonate%7D%7D&contentmodel=wikitext&prop=externallinks&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:27:56Z",
-      "at_utc8": "2026-12-30T03:27:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.mediawiki.org/w/api.php?action=query&titles=Interwiki%20map&prop=revisions&rvprop=content&rvslots=main&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T19:27:59Z",
-      "at_utc8": "2026-12-30T03:27:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:visual%20regression%20detection%20text%20layout%20defect%20heuristics&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:28:34Z",
-      "at_utc8": "2026-12-30T03:28:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/wiki/Special:GoToInterwiki/wmf:donate"
-    },
-    {
-      "at_utc": "2026-12-29T19:29:26Z",
-      "at_utc8": "2026-12-30T03:29:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/wiki/Special:GoToInterwiki/wmf:donate?uselang=zh"
-    },
-    {
-      "at_utc": "2026-12-29T19:29:35Z",
-      "at_utc8": "2026-12-30T03:29:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=CN"
-    },
-    {
-      "at_utc": "2026-12-29T19:31:00Z",
-      "at_utc8": "2026-12-30T03:31:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:monospace%20font%20localization%20text%20wrapping%20layout%20balance&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:34:08Z",
-      "at_utc8": "2026-12-30T03:34:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20culturally%20relevant%20localization%20example&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:39:42Z",
-      "at_utc8": "2026-12-30T03:39:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh-hans&country=CN"
-    },
-    {
-      "at_utc": "2026-12-29T19:49:01Z",
-      "at_utc8": "2026-12-30T03:49:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GitHub%20vigilant%20mode%20signed%20commits%20%22your%22%20key%20verified%20signature&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:49:03Z",
-      "at_utc8": "2026-12-30T03:49:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=GitHub%20vigilant%20mode%20commit%20signature%20unverified%20email%20documentation&per-page=4&select=id,display_name,publication_year,doi,abst"
-    },
-    {
-      "at_utc": "2026-12-29T19:49:07Z",
-      "at_utc8": "2026-12-30T03:49:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20vigilant%20mode%20documentation%20my%20commits%20tagged%20verified%20signature%20notification&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T19:49:07Z",
-      "at_utc8": "2026-12-30T03:49:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/en/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits"
-    },
-    {
-      "at_utc": "2026-12-29T19:50:16Z",
-      "at_utc8": "2026-12-30T03:50:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=hackernews%20github%20vigilant%20mode%20commits%20%22unverified%22%20signing&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T19:50:17Z",
-      "at_utc8": "2026-12-30T03:50:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22vigilant%20mode%22%20github%20commit%20verification%20wikipedia&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_in"
-    },
-    {
-      "at_utc": "2026-12-29T19:50:18Z",
-      "at_utc8": "2026-12-30T03:50:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22vigilant%20mode%22%20github%20commit%20verification%20wikipedia&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T19:50:23Z",
-      "at_utc8": "2026-12-30T03:50:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=GitHub%20vigilant%20mode%20%E6%8F%90%E4%BA%A4%E7%AD%BE%E5%90%8D%E9%AA%8C%E8%AF%81%20%E6%89%80%E6%9C%89%E6%8F%90"
-    },
-    {
-      "at_utc": "2026-12-29T19:54:51Z",
-      "at_utc8": "2026-12-30T03:54:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E6%B2%99%E7%AE%B1%20%E6%8A%93%E5%8F%96%20API%20%E5%85%A8%E5%B1%80%20%E9%99%90%E6%B5%81%20%E9%98%9F%E5%88%97&fo"
-    },
-    {
-      "at_utc": "2026-12-29T19:54:55Z",
-      "at_utc8": "2026-12-30T03:54:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%E6%B2%99%E7%AE%B1%20%E6%8A%93%E5%8F%96%20API%20%E5%85%A8%E5%B1%80%20%E9%99%90%E6%B5%81%20%E9%98%9F%E5%88%97&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T20:00:51Z",
-      "at_utc8": "2026-12-30T04:00:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://archaeologymag.com/"
-    },
-    {
-      "at_utc": "2026-12-29T20:14:22Z",
-      "at_utc8": "2026-12-30T04:14:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=10.1140%2Fepjc%2Fs10052-026-15450-4&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T20:15:34Z",
-      "at_utc8": "2026-12-30T04:15:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=VLM%20UI%20%E7%BC%BA%E9%99%B7%E6%A3%80%E6%B5%8B%20%E6%B5%8B%E8%AF%95%E9%A1%B5%20%E5%81%87%E9%98%B3%E6%80%A7%20%E5%88%86%E7%A6%BB&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T20:20:10Z",
-      "at_utc8": "2026-12-30T04:20:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20vigilant%20mode%20commit%20verification%20status%20changelog&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T20:20:35Z",
-      "at_utc8": "2026-12-30T04:20:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/github/docs@main/content/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits.md"
-    },
-    {
-      "at_utc": "2026-12-29T20:20:48Z",
-      "at_utc8": "2026-12-30T04:20:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20vigilant%20mode%20%22Partially%20verified%22%20commits%20tags%20author%20committer%20verification%20status&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T20:21:13Z",
-      "at_utc8": "2026-12-30T04:21:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.statically.io/gh/github/docs/main/content/authentication/managing-commit-signature-verification/about-commit-signature-verification.md"
-    },
-    {
-      "at_utc": "2026-12-29T20:21:36Z",
-      "at_utc8": "2026-12-30T04:21:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=github%20blog%20changelog%20vigilant%20mode%20commit%20signature%20verification%202022&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T20:21:38Z",
-      "at_utc8": "2026-12-30T04:21:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.statically.io/gh/github/docs/main/content/authentication/troubleshooting-commit-signature-verification/checking-your-commit-and-tag-signature-verification-status.md"
-    },
-    {
-      "at_utc": "2026-12-29T20:23:05Z",
-      "at_utc8": "2026-12-30T04:23:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=Partially%20verified&version=free-pro-team%40latest&language=en&size=3"
-    },
-    {
-      "at_utc": "2026-12-29T20:24:30Z",
-      "at_utc8": "2026-12-30T04:24:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=%22Partially%20verified%22%20vigilant&version=free-pro-team%40latest&language=en&size=1"
-    },
-    {
-      "at_utc": "2026-12-29T20:25:04Z",
-      "at_utc8": "2026-12-30T04:25:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=sandbox%20network%20access%20approach%20isolation&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T20:26:54Z",
-      "at_utc8": "2026-12-30T04:26:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/github/docs@main/data/reusables/identity-and-permissions/verification-status-check.md"
-    },
-    {
-      "at_utc": "2026-12-29T20:29:49Z",
-      "at_utc8": "2026-12-30T04:29:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=web%20scraping%20host%20cooldown%20rate%20limit%20backoff&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T20:30:04Z",
-      "at_utc8": "2026-12-30T04:30:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://doi.org/10.4135/9781529600261"
-    },
-    {
-      "at_utc": "2026-12-29T20:36:00Z",
-      "at_utc8": "2026-12-30T04:36:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=screenshot%20text%20truncated%20rendering%20viewport%20clipping%20causes&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T20:55:52Z",
-      "at_utc8": "2026-12-30T04:55:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=exponential%20backoff%20with%20jitter%20Retry-After%20429%20rate%20limiting%20retry%20best%20practice&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T20:56:57Z",
-      "at_utc8": "2026-12-30T04:56:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20verified%20signature%20criteria%20Unverified%20commit&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T20:56:58Z",
-      "at_utc8": "2026-12-30T04:56:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GitHub%20verified%20signature%20criteria%20Unverified%20commit&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T21:15:38Z",
-      "at_utc8": "2026-12-30T05:15:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=markdown%20table%20render%20collapse%20plain%20text%20pipes&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T21:21:08Z",
-      "at_utc8": "2026-12-30T05:21:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh-hant&country=TW"
-    },
-    {
-      "at_utc": "2026-12-29T21:21:49Z",
-      "at_utc8": "2026-12-30T05:21:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=HK"
-    },
-    {
-      "at_utc": "2026-12-29T21:22:32Z",
-      "at_utc8": "2026-12-30T05:22:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=JP"
-    },
-    {
-      "at_utc": "2026-12-29T21:25:08Z",
-      "at_utc8": "2026-12-30T05:25:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=long%20page%20screenshot%20truncation%20rendering%20compositing%20layers&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T21:30:32Z",
-      "at_utc8": "2026-12-30T05:30:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=429%20Retry-After%20exponential%20backoff%20jitter%20scraping%20rate%20limit&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T21:33:35Z",
-      "at_utc8": "2026-12-30T05:33:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GitHub%20customize%20organization%20profile%20visibility&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T21:36:52Z",
-      "at_utc8": "2026-12-30T05:36:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Universe%202026%20speakers%20selection%20criteria&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T21:57:02Z",
-      "at_utc8": "2026-12-30T05:57:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20organization%20profile%20README%20display%20fallback%20rules&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:15:44Z",
-      "at_utc8": "2026-12-30T06:15:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Billing%20payment%20licensing%20seats&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:17:07Z",
-      "at_utc8": "2026-12-30T06:17:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=premium%20requests%20allowance&size=5"
-    },
-    {
-      "at_utc": "2026-12-29T22:18:22Z",
-      "at_utc8": "2026-12-30T06:18:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=AI%20credits%20by%20plan&size=5"
-    },
-    {
-      "at_utc": "2026-12-29T22:18:26Z",
-      "at_utc8": "2026-12-30T06:18:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/github/docs/main/content/copilot/concepts/billing-and-usage/individuals/billing.md"
-    },
-    {
-      "at_utc": "2026-12-29T22:19:06Z",
-      "at_utc8": "2026-12-30T06:19:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=Copilot%20Pro%20AI%20credits%20per%20month%20plan&size=5"
-    },
-    {
-      "at_utc": "2026-12-29T22:19:43Z",
-      "at_utc8": "2026-12-30T06:19:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=GitHub%20AI%20Credits%20included%20Copilot%20Pro%20Copilot%20Pro%2B%20Copilot%20Max%20monthly%20allowance&size=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:20:15Z",
-      "at_utc8": "2026-12-30T06:20:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=base%20allowance%20flex%20allowance%20AI%20credits%20plan&size=5"
-    },
-    {
-      "at_utc": "2026-12-29T22:20:53Z",
-      "at_utc8": "2026-12-30T06:20:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=%22AI%20credits%20by%20plan%22&size=5"
-    },
-    {
-      "at_utc": "2026-12-29T22:21:24Z",
-      "at_utc8": "2026-12-30T06:21:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=Copilot%20Pro%20monthly%20AI%20credits%20allowance%20base%20flex%20amount&size=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:22:31Z",
-      "at_utc8": "2026-12-30T06:22:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=%22Copilot%20Max%22%20monthly%20credits%20included%20usage&size=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:22:47Z",
-      "at_utc8": "2026-12-30T06:22:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/features/copilot/plans"
-    },
-    {
-      "at_utc": "2026-12-29T22:24:35Z",
-      "at_utc8": "2026-12-30T06:24:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Copilot%20Max%20plan%20monthly%20included%20AI%20credits%20amount&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T22:24:43Z",
-      "at_utc8": "2026-12-30T06:24:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Copilot%20Max%22%20GitHub%20changelog%20monthly%20credits&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:24:51Z",
-      "at_utc8": "2026-12-30T06:24:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?query=%22Copilot%20Max%22%20credits%20per%20month&size=5"
-    },
-    {
-      "at_utc": "2026-12-29T22:24:56Z",
-      "at_utc8": "2026-12-30T06:24:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/github/docs/main/content/copilot/get-started/plans.md"
-    },
-    {
-      "at_utc": "2026-12-29T22:25:49Z",
-      "at_utc8": "2026-12-30T06:25:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Copilot%20Max%20plan%20GitHub%20monthly%20AI%20credits%20highest%20personal%20allowance&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T22:27:33Z",
-      "at_utc8": "2026-12-30T06:27:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Springer%20Nature%20CCPA%20US%20state%20privacy%20rights%20opt-out%20GPC&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:30:37Z",
-      "at_utc8": "2026-12-30T06:30:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Springer%20Nature%20open%20access%20agreements%20funder%20policy&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:33:48Z",
-      "at_utc8": "2026-12-30T06:33:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=open%20access%20%E5%8D%8F%E8%AE%AE%20%E5%BC%80%E6%94%BE%E8%BE%B9%E7%95%8C%20%E5%88%A4%E5%AE%9A%E6%A0%87%E5%87%86&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:33:51Z",
-      "at_utc8": "2026-12-30T06:33:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://doi.org/10.64216/3080-1486.26.12.075"
-    },
-    {
-      "at_utc": "2026-12-29T22:36:54Z",
-      "at_utc8": "2026-12-30T06:36:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GPC%20CCPA%20CPRA%20state%20privacy%20law%20enforcement&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:40:13Z",
-      "at_utc8": "2026-12-30T06:40:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:HHMI%20open%20access%20policy%20effective%20date%20publications%20after%20January%201%202022&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T22:40:15Z",
-      "at_utc8": "2026-12-30T06:40:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=HHMI%20open%20access%20policy%20effective%20date%20award%20date%20publication&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T22:40:16Z",
-      "at_utc8": "2026-12-30T06:40:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=HHMI%20%22open%20access%22%20policy%20%22effective%22%20date%20grant%20publication%20scholarly%20publishing&per-page=4&select=id,display_name,"
-    },
-    {
-      "at_utc": "2026-12-29T22:40:16Z",
-      "at_utc8": "2026-12-30T06:40:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=HHMI%20public%20access%20policy%20publications%202025%20zero%20embargo%20OSTP%20Nelson%20memo&format=json&utf8="
-    },
-    {
-      "at_utc": "2026-12-29T22:42:05Z",
-      "at_utc8": "2026-12-30T06:42:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=HHMI%20public%20access%20policy&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T22:44:40Z",
-      "at_utc8": "2026-12-30T06:44:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=HHMI%20public%20access%20policy%20effective%20date%20award%20date%20embargo&rows=4"
-    },
-    {
-      "at_utc": "2026-12-29T22:46:09Z",
-      "at_utc8": "2026-12-30T06:46:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://archive.org/wayback/available?url=hhmi.org/about/policies/public-access"
-    },
-    {
-      "at_utc": "2026-12-29T22:46:11Z",
-      "at_utc8": "2026-12-30T06:46:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=HHMI%20open%20access%20policy&per-page=5"
-    },
-    {
-      "at_utc": "2026-12-29T22:46:54Z",
-      "at_utc8": "2026-12-30T06:46:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://lite.duckduckgo.com/lite/?q=HHMI+public+access+policy+effective+date+award"
-    },
-    {
-      "at_utc": "2026-12-29T22:47:13Z",
-      "at_utc8": "2026-12-30T06:47:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?filter=doi:10.47287/cen-09838-polcon3&select=id,title,publication_date,doi,abstract_inverted_index"
-    },
-    {
-      "at_utc": "2026-12-29T22:48:36Z",
-      "at_utc8": "2026-12-30T06:48:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=HHMI%20open%20access%20policy&format=json&srlimit=10"
-    },
-    {
-      "at_utc": "2026-12-29T22:48:39Z",
-      "at_utc8": "2026-12-30T06:48:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22open%20access%22%20AND%20policy&format=json&pageSize=10&resultType=lite"
-    },
-    {
-      "at_utc": "2026-12-29T22:49:56Z",
-      "at_utc8": "2026-12-30T06:49:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=parse&pageid=80331346&prop=wikitext&format=json&section=1"
-    },
-    {
-      "at_utc": "2026-12-29T22:50:15Z",
-      "at_utc8": "2026-12-30T06:50:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22public%20access%22%20AND%20%22effective%22&format=json&pageSize=1&resultType=lite"
-    },
-    {
-      "at_utc": "2026-12-29T22:50:29Z",
-      "at_utc8": "2026-12-30T06:50:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Howard%20Hughes%22%20preprint&format=json&srlimit=5"
-    },
-    {
-      "at_utc": "2026-12-29T22:50:47Z",
-      "at_utc8": "2026-12-30T06:50:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.m.wikipedia.org/w/api.php?action=parse&pageid=80331346&prop=wikitext&format=json&section=2"
-    },
-    {
-      "at_utc": "2026-12-29T23:16:52Z",
-      "at_utc8": "2026-12-30T07:16:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Springer%20GitHub%20Actions%20video%20billing%20limitations&rows=3"
-    },
-    {
-      "at_utc": "2026-12-29T23:17:02Z",
-      "at_utc8": "2026-12-30T07:17:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:HHMI%20open%20access%20policy%20effective%20date%20publication%20date%20grant&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-29T23:17:05Z",
-      "at_utc8": "2026-12-30T07:17:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&pageids=80331346&prop=extracts|extlinks&explaintext=1&ellimit=50&format=json"
-    },
-    {
-      "at_utc": "2026-12-29T23:17:07Z",
-      "at_utc8": "2026-12-30T07:17:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22public%20access%20policy%22&format=json&pageSize=5&resultType=lite"
-    },
-    {
-      "at_utc": "2026-12-29T23:18:08Z",
-      "at_utc8": "2026-12-30T07:18:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.m.wikipedia.org/w/index.php?title=List_of_research_funders_by_preprint_licensing_policy&action=raw"
-    },
-    {
-      "at_utc": "2026-12-29T23:18:32Z",
-      "at_utc8": "2026-12-30T07:18:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Immediate%20Access%20to%20Research%22&format=json&pageSize=10&resultType=lite"
-    },
-    {
-      "at_utc": "2026-12-29T23:18:51Z",
-      "at_utc8": "2026-12-30T07:18:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://archive.org/wayback/available?url=hhmicdn.blob.core.windows.net/policies/Immediate-Access-to-Research.pdf"
-    },
-    {
-      "at_utc": "2026-12-29T23:19:08Z",
-      "at_utc8": "2026-12-30T07:19:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22public%20access%20policy%22&format=json&pageSize=20&resultType=idlist"
-    },
     {
       "at_utc": "2026-12-29T23:19:14Z",
       "at_utc8": "2026-12-30T07:19:14+08:00",
@@ -1758,6 +232,1532 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.openalex.org/works?search=%22has%20enabled%20vigilant%20mode%22%20%22commit%20signature%22%20partially%20verified%20author%20committer&per-page=4&select=id,display_name"
+    },
+    {
+      "at_utc": "2026-12-29T23:56:35Z",
+      "at_utc8": "2026-12-30T07:56:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%E4%BA%91%E5%B9%B3%E5%8F%B0%20%E5%85%8D%E8%B4%B9%E9%A2%9D%E5%BA%A6%20%E8%B6%85%E9%A2%9D%E9%BB%98%E8%AE%A4%E6%94%BE%E8%A1%8C%20%E5%8F%91%E7%A5%"
+    },
+    {
+      "at_utc": "2026-12-29T23:59:40Z",
+      "at_utc8": "2026-12-30T07:59:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=markdown%20pipe%20table%20bold%20rendering%20line%20wrap%20truncation&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted"
+    },
+    {
+      "at_utc": "2026-12-30T00:00:11Z",
+      "at_utc8": "2026-12-30T08:00:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:runtime%20verification%20concurrency%20dynamic%20race%20detection%20survey&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T00:02:58Z",
+      "at_utc8": "2026-12-30T08:02:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=markdown%20bold%20asterisks%20not%20rendered%20truncation%20table%20row&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T00:09:49Z",
+      "at_utc8": "2026-12-30T08:09:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Foundation%20fundraising%20banner%20conversion%20rate%20readers%20donating%20percentage%20annual%20report&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T00:09:52Z",
+      "at_utc8": "2026-12-30T08:09:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Wikimedia%20Foundation%20Fundraising%20Report%20banner%20impressions%20donation%20conversion%20rate&per-page=4&select=id,display_name,publicat"
+    },
+    {
+      "at_utc": "2026-12-30T00:09:53Z",
+      "at_utc8": "2026-12-30T08:09:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%A8%AA%E5%B9%85%20%E8%BD%AC%E5%8C%96%E7%8E%87%20"
+    },
+    {
+      "at_utc": "2026-12-30T00:09:54Z",
+      "at_utc8": "2026-12-30T08:09:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%A8%AA%E5%B9%85%20%E8%BD%AC%E5%8C%96%E7%8E%87&sort=stars&order=desc&per_"
+    },
+    {
+      "at_utc": "2026-12-30T00:16:33Z",
+      "at_utc8": "2026-12-30T08:16:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://cdn.statically.io/gh/github/docs/main/data/reusables/user-settings/access_settings.md"
+    },
+    {
+      "at_utc": "2026-12-30T00:17:40Z",
+      "at_utc8": "2026-12-30T08:17:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/github/docs/main/content/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits.md"
+    },
+    {
+      "at_utc": "2026-12-30T00:17:45Z",
+      "at_utc8": "2026-12-30T08:17:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20vigilant%20mode%20changelog%20%22has%20enabled%20vigilant%20mode%22%20verified%20email%20commits&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T00:18:07Z",
+      "at_utc8": "2026-12-30T08:18:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/api/article/body?pathname=/en/pull-requests/committing-changes-to-your-project/troubleshooting-commits/why-are-my-commits-linked-to-the-wrong-user"
+    },
+    {
+      "at_utc": "2026-12-30T00:18:50Z",
+      "at_utc8": "2026-12-30T08:18:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20vigilant%20mode%20unverified%20commit%20%22verified%20email%22%20author%20identity%20REST%20API%20field&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T00:35:32Z",
+      "at_utc8": "2026-12-30T08:35:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=UI%20layout%20defect%20detection%20whitespace%20density%20screenshot&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T00:37:57Z",
+      "at_utc8": "2026-12-30T08:37:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/"
+    },
+    {
+      "at_utc": "2026-12-30T00:40:34Z",
+      "at_utc8": "2026-12-30T08:40:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=objective%20target%20not%20found%20validation%20framework%20missing%20threshold&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T00:44:15Z",
+      "at_utc8": "2026-12-30T08:44:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/"
+    },
+    {
+      "at_utc": "2026-12-30T00:44:20Z",
+      "at_utc8": "2026-12-30T08:44:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://jina.ai/reader"
+    },
+    {
+      "at_utc": "2026-12-30T00:45:55Z",
+      "at_utc8": "2026-12-30T08:45:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising&prop=links&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T00:58:42Z",
+      "at_utc8": "2026-12-30T08:58:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/torvalds/linux/commits/master"
+    },
+    {
+      "at_utc": "2026-12-30T00:59:01Z",
+      "at_utc8": "2026-12-30T08:59:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20changelog%20vigilant%20mode%20commit%20signature%20verification%20all%20commits&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T00:59:02Z",
+      "at_utc8": "2026-12-30T08:59:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22vigilant%20mode%22%20GitHub%20commits%20verification%20unsigned%20%22Unverified%22%20notification&per-page=4&select=id,display_name,publica"
+    },
+    {
+      "at_utc": "2026-12-30T00:59:54Z",
+      "at_utc8": "2026-12-30T08:59:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22vigilant%20mode%22%20GitHub%20changelog%20unsigned%20commits%20unverified%20announcement&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T00:59:55Z",
+      "at_utc8": "2026-12-30T08:59:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=GitHub%20%22vigilant%20mode%22%20what%20does%20it%20do%20account%20setting&per-page=4&select=id,display_name,publication_year,doi,abstract_inv"
+    },
+    {
+      "at_utc": "2026-12-30T01:01:13Z",
+      "at_utc8": "2026-12-30T09:01:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/github/docs/main/data/reusables/user-settings/access_settings.md"
+    },
+    {
+      "at_utc": "2026-12-30T01:01:13Z",
+      "at_utc8": "2026-12-30T09:01:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=browser%20JS%20error%20first%20person%20pronoun%20injection&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T01:04:20Z",
+      "at_utc8": "2026-12-30T09:04:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=CSS%20%E6%9C%AA%E5%8A%A0%E8%BD%BD%20%E7%BA%AF%E6%96%87%E6%9C%AC%E6%B8%B2%E6%9F%93%20%E5%B8%B8%E8%A7%81%E5%8E%9F%E5%9B%A0&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T01:24:44Z",
+      "at_utc8": "2026-12-30T09:24:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Markdown%20table%20pipe%20partial%20verification%20escaping%20renderer&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T01:24:54Z",
+      "at_utc8": "2026-12-30T09:24:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=HHMI%20open%20access%20policy%20effective%20date%20publication%20embargo&per-page=4&select=id,display_name,publication_year,doi,abstract_inver"
+    },
+    {
+      "at_utc": "2026-12-30T01:24:55Z",
+      "at_utc8": "2026-12-30T09:24:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:HHMI%20open%20access%20policy%20effective%20date%20publication&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T01:24:58Z",
+      "at_utc8": "2026-12-30T09:24:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=Howard%20Hughes%20Medical%20Institute%20open%20access%20policy%20HHMI-funded%20publications&sort=stars&order=desc&per_page=5"
+    },
+    {
+      "at_utc": "2026-12-30T01:25:56Z",
+      "at_utc8": "2026-12-30T09:25:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=open%20access&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T01:26:05Z",
+      "at_utc8": "2026-12-30T09:26:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Howard%20Hughes%20Medical%20Institute&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-30T01:35:26Z",
+      "at_utc8": "2026-12-30T09:35:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=monospace%20text%20layout%20balance%20whitespace%20design%20guidelines&per-page=3&select=id,display_name,publication_year,doi,abstract_inverte"
+    },
+    {
+      "at_utc": "2026-12-30T01:53:30Z",
+      "at_utc8": "2026-12-30T09:53:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=objective_target_not_found%20target%20id%20not%20found%20recovery&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_ind"
+    },
+    {
+      "at_utc": "2026-12-30T01:53:34Z",
+      "at_utc8": "2026-12-30T09:53:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=objective_target_not_found%20target%20id%20not%20found%20recovery&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T02:02:23Z",
+      "at_utc8": "2026-12-30T10:02:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=interactive%20boundary%20probe%20missing%20signal%20recovery%20lower%20bound&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T02:05:37Z",
+      "at_utc8": "2026-12-30T10:05:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20REST%20API%20DOI%20metadata%20fields%20abstract%20license&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T02:13:33Z",
+      "at_utc8": "2026-12-30T10:13:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=DE"
+    },
+    {
+      "at_utc": "2026-12-30T02:13:59Z",
+      "at_utc8": "2026-12-30T10:13:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=FR"
+    },
+    {
+      "at_utc": "2026-12-30T02:14:48Z",
+      "at_utc8": "2026-12-30T10:14:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Centralnotice-template&srnamespace=8&srlimit=50&srsort=timestamp_desc&srprop=timestamp%7Csize&format=json&for"
+    },
+    {
+      "at_utc": "2026-12-30T02:15:47Z",
+      "at_utc8": "2026-12-30T10:15:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Centralnotice-template&srnamespace=8&srlimit=50&srprop=timestamp%7Csize&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T02:17:03Z",
+      "at_utc8": "2026-12-30T10:17:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Centralnotice-template%20fundraising&srnamespace=8&srlimit=20&srsort=last_edit_desc&srprop=timestamp%7Csize&f"
+    },
+    {
+      "at_utc": "2026-12-30T02:17:39Z",
+      "at_utc8": "2026-12-30T10:17:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apnamespace=8&apprefix=Centralnotice-template-B2627&aplimit=100&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T02:18:10Z",
+      "at_utc8": "2026-12-30T10:18:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3AB2627%20zh&srnamespace=8&srlimit=20&srprop=timestamp%7Csize&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T02:18:58Z",
+      "at_utc8": "2026-12-30T10:18:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%2FB2627.*zh%2F&srnamespace=8&srlimit=20&srprop=timestamp%7Csize&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T02:19:53Z",
+      "at_utc8": "2026-12-30T10:19:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3AB2627%20intitle%3Azh&srnamespace=8&srlimit=30&srprop=timestamp%7Csize&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T02:21:39Z",
+      "at_utc8": "2026-12-30T10:21:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Centralnotice-template%22%20intitle%3Azh&srnamespace=8&srlimit=20&srprop=timestamp%7Csize&format"
+    },
+    {
+      "at_utc": "2026-12-30T02:22:52Z",
+      "at_utc8": "2026-12-30T10:22:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Centralnotice-template%22%20intitle%3Azh&srnamespace=8&srlimit=5&srsort=last_edit_desc&srprop=ti"
+    },
+    {
+      "at_utc": "2026-12-30T02:24:12Z",
+      "at_utc8": "2026-12-30T10:24:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3AB2627%20intitle%3Aja&srnamespace=8&srlimit=3&srprop=timestamp&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T02:24:51Z",
+      "at_utc8": "2026-12-30T10:24:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=VLM%20screenshot%20defect%20detection%20blank%20space%20misalignment&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T02:29:26Z",
+      "at_utc8": "2026-12-30T10:29:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3AB2627%20intitle%3AptBR&srnamespace=8&srlimit=5&srprop=timestamp&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T02:30:27Z",
+      "at_utc8": "2026-12-30T10:30:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3AB2627&srnamespace=8&srlimit=1&srprop=timestamp&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T02:31:55Z",
+      "at_utc8": "2026-12-30T10:31:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3AB2627%20(intitle%3AzhCN%20OR%20intitle%3AzhHK%20OR%20intitle%3AzhTW%20OR%20intitle%3AzhHans%20OR%20"
+    },
+    {
+      "at_utc": "2026-12-30T02:39:23Z",
+      "at_utc8": "2026-12-30T10:39:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=AT"
+    },
+    {
+      "at_utc": "2026-12-30T02:40:09Z",
+      "at_utc8": "2026-12-30T10:40:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=CH"
+    },
+    {
+      "at_utc": "2026-12-30T02:40:47Z",
+      "at_utc8": "2026-12-30T10:40:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=FundraiserRedirector&srnamespace=0&srlimit=10&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T02:40:53Z",
+      "at_utc8": "2026-12-30T10:40:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=FundraiserRedirector"
+    },
+    {
+      "at_utc": "2026-12-30T02:41:03Z",
+      "at_utc8": "2026-12-30T10:41:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.mediawiki.org/w/api.php?action=query&list=search&srsearch=FundraiserRedirector&srnamespace=0&srlimit=10&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T02:41:53Z",
+      "at_utc8": "2026-12-30T10:41:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.mediawiki.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Fundraising%20Tech/tools"
+    },
+    {
+      "at_utc": "2026-12-30T02:43:26Z",
+      "at_utc8": "2026-12-30T10:43:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=FundraiserRedirector%20country%20redirect%20donate.wikimedia.org%20chapter%20spenden.wikimedia.de%20wikimedia.ch&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T02:43:27Z",
+      "at_utc8": "2026-12-30T10:43:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-DonationInterface/git/trees/master?recursive=1"
+    },
+    {
+      "at_utc": "2026-12-30T02:52:31Z",
+      "at_utc8": "2026-12-30T10:52:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=GB"
+    },
+    {
+      "at_utc": "2026-12-30T02:52:43Z",
+      "at_utc8": "2026-12-30T10:52:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20UK%20chapter%20donation%20page%20donate.wikimedia.org.uk&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T02:53:14Z",
+      "at_utc8": "2026-12-30T10:53:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/wiki/Wikimedia_UK"
+    },
+    {
+      "at_utc": "2026-12-30T02:54:39Z",
+      "at_utc8": "2026-12-30T10:54:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20FundraiserRedirector%20country%20chapter%20redirect%20spenden.wikimedia.de%20source%20code&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T02:55:32Z",
+      "at_utc8": "2026-12-30T10:55:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=text%20layer%20vs%20OCR%20digit%20error%20rate%20comparison%20tool&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T02:58:41Z",
+      "at_utc8": "2026-12-30T10:58:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=OSTI%2015013535%20STATES%20mechanism%20applications&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T03:02:33Z",
+      "at_utc8": "2026-12-30T11:02:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=probe%20recovery%20lower%20bound%20retrieval%20element%20distinctness%20history%20independence&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T03:05:43Z",
+      "at_utc8": "2026-12-30T11:05:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=distinctness%20condition%20probed%20recovery%20lower%20bound&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T03:06:46Z",
+      "at_utc8": "2026-12-30T11:06:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=NL"
+    },
+    {
+      "at_utc": "2026-12-30T03:07:22Z",
+      "at_utc8": "2026-12-30T11:07:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=IT"
+    },
+    {
+      "at_utc": "2026-12-30T03:08:20Z",
+      "at_utc8": "2026-12-30T11:08:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=ES"
+    },
+    {
+      "at_utc": "2026-12-30T03:08:43Z",
+      "at_utc8": "2026-12-30T11:08:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20chapters%20fundraising%20agreement%20local%20donations%20Wikimedia%20Deutschland%20Wikimedia%20CH%20Austria&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T03:08:59Z",
+      "at_utc8": "2026-12-30T11:08:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=fundraising%20agreement%20chapter%20local%20donation&srlimit=12&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T03:09:43Z",
+      "at_utc8": "2026-12-30T11:09:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Fundraising%202011/Chapters/Fundraising%20Agreement"
+    },
+    {
+      "at_utc": "2026-12-30T03:11:04Z",
+      "at_utc8": "2026-12-30T11:11:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=chapters%20that%20fundraise%20locally%20payment%20processing%20chapter%20fundraising&srlimit=10&srprop=size&f"
+    },
+    {
+      "at_utc": "2026-12-30T03:12:27Z",
+      "at_utc8": "2026-12-30T11:12:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Fundraising_2011/Chapters/Fundraising_Agreement&action=raw"
+    },
+    {
+      "at_utc": "2026-12-30T03:13:37Z",
+      "at_utc8": "2026-12-30T11:13:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising_2011/Chapters/Fundraising_Agreement&prop=sections&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T03:14:53Z",
+      "at_utc8": "2026-12-30T11:14:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising_2011/Chapters/Fundraising_Agreement&prop=wikitext&section=2&format=json&formatversion=2&disablelimitreport=1&disa"
+    },
+    {
+      "at_utc": "2026-12-30T03:15:49Z",
+      "at_utc8": "2026-12-30T11:15:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22direct%20local%20potential%20donors%22&srlimit=5&srprop=snippet&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T03:16:49Z",
+      "at_utc8": "2026-12-30T11:16:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22estimated%20geographic%20location%22%20insource%3A%22IP%20address%22&srlimit=4&format=json&form"
+    },
+    {
+      "at_utc": "2026-12-30T03:18:19Z",
+      "at_utc8": "2026-12-30T11:18:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=SE"
+    },
+    {
+      "at_utc": "2026-12-30T03:18:32Z",
+      "at_utc8": "2026-12-30T11:18:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Sverige%20donera%20st%C3%B6d%20g%C3%A5va%20wikimedia.se&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T03:18:33Z",
+      "at_utc8": "2026-12-30T11:18:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=chapter%20fundraising%20agreement%20Sverige%20OR%20Sverige%20st%C3%B6d%20donation&srlimit=10&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T03:18:33Z",
+      "at_utc8": "2026-12-30T11:18:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Wikimedia%20Israel%20donate%20%D7%AA%D7%A8%D7%95%D7%9E%D7%94%20wikimedia.org.il&per-page=4&select=id,display_name,publication_year,doi,abstrac"
+    },
+    {
+      "at_utc": "2026-12-30T03:19:30Z",
+      "at_utc8": "2026-12-30T11:19:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.se/"
+    },
+    {
+      "at_utc": "2026-12-30T03:20:00Z",
+      "at_utc8": "2026-12-30T11:20:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Sverige%20%22Ge%20en%20g%C3%A5va%22%20donation%20Swish%20Bankgiro&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T03:20:01Z",
+      "at_utc8": "2026-12-30T11:20:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Wikimedia%20Sverige%20fundraising%20agreement%20WMF%20donate%20chapter%20Sweden%20banner&per-page=4&select=id,display_name,publication_year,do"
+    },
+    {
+      "at_utc": "2026-12-30T03:21:25Z",
+      "at_utc8": "2026-12-30T11:21:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22chapter%20fundraising%20agreement%22&srlimit=15&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T03:22:40Z",
+      "at_utc8": "2026-12-30T11:22:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22chapter%20fundraising%20agreement%22&srlimit=25&srprop=&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T03:23:18Z",
+      "at_utc8": "2026-12-30T11:23:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?curid=419229&action=raw"
+    },
+    {
+      "at_utc": "2026-12-30T03:23:22Z",
+      "at_utc8": "2026-12-30T11:23:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.se/wp-json/wp/v2/pages?search=g%C3%A5va&per_page=5&_fields=link,title"
+    },
+    {
+      "at_utc": "2026-12-30T03:24:01Z",
+      "at_utc8": "2026-12-30T11:24:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.se/hjalp-till-att-skydda-wikipedias-oberoende/"
+    },
+    {
+      "at_utc": "2026-12-30T03:24:30Z",
+      "at_utc8": "2026-12-30T11:24:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=sections&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T03:24:39Z",
+      "at_utc8": "2026-12-30T11:24:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.se/wp-json/wp/v2/pages?slug=hjalp-till-att-skydda-wikipedias-oberoende&_fields=link,title,content"
+    },
+    {
+      "at_utc": "2026-12-30T03:25:08Z",
+      "at_utc8": "2026-12-30T11:25:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&section=1&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T03:25:17Z",
+      "at_utc8": "2026-12-30T11:25:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.se/wp-json/wp/v2/pages?search=g%C3%A5va&per_page=20&_fields=link,title"
+    },
+    {
+      "at_utc": "2026-12-30T03:26:10Z",
+      "at_utc8": "2026-12-30T11:26:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.se/wp-json/wp/v2/pages?search=donation&per_page=10&_fields=link,title"
+    },
+    {
+      "at_utc": "2026-12-30T03:26:47Z",
+      "at_utc8": "2026-12-30T11:26:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.se/donera/"
+    },
+    {
+      "at_utc": "2026-12-30T03:27:32Z",
+      "at_utc8": "2026-12-30T11:27:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20API%20preview%20HTML%20rendering%20plain%20text&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T03:31:43Z",
+      "at_utc8": "2026-12-30T11:31:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.se/?s=g%C3%A5va"
+    },
+    {
+      "at_utc": "2026-12-30T03:32:05Z",
+      "at_utc8": "2026-12-30T11:32:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=IL"
+    },
+    {
+      "at_utc": "2026-12-30T03:32:30Z",
+      "at_utc8": "2026-12-30T11:32:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.se/wp-json/wp/v2/pages?search=g%C3%A5va&_fields=id,link,title"
+    },
+    {
+      "at_utc": "2026-12-30T03:34:46Z",
+      "at_utc8": "2026-12-30T11:34:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.se/wp-json/wp/v2/pages?search=donera&_fields=link,title&per_page=10"
+    },
+    {
+      "at_utc": "2026-12-30T03:35:36Z",
+      "at_utc8": "2026-12-30T11:35:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Sverige%22%20insource%3A%22fundraising%20agreement%22&format=json&srlimit=10"
+    },
+    {
+      "at_utc": "2026-12-30T03:36:07Z",
+      "at_utc8": "2026-12-30T11:36:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.org.il/"
+    },
+    {
+      "at_utc": "2026-12-30T03:36:24Z",
+      "at_utc8": "2026-12-30T11:36:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Sverige%22%20insource%3A%22fundraising%20agreement%22&format=json&srlimit=10&srprop"
+    },
+    {
+      "at_utc": "2026-12-30T03:37:08Z",
+      "at_utc8": "2026-12-30T11:37:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Chapter_agreements&action=raw"
+    },
+    {
+      "at_utc": "2026-12-30T03:37:57Z",
+      "at_utc8": "2026-12-30T11:37:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%22&format=json&srlimit=30&srprop=size"
+    },
+    {
+      "at_utc": "2026-12-30T03:38:40Z",
+      "at_utc8": "2026-12-30T11:38:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Fundraising_agreements&action=raw"
+    },
+    {
+      "at_utc": "2026-12-30T03:40:14Z",
+      "at_utc8": "2026-12-30T11:40:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&rvsection=1&titles=Chapter_agreements&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T03:41:39Z",
+      "at_utc8": "2026-12-30T11:41:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Sverige%22%20insource%3A%22agreement%22%20intitle%3A%22Chapter%20agreements%22&format=json&srli"
+    },
+    {
+      "at_utc": "2026-12-30T03:42:55Z",
+      "at_utc8": "2026-12-30T11:42:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%22&format=json&srlimit=2&sroffset=5&srprop=size"
+    },
+    {
+      "at_utc": "2026-12-30T03:43:24Z",
+      "at_utc8": "2026-12-30T11:43:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=PL"
+    },
+    {
+      "at_utc": "2026-12-30T03:43:35Z",
+      "at_utc8": "2026-12-30T11:43:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=2012-13%20Fundraising%20Agreement%20(Master)&prop=sections&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T03:44:56Z",
+      "at_utc8": "2026-12-30T11:44:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%22&format=json&formatversion=2&srlimit=10&srprop="
+    },
+    {
+      "at_utc": "2026-12-30T03:46:26Z",
+      "at_utc8": "2026-12-30T11:46:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=2012-13_Fundraising_Agreement_(Master)&action=raw"
+    },
+    {
+      "at_utc": "2026-12-30T03:47:34Z",
+      "at_utc8": "2026-12-30T11:47:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%222012-13%20Fundraising%20Agreement%22%20insource%3A%22IP%20address%22&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T03:48:27Z",
+      "at_utc8": "2026-12-30T11:48:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%2209-10%20Fundraising%20Agreement%22%20OR%20intitle%3A%22Fundraising%20Agreement%20(SE)%22%20OR%20"
+    },
+    {
+      "at_utc": "2026-12-30T03:50:48Z",
+      "at_utc8": "2026-12-30T11:50:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&rvsection=0&titles=2012-13%20Fundraising%20Agreement%20(FR)%7C2012-13%20Fundraising%20A"
+    },
+    {
+      "at_utc": "2026-12-30T03:52:45Z",
+      "at_utc8": "2026-12-30T11:52:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%20(FR)%22%20insource%3A%22IP%20address%22&format=json&formatversion=2&sr"
+    },
+    {
+      "at_utc": "2026-12-30T03:54:40Z",
+      "at_utc8": "2026-12-30T11:54:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=prison%20cell%20toilet%20privacy%20regulations%20countries&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T03:54:46Z",
+      "at_utc8": "2026-12-30T11:54:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://doi.org/10.4324/9781003327776-13"
+    },
+    {
+      "at_utc": "2026-12-30T03:58:46Z",
+      "at_utc8": "2026-12-30T11:58:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%E6%B3%95%E8%AF%AD%20%E5%90%A6%E5%AE%9A%E8%AF%8D%20%E8%BD%AC%E5%86%99%20%E6%88%AA%E6%96%AD%20%E7%BC%BA%E5%A4%B1%20%E8%AF%AD%E6%96%99&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T04:02:33Z",
+      "at_utc8": "2026-12-30T12:02:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Markdown%20definition%20list%20raw%20syntax%20rendering%20checkbox&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T04:03:20Z",
+      "at_utc8": "2026-12-30T12:03:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3Afundraising&srlimit=25&srnamespace=0&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T04:03:34Z",
+      "at_utc8": "2026-12-30T12:03:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20chapter%20fundraising%20agreement%202024%202025%20current%20list%20meta&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T04:04:09Z",
+      "at_utc8": "2026-12-30T12:04:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22fundraising%20agreement%22&srlimit=20&srnamespace=0&srsort=last_edit_desc&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T04:04:47Z",
+      "at_utc8": "2026-12-30T12:04:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/w/index.php?title=Special:FundraiserRedirector&uselang=zh&country=CA"
+    },
+    {
+      "at_utc": "2026-12-30T04:05:29Z",
+      "at_utc8": "2026-12-30T12:05:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/w/index.php?title=Special:FundraiserRedirector&uselang=zh&country=AU"
+    },
+    {
+      "at_utc": "2026-12-30T04:06:10Z",
+      "at_utc8": "2026-12-30T12:06:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/w/index.php?title=Special:FundraiserRedirector&uselang=zh&country=IN"
+    },
+    {
+      "at_utc": "2026-12-30T04:06:56Z",
+      "at_utc8": "2026-12-30T12:06:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/w/index.php?title=Special:FundraiserRedirector&uselang=zh&country=US"
+    },
+    {
+      "at_utc": "2026-12-30T04:07:37Z",
+      "at_utc8": "2026-12-30T12:07:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/w/index.php?title=Special:LandingPage&country=IN&uselang=zh&wmf_medium=spontaneous&wmf_source=fr-redir&wmf_campaign=spontaneous"
+    },
+    {
+      "at_utc": "2026-12-30T04:08:19Z",
+      "at_utc8": "2026-12-30T12:08:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=section%3D0&titles=Fundraising&rvprop=content&rvslots=main&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T04:08:55Z",
+      "at_utc8": "2026-12-30T12:08:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising&prop=sections&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T04:09:34Z",
+      "at_utc8": "2026-12-30T12:09:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=fundraising%20agreement%202025&srlimit=10&srnamespace=0&srprop=size&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T04:10:10Z",
+      "at_utc8": "2026-12-30T12:10:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Wikimedia_Europe/Fundraising_policy&action=raw"
+    },
+    {
+      "at_utc": "2026-12-30T04:10:47Z",
+      "at_utc8": "2026-12-30T12:10:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Wikimedia_Europe/Fundraising_policy&action=raw&section=1"
+    },
+    {
+      "at_utc": "2026-12-30T04:11:40Z",
+      "at_utc8": "2026-12-30T12:11:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Fundraising%20policy%22%20insource%3A%22banner%22%20insource%3A%22member%22&srlimit=5&srnamespa"
+    },
+    {
+      "at_utc": "2026-12-30T04:12:22Z",
+      "at_utc8": "2026-12-30T12:12:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Wikimedia%20Europe%2FFundraising%20policy%22%20insource%3A%22banner%22&srlimit=3&srnamespace=0&s"
+    },
+    {
+      "at_utc": "2026-12-30T04:12:55Z",
+      "at_utc8": "2026-12-30T12:12:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&titles=Wikimedia%20Europe/Fundraising%20policy&rvprop=content&rvsection=1&rvslots=main&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T04:13:50Z",
+      "at_utc8": "2026-12-30T12:13:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20policy%22%20insource%3A%22members%22&srlimit=3&srnamespace=0&srprop=snippet&format"
+    },
+    {
+      "at_utc": "2026-12-30T04:14:34Z",
+      "at_utc8": "2026-12-30T12:14:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Wikimedia_Europe/Fundraising_policy&action=raw&section=2"
+    },
+    {
+      "at_utc": "2026-12-30T04:15:09Z",
+      "at_utc8": "2026-12-30T12:15:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Wikimedia%20Europe/Fundraising%20policy&prop=wikitext&section=2&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T04:15:44Z",
+      "at_utc8": "2026-12-30T12:15:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20policy%22%20insource%3A%22chapter%22&srlimit=2&srnamespace=0&srprop=snippet&format"
+    },
+    {
+      "at_utc": "2026-12-30T04:16:23Z",
+      "at_utc8": "2026-12-30T12:16:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20policy%22%20insource%3A%22affiliates%22&srlimit=2&srnamespace=0&srprop=snippet&for"
+    },
+    {
+      "at_utc": "2026-12-30T04:17:00Z",
+      "at_utc8": "2026-12-30T12:17:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Wikimedia%20Europe/Fundraising%20policy&prop=tocdata&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T04:21:47Z",
+      "at_utc8": "2026-12-30T12:21:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%22%20intitle%3A2025&srlimit=10&srnamespace=0&srprop=size&format=json&for"
+    },
+    {
+      "at_utc": "2026-12-30T04:22:24Z",
+      "at_utc8": "2026-12-30T12:22:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Wikimedia%20Europe%22%20intitle%3A%22members%22&srlimit=10&srnamespace=0&srprop=size&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T04:24:23Z",
+      "at_utc8": "2026-12-30T12:24:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/w/index.php?title=Special:FundraiserRedirector&uselang=zh&country=DK"
+    },
+    {
+      "at_utc": "2026-12-30T04:25:02Z",
+      "at_utc8": "2026-12-30T12:25:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/w/index.php?title=Special:FundraiserRedirector&uselang=zh&country=UA"
+    },
+    {
+      "at_utc": "2026-12-30T04:40:32Z",
+      "at_utc8": "2026-12-30T12:40:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=BE"
+    },
+    {
+      "at_utc": "2026-12-30T04:41:12Z",
+      "at_utc8": "2026-12-30T12:41:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=CZ"
+    },
+    {
+      "at_utc": "2026-12-30T04:41:50Z",
+      "at_utc8": "2026-12-30T12:41:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=EE"
+    },
+    {
+      "at_utc": "2026-12-30T04:42:09Z",
+      "at_utc8": "2026-12-30T12:42:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Fundraising_2011/Chapters/Fundraising_Agreement&action=raw&section=1"
+    },
+    {
+      "at_utc": "2026-12-30T04:42:28Z",
+      "at_utc8": "2026-12-30T12:42:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=GE"
+    },
+    {
+      "at_utc": "2026-12-30T04:43:06Z",
+      "at_utc8": "2026-12-30T12:43:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=HU"
+    },
+    {
+      "at_utc": "2026-12-30T04:43:37Z",
+      "at_utc8": "2026-12-30T12:43:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Fundraising_2011/Chapters/Fundraising_Agreement&action=raw&section=2"
+    },
+    {
+      "at_utc": "2026-12-30T04:43:47Z",
+      "at_utc8": "2026-12-30T12:43:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=NO"
+    },
+    {
+      "at_utc": "2026-12-30T04:44:27Z",
+      "at_utc8": "2026-12-30T12:44:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=PT"
+    },
+    {
+      "at_utc": "2026-12-30T04:45:05Z",
+      "at_utc8": "2026-12-30T12:45:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=meta%20Wikimedia%20%22Fundraising%202011%22%20chapters%20%22fundraising%20agreement%22%20signed%20chapters%20list&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T04:45:05Z",
+      "at_utc8": "2026-12-30T12:45:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=RS"
+    },
+    {
+      "at_utc": "2026-12-30T04:45:44Z",
+      "at_utc8": "2026-12-30T12:45:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=FI"
+    },
+    {
+      "at_utc": "2026-12-30T04:49:07Z",
+      "at_utc8": "2026-12-30T12:49:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apprefix=Fundraising_2011/Chapters&aplimit=50&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T04:50:14Z",
+      "at_utc8": "2026-12-30T12:50:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Fundraising_2011/Chapters_Agreement&action=raw"
+    },
+    {
+      "at_utc": "2026-12-30T04:50:42Z",
+      "at_utc8": "2026-12-30T12:50:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Finnish%20Money%20Collection%20Act%20rahanker%C3%A4yslaki%20online%20fundraising%20licence%20National%20Police%20Board&per-page=4&select=id,di"
+    },
+    {
+      "at_utc": "2026-12-30T04:50:44Z",
+      "at_utc8": "2026-12-30T12:50:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Finland%20Fundraising%20Act%20licence%20online%20fundraising%20Wikimedia%20rahanker%C3%A4yslaki&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T04:50:48Z",
+      "at_utc8": "2026-12-30T12:50:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Finnish%20Money%20Collection%20Act%20rahanker%C3%A4yslaki%20online%20fundraising%20licence%20National%20Police%20Board&start=0&m"
+    },
+    {
+      "at_utc": "2026-12-30T04:51:23Z",
+      "at_utc8": "2026-12-30T12:51:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.finlex.fi/fi/laki/ajantasa/2019/20190863"
+    },
+    {
+      "at_utc": "2026-12-30T04:51:52Z",
+      "at_utc8": "2026-12-30T12:51:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/index.php?search=Finland+Money+Collection+Act+rahanker%C3%A4yslaki&title=Special%3ASearch&fulltext=1"
+    },
+    {
+      "at_utc": "2026-12-30T04:53:05Z",
+      "at_utc8": "2026-12-30T12:53:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Finland%20money%20collection%20fundraising&format=json&srlimit=10"
+    },
+    {
+      "at_utc": "2026-12-30T04:53:42Z",
+      "at_utc8": "2026-12-30T12:53:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22money%20collection%22%20Finland&format=json&srlimit=20&srwhat=text"
+    },
+    {
+      "at_utc": "2026-12-30T04:54:17Z",
+      "at_utc8": "2026-12-30T12:54:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=rahanker%C3%A4yslaki&format=json&srlimit=20"
+    },
+    {
+      "at_utc": "2026-12-30T04:55:18Z",
+      "at_utc8": "2026-12-30T12:55:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://foundation.wikimedia.org/w/api.php?action=query&list=search&srsearch=Finland%20money%20collection%20fundraising&format=json&srlimit=20"
+    },
+    {
+      "at_utc": "2026-12-30T04:55:52Z",
+      "at_utc8": "2026-12-30T12:55:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22money%20collection%22%20Finland%20Fundraising%20Act&format=json&srlimit=15"
+    },
+    {
+      "at_utc": "2026-12-30T04:57:20Z",
+      "at_utc8": "2026-12-30T12:57:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2019/863/fin@"
+    },
+    {
+      "at_utc": "2026-12-30T04:58:45Z",
+      "at_utc8": "2026-12-30T12:58:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/?s=rahanker%C3%A4ys"
+    },
+    {
+      "at_utc": "2026-12-30T04:59:26Z",
+      "at_utc8": "2026-12-30T12:59:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/search?search=rahanker%C3%A4ys&per_page=20&_fields=id,title,url,subtype"
+    },
+    {
+      "at_utc": "2026-12-30T05:00:04Z",
+      "at_utc8": "2026-12-30T13:00:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/posts/875?_fields=id,date,title,link,content"
+    },
+    {
+      "at_utc": "2026-12-30T05:01:25Z",
+      "at_utc8": "2026-12-30T13:01:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/search?search=Poliisihallitus&per_page=20&_fields=id,title,url,subtype"
+    },
+    {
+      "at_utc": "2026-12-30T05:03:09Z",
+      "at_utc8": "2026-12-30T13:03:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/posts/875?_fields=content.rendered"
+    },
+    {
+      "at_utc": "2026-12-30T05:04:34Z",
+      "at_utc8": "2026-12-30T13:04:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,date,author_name,content"
+    },
+    {
+      "at_utc": "2026-12-30T05:06:31Z",
+      "at_utc8": "2026-12-30T13:06:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=AR"
+    },
+    {
+      "at_utc": "2026-12-30T05:07:14Z",
+      "at_utc8": "2026-12-30T13:07:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=MX"
+    },
+    {
+      "at_utc": "2026-12-30T05:08:01Z",
+      "at_utc8": "2026-12-30T13:08:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=ZA"
+    },
+    {
+      "at_utc": "2026-12-30T05:08:36Z",
+      "at_utc8": "2026-12-30T13:08:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Argentina%20Wikimedia%20M%C3%A9xico%20Wikimedia%20South%20Africa%20chapters%20list&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T05:09:26Z",
+      "at_utc8": "2026-12-30T13:09:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/wiki/Wikimedia_chapters?action=raw"
+    },
+    {
+      "at_utc": "2026-12-30T05:12:21Z",
+      "at_utc8": "2026-12-30T13:12:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Wikimedia%20Argentina%20chapter&format=json&srlimit=5"
+    },
+    {
+      "at_utc": "2026-12-30T05:14:06Z",
+      "at_utc8": "2026-12-30T13:14:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Chapters%20Committee%20Resolutions%20Approval%20of%20Wikimedia%20Mexico&format=json&srlimit=3"
+    },
+    {
+      "at_utc": "2026-12-30T05:14:54Z",
+      "at_utc8": "2026-12-30T13:14:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Chapters%20Committee%20Resolutions%20Wikimedia%20South%20Africa&format=json&srlimit=3"
+    },
+    {
+      "at_utc": "2026-12-30T05:16:20Z",
+      "at_utc8": "2026-12-30T13:16:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=rahanker%C3%A4yslaki%20Finland%20money%20collection%20act&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T05:16:29Z",
+      "at_utc8": "2026-12-30T13:16:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&titles=Wikimedia%20Argentina%7CWikimedia%20M%C3%A9xico%7CWikimedia%20South%20Africa&prop=info&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T05:17:12Z",
+      "at_utc8": "2026-12-30T13:17:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875"
+    },
+    {
+      "at_utc": "2026-12-30T05:18:20Z",
+      "at_utc8": "2026-12-30T13:18:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Wikimedia_chapters&prop=sections&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T05:19:01Z",
+      "at_utc8": "2026-12-30T13:19:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=rahanker%C3%A4yslaki%20863%2F2019&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T05:21:18Z",
+      "at_utc8": "2026-12-30T13:21:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.github.com/gfm/"
+    },
+    {
+      "at_utc": "2026-12-30T05:21:32Z",
+      "at_utc8": "2026-12-30T13:21:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/github/cmark-gfm/master/test/spec.txt"
+    },
+    {
+      "at_utc": "2026-12-30T05:23:14Z",
+      "at_utc8": "2026-12-30T13:23:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20"
+    },
+    {
+      "at_utc": "2026-12-30T05:23:58Z",
+      "at_utc8": "2026-12-30T13:23:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category:Wikimedia_chapters&cmlimit=100&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T05:24:42Z",
+      "at_utc8": "2026-12-30T13:24:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,parent,author_name,date,content"
+    },
+    {
+      "at_utc": "2026-12-30T05:25:24Z",
+      "at_utc8": "2026-12-30T13:25:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/github/cmark-gfm/master/test/extensions.txt"
+    },
+    {
+      "at_utc": "2026-12-30T05:25:27Z",
+      "at_utc8": "2026-12-30T13:25:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=github%20flavored%20markdown%20spec%20examples%20json%20test%20suite%20spec.json%20download&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T05:25:56Z",
+      "at_utc8": "2026-12-30T13:25:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/2014/02/08/rahankeruusta/?replytocom=16"
+    },
+    {
+      "at_utc": "2026-12-30T05:27:33Z",
+      "at_utc8": "2026-12-30T13:27:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,parent,author_name,date"
+    },
+    {
+      "at_utc": "2026-12-30T05:30:27Z",
+      "at_utc8": "2026-12-30T13:30:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Finlex%20kumottu%20laki%20vanha%20lainnumero%202014%20%C3%85n%C3%A4s%20wikimedia.fi&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T05:34:13Z",
+      "at_utc8": "2026-12-30T13:34:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,date,author_name,content&page=1"
+    },
+    {
+      "at_utc": "2026-12-30T05:35:41Z",
+      "at_utc8": "2026-12-30T13:35:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=1&page=1&order=asc&orderby=date&_fields=id,date,author_name,content"
+    },
+    {
+      "at_utc": "2026-12-30T05:38:26Z",
+      "at_utc8": "2026-12-30T13:38:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,date,author_name,parent"
+    },
+    {
+      "at_utc": "2026-12-30T05:40:24Z",
+      "at_utc8": "2026-12-30T13:40:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,date,author_name"
+    },
+    {
+      "at_utc": "2026-12-30T05:41:34Z",
+      "at_utc8": "2026-12-30T13:41:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute/2006/255/fin@"
+    },
+    {
+      "at_utc": "2026-12-30T05:47:24Z",
+      "at_utc8": "2026-12-30T13:47:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id"
+    },
+    {
+      "at_utc": "2026-12-30T05:48:15Z",
+      "at_utc8": "2026-12-30T13:48:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/comments/16?_fields=date,author_name,content"
+    },
+    {
+      "at_utc": "2026-12-30T05:51:06Z",
+      "at_utc8": "2026-12-30T13:51:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.finlex.fi/fi/lainsaadanto/2006/255"
+    },
+    {
+      "at_utc": "2026-12-30T05:53:23Z",
+      "at_utc8": "2026-12-30T13:53:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=GitHub%20Flavored%20Markdown%20spec%20block%20structure%20fenced%20code%20block%20parsing&per-page=4&select=id,display_name,publication_year,d"
+    },
+    {
+      "at_utc": "2026-12-30T05:53:24Z",
+      "at_utc8": "2026-12-30T13:53:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=cmark-gfm%20block%20parser%20phase%201%20document%20structure%20fenced%20code%20blocks&sort=stars&order=desc&per_page=5"
+    },
+    {
+      "at_utc": "2026-12-30T05:53:24Z",
+      "at_utc8": "2026-12-30T13:53:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20block%20elements%20spec%20differences&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T05:57:40Z",
+      "at_utc8": "2026-12-30T13:57:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/r-lib/commonmark/issues"
     }
   ]
 }

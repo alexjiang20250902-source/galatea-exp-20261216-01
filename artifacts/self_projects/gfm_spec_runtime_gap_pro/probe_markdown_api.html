@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm-markdown-api probe</title>
+<style>body{font:12px/1.4 monospace;white-space:pre-wrap}</style></head>
+<body>
+<div id="out">running...</div>
+<script>
+// payload: JSON encoded to survive backticks/fences
+const PAYLOAD = {text: [
+"## C1 alert",
+"> [!NOTE]",
+"> Useful info",
+"",
+"## C2 footnote",
+"Here[^1]",
+"",
+"[^1]: note text",
+"",
+"## C3 math",
+"$$",
+"a^2",
+"$$",
+"",
+"## C4 table",
+"| a | b |",
+"|---|---|",
+"| 1 | 2 |",
+"",
+"## C5 tasklist",
+"- [ ] todo",
+"- [x] done",
+"",
+"## C6 tilde",
+"~~del~~ and ~single~",
+"",
+"## C7 tagfilter",
+"<scr" + "ipt>alert(1)</scr" + "ipt>",
+"",
+"## C8 autolink",
+"www.example.com and https://example.com",
+"",
+"## C9 issue",
+"fixed #123 @user",
+"",
+"## C10 html block",
+"<div>",
+"*em?*",
+"</div>",
+""
+].join("\n"), context: "github/docs"};
+
+const out = document.getElementById("out");
+let lines = [];
+function push(s){ lines.push(s); out.textContent = lines.join("\n"); }
+
+async function run(){
+  const url = "https://api.github.com/markdown";
+  const body = JSON.stringify({text: PAYLOAD.text, mode: "gfm", context: PAYLOAD.context});
+  try {
+    const r = await fetch(url, {method:"POST", headers:{"Content-Type":"application/json", "Accept":"application/vnd.github+json"}, body: body});
+    const t = await r.text();
+    push("STATUS " + r.status);
+    push("RATELIMIT " + r.headers.get("x-ratelimit-limit") + " remaining=" + r.headers.get("x-ratelimit-remaining"));
+    push("BODY_START");
+    push(t);
+    push("BODY_END");
+    document.title = "done:" + r.status;
+  } catch(e) {
+    push("ERR " + e.name + ": " + e.message);
+    document.title = "err";
+  }
+}
+run();
+</script>
+</body></html>
