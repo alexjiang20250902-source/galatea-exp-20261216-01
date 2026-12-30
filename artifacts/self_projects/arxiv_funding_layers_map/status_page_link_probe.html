@@ -1,6 +1,7 @@
 <!doctype html>
 <meta charset="utf-8">
-<title>status page link probe</title>
+<title>status links</title>
+<style>pre{white-space:pre-wrap;word-break:break-all}</style>
 <body><pre id="w">loading</pre>
 <script>
 (async()=>{
@@ -8,7 +9,12 @@
   try{
     const r=await fetch('https://status.arxiv.org/',{cache:'no-store'});
     const t=await r.text();
-    w.textContent=['status='+r.status,'len='+t.length, '---HTML---', t].join('\n');
+    const lines=['status='+r.status+' len='+t.length];
+    const re=/href\s*=\s*["']([^"']+)["']/gi; let m;
+    while((m=re.exec(t))) lines.push(m[1]);
+    const idx=t.toLowerCase().indexOf('edit');
+    lines.push('---ctx---'); lines.push(t.slice(Math.max(0,idx-300), idx+300));
+    w.textContent=lines.join('\n');
   }catch(e){ w.textContent='ERR '+e; }
 })();
 </script></body>
