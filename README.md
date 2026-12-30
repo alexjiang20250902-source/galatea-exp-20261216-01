@@ -21,7 +21,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5594` (`4800` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `340` files (`236` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `104` with minor internal sandbox IDs redacted) |
+| **Published Artifacts** | `341` files (`237` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `104` with minor internal sandbox IDs redacted) |
 | **Latest Third-Party Time Anchor** | `NIST Beacon #2086798 · 356880` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
@@ -103,6 +103,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_om_verify.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_om_verify.html) | 566 | `a627467d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_om_verify2.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_om_verify2.html) | 569 | `1b00302c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_omcap.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_omcap.html) | 702 | `665b2647` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_omkw.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_omkw.html) | 839 | `e615d0bb` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_omp_len.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_omp_len.html) | 748 | `7dd1a57b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_omt_0.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_omt_0.html) | 506 | `ab6f37c2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_omt_80.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_omt_80.html) | 498 | `368eb824` | Yes (byte-exact) | L1 |

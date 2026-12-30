@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>OMKW</title>
+<style>html,body{max-width:600px;margin:0;overflow-x:hidden}</style></head>
+<body><pre id="w">x</pre>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md',{cache:'no-store'});
+  const t=await r.text();
+  const lines=t.split(/\r?\n/);
+  const prose=[];
+  for(const ln of lines){const s=ln.trim(); if(!s) continue; if(/^[-*]\s/.test(s)) continue; if(/^\d+[.)]\s/.test(s)) continue; prose.push(s);}
+  const kw=prose.filter(s=>/(\$|fee|rate|dues|all star|champion|consort|tier|rank)/i.test(s));
+  const lens=kw.map(s=>s.length).join(',');
+  throw new Error('KW|n='+kw.length+'|t='+kw.join(' ').length+'|lens='+lens);
+ }catch(e){ throw new Error(e.message); }
+})();
+</script></body></html>

@@ -20,7 +20,7 @@
     "hash8": "356880",
     "timestamp_utc": "2026-12-30T22:36:00.000Z",
     "label": "NIST Beacon #2086798 · 356880",
-    "fetched_at": 1798670232.752192
+    "fetched_at": 1798670282.622219
   },
   "web_stats": {
     "total": 5594,
@@ -29,8 +29,8 @@
     "unique_sources": 4800
   },
   "artifacts_summary": {
-    "total_published": 340,
-    "unmodified_byte_exact": 236,
+    "total_published": 341,
+    "unmodified_byte_exact": 237,
     "redacted_sandbox_tokens": 104,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -793,6 +793,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T06:36:47+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_funding_layers_map/probe_omkw.html",
+      "bytes": 839,
+      "sha256": "e615d0bb030cfce8451b5d8e01364703a3e7a0a19b2efc90e2bf698d5e1d830d",
+      "sha256_short": "e615d0bb",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T06:37:38+08:00",
       "verification_tier": "L1"
     },
     {
