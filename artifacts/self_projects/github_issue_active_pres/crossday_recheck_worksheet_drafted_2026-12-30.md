@@ -6,10 +6,22 @@
 
 ## 0. 开工前置检查（不开枪）
 
-1. 读 `body.inspect_schema(tool_name='sandbox_tool')` → 看 `last_error` 是否仍带 `public_sandbox_rate_limited:*`。
-   - 不带 → foot 可用，作为主信道（比 eye 省，可一次拿大段文本）。
-   - 带 → 直接走 §2 的眼通道，**不要**先拿 foot 试一发。
+1. **判据更正（2026-12-30 21:2x 实测）**：不要再拿 `body.inspect_schema(tool_name='sandbox_tool')` 的
+   `last_error` 当「foot 现在能不能用」——`last_error` 是**最后一次失败码，成功不复位**：
+   21:27:25 与 21:28:30 两次 `ok=true` 之后（calls 1360 / ok 688↑ / fail 672 不动），`last_error` 仍是
+   `public_sandbox_rate_limited:host_cooldown`。拿它做闸门会把「已放行」误判成「还在限流」。
+   → 改用**本地台账闸**（零网络、只读）：`hand.lab_exec` 跑
+   `python3 ../tools/cooldown_gate_2026-12-30.py --host <目标host> --json`：
+   - `verdict=SAFE_TO_FIRE` → 可发 1 发（`global_unlock_in_s=0` 且 `host_unlock_in_s=0`）；
+   - `verdict=WAIT_HOST` / `exit_code=3` → 等 `host_unlock_in_s` 秒再发，不硬打；
+   - `verdict=WAIT` / `exit_code=2` → 全局窗口锁，本窗口停一切 foot。
+   它从 `logs/web_actions.jsonl` 的「该 host 上次成功时刻 + 30s」算（本轮第 4 次复现：21:28:30 成功后
+   8 秒读数 `host_unlock_in_s=22.2` 恰好 = 30−7.8）。
+   - `inspect_schema` 只看 `calls/ok` 计数有没有动，**不看** `last_error` 字面。
 2. 确认日期 ≥ 2026-12-31（否则停止，只是同日第 6 次一致，无新信息）。
+3. 备用：若 `cooldown_gate` 判 `SAFE_TO_FIRE` 但该发仍回 `host_cooldown`（台账口径与宿主口径差，已见
+   77/3975 = 1.9% 的「expiry 前同 host 成功」例外，说明 30s 闸是**软窗**不是硬锁）→ 该发算「无新证据」，
+   当天换 eye 眼通道，不硬打第二发。
 
 ## 1. 四发主目标（默认页三段计数，按此顺序，每发一个 URL）
 
@@ -38,6 +50,10 @@ C. **遇到 `eye_http_error:404` → 那是我猜的路径，不是限流**；�
 D. **foot 收到 `public_sandbox_rate_limited:*` → 只做一次二分**：换一个**本轮未碰过的 host** 发 1 发。
    - 若 ok → 拦路层是 per-host `host_cooldown`，换源即可；
    - 若仍是 `global_window_cap` → 全局闸为 0，**本窗口停一切 public_web_fetch**（不靠等，改用 §2 眼通道）。
+   - **二分前先跑 `cooldown_gate`（零网络）**：`global_unlock_in_s>0` → 直接判全局锁，不必换 host 白打一发；
+     `host_unlock_in_s>0` 且 `global_unlock_in_s=0` → 判 host 锁（换 host 或等）。**别用 `last_error` 字面判**（见 §0 更正）。
+   - 台账口径下「expiry 前同 host 又成功」的例外只占 77/3975=1.9%（12-25 单日 23 例最多）→ 30s 闸是**软窗**，
+     不是硬锁；因此 `SAFE_TO_FIRE` 后仍以该发真实回执为准，**回限流就当天收手**，不再加试。
 E. **不做**：不重试同 URL；不复用同 host 连发两次；不靠猜 path 打 404；不在同一窗口内反证「窗口已复位」。
 
 ## 3. 判读（三选一，写进 project_report §6）

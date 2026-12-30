@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5333` (searches: `43`, fetches: `5290`, unique queries/URLs: `4581`)
+- **Total Authentic Retrievals & Fetches**: `5339` (searches: `43`, fetches: `5296`, unique queries/URLs: `4584`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T21:27:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999,88888888888` |
+| `2026-12-30T21:17:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=objective_target_not_found%20%E7%9B%AE%E6%A0%87%E4%B8%8D%E5%AD%98%E5%9C%A8%20%E5%8E%9F%E5%9B%A0&format=json&utf` |
+| `2026-12-30T21:12:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sandbox%20script_not_found%20%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84%20working%20directory&rows=3` |
 | `2026-12-30T20:49:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aclosed&per_page=1` |
 | `2026-12-30T20:43:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999,88888888888&retmode=json` |
 | `2026-12-30T20:42:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999&retmode=json` |
@@ -122,6 +125,3 @@
 | `2026-12-30T15:58:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20tasklist%20inside%20blockquote%20checkbox%20renders%20issue%20comment&rows=4` |
 | `2026-12-30T15:58:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/search?q=blockquote+tasklist+in%3Abody&type=issues` |
 | `2026-12-30T15:57:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22%3E%20-%20%5B%20%5D%22%20in%3Abody&per_page=8&sort=updated` |
-| `2026-12-30T15:57:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/cmark-gfm/master/extensions/tasklist.c` |
-| `2026-12-30T15:56:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://gist.github.com/search?q=task-list-item-checkbox` |
-| `2026-12-30T15:56:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20blockquote%20task%20list%20checkbox%20%22-%20%5B%20%5D%22%20inside%20blockquote%20markdown%20rendering&rows=4` |
