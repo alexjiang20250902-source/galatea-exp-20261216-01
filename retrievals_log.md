@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5586` (searches: `43`, fetches: `5543`, unique queries/URLs: `4794`)
+- **Total Authentic Retrievals & Fetches**: `5587` (searches: `43`, fetches: `5544`, unique queries/URLs: `4795`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T06:25:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/orgs/arXiv/repos?per_page=10` |
 | `2026-12-31T06:23:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/orgs/arXiv/repos?per_page=100` |
 | `2026-12-31T06:22:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv` |
 | `2026-12-31T06:22:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.arxiv.org%20arxiv%20status%20page%20source%20github%20arxiv-docs%20components%20yaml&start=0&max_results=3` |
@@ -124,4 +125,3 @@
 | `2026-12-31T01:54:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&titles=Chapter_agreements&rvlimit=6&rvprop=timestamp\|user\|comment\|ids&format=json&formatversion=2` |
 | `2026-12-31T01:51:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Deutschland%20%5C%7C%5C%7C%2F&srprop=snippet&srlimit=1&format=json&formatversion=2` |
 | `2026-12-31T01:50:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Nederland%22%20insource%3A%22check%22&srprop=snippet&srlimit=3&format=json&formatve` |
-| `2026-12-31T01:47:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Deutschland%20%5C%7C%5C%7C.*%2F&srprop=snippet&srlimit=1&format=json&formatversion=` |

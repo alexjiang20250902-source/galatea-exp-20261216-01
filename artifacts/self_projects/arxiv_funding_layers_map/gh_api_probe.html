@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>gh api probe</title></head>
+<body><pre id="w">running…</pre>
+<script>
+(async()=>{
+ document.body.innerHTML='<pre id="w">loading…</pre>';
+ const out=[];
+ const eps=[
+  'https://api.github.com/orgs/arXiv/repos?per_page=100&page=2',
+  'https://api.github.com/orgs/arXiv/repos?per_page=100&page=3'
+ ];
+ // 单发 + 超时，避免整页被挂起
+ const one=(u)=>Promise.race([
+   fetch(u,{cache:'no-store'}).then(r=>r.text().then(t=>({s:r.status,t}))).catch(e=>({e:e.message})),
+   new Promise(res=>setTimeout(()=>res({e:'timeout8s'}),8000))
+ ]);
+ for(const u of eps){
+  const o=await one(u);
+  if(o.e){ out.push('ERR '+u.replace('https://api.github.com','')+' → '+o.e); continue; }
+  let names='';
+  try{ const j=JSON.parse(o.t); names=Array.isArray(j)?('n='+j.length+' first='+j.slice(0,40).map(x=>x.name).join(',')):'EMPTY_OR_ERR '+o.t.slice(0,120); }catch(e){ names='parse_err:'+o.t.slice(0,120); }
+  out.push('HIT '+u.replace('https://api.github.com','')+' → '+o.s+' '+o.t.length+'B '+names);
+  document.getElementById('w').textContent=out.join('\n');
+ }
+ document.getElementById('w').textContent=out.join('\n');
+})();
+</script></body></html>

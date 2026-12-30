@@ -1,20 +1,20 @@
 <!doctype html>
 <meta charset="utf-8">
-<title>status links</title>
-<style>pre{white-space:pre-wrap;word-break:break-all}</style>
-<body><pre id="w">loading</pre>
+<title>gh grep</title>
+<style>body{margin:0}pre{font:28px/1.5 monospace;word-break:break-all;white-space:pre-wrap}</style>
+<body><pre id="w">loading…</pre>
 <script>
 (async()=>{
-  const w=document.getElementById('w');
   try{
     const r=await fetch('https://status.arxiv.org/',{cache:'no-store'});
     const t=await r.text();
-    const lines=['status='+r.status+' len='+t.length];
-    const re=/href\s*=\s*["']([^"']+)["']/gi; let m;
-    while((m=re.exec(t))) lines.push(m[1]);
-    const idx=t.toLowerCase().indexOf('edit');
-    lines.push('---ctx---'); lines.push(t.slice(Math.max(0,idx-300), idx+300));
-    w.textContent=lines.join('\n');
-  }catch(e){ w.textContent='ERR '+e; }
+    const links=[]; const re=/href\s*=\s*["']([^"']+)["']/gi; let m;
+    while((m=re.exec(t))) links.push(m[1]);
+    const uniq=[...new Set(links)];
+    const hit=uniq.filter(u=>/github|status|edit|wiki/i.test(u));
+    const out='HITS '+hit.length+'\n'+hit.join('\n');
+    document.title='HITS '+hit.length;
+    document.getElementById('w').textContent=out;
+  }catch(e){ document.getElementById('w').textContent='ERR '+e; }
 })();
 </script></body>
