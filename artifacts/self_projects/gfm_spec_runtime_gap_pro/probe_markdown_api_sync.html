@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm-markdown-api sync probe</title>
+<style>body{font:12px/1.4 monospace;white-space:pre-wrap}</style></head>
+<body><div id="out">init</div>
+<script>
+var out = document.getElementById("out");
+function log(s){ out.appendChild(document.createTextNode(s + "\n")); }
+var TEXT = [
+"## C1 alert",
+"> [!NOTE]",
+"> Useful info",
+"",
+"## C2 footnote",
+"Here[^1]",
+"",
+"[^1]: note text",
+"",
+"## C3 math",
+"$$",
+"a^2",
+"$$",
+"",
+"## C4 table",
+"| a | b |",
+"|---|---|",
+"| 1 | 2 |",
+"",
+"## C5 tasklist",
+"- [ ] todo",
+"- [x] done",
+"",
+"## C6 tilde",
+"~~del~~ and ~single~",
+"",
+"## C7 tagfilter",
+"<scr" + "ipt>alert(1)</scr" + "ipt>",
+"",
+"## C8 autolink",
+"www.example.com and https://example.com",
+"",
+"## C9 issue",
+"fixed #123 @user",
+"",
+"## C10 html block",
+"<div>",
+"*em?*",
+"</div>",
+""
+].join("\n");
+
+try {
+  var x = new XMLHttpRequest();
+  x.open("POST", "https://api.github.com/markdown", false);
+  x.setRequestHeader("Content-Type", "application/json");
+  x.setRequestHeader("Accept", "application/vnd.github+json");
+  x.send(JSON.stringify({text: TEXT, mode: "gfm", context: "github/docs"}));
+  log("STATUS " + x.status);
+  log("RATELIMIT_LIMIT " + x.getResponseHeader("x-ratelimit-limit"));
+  log("RATELIMIT_REMAIN " + x.getResponseHeader("x-ratelimit-remaining"));
+  log("BODY_BEGIN");
+  log(x.responseText);
+  log("BODY_END");
+} catch(e) {
+  log("ERR " + e.name + ": " + e.message);
+}
+document.title = "done";
+</script></body></html>

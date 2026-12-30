@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2085802,
-    "hash8": "599783",
-    "timestamp_utc": "2026-12-30T06:00:00.000Z",
-    "label": "NIST Beacon #2085802 · 599783",
-    "fetched_at": 1798610523.069738
+    "round": 2085803,
+    "hash8": "eca9e7",
+    "timestamp_utc": "2026-12-30T06:01:00.000Z",
+    "label": "NIST Beacon #2085803 · eca9e7",
+    "fetched_at": 1798610550.482293
   },
   "web_stats": {
     "total": 5074,
@@ -29,8 +29,8 @@
     "unique_sources": 4368
   },
   "artifacts_summary": {
-    "total_published": 207,
-    "unmodified_byte_exact": 118,
+    "total_published": 208,
+    "unmodified_byte_exact": 119,
     "redacted_sandbox_tokens": 89,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 13
@@ -771,6 +771,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-30T14:01:40+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/gfm_spec_runtime_gap_pro/probe_markdown_api_sync.html",
+      "bytes": 1510,
+      "sha256": "3bab2443cfc8920832adfe88ae315cfa63b1ecbbdc2d132ebe599baaac5731f7",
+      "sha256_short": "3bab2443",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-30T14:02:07+08:00",
       "verification_tier": "L1"
     },
     {
