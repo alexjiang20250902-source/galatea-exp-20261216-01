@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>arxiv funding tiers probe</title>
+<style>body{margin:12px;font:15px/1.45 system-ui,sans-serif} pre{white-space:pre-wrap;word-break:break-word}</style></head>
+<body>
+<h1>arXiv funding.md — headings / money / bullets</h1>
+<pre id="out">loading...</pre>
+<script>
+(async () => {
+  const u = 'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md';
+  try {
+    const ctl = new AbortController();
+    setTimeout(() => ctl.abort(), 12000);
+    const r = await fetch(u, {cache: 'no-store', signal: ctl.signal});
+    const t = await r.text();
+    const out = ['bytes=' + t.length];
+    for (const ln of t.split(/\r?\n/)) {
+      if (/^\s*#{1,5}\s/.test(ln) || /\$/.test(ln) || /^\s*(\d+\.|[-*])\s/.test(ln) || /^<li/.test(ln)) {
+        out.push(ln.trim().slice(0, 200));
+      }
+    }
+    document.getElementById('out').textContent = out.join('\n');
+  } catch (e) { document.getElementById('out').textContent = 'ERR ' + e; }
+})();
+</script>
+</body>
+</html>
