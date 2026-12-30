@@ -1,10 +1,41 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5389` (searches: `43`, fetches: `5346`, unique queries/URLs: `4626`)
+- **Total Authentic Retrievals & Fetches**: `5421` (searches: `43`, fetches: `5378`, unique queries/URLs: `4657`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T01:03:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Open+Access+to+Publications+Policy%22+hhmi+effective+January+1+2022` |
+| `2026-12-31T01:03:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Open+Access+to+Publications+Policy%22+hhmi+site%3Ahhmi.org` |
+| `2026-12-31T01:03:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Open+Access+to+Publications+Policy%22+hhmi` |
+| `2026-12-31T01:03:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22Open+Access+to+Publications+Policy%22+hhmi+%22on+or+after%22` |
+| `2026-12-31T01:01:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/VeNoMouS/cloudscraper/master/tests/fixtures/bfm_07_01_2021.html` |
+| `2026-12-31T01:01:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20nonexclusive%20license%20agreement%20open%20access%20to%20publications&rows=4` |
+| `2026-12-31T01:01:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/VeNoMouS/cloudscraper/contents/tests/fixtures` |
+| `2026-12-31T01:00:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/VeNoMouS/cloudscraper/master/tests/__init__.py` |
+| `2026-12-31T01:00:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/VeNoMouS/cloudscraper/contents/tests` |
+| `2026-12-31T00:59:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://arquivo.pt/wayback/cdx?url=nowsecure.nl&output=json&limit=20` |
+| `2026-12-31T00:59:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.wanfangdata.com.cn/` |
+| `2026-12-31T00:57:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=HHMI%20open%20access%20compliance%20OA.Report%20policy%20January%202022&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
+| `2026-12-31T00:57:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Open%20Access%20to%20Publications%20Policy%22%20HHMI&rows=4` |
+| `2026-12-31T00:56:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hhmi.org%20open%20access%20to%20publications%20policy%20pdf%20laboratory%20heads&rows=4` |
+| `2026-12-31T00:56:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=nowsecure.nl&output=json&limit=50&filter=statuscode:403` |
+| `2026-12-31T00:55:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22effective%20January%201%2C%202022%22%20HHMI%20open%20access%20publications%20policy&rows=4` |
+| `2026-12-31T00:55:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=funder%20open%20access%20policy%20effective%20date%20award%20date%20publication%20date&per-page=4&select=id,display_name,publication_year,doi,` |
+| `2026-12-31T00:55:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20policy%20publications&rows=4` |
+| `2026-12-31T00:55:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Howard%20Hughes%20Medical%20Institute%20open%20access%20policy%20publication&start=0&max_results=3` |
+| `2026-12-31T00:54:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Sherpa%20Romeo%20Howard%20Hughes%20Medical%20Institute%20funder%20open%20access%20policy&start=0&max_results=3` |
+| `2026-12-31T00:54:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=headless%20browser%20render%20timeout%20page%20load%20troubleshooting&rows=3` |
+| `2026-12-31T00:53:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&output=json&filter=statuscode:200&collapse=digest&limit=200` |
+| `2026-12-31T00:53:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.scrapingcourse.com/` |
+| `2026-12-31T00:52:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&output=json&limit=20&filter=statuscode:200` |
+| `2026-12-31T00:52:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.cnki.net/` |
+| `2026-12-31T00:52:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.scirp.org/` |
+| `2026-12-31T00:52:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20open%20access%20policy%20effective%20date%20accepted%20for%20publication&rows=4` |
+| `2026-12-31T00:51:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HHMI%20open%20access%20policy%20effective%20date%20%22grants%20awarded%20on%20or%20after%22%20publication%20date&start=0&max_res` |
+| `2026-12-31T00:50:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HHMI%20open%20access%20policy%20effective%20date%20publication%20date%20Howard%20Hughes%20Medical%20Institute&start=0&max_result` |
+| `2026-12-31T00:50:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20%22Open%20Access%20to%20Publications%20Policy%22%20%22January%201%2C%202022%22%20articles%20published&rows=4` |
+| `2026-12-31T00:49:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.zillow.com/` |
 | `2026-12-31T00:44:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia%20fundraising%20banner%20localization&rows=3` |
 | `2026-12-31T00:36:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c-sys%20MD_DIALECT_GITHUB%20constant%20value%20docs.rs&rows=4` |
 | `2026-12-31T00:36:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://codesearch.debian.net/api/v1/search?q=MD_DIALECT_GITHUB` |
@@ -94,34 +125,3 @@
 | `2026-12-30T18:06:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MD_FLAG_ADMONITIONS%20MD_FLAG_FOOTNOTES%20md4c&rows=4` |
 | `2026-12-30T18:05:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/mity/md4c@master/src/md4c.h` |
 | `2026-12-30T18:04:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://md4c.readthedocs.io/en/latest/` |
-| `2026-12-30T17:57:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c%20MD_FLAG_TABLES%20MD_FLAG_TASKLISTS%200x0100%20flags%20list%20header&rows=4` |
-| `2026-12-30T17:56:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/mity/md4c/blob/master/src/md4c.h` |
-| `2026-12-30T17:55:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/mity/md4c/master/src/md4c.h` |
-| `2026-12-30T17:54:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/mity/md4c/master/src/md4c.h` |
-| `2026-12-30T17:53:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4r%20%22MD_DIALECT_GITHUB%22%20flags_describe&rows=4` |
-| `2026-12-30T17:53:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/rundel/md4r/main/R/parse_md.R` |
-| `2026-12-30T17:52:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githack.com/rundel/md4r/main/R/flags.R` |
-| `2026-12-30T17:51:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=md4r%20flag%20registry%20predicate%20expansion%20%E8%B0%93%E8%AF%8D%E5%B1%95%E5%BC%80&format=json&utf8=1&srlimi` |
-| `2026-12-30T17:51:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/rundel/md4r/main/R/parse_md.R` |
-| `2026-12-30T17:50:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://rundel.github.io/md4r/reference/flags.html` |
-| `2026-12-30T17:50:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/rundel/md4r/main/R/flags.R` |
-| `2026-12-30T17:49:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=md4r%20rust%20markdown%20flag%20registry&sort=stars&order=desc&per_page=6` |
-| `2026-12-30T17:49:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=md4r%20rust%20markdown%20flag%20registry&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-30T17:49:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:md4r%20R%20package%20md4c%20github%20source%20MD_FLAG&start=0&max_results=3` |
-| `2026-12-30T17:49:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4r%20markdown%20flags%20extension%20options&rows=4` |
-| `2026-12-30T17:48:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github.blog%20changelog%20issue%20statuses%20%22in%20progress%22%20%22in%20review%22%20backlog%20preview&rows=4` |
-| `2026-12-30T17:46:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/search-github/searching-on-github/searching-issues-and-pull-requests` |
-| `2026-12-30T17:46:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20changelog%20issue%20statuses%20public%20preview%20backlog%20todo%20in%20progress%20in%20review%20search&rows=4` |
-| `2026-12-30T17:45:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20issue%20statuses%20%22Active%22%20filter%20search%20status%3Atodo%20%22in%20progress%22%20%22in%20review%22&start=0&max` |
-| `2026-12-30T17:43:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=cmarkgfm%20CMARK_VERSION%20%220.29.0.gfm.2%22%20github%20theacodes&sort=stars&order=desc&per_page=4` |
-| `2026-12-30T17:43:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=cmarkgfm%20CMARK_VERSION%20%220.29.0.gfm.2%22%20github%20theacodes&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_in` |
-| `2026-12-30T17:43:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20issues%20search%20%22no%20issues%20match%22%20state%3Aopen%20filter&start=0&max_results=3` |
-| `2026-12-30T17:42:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/theacodes/cmarkgfm` |
-| `2026-12-30T17:42:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmarkgfm%20CMARK_VERSION%200.29.0.gfm.2%200.29.0.gfm.13%20issue%20github&rows=4` |
-| `2026-12-30T17:40:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issue%20statuses%20public%20preview%20%22Active%22%20filter%20status%3Atodo%20status%3Ain%20review&rows=4` |
-| `2026-12-30T17:32:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20search%20qualifiers%20label%20comma%20AND%20OR%20grouping%20parentheses&start=0&max_results=3` |
-| `2026-12-30T17:30:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/theacodes/cmarkgfm` |
-| `2026-12-30T17:27:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Large_language_model` |
-| `2026-12-30T17:25:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Markdown` |
-| `2026-12-30T17:24:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/CommonMark` |
-| `2026-12-30T17:23:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/Markdown` |

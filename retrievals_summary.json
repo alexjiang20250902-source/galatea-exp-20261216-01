@@ -2,230 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5389,
+    "total": 5421,
     "search_count": 43,
-    "fetch_count": 5346,
-    "unique_sources": 4626
+    "fetch_count": 5378,
+    "unique_sources": 4657
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T06:13:37Z",
-      "at_utc8": "2026-12-30T14:13:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.m.wikimedia.org/w/api.php?action=query&pageids=417993&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-30T06:14:11Z",
-      "at_utc8": "2026-12-30T14:14:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.wikimedia.org/core/v1/meta/page/Fundraising_2011%2FChapters%2FFundraising_Agreement"
-    },
-    {
-      "at_utc": "2026-12-30T06:17:08Z",
-      "at_utc8": "2026-12-30T14:17:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&pageid=417993&prop=sections&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-30T06:21:01Z",
-      "at_utc8": "2026-12-30T14:21:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&pageid=417993&section=8&prop=wikitext&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-30T06:21:23Z",
-      "at_utc8": "2026-12-30T14:21:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22Open%20Access%20to%20Publications%20Policy%22&format=json&pageSize=5&resultType=lite"
-    },
-    {
-      "at_utc": "2026-12-30T06:21:25Z",
-      "at_utc8": "2026-12-30T14:21:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://web.archive.org/web/20230530141513id_/https://www.hhmi.org/about/policies/scientific-publishing"
-    },
-    {
-      "at_utc": "2026-12-30T06:22:09Z",
-      "at_utc8": "2026-12-30T14:22:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=HHMI%20Open%20Access%20to%20Publications%20Policy%20FAQ%20%22accepted%20for%20publication%22%20January%201%202022%20applies&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T06:22:10Z",
-      "at_utc8": "2026-12-30T14:22:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22HHMI%22%20open%20access%20policy%20%22effective%20January%201%2C%202022%22%20articles%20%22accepted%20for%20publication%22&per-page=4&selec"
-    },
-    {
-      "at_utc": "2026-12-30T06:22:41Z",
-      "at_utc8": "2026-12-30T14:22:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%27s%20Open%20Access%20to%20Publications%20Policy%22&format=json&pageSize=10&resultType=lite"
-    },
-    {
-      "at_utc": "2026-12-30T06:23:30Z",
-      "at_utc8": "2026-12-30T14:23:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22accepted%20for%20publication%20on%20or%20after%20January%201%2C%202022%22%20AND%20HHMI&format=json&pageSize=10&resu"
-    },
-    {
-      "at_utc": "2026-12-30T06:24:09Z",
-      "at_utc8": "2026-12-30T14:24:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&fl=timestamp,statuscode&limit=20"
-    },
-    {
-      "at_utc": "2026-12-30T06:25:10Z",
-      "at_utc8": "2026-12-30T14:25:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Open%20Access%20to%20Publications%20Policy%22%20AND%20%22January%201%2C%202022%22&format=json&pageSize=10&resultTyp"
-    },
-    {
-      "at_utc": "2026-12-30T06:25:51Z",
-      "at_utc8": "2026-12-30T14:25:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/open-access-policy-faqs&fl=timestamp,statuscode&limit=20"
-    },
-    {
-      "at_utc": "2026-12-30T06:26:26Z",
-      "at_utc8": "2026-12-30T14:26:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://web.archive.org/web/20210814160601id_/https://www.hhmi.org/about/policies/open-access-policy-faqs"
-    },
-    {
-      "at_utc": "2026-12-30T06:28:12Z",
-      "at_utc8": "2026-12-30T14:28:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.bing.com/search?format=rss&q=%22HHMI%22+%22accepted+for+publication+on+or+after+January+1%2C+2022%22"
-    },
-    {
-      "at_utc": "2026-12-30T06:28:34Z",
-      "at_utc8": "2026-12-30T14:28:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22accepted%22%20AND%20%22January%20%201%2C%202022%22&format=json&pageSize=5&resultType=lite"
-    },
-    {
-      "at_utc": "2026-12-30T06:29:08Z",
-      "at_utc8": "2026-12-30T14:29:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=HHMI%20open%20access%20policy%20FAQ%20%22applies%20to%22%20articles%20%22on%20or%20after%20January%201%2C%202022%22%20accepted&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T06:31:08Z",
-      "at_utc8": "2026-12-30T14:31:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.bing.com/search?format=rss&q=%22Open+Access+to+Publications+Policy%22+%22accepted+for+publication%22+HHMI"
-    },
-    {
-      "at_utc": "2026-12-30T06:31:43Z",
-      "at_utc8": "2026-12-30T14:31:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%22accepted+for+publication+on+or+after+January+1%2C+2022%22&retmode=json&retmax=10"
-    },
-    {
-      "at_utc": "2026-12-30T06:31:51Z",
-      "at_utc8": "2026-12-30T14:31:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20210814160601%2Fhttps%3A%2F%2Fwww.hhmi.org%2Fabout%2Fpolicies%2Fopen-access-policy-faqs&text=true&meta=false"
-    },
-    {
-      "at_utc": "2026-12-30T06:33:05Z",
-      "at_utc8": "2026-12-30T14:33:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.bing.com/search?format=rss&count=1&q=%22HHMI%22+%22accepted+for+publication%22+%22January+1%2C+2022%22"
-    },
-    {
-      "at_utc": "2026-12-30T06:33:16Z",
-      "at_utc8": "2026-12-30T14:33:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20210814160601%2Fhttps%3A%2F%2Fwww.hhmi.org%2Fabout%2Fpolicies%2Fopen-access-policy-faqs&meta=false&data.text.se"
-    },
-    {
-      "at_utc": "2026-12-30T06:43:50Z",
-      "at_utc8": "2026-12-30T14:43:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=cmark-gfm%20tasklist%20extension%20blockquote%20checkbox%20not%20rendered%20issue&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T06:43:51Z",
-      "at_utc8": "2026-12-30T14:43:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=cmark-gfm%20tasklist%20checkbox%20blockquote%20not%20rendered&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,p"
-    },
-    {
-      "at_utc": "2026-12-30T06:43:52Z",
-      "at_utc8": "2026-12-30T14:43:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:cmark-gfm%20tasklist%20checkbox%20blockquote%20not%20rendered&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T06:47:47Z",
-      "at_utc8": "2026-12-30T14:47:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.statically.io/gh/github/cmark-gfm/0.29.0.gfm.2/extensions/tasklist.c"
-    },
-    {
-      "at_utc": "2026-12-30T06:48:29Z",
-      "at_utc8": "2026-12-30T14:48:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Task%20list%20items%20%28extension%29%22%20GFM%20spec%20example%20blockquote%20checkbox&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T06:48:50Z",
-      "at_utc8": "2026-12-30T14:48:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22cmark-gfm%22%20tasklist%20nested%20list%20first%20item%20checkbox%20not%20rendered%20issue&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T06:49:11Z",
-      "at_utc8": "2026-12-30T14:49:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/github/cmark-gfm/contents/extensions/tasklist.c?ref=0.29.0.gfm.2"
-    },
-    {
-      "at_utc": "2026-12-30T06:50:18Z",
-      "at_utc8": "2026-12-30T14:50:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/issues?q=repo:github/cmark-gfm+tasklist+blockquote&per_page=10"
-    },
-    {
-      "at_utc": "2026-12-30T06:56:32Z",
-      "at_utc8": "2026-12-30T14:56:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20issues%20%22Active%22%20filter%20preset%20is%3Aopen%20query%20expansion&rows=4"
-    },
     {
       "at_utc": "2026-12-30T06:56:41Z",
       "at_utc8": "2026-12-30T14:56:41+08:00",
@@ -1758,6 +1541,223 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=Wikipedia%20fundraising%20banner%20localization&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T16:49:01Z",
+      "at_utc8": "2026-12-31T00:49:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.zillow.com/"
+    },
+    {
+      "at_utc": "2026-12-30T16:50:30Z",
+      "at_utc8": "2026-12-31T00:50:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=HHMI%20%22Open%20Access%20to%20Publications%20Policy%22%20%22January%201%2C%202022%22%20articles%20published&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T16:50:33Z",
+      "at_utc8": "2026-12-31T00:50:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:HHMI%20open%20access%20policy%20effective%20date%20publication%20date%20Howard%20Hughes%20Medical%20Institute&start=0&max_result"
+    },
+    {
+      "at_utc": "2026-12-30T16:51:31Z",
+      "at_utc8": "2026-12-31T00:51:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:HHMI%20open%20access%20policy%20effective%20date%20%22grants%20awarded%20on%20or%20after%22%20publication%20date&start=0&max_res"
+    },
+    {
+      "at_utc": "2026-12-30T16:52:03Z",
+      "at_utc8": "2026-12-31T00:52:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=HHMI%20open%20access%20policy%20effective%20date%20accepted%20for%20publication&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T16:52:27Z",
+      "at_utc8": "2026-12-31T00:52:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.scirp.org/"
+    },
+    {
+      "at_utc": "2026-12-30T16:52:37Z",
+      "at_utc8": "2026-12-31T00:52:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.cnki.net/"
+    },
+    {
+      "at_utc": "2026-12-30T16:52:55Z",
+      "at_utc8": "2026-12-31T00:52:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&output=json&limit=20&filter=statuscode:200"
+    },
+    {
+      "at_utc": "2026-12-30T16:53:34Z",
+      "at_utc8": "2026-12-31T00:53:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.scrapingcourse.com/"
+    },
+    {
+      "at_utc": "2026-12-30T16:53:55Z",
+      "at_utc8": "2026-12-31T00:53:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&output=json&filter=statuscode:200&collapse=digest&limit=200"
+    },
+    {
+      "at_utc": "2026-12-30T16:54:05Z",
+      "at_utc8": "2026-12-31T00:54:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=headless%20browser%20render%20timeout%20page%20load%20troubleshooting&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T16:54:14Z",
+      "at_utc8": "2026-12-31T00:54:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Sherpa%20Romeo%20Howard%20Hughes%20Medical%20Institute%20funder%20open%20access%20policy&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T16:55:02Z",
+      "at_utc8": "2026-12-31T00:55:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Howard%20Hughes%20Medical%20Institute%20open%20access%20policy%20publication&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T16:55:15Z",
+      "at_utc8": "2026-12-31T00:55:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=HHMI%20policy%20publications&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T16:55:17Z",
+      "at_utc8": "2026-12-31T00:55:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=funder%20open%20access%20policy%20effective%20date%20award%20date%20publication%20date&per-page=4&select=id,display_name,publication_year,doi,"
+    },
+    {
+      "at_utc": "2026-12-30T16:55:58Z",
+      "at_utc8": "2026-12-31T00:55:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22effective%20January%201%2C%202022%22%20HHMI%20open%20access%20publications%20policy&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T16:56:38Z",
+      "at_utc8": "2026-12-31T00:56:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=nowsecure.nl&output=json&limit=50&filter=statuscode:403"
+    },
+    {
+      "at_utc": "2026-12-30T16:56:58Z",
+      "at_utc8": "2026-12-31T00:56:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=hhmi.org%20open%20access%20to%20publications%20policy%20pdf%20laboratory%20heads&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T16:57:45Z",
+      "at_utc8": "2026-12-31T00:57:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Open%20Access%20to%20Publications%20Policy%22%20HHMI&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T16:57:46Z",
+      "at_utc8": "2026-12-31T00:57:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=HHMI%20open%20access%20compliance%20OA.Report%20policy%20January%202022&per-page=4&select=id,display_name,publication_year,doi,abstract_invert"
+    },
+    {
+      "at_utc": "2026-12-30T16:59:14Z",
+      "at_utc8": "2026-12-31T00:59:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.wanfangdata.com.cn/"
+    },
+    {
+      "at_utc": "2026-12-30T16:59:55Z",
+      "at_utc8": "2026-12-31T00:59:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arquivo.pt/wayback/cdx?url=nowsecure.nl&output=json&limit=20"
+    },
+    {
+      "at_utc": "2026-12-30T17:00:13Z",
+      "at_utc8": "2026-12-31T01:00:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/VeNoMouS/cloudscraper/contents/tests"
+    },
+    {
+      "at_utc": "2026-12-30T17:00:25Z",
+      "at_utc8": "2026-12-31T01:00:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/VeNoMouS/cloudscraper/master/tests/__init__.py"
+    },
+    {
+      "at_utc": "2026-12-30T17:01:06Z",
+      "at_utc8": "2026-12-31T01:01:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/VeNoMouS/cloudscraper/contents/tests/fixtures"
+    },
+    {
+      "at_utc": "2026-12-30T17:01:36Z",
+      "at_utc8": "2026-12-31T01:01:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=HHMI%20nonexclusive%20license%20agreement%20open%20access%20to%20publications&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T17:01:48Z",
+      "at_utc8": "2026-12-31T01:01:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/VeNoMouS/cloudscraper/master/tests/fixtures/bfm_07_01_2021.html"
+    },
+    {
+      "at_utc": "2026-12-30T17:03:29Z",
+      "at_utc8": "2026-12-31T01:03:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://html.duckduckgo.com/html/?q=%22Open+Access+to+Publications+Policy%22+hhmi+%22on+or+after%22"
+    },
+    {
+      "at_utc": "2026-12-30T17:03:40Z",
+      "at_utc8": "2026-12-31T01:03:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://lite.duckduckgo.com/lite/?q=%22Open+Access+to+Publications+Policy%22+hhmi"
+    },
+    {
+      "at_utc": "2026-12-30T17:03:41Z",
+      "at_utc8": "2026-12-31T01:03:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.bing.com/search?q=%22Open+Access+to+Publications+Policy%22+hhmi+site%3Ahhmi.org"
+    },
+    {
+      "at_utc": "2026-12-30T17:03:55Z",
+      "at_utc8": "2026-12-31T01:03:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=%22Open+Access+to+Publications+Policy%22+hhmi+effective+January+1+2022"
     }
   ]
 }

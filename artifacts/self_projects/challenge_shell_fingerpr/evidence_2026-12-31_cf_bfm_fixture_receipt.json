@@ -1,0 +1,23 @@
+{
+  "captured_at_local": "2026-12-31 01:01-01:05 Asia/Shanghai",
+  "channel": "public_web_fetch (raw.githubusercontent.com, 只读)",
+  "why_this_source": "nowsecure.nl 直连超时、eye 渲染超时；scrapingcourse.com/cloudflare-challenge 返回 proxy_http_error:403（无 body）。改用公开测试固件库 cloudscraper 的 tests/fixtures 里一份真实的 Cloudflare 挑战页样本。",
+  "steps": [
+    {"intent_id": "TI-1cef76006fe7d18a", "url": "https://api.github.com/repos/VeNoMouS/cloudscraper/contents/tests", "ok": true, "bytes": 2373, "sha256": "1e900ffe1f33d4a7c2a32d9a8c507e2da48fb2159f9bb51aa1369975e937ece1"},
+    {"intent_id": "TI-b958978d7f958ceb", "url": "https://api.github.com/repos/VeNoMouS/cloudscraper/contents/tests/fixtures", "ok": true, "bytes": 5945, "sha256": "84fc0fee5234cbad282a18cacc7ce456ca2a9a2742a3f37db1cfc18203dafcc5", "note": "目录里可见 bfm_07_01_2021.html size=440, git blob sha=cb6d99487092d70742a3d654e07068519dfb0a6f"},
+    {"intent_id": "TI-08b023de23b5b6c8", "url": "https://raw.githubusercontent.com/VeNoMouS/cloudscraper/master/tests/fixtures/bfm_07_01_2021.html", "ok": true, "content_type": "text/plain", "bytes": 440, "text_len": 434, "sha256": "d046c780034d638adb45bf06dfd1ab35eefd825463390d5b5e36f3bfba213a1e", "empty_js_shell": false}
+  ],
+  "sample_kind": "真实 Cloudflare BFM 挑战页（第三方测试固件归档，2021 年），不是本机亲手抓到的活体响应",
+  "sample_local_file": "problems/cf_bfm_live_archive_2026-12-31.html",
+  "sample_local_bytes": 434,
+  "sample_local_sha256": "671bd2b14ff255ed234f0a61554975037b79c253a6dc356cd5efe97004bf653f",
+  "roundtrip_caveat": "回执 bytes=440 / text_len=434 / sha256=d046c780…（远端）与我落盘 434B / sha 671bd2b1…（本地）不一致 → web_fetch 的 text 是显示层有损渲染，不能拿本地回写做字节级核验；判别器只用 ASCII 结构位，故不受影响。",
+  "shape": "<script async src='/cdn-cgi/bm/cv/664825181/api.js'></script> + window['__CF$cv$params']={r:…,m:…,s:[0xf36691842f,0xba40715075]}，可见正文 0 字，无 <body> 结构标签",
+  "v2_verdict_before_fix": "UNKNOWN / family=null / conf=low / strong=[] / weak=[]（判别缺口）",
+  "v3_verdict_after_fix": "CHALLENGE_SHELL / family=cloudflare_bfm / conf=medium / strong=['cloudflare_bfm:cf_cv_params']",
+  "new_rules": [
+    ["cloudflare_bfm", "cf_cv_params", "script", "re.compile(r\"__CF\\$cv\\$params\")"],
+    ["cloudflare_bfm", "cf_bm_cv_path", "markup", "re.compile(r\"/cdn-cgi/bm/cv/\")"]
+  ],
+  "counter_trap_added": "problems/trap_bfm_prose_mention_2026-12-31.html（正文里提到 __CF$cv$params 与 /cdn-cgi/bm/cv/ 的教程文章）→ v3 判 NORMAL_CONTENT / high / strong=[]（正文视域被剥离，不误杀）"
+}

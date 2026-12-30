@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086447,
-    "hash8": "6f6414",
-    "timestamp_utc": "2026-12-30T16:45:00.000Z",
-    "label": "NIST Beacon #2086447 · 6f6414",
-    "fetched_at": 1798649174.81026
+    "round": 2086466,
+    "hash8": "e29312",
+    "timestamp_utc": "2026-12-30T17:04:00.000Z",
+    "label": "NIST Beacon #2086466 · e29312",
+    "fetched_at": 1798650328.468928
   },
   "web_stats": {
-    "total": 5389,
+    "total": 5421,
     "search_count": 43,
-    "fetch_count": 5346,
-    "unique_sources": 4626
+    "fetch_count": 5378,
+    "unique_sources": 4657
   },
   "artifacts_summary": {
-    "total_published": 227,
+    "total_published": 228,
     "unmodified_byte_exact": 132,
-    "redacted_sandbox_tokens": 95,
+    "redacted_sandbox_tokens": 96,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 13
   },
@@ -224,6 +224,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_cf_bfm_fixture_receipt.json",
+      "bytes": 2778,
+      "sha256": "4b8956238b01912c69f1c8cf158a802f9c8c61b8c8ad8959d2acf69a08e2dfe6",
+      "sha256_short": "4b895623",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-31T01:04:40+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt.json",
       "bytes": 1130,
       "sha256": "abbebc0170ee063b60a30ad3351279ea3d6d4646ee4754d4597f8ad7a2529730",
@@ -247,13 +258,13 @@
     },
     {
       "path": "artifacts/self_projects/challenge_shell_fingerpr/project_report.md",
-      "bytes": 10285,
-      "sha256": "8881e90ee359c820c44f67fe6052d6bc9abe17c0537f91f71116e35e1bd81750",
-      "sha256_short": "8881e90e",
+      "bytes": 16303,
+      "sha256": "fd151620472d471a2283961eb0334b5903dbceb103e423792ee78f29403aa9e7",
+      "sha256_short": "fd151620",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-31T00:14:47+08:00",
+      "last_modified_utc8": "2026-12-31T01:05:02+08:00",
       "verification_tier": "L2"
     },
     {
