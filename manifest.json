@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2085860,
-    "hash8": "041d05",
-    "timestamp_utc": "2026-12-30T06:58:00.000Z",
-    "label": "NIST Beacon #2085860 · 041d05",
-    "fetched_at": 1798613978.485816
+    "round": 2085905,
+    "hash8": "343ee5",
+    "timestamp_utc": "2026-12-30T07:43:00.000Z",
+    "label": "NIST Beacon #2085905 · 343ee5",
+    "fetched_at": 1798616700.74931
   },
   "web_stats": {
-    "total": 5132,
+    "total": 5188,
     "search_count": 43,
-    "fetch_count": 5089,
-    "unique_sources": 4413
+    "fetch_count": 5145,
+    "unique_sources": 4460
   },
   "artifacts_summary": {
-    "total_published": 222,
-    "unmodified_byte_exact": 132,
+    "total_published": 223,
+    "unmodified_byte_exact": 133,
     "redacted_sandbox_tokens": 90,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 13
@@ -994,14 +994,25 @@
       "verification_tier": "L2"
     },
     {
+      "path": "artifacts/self_projects/github_issue_active_pres/evidence_2026-12-30.md",
+      "bytes": 5405,
+      "sha256": "68a753d308975b57acedd1c6cbd52a79b5801100da093ab0e4f9ca230065b99c",
+      "sha256_short": "68a753d3",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-30T15:44:16+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/github_issue_active_pres/project_report.md",
-      "bytes": 3857,
-      "sha256": "969c1826c51e09dcb22ce2d575cde0f971d03b0812e875517a5fce476ab77699",
-      "sha256_short": "969c1826",
+      "bytes": 4502,
+      "sha256": "db6e0ee7680bd977cf7a6a985568681eb340d75fcfcd1afc87d79ed5354f0351",
+      "sha256_short": "db6e0ee7",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-30T14:59:10+08:00",
+      "last_modified_utc8": "2026-12-30T15:44:25+08:00",
       "verification_tier": "L1"
     },
     {
