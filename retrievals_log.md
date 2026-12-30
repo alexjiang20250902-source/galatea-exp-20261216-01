@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5088` (searches: `43`, fetches: `5045`, unique queries/URLs: `4375`)
+- **Total Authentic Retrievals & Fetches**: `5091` (searches: `43`, fetches: `5048`, unique queries/URLs: `4378`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T14:13:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.m.wikimedia.org/w/api.php?action=query&pageids=417993&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2` |
+| `2026-12-30T14:13:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20privacy%20policy%20IP%20address%20geolocation%20estimation%20disclosure%20obligation&rows=4` |
+| `2026-12-30T14:13:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&pageids=417993&prop=info\|revisions&rvprop=content&rvslots=main&format=json&formatversion=2` |
 | `2026-12-30T14:11:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20blockquote%20checkbox&rows=4` |
 | `2026-12-30T14:10:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-task-lists` |
 | `2026-12-30T14:10:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/github/cmark-gfm@0.29.0.gfm.2/extensions/tasklist.c` |
@@ -122,6 +125,3 @@
 | `2026-12-30T11:38:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Fundraising_agreements&action=raw` |
 | `2026-12-30T11:37:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%22&format=json&srlimit=30&srprop=size` |
 | `2026-12-30T11:37:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Chapter_agreements&action=raw` |
-| `2026-12-30T11:36:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Sverige%22%20insource%3A%22fundraising%20agreement%22&format=json&srlimit=10&srprop` |
-| `2026-12-30T11:36:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org.il/` |
-| `2026-12-30T11:35:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Sverige%22%20insource%3A%22fundraising%20agreement%22&format=json&srlimit=10` |

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm per-case signature</title>
+<style>html,body{margin:0;background:#fff;color:#000}
+div{font:34px/1.25 monospace;font-weight:bold;padding:2px 6px;border-bottom:2px solid #000}
+</style></head>
+<body>
+<div id="out">init</div>
+<script>
+var CASES = [
+ ["1 alert", "> [!NOTE]\n> Useful info\n"],
+ ["2 foot", "Here[^1]\n\n[^1]: note text\n"],
+ ["3 math", "$$\na^2\n$$\n"],
+ ["4 table", "| a | b |\n|---|---|\n| 1 | 2 |\n"],
+ ["5 task", "- [ ] todo\n- [x] done\n"],
+ ["6 tilde", "~~del~~ and ~single~\n"],
+ ["7 tfilt", "<scr" + "ipt>alert(1)</scr" + "ipt>\n"],
+ ["8 auto", "www.example.com\n"],
+ ["9 issue", "fixed #123 @user\n"],
+ ["10 html", "<div>\n*em?*\n</div>\n"]
+];
+var out = [];
+for (var i=0;i<CASES.length;i++){
+  try{
+    var x = new XMLHttpRequest();
+    x.open("POST","https://api.github.com/markdown",false);
+    x.setRequestHeader("Content-Type","application/json");
+    x.setRequestHeader("Accept","application/vnd.github+json");
+    x.send(JSON.stringify({text:CASES[i][1], mode:"gfm", context:"github/docs"}));
+    var t = x.responseText || "";
+    var tags = [], m, re = /<([a-zA-Z0-9]+)[\s>\/]/g;
+    while ((m = re.exec(t)) !== null){ if (tags.indexOf(m[1]) < 0) tags.push(m[1]); }
+    out.push(CASES[i][0] + " S" + x.status + " [" + tags.join(",") + "]");
+  }catch(e){ out.push(CASES[i][0] + " EXC " + e.name); }
+}
+document.body.insertAdjacentHTML("beforeend", "<div>" + out.join("</div><div>") + "</div>");
+</script></body></html>

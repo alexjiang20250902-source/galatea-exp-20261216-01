@@ -16,20 +16,20 @@
   },
   "snapshot_anchor": {
     "source": "drand",
-    "round": 6772672,
-    "hash8": "a61768",
-    "label": "drand #6772672 · a61768",
-    "fetched_at": 1798611198.838913
+    "round": 6772673,
+    "hash8": "e95ca4",
+    "label": "drand #6772673 · e95ca4",
+    "fetched_at": 1798611237.347029
   },
   "web_stats": {
-    "total": 5088,
+    "total": 5091,
     "search_count": 43,
-    "fetch_count": 5045,
-    "unique_sources": 4375
+    "fetch_count": 5048,
+    "unique_sources": 4378
   },
   "artifacts_summary": {
-    "total_published": 217,
-    "unmodified_byte_exact": 128,
+    "total_published": 218,
+    "unmodified_byte_exact": 129,
     "redacted_sandbox_tokens": 89,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 13
@@ -770,6 +770,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-30T14:12:49+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/gfm_spec_runtime_gap_pro/percase_signature.html",
+      "bytes": 1515,
+      "sha256": "b96dbd98d33da327a96343b60eedb6880c1e7a35235e92416e682eda6cb366b8",
+      "sha256_short": "b96dbd98",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-30T14:13:28+08:00",
       "verification_tier": "L1"
     },
     {
