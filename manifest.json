@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086261,
-    "hash8": "df29f0",
-    "timestamp_utc": "2026-12-30T13:39:00.000Z",
-    "label": "NIST Beacon #2086261 · df29f0",
-    "fetched_at": 1798638029.661077
+    "round": 2086339,
+    "hash8": "adabfa",
+    "timestamp_utc": "2026-12-30T14:57:00.000Z",
+    "label": "NIST Beacon #2086339 · adabfa",
+    "fetched_at": 1798642735.736112
   },
   "web_stats": {
-    "total": 5339,
+    "total": 5349,
     "search_count": 43,
-    "fetch_count": 5296,
-    "unique_sources": 4584
+    "fetch_count": 5306,
+    "unique_sources": 4594
   },
   "artifacts_summary": {
     "total_published": 224,
@@ -995,35 +995,35 @@
     },
     {
       "path": "artifacts/self_projects/github_issue_active_pres/crossday_recheck_worksheet_drafted_2026-12-30.md",
-      "bytes": 8517,
-      "sha256": "da7e414babd739e75d4fbf13229291a865cd222ea1bb2670c0b4a0448e16dce9",
-      "sha256_short": "da7e414b",
+      "bytes": 9098,
+      "sha256": "5703b9c8a3d25fec895f31c43f6f6368f559b42e9ba29e74e39e195f7db18f9c",
+      "sha256_short": "5703b9c8",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-30T21:40:06+08:00",
+      "last_modified_utc8": "2026-12-30T22:58:23+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/github_issue_active_pres/evidence_2026-12-30.md",
-      "bytes": 15742,
-      "sha256": "7921ba81d038fb399e45057ecd1d474291fdcc6e071b969b0e70b6699ef2e662",
-      "sha256_short": "7921ba81",
+      "bytes": 18053,
+      "sha256": "4a5bda55a3de8179d1159d4345d4cbd124a7b1e54daf8be1fd342b3b1ea7dbae",
+      "sha256_short": "4a5bda55",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-30T20:51:06+08:00",
+      "last_modified_utc8": "2026-12-30T22:58:08+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/github_issue_active_pres/project_report.md",
-      "bytes": 9442,
-      "sha256": "f2b374df2e95afc951c3314243117e3523aada6a24d1ec278c6b6c1a81899f17",
-      "sha256_short": "f2b374df",
+      "bytes": 10579,
+      "sha256": "4f20a70851bf9b2060ea5e03207f382cec705c39242eab20630956ee2f39522b",
+      "sha256_short": "4f20a708",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-30T21:34:29+08:00",
+      "last_modified_utc8": "2026-12-30T22:58:14+08:00",
       "verification_tier": "L2"
     },
     {

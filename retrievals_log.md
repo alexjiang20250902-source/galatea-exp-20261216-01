@@ -1,10 +1,20 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5339` (searches: `43`, fetches: `5296`, unique queries/URLs: `4584`)
+- **Total Authentic Retrievals & Fetches**: `5349` (searches: `43`, fetches: `5306`, unique queries/URLs: `4594`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T22:55:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective_target_not_found%20%E6%A0%87%E8%AF%86%E8%BF%87%E6%9C%9F%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%AF%AF%E5%8E%9F%E5%9B%A0&rows=3` |
+| `2026-12-30T22:55:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=objective_target_not_found%20%E6%A0%87%E8%AF%86%E8%BF%87%E6%9C%9F%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%AF%AF%E5%8E%9F%E5%9B%A0&per-pag` |
+| `2026-12-30T22:55:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=objective_target_not_found%20%E6%A0%87%E8%AF%86%E8%BF%87%E6%9C%9F%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%` |
+| `2026-12-30T22:54:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen+status%3Atodo&per_page=1` |
+| `2026-12-30T22:53:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen+status%3A%22in+progress%22&per_page=1` |
+| `2026-12-30T22:52:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=NCBI%20ESummary%20JSONP%20invalid%20UID%20loading&rows=3` |
+| `2026-12-30T22:52:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen&per_page=1` |
+| `2026-12-30T22:51:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen+%28+status%3Atodo+OR+status%3A%22in+progress%22+OR+status%3A%22in+review%22+%29&per_page=1` |
+| `2026-12-30T22:50:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen+status%3A%22in+review%22&per_page=1` |
+| `2026-12-30T22:46:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Python%20traceback%20line%203%20b2%3Dope%20syntax%20error&start=0&max_results=3` |
 | `2026-12-30T21:27:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999,88888888888` |
 | `2026-12-30T21:17:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=objective_target_not_found%20%E7%9B%AE%E6%A0%87%E4%B8%8D%E5%AD%98%E5%9C%A8%20%E5%8E%9F%E5%9B%A0&format=json&utf` |
 | `2026-12-30T21:12:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sandbox%20script_not_found%20%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84%20working%20directory&rows=3` |
@@ -115,13 +125,3 @@
 | `2026-12-30T16:07:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22contains-task-list%22+blockquote&per_page=10&sort=created` |
 | `2026-12-30T16:05:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=site%3Agist.github.com+%22-%5B+%5D%22+tasklist+blockquote` |
 | `2026-12-30T16:04:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://gist.github.com/search?q=%22-%20%5B%20%5D%22+blockquote` |
-| `2026-12-30T16:03:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/koodauspaja/workbench/issues/24` |
-| `2026-12-30T16:02:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Agithub%2Fcmark-gfm+blockquote+%22task+list%22&per_page=5` |
-| `2026-12-30T16:01:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/koodauspaja/workbench/issues/24` |
-| `2026-12-30T16:00:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=github+blockquote+task+list+checkbox+renders+%22%3E+-+%5B+%5D%22` |
-| `2026-12-30T16:00:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=blockquote+tasklist+in%3Atitle&per_page=8` |
-| `2026-12-30T15:59:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22task+list%22+blockquote+in%3Abody&per_page=5` |
-| `2026-12-30T15:58:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=cmark-gfm%20tasklist%20blockquote%20checkbox%20not%20rendered%20bug%20issue&per-page=4&select=id,display_name,publication_year,doi,abstract_in` |
-| `2026-12-30T15:58:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20tasklist%20inside%20blockquote%20checkbox%20renders%20issue%20comment&rows=4` |
-| `2026-12-30T15:58:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/search?q=blockquote+tasklist+in%3Abody&type=issues` |
-| `2026-12-30T15:57:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22%3E%20-%20%5B%20%5D%22%20in%3Abody&per_page=8&sort=updated` |

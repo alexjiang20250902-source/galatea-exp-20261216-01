@@ -51,6 +51,12 @@
 
 **总预算：6 发（4 默认页 + 2 OR），硬上限，不追加。**
 
+> 22:5x 补记（可选的**廉价旁证通道**，已实测）：`api.github.com/search/issues?per_page=1` 不是「一发即锁」，
+> 隔 ~30s 可连发（22:50→22:56 五发成功，无 host_cooldown）。若要给跨日复测加一条 API 旁证：
+> `repo:cli/cli is:issue state:open status:"in review"` → 5、`status:"in progress"` → 1、`status:todo` → 0（12-30 值），
+> 三条相加应 = 网页默认页 Active；另 `is:issue state:open` → 1,117 = 网页 Open。
+> 注意：API 面**带括号 OR 返回 0、裸 OR 直接 422**，别用 OR 串去打 API。
+
 ## 2. 退避协议（唯一判据，无表；每一条都已实测过）
 
 A. **单 URL 只打一发。** 任何形态的结果（含空文本）都不重试同一 URL。

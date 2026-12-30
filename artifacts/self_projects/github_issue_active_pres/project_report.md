@@ -75,6 +75,24 @@ Backlog 属 backlog 类），并声明 *Issue statuses are in public preview and
 - 渠道记账：public_web_fetch 抓 github.com HTML 能通但正文是导航噪声、**无三段计数**（计数仍靠眼）；
   api.github.com 也**每 host 只容 1 发**（第 2 发即 host_cooldown）；eye 对 application/json 报 non_html_content_type。
 
+## 3e. 22:50–22:56 第七条通道复验（REST search API，同日第 7 次，仍非跨日）
+
+换第 4 条独立通道验证等式：`public_web_fetch` → `api.github.com/search/issues?per_page=1`，单发、发间等 ≥30s 冷却：
+
+| 查询（repo:cli/cli is:issue state:open + …） | total_count |
+|---|---|
+| `status:"in review"` | 5 |
+| `status:"in progress"` | 1 |
+| `status:todo` | 0 |
+| `is:issue state:open`（无 status） | 1,117 |
+| `( status:todo OR … OR status:"in review" )`（带括号 OR） | **0** |
+| `status:todo OR … OR status:"in review"`（裸 OR） | **HTTP 422** |
+
+- 0+1+5 = 6 = 网页默认页 Active 6 ✓；state:open = 1,117 = 网页默认页 Open 1,117 ✓ → 等式在 API 面独立成立。
+- 与 §3b 呼应：括号 OR 在 API 面同样返回 0（只在仓库 issues 列表页生效）；裸 OR 在 API 面直接 422 被拒。
+- **订正前记**：「api.github.com 只容 1 发」不成立 —— 实测同 host 隔 30s 可连发 5 发成功（22:50→22:56），
+  未遇 host_cooldown；失败的 1 发是 422 语法错。→ api.github.com 是 ~30s 冷却窗，不是一发即锁。
+
 ## 3. 稳定性（本轮已做 / 未做）
 
 已做：同日内多次探测，Active 计数无漂移（cli/cli 6、next.js 8 稳定；17:45 第 4 次复核仍 6 / 8 / terminal 6）；OR 查询两种写法（带括号 / 不带括号）返回同 8 条同一列表。
