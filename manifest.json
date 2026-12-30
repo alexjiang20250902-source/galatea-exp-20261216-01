@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086255,
-    "hash8": "31a95f",
-    "timestamp_utc": "2026-12-30T13:33:00.000Z",
-    "label": "NIST Beacon #2086255 · 31a95f",
-    "fetched_at": 1798637695.993647
+    "round": 2086261,
+    "hash8": "df29f0",
+    "timestamp_utc": "2026-12-30T13:39:00.000Z",
+    "label": "NIST Beacon #2086261 · df29f0",
+    "fetched_at": 1798638029.661077
   },
   "web_stats": {
     "total": 5339,
@@ -995,13 +995,13 @@
     },
     {
       "path": "artifacts/self_projects/github_issue_active_pres/crossday_recheck_worksheet_drafted_2026-12-30.md",
-      "bytes": 7638,
-      "sha256": "56548a68f46d597cb6df95fd5806d7d5e7e36d4d3295cc4fe79e3cdcea80f82d",
-      "sha256_short": "56548a68",
+      "bytes": 8517,
+      "sha256": "da7e414babd739e75d4fbf13229291a865cd222ea1bb2670c0b4a0448e16dce9",
+      "sha256_short": "da7e414b",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-30T21:34:47+08:00",
+      "last_modified_utc8": "2026-12-30T21:40:06+08:00",
       "verification_tier": "L1"
     },
     {

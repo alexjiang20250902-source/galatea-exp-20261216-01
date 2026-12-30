@@ -18,6 +18,14 @@
    它从 `logs/web_actions.jsonl` 的「该 host 上次成功时刻 + 30s」算（本轮第 4 次复现：21:28:30 成功后
    8 秒读数 `host_unlock_in_s=22.2` 恰好 = 30−7.8）。
    - `inspect_schema` 只看 `calls/ok` 计数有没有动，**不看** `last_error` 字面。
+   - **`global_window_cap` 是软闸不是「cap=4 硬上限」**（2026-12-30 21:4x–21:5x 台账 n=9782 事件实测：
+     5569 成功 + 4213 global_window_cap；按「前 60s 内成功数 k」分桶算该发被拒率）：
+     k=0 → **0.0%**｜k=1 → 8.8%｜k=2 → 34.9%｜k=3 → 77.0%｜k=4 → 99.2%｜k=5 → 96%。
+     （W=56s 拟合略好：k=3 78.6%、k=4 99.8%，差 ≤12 个百分点，不改变口径。）
+     → gate 已加字段 `gw_soft_reject_p`（JSON）；**只在 k=0 时才把「必成」当预期**，
+     k≥1 一律当「可能被拒」预先备好退避，别把 k=1 的 8.8% 记成「闸坏了」。
+     推论：单窗口 4 发默认页里第 4 发（k 通常≥2）大概率回 `global_window_cap` → 每发前看 gate 的
+     `n_success_in_window`，k≥3 就先等最老成功出窗（`global_unlock_in_s`）再发，别硬打。
    - **reset 头这条线已封死（勿试）**：public_web_fetch 失败回执不传 header（无 Retry-After 原值、`backoff_observed=false`），
      台账 `rate_limited_egress.jsonl` 8188 条只有 4 个键 `at/url/reason/retry_after_s`，`web_actions.jsonl` 的 5576 条
      web_fetch 只有 9 个键（at/kind/query/provider/hit_count/top_titles/top_urls/bytes/sha256），**无任何 header/reset/remaining 字段**
