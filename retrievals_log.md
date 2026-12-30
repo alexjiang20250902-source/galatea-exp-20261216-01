@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5216` (searches: `43`, fetches: `5173`, unique queries/URLs: `4485`)
+- **Total Authentic Retrievals & Fetches**: `5225` (searches: `43`, fetches: `5182`, unique queries/URLs: `4493`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T16:20:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search+by+issue+status%22+quotation+marks+comma-separated&version=free-pro-team@latest&language=en&size=1` |
+| `2026-12-30T16:20:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=status%3ATodo%2CBacklog%20return%20an%20error%20quotation%20marks&version=free-pro-team@latest&language=en&size=1` |
+| `2026-12-30T16:19:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search%20by%20issue%20status%22%20status%3Atodo%20status%3A%22in%20progress%22&version=free-pro-team@latest&language=en&size=1` |
+| `2026-12-30T16:19:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=status%3ATodo%20comma-separated%20Backlog%20error&version=free-pro-team@latest&language=en&size=1` |
+| `2026-12-30T16:18:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search%20by%20issue%20status%22&version=free-pro-team@latest&language=en&size=3` |
+| `2026-12-30T16:17:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=status%3ATodo%20Backlog%20status%3A%20quotation%20marks%20error&version=free-pro-team@latest&language=en` |
+| `2026-12-30T16:17:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/github/docs@main/content/search-github/searching-on-github/searching-issues-and-pull-requests.md` |
+| `2026-12-30T16:16:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22status%3A%22%20issues%20filter&version=free-pro-team@latest&language=en` |
 | `2026-12-30T16:13:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=grep.app%20api%20search%20cmark-gfm%20tasklist.c%20open_block%20matches%20extension&rows=4` |
 | `2026-12-30T16:11:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20cmark-gfm%20tasklist%20extension%20html_render%20%22task-list-item%22%20class%20source&start=0&max_results=3` |
 | `2026-12-30T16:11:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=github%20html-pipeline%20task%20list%20item%20class%20task-list-item%20post-process%20markdown&per-page=4&select=id,display_name,publication_y` |
@@ -117,11 +125,3 @@
 | `2026-12-30T14:13:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20privacy%20policy%20IP%20address%20geolocation%20estimation%20disclosure%20obligation&rows=4` |
 | `2026-12-30T14:13:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&pageids=417993&prop=info\|revisions&rvprop=content&rvslots=main&format=json&formatversion=2` |
 | `2026-12-30T14:11:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20blockquote%20checkbox&rows=4` |
-| `2026-12-30T14:10:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-task-lists` |
-| `2026-12-30T14:10:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/github/cmark-gfm@0.29.0.gfm.2/extensions/tasklist.c` |
-| `2026-12-30T14:10:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20blockquote%20not%20converted%20issue%20github&rows=4` |
-| `2026-12-30T14:09:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/github/cmark-gfm/raw/master/test/extensions.txt` |
-| `2026-12-30T14:09:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20spec%200.29%20alerts%20footnotes%20math%20not%20part%20of%20specification%20cmark-gfm&rows=4` |
-| `2026-12-30T14:08:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://spec.commonmark.org/0.29/` |
-| `2026-12-30T13:57:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/r-lib/commonmark/issues` |
-| `2026-12-30T13:53:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20block%20elements%20spec%20differences&rows=3` |

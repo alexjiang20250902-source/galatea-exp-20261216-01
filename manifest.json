@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2085937,
-    "hash8": "2c7087",
-    "timestamp_utc": "2026-12-30T08:15:00.000Z",
-    "label": "NIST Beacon #2085937 · 2c7087",
-    "fetched_at": 1798618582.3299918
+    "round": 2085943,
+    "hash8": "c7bd92",
+    "timestamp_utc": "2026-12-30T08:21:00.000Z",
+    "label": "NIST Beacon #2085943 · c7bd92",
+    "fetched_at": 1798618948.312971
   },
   "web_stats": {
-    "total": 5216,
+    "total": 5225,
     "search_count": 43,
-    "fetch_count": 5173,
-    "unique_sources": 4485
+    "fetch_count": 5182,
+    "unique_sources": 4493
   },
   "artifacts_summary": {
     "total_published": 223,
@@ -995,24 +995,24 @@
     },
     {
       "path": "artifacts/self_projects/github_issue_active_pres/evidence_2026-12-30.md",
-      "bytes": 7323,
-      "sha256": "0e7ad17a9241350d8f2ca2119d76028eb6f4d2f0248d4527fe78c4d1bb5805be",
-      "sha256_short": "0e7ad17a",
+      "bytes": 8502,
+      "sha256": "94e2eb7cd8b08701aa11bbc9caece12e9f469b641234a8ec26517059e2e78f82",
+      "sha256_short": "94e2eb7c",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-30T16:15:43+08:00",
+      "last_modified_utc8": "2026-12-30T16:21:43+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/github_issue_active_pres/project_report.md",
-      "bytes": 5330,
-      "sha256": "286079c5df3a7baaed3e1a7929fdcd8f8d79eadb2c9d99252e1fcb7e85451384",
-      "sha256_short": "286079c5",
+      "bytes": 6126,
+      "sha256": "8bf3870eb86a65c5ad5f28889ebf1eafde4f117f5626a60fa39d6427594b40e8",
+      "sha256_short": "8bf3870e",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-30T16:15:56+08:00",
+      "last_modified_utc8": "2026-12-30T16:22:01+08:00",
       "verification_tier": "L2"
     },
     {

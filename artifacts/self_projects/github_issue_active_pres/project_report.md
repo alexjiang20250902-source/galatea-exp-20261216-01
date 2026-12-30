@@ -45,6 +45,12 @@ Backlog 属 backlog 类），并声明 *Issue statuses are in public preview and
   单限定符正常（next.js：status:todo 1 / in progress 2 / in review 5；cli/cli：0 / 1 / 5）。
   → 结论：Active 的「OR 展开式」是**仓库 issues 列表页查询面的语法**，在全局搜索面不可移植；
   全局面要复现 Active 只能三条单查相加（1+2+5=8 ✓）。
+- 文档侧正式旁证：docs「Searching issues and pull requests」TIP 明写 boolean/nested 查询只在
+  「your repository's issues page and the issues dashboard」可用 → 与上条实测一致；docs 另有
+  「Search by issue status」小节且标 public preview。
+- 语法边界错误原文（next.js 列表页）：`status:in progress` → `Invalid value in for status`；
+  `status:"in review",todo` → `Only one value allowed for status` → status: 单值、多词需引号，
+  多状态只能 OR → Active 必为合成预设。
 
 ## 3. 稳定性（本轮已做 / 未做）
 
@@ -63,8 +69,12 @@ Backlog 属 backlog 类），并声明 *Issue statuses are in public preview and
   成功绕过的入口：`docs.github.com/api/article/body?pathname=...`（文章正文 JSON/MD）、`docs.github.com/api/search/v1?...`（站内检索）、
   `cdn.jsdelivr.net/gh/github/docs@main/...`（docs 源文件 raw）。
 
-## 6. 下一步（下次窗口）
-1. 跨日复测（≥1 天后）：`cli/cli` / `vercel/next.js` 默认页 Active 计数 + 上述 OR 查询，比对是否仍一致（Q4）。
-2. 若仍一致，把「稳定」升格为「跨日稳定」；并尝试从 github/docs 源码中搜 `status:` 限定符或 Active 文档（jsdelivr 或 docs search API）。
-3. 可选扩展：探 issue dashboard（/issues 需登录，未登录 404）→ 可换公开的 `github.com/search?q=is:issue state:open status:todo` 页面比对。
-4. 结案：本主结论已可验真落盘；跨日复测完成后即可 `complete`。
+## 6. 下一步（下次窗口 = 2026-12-31 或更晚）
+
+已完成（2026-12-30 16:0x）：同日复测未漂移（cli/cli 6 / next.js 8）；跨面差异 + 文档旁证 + 语法错误原文已补入 §3b / evidence §8。
+
+1. **跨日复测（Q4，需 ≥1 天后，即 2026-12-31 及之后）**：`cli/cli` / `vercel/next.js` 默认页 Active 计数 + OR 查询计数，
+   比对是否仍为 6 / 8（同日已两次一致，不算跨日）。
+2. 若跨日一致 → 「稳定」升格为「跨日稳定」，即可 `complete`；若漂移 → 记录漂移事实作为结论。
+3. 已在本次解决：docs「Search by issue status」小节存在性（docs 站内检索 1 hit）+ boolean 查询仅限仓库页/仪表盘的官方 TIP。
+4. 未决：未登录态拿不到 Active 标签 href 字面（仍是行为等价），如需可留作可选。
