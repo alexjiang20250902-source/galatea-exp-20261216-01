@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5578` (searches: `43`, fetches: `5535`, unique queries/URLs: `4788`)
+- **Total Authentic Retrievals & Fetches**: `5586` (searches: `43`, fetches: `5543`, unique queries/URLs: `4794`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T06:23:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/orgs/arXiv/repos?per_page=100` |
+| `2026-12-31T06:22:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv` |
+| `2026-12-31T06:22:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.arxiv.org%20arxiv%20status%20page%20source%20github%20arxiv-docs%20components%20yaml&start=0&max_results=3` |
+| `2026-12-31T06:22:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=arxiv+status+in:name&per_page=10` |
+| `2026-12-31T06:21:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.github.io/` |
+| `2026-12-31T06:21:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://dns.google/resolve?name=status.arxiv.org&type=CNAME` |
 | `2026-12-31T06:19:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.statuspage.io/api/v2/components.json` |
 | `2026-12-31T06:19:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.arxiv.org%20api%20v2%20components.json%20statuspage&rows=4` |
 | `2026-12-31T06:19:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%20blog%20%22system%20status%22%20page%20launch%20operational%20status%20page%20announcement%202024%202025&start=0&max_resu` |
@@ -119,9 +125,3 @@
 | `2026-12-31T01:51:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Deutschland%20%5C%7C%5C%7C%2F&srprop=snippet&srlimit=1&format=json&formatversion=2` |
 | `2026-12-31T01:50:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Nederland%22%20insource%3A%22check%22&srprop=snippet&srlimit=3&format=json&formatve` |
 | `2026-12-31T01:47:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Deutschland%20%5C%7C%5C%7C.*%2F&srprop=snippet&srlimit=1&format=json&formatversion=` |
-| `2026-12-31T01:46:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Deutschland%22%20insource%3A%22FR%202011%22&srprop=snippet&srlimit=3&format=json&fo` |
-| `2026-12-31T01:43:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=anti-bot%20challenge%20page%20detection%20fingerprint%20WAF&rows=3` |
-| `2026-12-31T01:42:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&section=1&format=json&formatversion=2` |
-| `2026-12-31T01:41:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Chapter_agreements&action=raw&section=1` |
-| `2026-12-31T01:40:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Bioconductor%20%22chapter%20agreements%22&rows=4` |
-| `2026-12-31T01:40:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3ABioconductor%2FBiocCheck+%22chapter%22&per_page=20` |

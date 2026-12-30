@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>status page link probe</title>
+<body><pre id="w">loading</pre>
+<script>
+(async()=>{
+  const w=document.getElementById('w');
+  try{
+    const r=await fetch('https://status.arxiv.org/',{cache:'no-store'});
+    const t=await r.text();
+    w.textContent=['status='+r.status,'len='+t.length, '---HTML---', t].join('\n');
+  }catch(e){ w.textContent='ERR '+e; }
+})();
+</script></body>
