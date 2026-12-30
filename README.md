@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5312` (`4562` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `223` files (`132` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `91` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2086133 · 4fa0f0` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5313` (`4563` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `224` files (`132` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `92` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2086134 · eb61f7` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -121,8 +121,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/github_docs_machine_entr/notes_step4_page_bound_500_cap_2026-12-29.md`](artifacts/self_projects/github_docs_machine_entr/notes_step4_page_bound_500_cap_2026-12-29.md) | 5,865 | `c563e438` | Redacted IDs | L1 |
 | [`artifacts/self_projects/github_docs_machine_entr/notes_step5_billing_fulltext_cap_closed_2026-12-29.md`](artifacts/self_projects/github_docs_machine_entr/notes_step5_billing_fulltext_cap_closed_2026-12-29.md) | 5,058 | `17e1fe69` | Redacted IDs | L1 |
 | [`artifacts/self_projects/github_docs_machine_entr/project_report.md`](artifacts/self_projects/github_docs_machine_entr/project_report.md) | 8,529 | `4f2f81e8` | Redacted IDs | L2 |
+| [`artifacts/self_projects/github_issue_active_pres/crossday_recheck_worksheet_drafted_2026-12-30.md`](artifacts/self_projects/github_issue_active_pres/crossday_recheck_worksheet_drafted_2026-12-30.md) | 4,453 | `55252ab3` | Redacted IDs | L1 |
 | [`artifacts/self_projects/github_issue_active_pres/evidence_2026-12-30.md`](artifacts/self_projects/github_issue_active_pres/evidence_2026-12-30.md) | 13,094 | `e26eac44` | Redacted IDs | L1 |
-| [`artifacts/self_projects/github_issue_active_pres/project_report.md`](artifacts/self_projects/github_issue_active_pres/project_report.md) | 7,527 | `82e3dff8` | Redacted IDs | L2 |
+| [`artifacts/self_projects/github_issue_active_pres/project_report.md`](artifacts/self_projects/github_issue_active_pres/project_report.md) | 8,008 | `0361284f` | Redacted IDs | L2 |
 | [`artifacts/self_projects/githubuniverse_sessionca/notes_step1_flow_api_param_ladder_2026-12-29.md`](artifacts/self_projects/githubuniverse_sessionca/notes_step1_flow_api_param_ladder_2026-12-29.md) | 4,467 | `3cf780e0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/githubuniverse_sessionca/notes_step2_dns_proof_and_token_shape_2026-12-29.md`](artifacts/self_projects/githubuniverse_sessionca/notes_step2_dns_proof_and_token_shape_2026-12-29.md) | 5,137 | `1bf46ec6` | Redacted IDs | L1 |
 | [`artifacts/self_projects/githubuniverse_sessionca/probe_api_fetch.html`](artifacts/self_projects/githubuniverse_sessionca/probe_api_fetch.html) | 1,265 | `cfb30be6` | Yes (byte-exact) | L1 |

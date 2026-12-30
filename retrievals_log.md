@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5312` (searches: `43`, fetches: `5269`, unique queries/URLs: `4562`)
+- **Total Authentic Retrievals & Fetches**: `5313` (searches: `43`, fetches: `5270`, unique queries/URLs: `4563`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T19:32:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20alerts%20syntax%20official%20docs&rows=3` |
 | `2026-12-30T19:27:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=exact%20class%20name%20matching%20underscore%20hyphen%20normalization%20OCR&rows=3` |
 | `2026-12-30T19:16:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=markdown-alert%20class%20GitHub%20Markdown%20supported%20renderers&rows=3` |
 | `2026-12-30T19:11:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GFM%20spec%20list%20items%20loose%20tight%20definition%20token&rows=3` |
@@ -124,4 +125,3 @@
 | `2026-12-30T15:26:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=github%20issues%20%22Active%22%20filter%20URL%20query%20string%20q%3Dis%253Aopen%20OR%20is%253Aissue&per-page=4&select=id,display_name,publica` |
 | `2026-12-30T15:26:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20docs%20%22filtering%20and%20searching%20issues%22%20Active%20filter%20is%3Aopen&rows=4` |
 | `2026-12-30T15:25:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=GitHub%20Flavored%20Markdown%20spec%205.3%20task%20list%20items%20extension%20%22A%20task%20list%20item%20is%20a%20list%20item%20where%` |
-| `2026-12-30T15:25:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GitHub%20Flavored%20Markdown%20spec%205.3%20task%20list%20items%20extension%20%22A%20task%20list%20item%20is%20a%20list%20item%20where%20the%2` |
