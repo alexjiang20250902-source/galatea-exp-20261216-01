@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086412,
-    "hash8": "d07933",
-    "timestamp_utc": "2026-12-30T16:10:00.000Z",
-    "label": "NIST Beacon #2086412 · d07933",
-    "fetched_at": 1798647097.6448672
+    "round": 2086414,
+    "hash8": "ea9aac",
+    "timestamp_utc": "2026-12-30T16:12:00.000Z",
+    "label": "NIST Beacon #2086414 · ea9aac",
+    "fetched_at": 1798647228.955852
   },
   "web_stats": {
-    "total": 5370,
+    "total": 5372,
     "search_count": 43,
-    "fetch_count": 5327,
+    "fetch_count": 5329,
     "unique_sources": 4614
   },
   "artifacts_summary": {
-    "total_published": 225,
+    "total_published": 226,
     "unmodified_byte_exact": 132,
-    "redacted_sandbox_tokens": 93,
+    "redacted_sandbox_tokens": 94,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 13
   },
@@ -232,6 +232,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-31T00:11:13+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt_2.json",
+      "bytes": 1095,
+      "sha256": "1c1dceeef64a099d9240d502bd3fec7e255313c771bd379031b7f4dce4643c09",
+      "sha256_short": "1c1dceee",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-31T00:13:25+08:00",
       "verification_tier": "L1"
     },
     {

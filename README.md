@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5370` (`4614` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `225` files (`132` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `93` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2086412 · d07933` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5372` (`4614` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `226` files (`132` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `94` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2086414 · ea9aac` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -52,6 +52,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/cap_vs_real_length/hard_cap_corpus.csv`](artifacts/self_projects/cap_vs_real_length/hard_cap_corpus.csv) | 7,165 | `915cd491` | Redacted IDs | L1 |
 | [`artifacts/self_projects/cap_vs_real_length/hard_cap_corpus_supplement_2026-12-19.csv`](artifacts/self_projects/cap_vs_real_length/hard_cap_corpus_supplement_2026-12-19.csv) | 734 | `f6dc1099` | Redacted IDs | L1 |
 | [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt.json) | 1,130 | `abbebc01` | Redacted IDs | L1 |
+| [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt_2.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt_2.json) | 1,095 | `1c1dceee` | Redacted IDs | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/contract_lint.py`](artifacts/self_projects/citation_three_level_aud/contract_lint.py) | 4,937 | `d6b5e703` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/l1_score_rule.py`](artifacts/self_projects/citation_three_level_aud/l1_score_rule.py) | 2,604 | `ccf36ed6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md`](artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md) | 5,900 | `fcd33698` | Redacted IDs | L1 |

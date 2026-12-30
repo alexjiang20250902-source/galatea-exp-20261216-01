@@ -1,0 +1,24 @@
+{
+  "captured_at_local": "2026-12-31 00:13 Asia/Shanghai",
+  "channel": "public_web_fetch",
+  "intent_id": "TI-9596ba8436828010",
+  "url": "https://www.hanspub.org/journal/paperinformation?paperid=23580",
+  "ok": true,
+  "content_type": "text/html",
+  "bytes": 4321,
+  "text_len": 4321,
+  "sha256": "9b8d3700d79c7700cee4ecea9bb9e3739d0a8c6bce1ae1e7ef5a92a1c795cd3b",
+  "empty_js_shell": false,
+  "backoff_observed": true,
+  "arg1_hex": "FD559E26EEFCF95AA49ED8A58A7435FC36BBD4FC",
+  "compare_with_first_capture": {
+    "first_sha256": "e2fa9736d5f18ad73be5eba2930e7f7d2f78499ccc7c11ad7ce0b4cf52df1a77",
+    "first_arg1_hex": "970882855485815B06670215AF293ECE33B6858B",
+    "bytes_equal": true,
+    "bytes_value": 4321,
+    "sha_equal": false,
+    "arg1_len_equal": true,
+    "arg1_len": 40
+  },
+  "note": "同 URL 相隔约 3 分钟的两次抓取：bytes 同为 4321，但 sha256 不同，差异在 arg1 的 40 位十六进制令牌上（长度不变）。=> 这类挑战壳是「逐请求换令牌」的固定长度模板，bytes 恒定而 sha 漂移，sha 不能当挑战页的漂移锚。"
+}
