@@ -1,0 +1,29 @@
+{
+  "captured_at_local": "2026-12-31 01:30-01:40 Asia/Shanghai",
+  "what": "v3 → v4 修补：把 <body> 从「正文结构」解耦（第 11 节第 3 条留的第二类缺口）",
+  "change": {
+    "before": "STRUCT_TAGS 含 body → 带 <body> 但 prose_len=0 的页面 has_struct=true → 落 UNKNOWN（既非 CHALLENGE_SHELL 也非 JS_ONLY_SHELL）",
+    "after": "PROSE_STRUCT_TAGS 只认 article|main|p|h1|h2|h3|table|ul|ol|pre|blockquote|section；<body> 单列 has_body 字段；另加 MIN_PROSE_STRUCT_ONLY=12 分支（有正文结构但字数少 → NORMAL_CONTENT/medium）"
+  },
+  "new_samples": [
+    {"file": "problems/spa_shell_body_script_only_2026-12-31.html", "bytes": 145,
+     "sha256": "73c25b9addeee07e1917e04baf759451ef09161162f952f77a9f88e89f3b669f",
+     "v3_verdict": "UNKNOWN / low / has_struct=true / vt=0",
+     "v4_verdict": "JS_ONLY_SHELL / medium / has_struct=false / has_body=true / vt=0",
+     "kind": "合成样本：<!doctype><html><body><div id=app></div><script src=[sandbox-action].js>"},
+    {"file": "problems/short_article_with_script_guard_2026-12-31.html", "bytes": 254,
+     "sha256": "94d05d97015c7525b3fdbddceb98cb42f10559aff63a6eda3320f9a57380040b",
+     "v3_verdict": "UNKNOWN / low / has_struct=true / vt=35",
+     "v4_verdict": "NORMAL_CONTENT / medium / has_struct=true / vt=35",
+     "kind": "合成样本：<article><h1>+<p> 短摘要 + <script src=tracker.js>（防误杀）"}
+  ],
+  "selftest": {"cmd": "hand.lab_exec: python3 ../tools/challenge_shell_fingerprint_2026-12-31.py --selftest ../problems",
+               "total": 10, "pass": 10, "fail": 0, "rc": 0, "network": "denied",
+               "note": "v3 的 8 条全部保持 PASS（cf_bfm_live_archive / cf_just_a_moment 的 conf 从 medium 升到 high，因 has_struct 变严后 shellish 成立）"},
+  "artifact": {"path": "tools/challenge_shell_fingerprint_2026-12-31.py", "version": "v4",
+               "bytes": 13703, "sha256": "bc63fde6ad8f4639c0435f7c664f8161b7e90fbc9526ea4d81c9456093e605aa",
+               "backup": "problems/backup_challenge_shell_fingerprint_v3_2026-12-31.py (12020B, sha 8dd1870d5d95a72b9a6875db9b836637)"},
+  "blocked": {"action": "hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter')",
+              "error": "forge_daily_cap_reached", "repeat_failure_count": 3,
+              "decision": "当日额度用尽，不重试；跨日再 register"}
+}

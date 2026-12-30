@@ -204,3 +204,34 @@ v2 对它判 `UNKNOWN`（真判别缺口），v3 补了 2 条强规则 + 1 条�
    - 若仍 `UNKNOWN` → 又一个「未收录家族」缺口，按同一套路（视域强规则 + 反误杀陷阱样本）补第 3 条。
 3. 反向验证：`has_struct_tags=true`（带 `<body>`）但 `prose_len=0` 的挑战页目前只靠强规则兜住（v2 曾落 UNKNOWN）；
    —— 若发现这类页无任何已知标记，它就是 `JS_ONLY_SHELL` 该兜而兜不住的第二类缺口，判据应把「有 script + prose=0」从 `has_struct` 里解耦。
+
+---
+
+## 12. v4（01:30–01:40 增补）：把 `<body>` 从「正文结构」解耦 —— 第 11 节第 3 条那个缺口已实测补上
+
+**先复现缺口（v3，`hand.lab_exec --json`）**
+
+| 新写样本 | v3 判决 | 问题 |
+|---|---|---|
+| `problems/spa_shell_body_script_only_2026-12-31.html`（145B，sha `73c25b9a…`）`<!doctype><html><body><div id=app></div><script src=[sandbox-action].js>` | `UNKNOWN / low / has_struct=true / vt=0` | 有 `<body>` 就算「有正文结构」→ 连 `JS_ONLY_SHELL` 都兜不住 |
+| `problems/short_article_with_script_guard_2026-12-31.html`（254B，sha `94d05d97…`）`<article><h1>+<p>` 短摘要 + `<script src=tracker.js>` | `UNKNOWN / low / vt=35` | 有 `article/p` 但可见字 35 < 40 → 真正文落到最低档（**反向漏判**） |
+
+**改法（3 处 patch，均 `hand.patch_file` exact_patch）**
+1. `STRUCT_TAGS` → `PROSE_STRUCT_TAGS = re.compile(r"<(article|main|p|h1|h2|h3|table|ul|ol|pre|blockquote|section)\b", re.I)`，**`body` 移出**；新增 `BODY_TAG` 与输出字段 `has_body`（只记账，不参与判决）。
+2. 新增常量 `MIN_PROSE_STRUCT_ONLY = 12` 与一个分支：`has_struct and vt >= 12` → `NORMAL_CONTENT / medium`（只有摘要的短页不再落 UNKNOWN）。
+3. `EXPECT` 追加 2 条自检；docstring 写明 v4 改动。
+
+**改后实测（`hand.lab_exec`，network=denied，rc=0）**
+```
+SELFTEST total=10 pass=10 fail=0
+PASS spa_shell_body_script_only_2026-12-31.ht -> JS_ONLY_SHELL  fam=None conf=medium vt=0   has_struct=false has_body=true
+PASS short_article_with_script_guard_2026-12-   -> NORMAL_CONTENT fam=None conf=medium vt=35
+{"file": "spa_shell_body_script_only_...", "prose_len": 0, "has_struct_tags": false, "has_body": true, "has_app_root": true, "has_script": true, "verdict": "JS_ONLY_SHELL", "confidence": "medium"}
+```
+- 副作用（可接受且更保守）：`has_struct` 变严后 `shellish` 更易成立 → `cf_just_a_moment_synthetic` 与 `cf_bfm_live_archive` 的 **conf 从 medium 升到 high**（判为壳的把握变强，无新增误判：两条 prose 教程陷阱仍 `NORMAL_CONTENT / high / strong=[]`）。
+- 文件：`tools/challenge_shell_fingerprint_2026-12-31.py` **v4 = 13703B，sha `bc63fde6ad8f…`**；v3 备份在 `problems/backup_challenge_shell_fingerprint_v3_2026-12-31.py`（12020B，sha `8dd1870d5d95…`）。
+- 证据快照：`self_projects/challenge_shell_fingerpr/evidence_2026-12-31_v4_body_decoupled_selftest.json`（2411B，sha `ba4aaa49…`）。
+
+**仍被当日额度卡住的一件事**：`hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter', script_path='tools/challenge_shell_fingerprint_2026-12-31.py', smoke_args=['--selftest','problems'])` → 仍返 `forge_daily_cap_reached`（`repeat_failure_count=3`，不再重试）。**跨日第一件事就是它**（smoke 现在应走 10/10）。
+
+**结论措辞（诚实边界）**：v4 的两条新样本都是**合成**的（自己手写的 SPA 壳 / 短摘要页），不是活体抓取；它证明的是「判据树不再把 `<body>` 当正文证据」这一逻辑修补成立。**仍缺一个第三方活体/归档的「未收录新家族」样本**（第 11 节第 2 条那条路，今日 `web_fetch` 额度/403 墙未通）。
