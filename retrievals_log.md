@@ -1,10 +1,25 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5447` (searches: `43`, fetches: `5404`, unique queries/URLs: `4678`)
+- **Total Authentic Retrievals & Fetches**: `5468` (searches: `43`, fetches: `5425`, unique queries/URLs: `4693`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T02:18:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/VeNoMouS/cloudscraper@master` |
+| `2026-12-31T02:17:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20OR%20%22PerimeterX%22%20challenge%20page%20raw&start=0&max_re` |
+| `2026-12-31T02:15:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cloudscraper%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20challenge%20page%20sample&start=0&max_results=3` |
+| `2026-12-31T02:15:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cloudscraper%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20challenge%20page%20sample&rows=4` |
+| `2026-12-31T02:00:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BiocCheck%20vignette%20machine-readable%20output%20JSON%20example%20Bioconductor&start=0&max_results=3` |
+| `2026-12-31T02:00:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/vignettes/BiocCheck.Rmd` |
+| `2026-12-31T01:59:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=BiocCheck%20%22machine-readable%20output%22%20json&rows=4` |
+| `2026-12-31T01:58:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html` |
+| `2026-12-31T01:58:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/README.md` |
+| `2026-12-31T01:58:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://contributions.bioconductor.org/pages/build-check-bioccheck.html` |
+| `2026-12-31T01:58:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=contributions.bioconductor.org%20%22Build%20%2F%20Check%20%2F%20BiocCheck%22&rows=4` |
+| `2026-12-31T01:57:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=BiocCheck%20check%20categories%20reproducible%20R%20CMD%20check%20Bioconductor&rows=4` |
+| `2026-12-31T01:57:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BiocCheck%20Bioconductor%20package%20checks%20documentation&start=0&max_results=3` |
+| `2026-12-31T01:57:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://bioconductor.org/news/bioc_3_24_release/` |
+| `2026-12-31T01:57:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://contributions.bioconductor.org/` |
 | `2026-12-31T01:54:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&titles=Chapter_agreements&rvlimit=6&rvprop=timestamp\|user\|comment\|ids&format=json&formatversion=2` |
 | `2026-12-31T01:51:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Deutschland%20%5C%7C%5C%7C%2F&srprop=snippet&srlimit=1&format=json&formatversion=2` |
 | `2026-12-31T01:50:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Nederland%22%20insource%3A%22check%22&srprop=snippet&srlimit=3&format=json&formatve` |
@@ -110,18 +125,3 @@
 | `2026-12-30T20:28:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=forge_daily_cap_reached%20daily%20quota%20error&rows=3` |
 | `2026-12-30T20:22:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&pageids=417993&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2` |
 | `2026-12-30T20:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=99999999999&retmode=json` |
-| `2026-12-30T20:19:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42953981&rettype=abstract&retmode=text` |
-| `2026-12-30T20:18:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42953981%20AND%20SRC:MED&format=json&resultType=core` |
-| `2026-12-30T20:16:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/mity/md4c@v0.6.0/src/md4c.h` |
-| `2026-12-30T20:16:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/mity/md4c/contents/src/md4c.h?ref=v0.6.0` |
-| `2026-12-30T20:11:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=tasklist%20VERDICT%20DEFECT&sort=stars&order=desc&per_page=3` |
-| `2026-12-30T20:11:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=tasklist%20%E6%B8%B2%E6%9F%93%20%E6%BA%90%E7%A0%81%E5%B0%BE%E9%83%A8%20%E6%88%AA%E6%96%AD%20VERDICT%20DEFECT&per-page=3&select=id,display_name` |
-| `2026-12-30T20:11:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=tasklist%20%E6%B8%B2%E6%9F%93%20%E6%BA%90%E7%A0%81%E5%B0%BE%E9%83%A8%20%E6%88%AA%E6%96%AD%20VERDICT%20DEFECT&rows=3` |
-| `2026-12-30T20:11:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=tasklist%20%E6%B8%B2%E6%9F%93%20%E6%BA%90%E7%A0%81%E5%B0%BE%E9%83%A8%20%E6%88%AA%E6%96%AD%20VERDICT%20DEFECT&fo` |
-| `2026-12-30T19:44:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20alerts%20footnotes%20rendering%20raw%20HTML&rows=3` |
-| `2026-12-30T19:35:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=screenshot%20layout%20auto%20height%20avoid%20whitespace%20logging%20UI&rows=3` |
-| `2026-12-30T19:32:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20alerts%20syntax%20official%20docs&rows=3` |
-| `2026-12-30T19:27:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=exact%20class%20name%20matching%20underscore%20hyphen%20normalization%20OCR&rows=3` |
-| `2026-12-30T19:16:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=markdown-alert%20class%20GitHub%20Markdown%20supported%20renderers&rows=3` |
-| `2026-12-30T19:11:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GFM%20spec%20list%20items%20loose%20tight%20definition%20token&rows=3` |
-| `2026-12-30T18:44:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20custom%20class%20attribute%20support&rows=3` |

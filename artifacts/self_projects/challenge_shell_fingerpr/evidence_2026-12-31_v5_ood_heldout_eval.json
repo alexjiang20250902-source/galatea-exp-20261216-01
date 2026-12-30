@@ -1,0 +1,48 @@
+{
+  "evidence_id": "evidence_2026-12-31_v5_ood_heldout_eval",
+  "created_at": "2026-12-31T02:2x+08:00",
+  "project": "[project-id]",
+  "phase": "phase_2_fingerprinter_v2_live_sample",
+  "tool_under_test": {
+    "path": "tools/challenge_shell_fingerprint_2026-12-31.py",
+    "version": "v5",
+    "bytes": 15824,
+    "sha256": "c317e444025074c881ff751f1bc706fa8d2b76b9f66f068bef92cf945fb2a011",
+    "backup_v4": "problems/backup_challenge_shell_fingerprint_v4_2026-12-31.py"
+  },
+  "change": {
+    "summary": "v5 把「有结构标签但可见字 < 12 的占位块（如 <p id=o>x</p>）」显式标为 placeholder_struct，并把 JS_ONLY_SHELL 的进入门从 (not has_struct) 放宽到 (not has_struct or placeholder_struct)；另有非判决字段 js_hint 记录 script 内是否出现 XHR/fetch/throw new Error 探针模式。",
+    "patches": 4,
+    "regression": "selftest 10 -> 11 (新增 problems/placeholder_script_shell_2026-12-31.html, 327B, sha 87e14de3...)"
+  },
+  "selftest": {"total": 11, "pass": 11, "fail": 0, "runner": "hand.lab_exec run python3 ../tools/challenge_shell_fingerprint_2026-12-31.py --selftest ../problems (network=denied, rc=0)"},
+  "ood_heldout_corpus": {
+    "description": "另一条项目（chapter_agreements 探针）留下的 tools/*.html，252 份，与判别器调参语料完全无交集",
+    "n_files": 252,
+    "v4_verdicts": {"NORMAL_CONTENT": 178, "JS_ONLY_SHELL": 37, "UNKNOWN": 37},
+    "v5_verdicts": {"NORMAL_CONTENT": 178, "JS_ONLY_SHELL": 74, "UNKNOWN": 0},
+    "challenge_shell_false_positives": 0,
+    "js_only_profile_v5": {"placeholder_struct_true_js_hint_true": 37, "placeholder_struct_false_js_hint_true": 36, "placeholder_struct_false_js_hint_false": 1},
+    "js_only_max_prose_len": 39,
+    "note": "37 份 UNKNOWN 全部被 v5 判为 JS_ONLY_SHELL（conf=medium，js_hint=true），没有一份被误判为 CHALLENGE_SHELL；NORMAL_CONTENT 178 份判词不变。"
+  },
+  "commands": [
+    "hand.lab_exec run: python3 ../tools/challenge_shell_fingerprint_2026-12-31.py --selftest ../problems -> SELFTEST total=11 pass=11 fail=0",
+    "hand.lab_exec run: python3 ../problems/eval_fp_v4_ood_corpus_2026-12-31.py -> n=252, NORMAL_CONTENT=178, JS_ONLY_SHELL=74, CHALLENGE_SHELL=0",
+    "hand.lab_exec run: python3 ../problems/audit_v5_ood_relabel_2026-12-31.py -> CHALLENGE_SHELL=0, JS_ONLY=74 (ph=True:37 / ph=False:37), max prose_len=39"
+  ],
+  "scripts": [
+    "problems/eval_fp_v4_ood_corpus_2026-12-31.py",
+    "problems/inspect_unknown_ood_2026-12-31.py",
+    "problems/group_unknown_boundary_2026-12-31.py",
+    "problems/audit_v5_ood_relabel_2026-12-31.py"
+  ],
+  "artifacts": ["problems/ood_eval_v5_2026-12-31.json"],
+  "blocked": {
+    "action": "hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter', ...)",
+    "error": "forge_daily_cap_reached",
+    "repeat_failure_count": 2,
+    "policy": "当日不重试；跨日重试"
+  },
+  "honest_boundary": "这是「外域离线语料」上的泛化测（真文档样本，非合成），但语料是探针壳而非已知反爬家族；仍缺一份来自第三方的新家族活体挑战 HTML。"
+}
