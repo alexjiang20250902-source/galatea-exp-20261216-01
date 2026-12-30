@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5075` (searches: `43`, fetches: `5032`, unique queries/URLs: `4368`)
+- **Total Authentic Retrievals & Fetches**: `5082` (searches: `43`, fetches: `5039`, unique queries/URLs: `4372`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T14:10:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20blockquote%20not%20converted%20issue%20github&rows=4` |
+| `2026-12-30T14:09:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/github/cmark-gfm/raw/master/test/extensions.txt` |
+| `2026-12-30T14:09:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20spec%200.29%20alerts%20footnotes%20math%20not%20part%20of%20specification%20cmark-gfm&rows=4` |
+| `2026-12-30T14:08:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://spec.commonmark.org/0.29/` |
 | `2026-12-30T13:57:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/r-lib/commonmark/issues` |
 | `2026-12-30T13:53:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20block%20elements%20spec%20differences&rows=3` |
 | `2026-12-30T13:53:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=cmark-gfm%20block%20parser%20phase%201%20document%20structure%20fenced%20code%20blocks&sort=stars&order=desc&per_page=5` |
@@ -121,7 +125,3 @@
 | `2026-12-30T11:34:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.se/wp-json/wp/v2/pages?search=donera&_fields=link,title&per_page=10` |
 | `2026-12-30T11:32:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.se/wp-json/wp/v2/pages?search=g%C3%A5va&_fields=id,link,title` |
 | `2026-12-30T11:32:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=IL` |
-| `2026-12-30T11:31:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.se/?s=g%C3%A5va` |
-| `2026-12-30T11:27:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20API%20preview%20HTML%20rendering%20plain%20text&rows=3` |
-| `2026-12-30T11:26:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.se/donera/` |
-| `2026-12-30T11:26:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.se/wp-json/wp/v2/pages?search=donation&per_page=10&_fields=link,title` |

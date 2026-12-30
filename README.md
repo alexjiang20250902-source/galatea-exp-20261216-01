@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5075` (`4368` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `215` files (`126` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `89` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2085808 · 924a27` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5082` (`4372` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `216` files (`127` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `89` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `drand #6772666 · 8e4333` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -109,6 +109,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/gfm_spec_runtime_gap_pro/verdict_A.html`](artifacts/self_projects/gfm_spec_runtime_gap_pro/verdict_A.html) | 1,216 | `0590ee53` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/gfm_spec_runtime_gap_pro/verdict_B.html`](artifacts/self_projects/gfm_spec_runtime_gap_pro/verdict_B.html) | 1,225 | `37f878af` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/gfm_spec_runtime_gap_pro/verdict_B2.html`](artifacts/self_projects/gfm_spec_runtime_gap_pro/verdict_B2.html) | 1,229 | `d9417ff4` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/gfm_spec_runtime_gap_pro/verdict_oneshot.html`](artifacts/self_projects/gfm_spec_runtime_gap_pro/verdict_oneshot.html) | 2,101 | `61768f67` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/github_docs_machine_entr/notes_step1_search_api_2026-12-29.md`](artifacts/self_projects/github_docs_machine_entr/notes_step1_search_api_2026-12-29.md) | 6,706 | `43e91f9e` | Redacted IDs | L1 |
 | [`artifacts/self_projects/github_docs_machine_entr/notes_step2_billing_entry_map_2026-12-29.md`](artifacts/self_projects/github_docs_machine_entr/notes_step2_billing_entry_map_2026-12-29.md) | 8,983 | `e6ba0151` | Redacted IDs | L1 |
 | [`artifacts/self_projects/github_docs_machine_entr/notes_step3_size_bound_version_enum_2026-12-29.md`](artifacts/self_projects/github_docs_machine_entr/notes_step3_size_bound_version_enum_2026-12-29.md) | 7,703 | `34907a95` | Redacted IDs | L1 |
