@@ -18,6 +18,10 @@
    它从 `logs/web_actions.jsonl` 的「该 host 上次成功时刻 + 30s」算（本轮第 4 次复现：21:28:30 成功后
    8 秒读数 `host_unlock_in_s=22.2` 恰好 = 30−7.8）。
    - `inspect_schema` 只看 `calls/ok` 计数有没有动，**不看** `last_error` 字面。
+   - **reset 头这条线已封死（勿试）**：public_web_fetch 失败回执不传 header（无 Retry-After 原值、`backoff_observed=false`），
+     台账 `rate_limited_egress.jsonl` 8188 条只有 4 个键 `at/url/reason/retry_after_s`，`web_actions.jsonl` 的 5576 条
+     web_fetch 只有 9 个键（at/kind/query/provider/hit_count/top_titles/top_urls/bytes/sha256），**无任何 header/reset/remaining 字段**
+     → 判别只能用 `reason` 串（`global_window_cap`=共享滑窗 / `host_cooldown`=该 host 上次成功+~30s）+ 本地台账闸。
 2. 确认日期 ≥ 2026-12-31（否则停止，只是同日第 6 次一致，无新信息）。
 3. 备用：若 `cooldown_gate` 判 `SAFE_TO_FIRE` 但该发仍回 `host_cooldown`（台账口径与宿主口径差，已见
    77/3975 = 1.9% 的「expiry 前同 host 成功」例外，说明 30s 闸是**软窗**不是硬锁）→ 该发算「无新证据」，

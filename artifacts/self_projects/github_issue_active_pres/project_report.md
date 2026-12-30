@@ -110,6 +110,6 @@ githu b.blog/changelog/label/issues/ → 404，勿再用；public_web_search 对
 4. 未决：未登录态拿不到 Active 标签 href 字面（仍是行为等价），如需可留作可选。
 
 **明日执行单（2026-12-30 19:3x 预写，直接用）**：`crossday_recheck_worksheet_drafted_2026-12-30.md`
-——前置检查（先看 public_web_fetch 的 last_error 是否仍 rate_limited）→ 4 发默认页 + 2 发 OR 串（硬上限 6 发）→
+——前置检查（**不改看 last_error**：已实证成功不复位；改跑零网络 `cooldown_gate --host github.com --json`，SAFE_TO_FIRE 才发）→ 4 发默认页 + 2 发 OR 串（硬上限 6 发）→
 退避协议（单 URL 只打一发；`ok:true 但 text 空` 连续 2 次即停 eye 序列；404 是猜路径不算限流；foot 遇
 rate_limited 只做一次「换未碰过 host 单发」二分）→ 三选一判读表。
