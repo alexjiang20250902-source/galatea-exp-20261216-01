@@ -1,10 +1,48 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5468` (searches: `43`, fetches: `5425`, unique queries/URLs: `4693`)
+- **Total Authentic Retrievals & Fetches**: `5510` (searches: `43`, fetches: `5467`, unique queries/URLs: `4731`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T02:59:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&format=json&formatversion=2` |
+| `2026-12-31T02:55:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.qwant.com/?q=%2200BiocCheck.json%22&t=web` |
+| `2026-12-31T02:55:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%2200BiocCheck.json%22+sessionInfo+OR+R.version+OR+timestamp` |
+| `2026-12-31T02:54:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=4` |
+| `2026-12-31T02:54:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%2200BiocCheck.json%22` |
+| `2026-12-31T02:53:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=3` |
+| `2026-12-31T02:53:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/Bioconductor/BiocCheck/devel/NAMESPACE` |
+| `2026-12-31T02:52:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%2200BiocCheck.json%22&setlang=en-US&mkt=en-US&cc=US` |
+| `2026-12-31T02:52:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=2` |
+| `2026-12-31T02:51:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/merge` |
+| `2026-12-31T02:51:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://searx.be/search?q=%22Machine-readable+output%22+BiocCheck+json&format=json` |
+| `2026-12-31T02:51:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Machine-readable+output%22+BiocCheck+%2200BiocCheck.json%22` |
+| `2026-12-31T02:50:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/Bioconductor/BiocCheck@devel/inst/` |
+| `2026-12-31T02:50:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues/258/comments` |
+| `2026-12-31T02:50:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:00BiocCheck.json%20BiocCheck%20machine-readable%20output%20section%20vignette&start=0&max_results=3` |
+| `2026-12-31T02:50:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Machine-readable+output%22+BiocCheck+00BiocCheck.json` |
+| `2026-12-31T02:49:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues/258` |
+| `2026-12-31T02:48:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=1` |
+| `2026-12-31T02:48:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://rdrr.io/bioc/BiocCheck/f/vignettes/BiocCheck.Rmd` |
+| `2026-12-31T02:47:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=100` |
+| `2026-12-31T02:47:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/Bioconductor/BiocCheck/pull/258.diff` |
+| `2026-12-31T02:45:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258` |
+| `2026-12-31T02:45:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://rdrr.io/bioc/BiocCheck/man/BiocCheck.html` |
+| `2026-12-31T02:45:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://github.com/Bioconductor/BiocCheck/issues/258` |
+| `2026-12-31T02:43:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/Bioconductor/BiocCheck/devel/R/BiocCheck-class.R` |
+| `2026-12-31T02:43:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo:Bioconductor/BiocCheck+%22machine-readable%22&per_page=10` |
+| `2026-12-31T02:41:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html?x-target-selector=%23machine-readable-output` |
+| `2026-12-31T02:40:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Machine-readable%20output%22%20BiocCheck%20vignette%20Bioconductor&start=0&max_results=3` |
+| `2026-12-31T02:39:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html#machine-readable-output` |
+| `2026-12-31T02:38:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html` |
+| `2026-12-31T02:38:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/Bioconductor/BiocCheck@devel/R/` |
+| `2026-12-31T02:37:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/NEWS` |
+| `2026-12-31T02:37:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/contents/R` |
+| `2026-12-31T02:37:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/DESCRIPTION` |
+| `2026-12-31T02:36:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BiocCheck%20%22machine-readable%22%20output%20vignette%20JSON&start=0&max_results=3` |
+| `2026-12-31T02:31:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=tocdata&format=json&formatversion=2` |
+| `2026-12-31T02:29:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=sections&format=json&formatversion=2` |
+| `2026-12-31T02:29:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.wikimedia.org/core/v1/meta/page/Chapter_agreements` |
 | `2026-12-31T02:18:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/VeNoMouS/cloudscraper@master` |
 | `2026-12-31T02:17:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20OR%20%22PerimeterX%22%20challenge%20page%20raw&start=0&max_re` |
 | `2026-12-31T02:15:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cloudscraper%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20challenge%20page%20sample&start=0&max_results=3` |
@@ -87,41 +125,3 @@
 | `2026-12-31T00:10:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hanspub.org/journal/paperinformation?paperid=23580` |
 | `2026-12-31T00:09:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper` |
 | `2026-12-31T00:09:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper%20detection&ro` |
-| `2026-12-31T00:08:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Cloudflare%20%22Just%20a%20moment%22%20challenge%20page%20HTML%20markers%20cf_chl_opt%20cf_chl_tk%20detect&start=0&max_results=3` |
-| `2026-12-31T00:08:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Cloudflare%20%22Just%20a%20moment%22%20challenge%20page%20HTML%20markers%20cf_chl_opt%20cf_chl_tk%20detect&rows=4` |
-| `2026-12-31T00:07:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=ids%7Ctimestamp%7Csha1%7Csize%7Ccontent&format=json&formatversion=2&titles=Super_Bowl_LXV` |
-| `2026-12-31T00:07:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=sha1%7Csize&format=json&formatversion=2&titles=Super_Bowl_LXV` |
-| `2026-12-31T00:06:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/index.php?title=Super_Bowl_LXV&action=raw` |
-| `2026-12-31T00:05:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvslots=main&rvprop=sha1%7Ccontent&format=json&formatversion=2&titles=Apalta` |
-| `2026-12-31T00:04:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/git/git/contents/README.md` |
-| `2026-12-31T00:03:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=querypage&qppage=Shortpages&qplimit=8&format=json&formatversion=2` |
-| `2026-12-31T00:03:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Csha1%7Ccontent&rvslots=main&format=json&formatversion=2&titles=Fundraising/Translation` |
-| `2026-12-31T00:03:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=page%20length%20sentences%20%E7%BB%9F%E8%AE%A1%20%E8%AF%8A%E6%96%AD%20report%20%E6%B8%B2%E6%9F%93&rows=3` |
-| `2026-12-31T00:03:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=page%20length%20sentences%20%E7%BB%9F%E8%AE%A1%20%E8%AF%8A%E6%96%AD%20report%20%E6%B8%B2%E6%9F%93&format=json&u` |
-| `2026-12-30T23:53:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:sandboxed%20code%20execution%20no%20approval%20CI%20runner&start=0&max_results=3` |
-| `2026-12-30T23:53:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=sandboxed%20code%20execution%20no%20approval%20CI%20runner&hitsPerPage=3` |
-| `2026-12-30T23:53:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=sandboxed%20code%20execution%20no%20approval%20CI%20runner&sort=stars&order=desc&per_page=3` |
-| `2026-12-30T23:49:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1007/springerreference_66089` |
-| `2026-12-30T23:49:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=proxy_http_error%20422%20Unprocessable%20Entity%20web%20fetch%20crawler&rows=3` |
-| `2026-12-30T22:59:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=interactive%20probing%20hidden%20rules%20dialogue%20design&rows=3` |
-| `2026-12-30T22:55:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective_target_not_found%20%E6%A0%87%E8%AF%86%E8%BF%87%E6%9C%9F%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%AF%AF%E5%8E%9F%E5%9B%A0&rows=3` |
-| `2026-12-30T22:55:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=objective_target_not_found%20%E6%A0%87%E8%AF%86%E8%BF%87%E6%9C%9F%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%AF%AF%E5%8E%9F%E5%9B%A0&per-pag` |
-| `2026-12-30T22:55:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=objective_target_not_found%20%E6%A0%87%E8%AF%86%E8%BF%87%E6%9C%9F%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%` |
-| `2026-12-30T22:54:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen+status%3Atodo&per_page=1` |
-| `2026-12-30T22:53:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen+status%3A%22in+progress%22&per_page=1` |
-| `2026-12-30T22:52:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=NCBI%20ESummary%20JSONP%20invalid%20UID%20loading&rows=3` |
-| `2026-12-30T22:52:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen&per_page=1` |
-| `2026-12-30T22:51:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen+%28+status%3Atodo+OR+status%3A%22in+progress%22+OR+status%3A%22in+review%22+%29&per_page=1` |
-| `2026-12-30T22:50:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen+status%3A%22in+review%22&per_page=1` |
-| `2026-12-30T22:46:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Python%20traceback%20line%203%20b2%3Dope%20syntax%20error&start=0&max_results=3` |
-| `2026-12-30T21:27:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999,88888888888` |
-| `2026-12-30T21:17:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=objective_target_not_found%20%E7%9B%AE%E6%A0%87%E4%B8%8D%E5%AD%98%E5%9C%A8%20%E5%8E%9F%E5%9B%A0&format=json&utf` |
-| `2026-12-30T21:12:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sandbox%20script_not_found%20%E7%9B%B8%E5%AF%B9%E8%B7%AF%E5%BE%84%20working%20directory&rows=3` |
-| `2026-12-30T20:49:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aclosed&per_page=1` |
-| `2026-12-30T20:43:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999,88888888888&retmode=json` |
-| `2026-12-30T20:42:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999&retmode=json` |
-| `2026-12-30T20:36:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=jsdelivr%20CORS%20fetch%20headers%20Access-Control-Allow-Origin&rows=3` |
-| `2026-12-30T20:32:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=tool%20execution%20daily%20quota%20exceeded%20error%20payload%20best%20practice&rows=3` |
-| `2026-12-30T20:28:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=forge_daily_cap_reached%20daily%20quota%20error&rows=3` |
-| `2026-12-30T20:22:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&pageids=417993&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2` |
-| `2026-12-30T20:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=99999999999&retmode=json` |

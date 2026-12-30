@@ -2,279 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5468,
+    "total": 5510,
     "search_count": 43,
-    "fetch_count": 5425,
-    "unique_sources": 4693
+    "fetch_count": 5467,
+    "unique_sources": 4731
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T07:25:15Z",
-      "at_utc8": "2026-12-30T15:25:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=GitHub%20Flavored%20Markdown%20spec%205.3%20task%20list%20items%20extension%20%22A%20task%20list%20item%20is%20a%20list%20item%20where%"
-    },
-    {
-      "at_utc": "2026-12-30T07:26:13Z",
-      "at_utc8": "2026-12-30T15:26:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20docs%20%22filtering%20and%20searching%20issues%22%20Active%20filter%20is%3Aopen&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T07:26:25Z",
-      "at_utc8": "2026-12-30T15:26:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=github%20issues%20%22Active%22%20filter%20URL%20query%20string%20q%3Dis%253Aopen%20OR%20is%253Aissue&per-page=4&select=id,display_name,publica"
-    },
-    {
-      "at_utc": "2026-12-30T07:26:28Z",
-      "at_utc8": "2026-12-30T15:26:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=%22first%20block%20in%20it%20is%20a%20paragraph%22%20task%20list%20item&sort=stars&order=desc&per_page=6"
-    },
-    {
-      "at_utc": "2026-12-30T07:29:07Z",
-      "at_utc8": "2026-12-30T15:29:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/github/cmark-gfm/0.29.0.gfm.2/extensions/tasklist.c"
-    },
-    {
-      "at_utc": "2026-12-30T07:32:22Z",
-      "at_utc8": "2026-12-30T15:32:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20issues%20new%20%22Active%22%20tab%20filter%20open%20closed%20counts%20change&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T07:33:04Z",
-      "at_utc8": "2026-12-30T15:33:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/zh/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests"
-    },
-    {
-      "at_utc": "2026-12-30T07:33:56Z",
-      "at_utc8": "2026-12-30T15:33:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=active%20issues%20filter"
-    },
-    {
-      "at_utc": "2026-12-30T07:34:40Z",
-      "at_utc8": "2026-12-30T15:34:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/article/body?pathname=/en/issues/tracking-your-work-with-issues/using-issues/issue-status-webhooks-and-workflows"
-    },
-    {
-      "at_utc": "2026-12-30T07:35:16Z",
-      "at_utc8": "2026-12-30T15:35:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=issue%20statuses&size=10"
-    },
-    {
-      "at_utc": "2026-12-30T07:36:26Z",
-      "at_utc8": "2026-12-30T15:36:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=%22Active%22&size=10"
-    },
-    {
-      "at_utc": "2026-12-30T07:38:59Z",
-      "at_utc8": "2026-12-30T15:38:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/article/body?pathname=/en/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests"
-    },
-    {
-      "at_utc": "2026-12-30T07:40:10Z",
-      "at_utc8": "2026-12-30T15:40:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=%22Active%22%20tab%20issue%20status&size=10"
-    },
-    {
-      "at_utc": "2026-12-30T07:40:58Z",
-      "at_utc8": "2026-12-30T15:40:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/article/body?pathname=/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses"
-    },
-    {
-      "at_utc": "2026-12-30T07:42:20Z",
-      "at_utc8": "2026-12-30T15:42:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/github/docs@main/content/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses.md"
-    },
-    {
-      "at_utc": "2026-12-30T07:42:42Z",
-      "at_utc8": "2026-12-30T15:42:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=%22status%3A%22%20qualifier%20issue%20filter&size=5"
-    },
-    {
-      "at_utc": "2026-12-30T07:43:52Z",
-      "at_utc8": "2026-12-30T15:43:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=qualifier%20status%20issues%20search%20%22status%3A%22&size=5"
-    },
-    {
-      "at_utc": "2026-12-30T07:55:59Z",
-      "at_utc8": "2026-12-30T15:55:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=cmark-gfm%20extension%20flags%20no-op%20AST%20table&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T07:56:44Z",
-      "at_utc8": "2026-12-30T15:56:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=github%20blockquote%20task%20list%20checkbox%20%22-%20%5B%20%5D%22%20inside%20blockquote%20markdown%20rendering&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T07:56:46Z",
-      "at_utc8": "2026-12-30T15:56:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://gist.github.com/search?q=task-list-item-checkbox"
-    },
-    {
-      "at_utc": "2026-12-30T07:57:06Z",
-      "at_utc8": "2026-12-30T15:57:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/github/cmark-gfm/master/extensions/tasklist.c"
-    },
-    {
-      "at_utc": "2026-12-30T07:57:56Z",
-      "at_utc8": "2026-12-30T15:57:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/issues?q=%22%3E%20-%20%5B%20%5D%22%20in%3Abody&per_page=8&sort=updated"
-    },
-    {
-      "at_utc": "2026-12-30T07:58:18Z",
-      "at_utc8": "2026-12-30T15:58:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/search?q=blockquote+tasklist+in%3Abody&type=issues"
-    },
-    {
-      "at_utc": "2026-12-30T07:58:39Z",
-      "at_utc8": "2026-12-30T15:58:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20tasklist%20inside%20blockquote%20checkbox%20renders%20issue%20comment&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T07:58:40Z",
-      "at_utc8": "2026-12-30T15:58:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=cmark-gfm%20tasklist%20blockquote%20checkbox%20not%20rendered%20bug%20issue&per-page=4&select=id,display_name,publication_year,doi,abstract_in"
-    },
-    {
-      "at_utc": "2026-12-30T07:59:48Z",
-      "at_utc8": "2026-12-30T15:59:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/issues?q=%22task+list%22+blockquote+in%3Abody&per_page=5"
-    },
-    {
-      "at_utc": "2026-12-30T08:00:20Z",
-      "at_utc8": "2026-12-30T16:00:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/issues?q=blockquote+tasklist+in%3Atitle&per_page=8"
-    },
-    {
-      "at_utc": "2026-12-30T08:00:45Z",
-      "at_utc8": "2026-12-30T16:00:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://html.duckduckgo.com/html/?q=github+blockquote+task+list+checkbox+renders+%22%3E+-+%5B+%5D%22"
-    },
-    {
-      "at_utc": "2026-12-30T08:01:22Z",
-      "at_utc8": "2026-12-30T16:01:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/koodauspaja/workbench/issues/24"
-    },
-    {
-      "at_utc": "2026-12-30T08:02:40Z",
-      "at_utc8": "2026-12-30T16:02:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/issues?q=repo%3Agithub%2Fcmark-gfm+blockquote+%22task+list%22&per_page=5"
-    },
-    {
-      "at_utc": "2026-12-30T08:03:16Z",
-      "at_utc8": "2026-12-30T16:03:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/koodauspaja/workbench/issues/24"
-    },
-    {
-      "at_utc": "2026-12-30T08:04:13Z",
-      "at_utc8": "2026-12-30T16:04:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://gist.github.com/search?q=%22-%20%5B%20%5D%22+blockquote"
-    },
-    {
-      "at_utc": "2026-12-30T08:05:12Z",
-      "at_utc8": "2026-12-30T16:05:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.bing.com/search?q=site%3Agist.github.com+%22-%5B+%5D%22+tasklist+blockquote"
-    },
-    {
-      "at_utc": "2026-12-30T08:07:14Z",
-      "at_utc8": "2026-12-30T16:07:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/issues?q=%22contains-task-list%22+blockquote&per_page=10&sort=created"
-    },
-    {
-      "at_utc": "2026-12-30T08:07:49Z",
-      "at_utc8": "2026-12-30T16:07:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/issues?q=%22contains-task-list%22+blockquote&per_page=3&sort=created"
-    },
-    {
-      "at_utc": "2026-12-30T08:07:55Z",
-      "at_utc8": "2026-12-30T16:07:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=web%20search%20no_results_found%20%E5%B8%B8%E8%A7%81%E5%8E%9F%E5%9B%A0&format=json&utf8=1&srlimit=3"
-    },
-    {
-      "at_utc": "2026-12-30T08:08:25Z",
-      "at_utc8": "2026-12-30T16:08:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20issues%20%22status%22%20filter%20%22Active%22%20todo%20%22in%20progress%22%20%22in%20review%22%20changelog&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T08:09:43Z",
-      "at_utc8": "2026-12-30T16:09:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=cmark-gfm%20%22task-list-item%22%20%22contains-task-list%22%20html.c%20renderer%20class&rows=4"
-    },
     {
       "at_utc": "2026-12-30T08:11:13Z",
       "at_utc8": "2026-12-30T16:11:13+08:00",
@@ -1758,6 +1492,272 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://data.jsdelivr.com/v1/packages/gh/VeNoMouS/cloudscraper@master"
+    },
+    {
+      "at_utc": "2026-12-30T18:29:25Z",
+      "at_utc8": "2026-12-31T02:29:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.wikimedia.org/core/v1/meta/page/Chapter_agreements"
+    },
+    {
+      "at_utc": "2026-12-30T18:29:47Z",
+      "at_utc8": "2026-12-31T02:29:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=sections&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T18:31:28Z",
+      "at_utc8": "2026-12-31T02:31:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=tocdata&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T18:36:31Z",
+      "at_utc8": "2026-12-31T02:36:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:BiocCheck%20%22machine-readable%22%20output%20vignette%20JSON&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T18:37:12Z",
+      "at_utc8": "2026-12-31T02:37:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/DESCRIPTION"
+    },
+    {
+      "at_utc": "2026-12-30T18:37:12Z",
+      "at_utc8": "2026-12-31T02:37:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/contents/R"
+    },
+    {
+      "at_utc": "2026-12-30T18:37:52Z",
+      "at_utc8": "2026-12-31T02:37:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/NEWS"
+    },
+    {
+      "at_utc": "2026-12-30T18:38:45Z",
+      "at_utc8": "2026-12-31T02:38:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://cdn.jsdelivr.net/gh/Bioconductor/BiocCheck@devel/R/"
+    },
+    {
+      "at_utc": "2026-12-30T18:38:59Z",
+      "at_utc8": "2026-12-31T02:38:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html"
+    },
+    {
+      "at_utc": "2026-12-30T18:39:38Z",
+      "at_utc8": "2026-12-31T02:39:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html#machine-readable-output"
+    },
+    {
+      "at_utc": "2026-12-30T18:40:07Z",
+      "at_utc8": "2026-12-31T02:40:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Machine-readable%20output%22%20BiocCheck%20vignette%20Bioconductor&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T18:41:38Z",
+      "at_utc8": "2026-12-31T02:41:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html?x-target-selector=%23machine-readable-output"
+    },
+    {
+      "at_utc": "2026-12-30T18:43:44Z",
+      "at_utc8": "2026-12-31T02:43:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/issues?q=repo:Bioconductor/BiocCheck+%22machine-readable%22&per_page=10"
+    },
+    {
+      "at_utc": "2026-12-30T18:43:53Z",
+      "at_utc8": "2026-12-31T02:43:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://cdn.statically.io/gh/Bioconductor/BiocCheck/devel/R/BiocCheck-class.R"
+    },
+    {
+      "at_utc": "2026-12-30T18:45:14Z",
+      "at_utc8": "2026-12-31T02:45:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://github.com/Bioconductor/BiocCheck/issues/258"
+    },
+    {
+      "at_utc": "2026-12-30T18:45:14Z",
+      "at_utc8": "2026-12-31T02:45:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://rdrr.io/bioc/BiocCheck/man/BiocCheck.html"
+    },
+    {
+      "at_utc": "2026-12-30T18:45:45Z",
+      "at_utc8": "2026-12-31T02:45:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258"
+    },
+    {
+      "at_utc": "2026-12-30T18:47:01Z",
+      "at_utc8": "2026-12-31T02:47:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/Bioconductor/BiocCheck/pull/258.diff"
+    },
+    {
+      "at_utc": "2026-12-30T18:47:02Z",
+      "at_utc8": "2026-12-31T02:47:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=100"
+    },
+    {
+      "at_utc": "2026-12-30T18:48:00Z",
+      "at_utc8": "2026-12-31T02:48:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://rdrr.io/bioc/BiocCheck/f/vignettes/BiocCheck.Rmd"
+    },
+    {
+      "at_utc": "2026-12-30T18:48:45Z",
+      "at_utc8": "2026-12-31T02:48:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=1"
+    },
+    {
+      "at_utc": "2026-12-30T18:49:19Z",
+      "at_utc8": "2026-12-31T02:49:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/issues/258"
+    },
+    {
+      "at_utc": "2026-12-30T18:50:01Z",
+      "at_utc8": "2026-12-31T02:50:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://lite.duckduckgo.com/lite/?q=%22Machine-readable+output%22+BiocCheck+00BiocCheck.json"
+    },
+    {
+      "at_utc": "2026-12-30T18:50:02Z",
+      "at_utc8": "2026-12-31T02:50:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:00BiocCheck.json%20BiocCheck%20machine-readable%20output%20section%20vignette&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T18:50:24Z",
+      "at_utc8": "2026-12-31T02:50:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/issues/258/comments"
+    },
+    {
+      "at_utc": "2026-12-30T18:50:25Z",
+      "at_utc8": "2026-12-31T02:50:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://cdn.jsdelivr.net/gh/Bioconductor/BiocCheck@devel/inst/"
+    },
+    {
+      "at_utc": "2026-12-30T18:51:26Z",
+      "at_utc8": "2026-12-31T02:51:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.bing.com/search?q=%22Machine-readable+output%22+BiocCheck+%2200BiocCheck.json%22"
+    },
+    {
+      "at_utc": "2026-12-30T18:51:28Z",
+      "at_utc8": "2026-12-31T02:51:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://searx.be/search?q=%22Machine-readable+output%22+BiocCheck+json&format=json"
+    },
+    {
+      "at_utc": "2026-12-30T18:51:40Z",
+      "at_utc8": "2026-12-31T02:51:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/merge"
+    },
+    {
+      "at_utc": "2026-12-30T18:52:40Z",
+      "at_utc8": "2026-12-31T02:52:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=2"
+    },
+    {
+      "at_utc": "2026-12-30T18:52:41Z",
+      "at_utc8": "2026-12-31T02:52:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.bing.com/search?q=%2200BiocCheck.json%22&setlang=en-US&mkt=en-US&cc=US"
+    },
+    {
+      "at_utc": "2026-12-30T18:53:08Z",
+      "at_utc8": "2026-12-31T02:53:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://cdn.statically.io/gh/Bioconductor/BiocCheck/devel/NAMESPACE"
+    },
+    {
+      "at_utc": "2026-12-30T18:53:27Z",
+      "at_utc8": "2026-12-31T02:53:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=3"
+    },
+    {
+      "at_utc": "2026-12-30T18:54:11Z",
+      "at_utc8": "2026-12-31T02:54:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=%2200BiocCheck.json%22"
+    },
+    {
+      "at_utc": "2026-12-30T18:54:45Z",
+      "at_utc8": "2026-12-31T02:54:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=4"
+    },
+    {
+      "at_utc": "2026-12-30T18:55:29Z",
+      "at_utc8": "2026-12-31T02:55:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=%2200BiocCheck.json%22+sessionInfo+OR+R.version+OR+timestamp"
+    },
+    {
+      "at_utc": "2026-12-30T18:55:40Z",
+      "at_utc8": "2026-12-31T02:55:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.qwant.com/?q=%2200BiocCheck.json%22&t=web"
+    },
+    {
+      "at_utc": "2026-12-30T18:59:45Z",
+      "at_utc8": "2026-12-31T02:59:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&format=json&formatversion=2"
     }
   ]
 }

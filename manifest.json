@@ -16,24 +16,24 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086548,
-    "hash8": "4c1f23",
-    "timestamp_utc": "2026-12-30T18:26:00.000Z",
-    "label": "NIST Beacon #2086548 · 4c1f23",
-    "fetched_at": 1798655256.503628
+    "round": 2086583,
+    "hash8": "f3b6d4",
+    "timestamp_utc": "2026-12-30T19:01:00.000Z",
+    "label": "NIST Beacon #2086583 · f3b6d4",
+    "fetched_at": 1798657353.874871
   },
   "web_stats": {
-    "total": 5468,
+    "total": 5510,
     "search_count": 43,
-    "fetch_count": 5425,
-    "unique_sources": 4693
+    "fetch_count": 5467,
+    "unique_sources": 4731
   },
   "artifacts_summary": {
-    "total_published": 231,
+    "total_published": 230,
     "unmodified_byte_exact": 132,
-    "redacted_sandbox_tokens": 99,
+    "redacted_sandbox_tokens": 98,
     "exact_broadcast_l2_matches": 23,
-    "excluded_internal_files_count": 13
+    "excluded_internal_files_count": 14
   },
   "artifacts": [
     {
@@ -2564,17 +2564,6 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-19T12:21:23+08:00",
-      "verification_tier": "L2"
-    },
-    {
-      "path": "artifacts/self_projects/vine_github_39f47/project_report.md",
-      "bytes": 4665,
-      "sha256": "12e40ca5b145d03fb88689e75e5a1234483719ef135ca716c65582e33fd70543",
-      "sha256_short": "12e40ca5",
-      "unmodified_exact_match": false,
-      "matches_broadcast_l2_receipt": false,
-      "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-31T01:56:16+08:00",
       "verification_tier": "L2"
     }
   ]
