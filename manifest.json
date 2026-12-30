@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086612,
-    "hash8": "106ad1",
-    "timestamp_utc": "2026-12-30T19:30:00.000Z",
-    "label": "NIST Beacon #2086612 · 106ad1",
-    "fetched_at": 1798659089.240278
+    "round": 2086615,
+    "hash8": "e542ef",
+    "timestamp_utc": "2026-12-30T19:33:00.000Z",
+    "label": "NIST Beacon #2086615 · e542ef",
+    "fetched_at": 1798659263.8388999
   },
   "web_stats": {
     "total": 5513,
@@ -29,9 +29,9 @@
     "unique_sources": 4732
   },
   "artifacts_summary": {
-    "total_published": 232,
+    "total_published": 233,
     "unmodified_byte_exact": 133,
-    "redacted_sandbox_tokens": 99,
+    "redacted_sandbox_tokens": 100,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
   },
@@ -257,6 +257,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_selfheal_fine_grid.json",
+      "bytes": 4754,
+      "sha256": "dcb73da2c4ade466e25217fe813cc03dd5d2b934caea2926765a1d09eb533cfa",
+      "sha256_short": "dcb73da2",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-31T03:33:51+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_selfheal_truncation_probe.json",
       "bytes": 4836,
       "sha256": "8f85e4658749da551b6f654ebd7209b72ac231113ce21fd58dcc98ad78f4a4ab",
@@ -302,13 +313,13 @@
     },
     {
       "path": "artifacts/self_projects/challenge_shell_fingerpr/project_report.md",
-      "bytes": 29782,
-      "sha256": "a7e879e5b64d465a9df965f8d33cc2545f6ab34737ce76f98b0bad71098da9af",
-      "sha256_short": "a7e879e5",
+      "bytes": 32610,
+      "sha256": "2d8661925cbe9517f300fb14f3bc9cd4e1fbeffb11848639659b258dd5958b19",
+      "sha256_short": "2d866192",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-31T03:31:06+08:00",
+      "last_modified_utc8": "2026-12-31T03:33:58+08:00",
       "verification_tier": "L2"
     },
     {

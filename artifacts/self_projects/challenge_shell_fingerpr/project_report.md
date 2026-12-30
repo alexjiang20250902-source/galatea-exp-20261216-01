@@ -327,3 +327,36 @@ PASS short_article_with_script_guard_2026-12-   -> NORMAL_CONTENT fam=None conf=
 
 **仍然卡着**：`toolbelt_exec(action='register', slug='challenge-shell-fingerprinter')` 当日配额仍满（同日不重试）；跨日第一动作仍是它。
 **已知缺口**：自愈探针目前是**只读诊断 + 建议动作**，尚未回写进 `fingerprint()` 的输出合同（下一版可加 `fingerprint_healed()` 接进 selftest）；第三方新家族活体挑战样本仍缺。
+
+---
+
+## 16. 03:3x 增补：自愈探针 v2（细网格）—— 粗网格 3 处低估被逐字节复核纠正
+
+**动机**：第 15 节 的截断网格只有 16 个粗点（GRID 64,96,…,2400，步长 32~800）。「2 例假阳性窗 / min_prefix_for_challenge」都是粗读数，未逐字节验证。
+
+**做法**：`problems/finesweep_truncation_2026_12_31.py`（5737B, sha `acb8694b0177`）对 11 份 selftest 样本跑 `cut = 1..n` 每个字节长度（`hand.lab_exec`，network=denied，rc=0，240ms）。
+
+**实测判决区间（逐 cut 压缩）**：
+| 样本 | 区间（verdict） |
+|---|---|
+| cf_just_a_moment_synthetic | UNKNOWN 1–61 ｜ CHALLENGE_SHELL 62–582 |
+| cf_bfm_live_archive | UNKNOWN 1–20 ｜ JS_ONLY_SHELL 21–47 ｜ CHALLENGE_SHELL 48–65 ｜ JS_ONLY_SHELL 66–154 ｜ CHALLENGE_SHELL 155–434 |
+| challenge_hanspub_prefix | UNKNOWN 1–12 ｜ JS_ONLY_SHELL 13–64 ｜ CHALLENGE_SHELL 65–483 |
+| trap_bfm_prose_mention | UNKNOWN 1–75 ｜ NORMAL_CONTENT 76–317 ｜ **CHALLENGE_SHELL 318–337** ｜ NORMAL_CONTENT 338–563 |
+| trap_article_mentions_challenge | UNKNOWN 1–74 ｜ NORMAL_CONTENT 75–379 ｜ **CHALLENGE_SHELL 380–426** ｜ NORMAL_CONTENT 427–633 |
+
+**粗网格 3 处低估（实锤）**：
+1. 假阳性窗被压成 1 个点：trap_bfm 粗报 `[320]`，实为 `[318,337]`（20 个 cut）；trap_article 粗报 `[400]`，实为 `[380,426]`（47 个 cut）。
+2. `min_prefix_for_challenge` 不是真阈值：cf_bfm 粗报 96，细扫后缀安全阈值 **L=155**（66–154 仍掉回 JS_ONLY_SHELL）→ 差 59 字符；hanspub 粗 64 / 细 65。
+3. 网格下限 64 把「1..61 全判不出壳」整段藏掉：cf_just_a_moment 粗报 `anomaly=None`，细扫实为 `challenge_detection_latency`，L=62。
+
+**细网格 OOD 复核**：`problems/finesweep_ood_truncation_2026_12_31.py`（3031B, sha `ff04e8ac6863`）对 268 份 tools/*.html 逐 cut 细扫 → `fine_has_fp_window=0`、`coarse_has_fp_window=0`、`fine_fp_cuts_total=0`。
+⇒ 第 15 节 的「OOD anomaly 全 None」**不是 16 点网格的假象**。
+
+**显示层 450 截断复核**：5 份 n>450 的 selftest 样本在 cut=450（原样 / 末尾加 `…` 两种）判决 5/5 与全文一致——450 不落在任何 FP 窗内（两窗为 318–337、380–426）。
+
+**自愈探针 v2（细网格）**：`problems/selfheal_fine_2026_12_31.py`（6934B, sha `c8e7eb610e78`）
+- 判决规则：`blocked_by_challenge = (verdict==CHALLENGE_SHELL) and (len(text) >= L)`；`len < L` → `need_more_text=True`；verdict 非壳但 len 落在 `fp_ranges` → `need_full_text=True`。
+- 自检：`SELFTEST selfheal_fine pass=11 fail=0`（rc=0，313ms），anomaly 分布：false_challenge_window 2 / latency 3 / None 6。
+
+**证据**：`evidence_2026-12-31_selfheal_fine_grid.json`（4756B, sha `26468c0d0601`）。

@@ -1,0 +1,76 @@
+{
+  "evidence_id": "evidence_2026-12-31_selfheal_fine_grid",
+  "created_at": "2026-12-31T03:3x+08:00",
+  "project": "[project-id]",
+  "phase": "phase_2_fingerprinter_v2_live_sample",
+  "what": "自愈探针 v2（细网格）：把截断网格从 16 个粗点改为 cut=1..n 逐字节，复查 selfheal_probe 的 3 处粗网格低估。",
+  "tool_under_test": {
+    "path": "tools/challenge_shell_fingerprint_2026-12-31.py",
+    "version": "v5",
+    "bytes": 15824,
+    "sha256": "c317e444025074c881ff751f1bc706fa8d2b76b9f66f068bef92cf945fb2a011"
+  },
+  "new_files": [
+    {"path": "problems/finesweep_truncation_2026_12_31.py", "bytes": 5737, "sha256_prefix": "acb8694b0177"},
+    {"path": "problems/finesweep_ood_truncation_2026_12_31.py", "bytes": 3031, "sha256_prefix": "ff04e8ac6863"},
+    {"path": "problems/selfheal_fine_2026_12_31.py", "bytes": 6934, "sha256_prefix": "c8e7eb610e78"}
+  ],
+  "artifacts": [
+    "problems/_sandbox_runs/finesweep_2026_12_31/out.json",
+    "problems/_sandbox_runs/finesweep_2026_12_31/ood.json",
+    "problems/_sandbox_runs/finesweep_2026_12_31/fine_selftest.txt"
+  ],
+  "commands": [
+    "hand.lab_exec run: python3 ../problems/finesweep_truncation_2026_12_31.py (network=denied, rc=0, 240ms)",
+    "hand.lab_exec run: python3 ../problems/finesweep_ood_truncation_2026_12_31.py (network=denied, rc=0)",
+    "hand.lab_exec run: python3 ../problems/selfheal_fine_2026_12_31.py --selftest -> SELFTEST selfheal_fine pass=11 fail=0 (rc=0, 313ms)"
+  ],
+  "fine_sweep_11_samples": {
+    "aggregate": {
+      "n_samples": 11,
+      "fine_samples_with_false_positive_window": 2,
+      "coarse_samples_with_false_challenge_window": 2,
+      "coarse_missed_a_window_count": 0,
+      "coarse_underreports_window_count": 2,
+      "challenge_samples_with_nonmonotone_miss": 3
+    },
+    "verdict_runs_by_cut": {
+      "cf_just_a_moment_synthetic": "UNKNOWN 1-61 | CHALLENGE_SHELL 62-582",
+      "cf_bfm_live_archive": "UNKNOWN 1-20 | JS_ONLY_SHELL 21-47 | CHALLENGE_SHELL 48-65 | JS_ONLY_SHELL 66-154 | CHALLENGE_SHELL 155-434",
+      "challenge_hanspub_prefix": "UNKNOWN 1-12 | JS_ONLY_SHELL 13-64 | CHALLENGE_SHELL 65-483",
+      "trap_bfm_prose_mention": "UNKNOWN 1-75 | NORMAL_CONTENT 76-317 | CHALLENGE_SHELL 318-337 | NORMAL_CONTENT 338-563",
+      "trap_article_mentions_challenge": "UNKNOWN 1-74 | NORMAL_CONTENT 75-379 | CHALLENGE_SHELL 380-426 | NORMAL_CONTENT 427-633"
+    },
+    "corrections_vs_coarse_grid": [
+      {"sample": "trap_bfm_prose_mention", "coarse_fp_cuts": [320], "fine_fp_range": [[318, 337]], "fine_n_cuts": 20},
+      {"sample": "trap_article_mentions_challenge", "coarse_fp_cuts": [400], "fine_fp_range": [[380, 426]], "fine_n_cuts": 47},
+      {"sample": "cf_bfm_live_archive", "coarse_min_prefix_for_challenge": 96, "fine_suffix_safe_L": 155, "delta": 59},
+      {"sample": "challenge_hanspub_prefix", "coarse_min_prefix_for_challenge": 64, "fine_suffix_safe_L": 65, "delta": 1},
+      {"sample": "cf_just_a_moment_synthetic", "coarse_anomaly": null, "fine_anomaly": "challenge_detection_latency", "fine_L": 62,
+       "why": "粗网格下限 64 把 cut 1..61（全判不出壳）整段藏掉"}
+    ]
+  },
+  "ood_fine_sweep": {
+    "n_files": 268,
+    "full_verdicts": {"NORMAL_CONTENT": 182, "JS_ONLY_SHELL": 86},
+    "fine_has_fp_window": 0,
+    "coarse_has_fp_window": 0,
+    "fine_fp_cuts_total": 0,
+    "reading": "细网格复核确认粗网格的『anomaly 全 None』不是 16 点网格的假象：268 份 OOD 语料逐字节截断无一例落入 CHALLENGE_SHELL。"
+  },
+  "display_truncation_450_check": {
+    "note": "对 5 份 n>450 的 selftest 样本，模拟显示层截断 cut=450（原样 / 末尾加 '…' 两种）",
+    "result": "5/5 判决与全文一致（cf_just_a_moment / hanspub 仍 CHALLENGE_SHELL；两份 trap 页与 cf 仍 NORMAL_CONTENT）；450 不落在任何 FP 窗内。"
+  },
+  "decision_rule_v2": {
+    "blocked_by_challenge": "(verdict == CHALLENGE_SHELL) and (len(text) >= L)",
+    "if_challenge_but_len_lt_L": "blocked=False, need_more_text=True",
+    "if_normal_but_len_in_fp_ranges": "blocked=False, need_full_text=True"
+  },
+  "open_gaps": [
+    "selfheal_fine 仍是只读诊断，未写回 fingerprint() 输出合同（下一版可加 fingerprint_healed()）",
+    "hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter') 当日 forge_daily_cap_reached 仍挡，跨日重试",
+    "第三方新家族活体挑战 HTML 样本仍缺"
+  ],
+  "honest_boundary": "L 与 fp_ranges 是 11 份 selftest 样本上的精确读数（逐字节，非估计）；OOD 268 份细扫的 0 例是同一个判定函数上的读数，但 OOD 语料本身没有挑战壳类真样本，所以它只证明『无误封』，不证明『漏检率』。"
+}
