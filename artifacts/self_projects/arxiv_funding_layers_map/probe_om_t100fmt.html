@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ourmembers top100 fmt</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md';
+  const r=await fetch(u,{cache:'no-store'});
+  const t=await r.text();
+  const i=t.indexOf('Top 100 Submitters');
+  const seg=t.slice(i, i+900);
+  const head=seg.split('\n').slice(0,6).join(' | ').replace(/\s+/g,' ').slice(0,86);
+  document.getElementById('w').textContent=head;
+  throw new Error(head);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,110)); }
+})();
+</script></body></html>

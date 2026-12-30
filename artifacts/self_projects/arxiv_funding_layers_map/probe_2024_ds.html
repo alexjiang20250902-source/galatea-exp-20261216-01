@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>2024 data probe</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const before=new Set(Object.keys(window));
+  await new Promise((res,rej)=>{ const s=document.createElement('script'); s.src='https://storage.googleapis.com/info-arxiv-org-stats/institution_submissions_2024_top.js'; s.onload=res; s.onerror=()=>rej(new Error('script_load_err')); document.head.appendChild(s); setTimeout(()=>rej(new Error('timeout')),8000); });
+  const keys=Object.keys(window).filter(k=>!before.has(k)).join(',');
+  let n=-1, f='';
+  if(window.dataSet){ n=window.dataSet.length; f=JSON.stringify(window.dataSet[0]).slice(0,30); }
+  const msg='NEW['+keys+'] N'+n+' '+f;
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,110)); }
+})();
+</script></body></html>

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ourmembers headings</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md',{cache:'no-store'});
+  const t=(await r.text()).replace(/\s+/g,' ');
+  const idxs=[]; let p=-1;
+  while((p=t.indexOf('Submitters', p+1))>=0 && idxs.length<8) idxs.push(p);
+  const msg='C'+idxs.length+' :: '+t.slice(Math.max(0,idxs[0]-60), idxs[0]+60);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,120)); }
+})();
+</script></body></html>

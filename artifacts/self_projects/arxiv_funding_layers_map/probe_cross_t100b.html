@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>cross match t100 v2</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const mr=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md',{cache:'no-store'});
+  const om=await mr.text();
+  const i=om.indexOf('Top 100 Submitters');
+  const seg=om.slice(i, i+4000);
+  const nxt=seg.indexOf('\n## ');
+  const block=nxt>0?seg.slice(0,nxt):seg;
+  const names=block.split('\n').map(x=>x.replace(/^\s*\d+\.\s*/,'').trim()).filter(x=>x.length>3 && !/^Top 100/.test(x));
+  await new Promise((res,rej)=>{ const s=document.createElement('script'); s.src='https://storage.googleapis.com/info-arxiv-org-stats/institution_submissions_2025_top.js'; s.onload=res; s.onerror=()=>rej(new Error('script_load_err')); document.head.appendChild(s); setTimeout(()=>rej(new Error('timeout')),8000); });
+  const ds=window.dataSet;
+  const top=ds.filter(r=>parseInt(r[0],10)<=100).map(r=>r[1]);
+  const norm=s=>s.replace(/\(.*?\)/g,' ').toLowerCase().replace(/[^a-z]/g,'');
+  const topset=new Set(top.map(norm));
+  let hit=0; const miss=[];
+  for(const n of names){ if(topset.has(norm(n))) hit++; else miss.push(n); }
+  const msg='N'+names.length+' T'+top.length+' HIT'+hit+' :: miss '+(miss[0]||'-').slice(0,24);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,110)); }
+})();
+</script></body></html>

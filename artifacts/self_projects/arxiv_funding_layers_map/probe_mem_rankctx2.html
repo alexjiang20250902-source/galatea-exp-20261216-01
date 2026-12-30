@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>membership rank ctx2</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md',{cache:'no-store'});
+  const t=(await r.text()).replace(/\s+/g,' ');
+  const i=t.toLowerCase().indexOf('global arXiv rank');
+  const ctx=t.slice(Math.max(0,i-80), i+90);
+  document.getElementById('w').textContent=ctx;
+  throw new Error(ctx);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,120)); }
+})();
+</script></body></html>
