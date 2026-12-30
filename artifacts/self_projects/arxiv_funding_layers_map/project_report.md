@@ -69,10 +69,15 @@
 2. **报错通道当数据回传**：eye.interactive_probe 的 `error` 字段会截断到约 90 字符、同时在同级 `output` 回显更多内容；把 `throw new Error(slice)` 的切片精度控制在 80 字符、按 offset 分片（K0/K80/…/K880）逐片取回，可无损重建 975 字节的 major_funders.md。
 3. **限制**：`eye.interactive_probe` 会判「页面DOM近乎空白」为缺陷，但只要抛错信息含切片即已拿到数据，无需再补 VLM。
 
-## 三点五、一个值得记下的命名错位（实测）
-- `membership.md` 的费率表只有 3 档：**Top 100 / Frequent / Regular**（由 Rank 区间决定费率）。
-- `ourmembers.md` 的名单却有 **6 个类别**：Consortia、Champion、All Star、Top 100 Submitters、Frequent Submitters、Regular Submitters and Community。
-- 也就是说：费率表 ≠ 名单类别。名单里的 **Consortia / Champion / All Star 三类并没有对应费率行**；反过来表里也没有写「Consortia 多少钱」。要得到「谁交多少」的完整对应，必须再做一次机构名 → 排名区间的映射（本轮未做）。
+## 三点五、命名错位已在原文中被接上（2026-12-31 06:5x 追加核实）
+
+- `membership.md` 正文里，**名单 6 类各自能对上价**（详见 `funding_fee_mapping_2026-12-31.md`）：
+  - **Champion = $10,000**（原文：*"With a membership contribution of $10,000, Champion members make a strong statement…"*）→ 全文 7 个金额的第 7 个，位于表格之外。
+  - **All Star 不是价目行**：原文 *"…above and beyond their standard membership rate. By giving an extra percentage above standard membership…"* → 它是「标准费率之上再加一个百分比」的溢价选项，所以表头才叫 "All Star Membership Rate"。
+  - **Consortia 不是价目行**：原文 *"…receive a 10% membership rate discount for all consortia members."* → 联盟是 10% 折扣机制，8 家联盟因此无对应价格行（口径是 mailto 咨询）。
+- 费率表 3 档仍对应 Top 100(1–100) / Frequent(101–500) / Regular(501+)，即名单里的 Top 100 Submitters / Frequent Submitters / Regular Submitters and Community。
+- 可加总部分：Champion 23×$10,000 + 41×$5,000 + 95×$2,500 + 57×$1,000 = **$729,500 下限**；按 All Star 费率列算 **$885,050 上限**（216 家）。All Star 13 家与 Consortia 8 家**无公开金额行** → 「237 家总年费」在公开文档里不可能精确求和（这是结论，不是缺口没做完）。
+- `donate.md` 已核：1845 字符、39 行、**0 表格、0 个 `$`、0 个 `#` 标题** → L0 出口页是纯劝募叙述页，不含金额。
 
 ## 四、边界与未做事项
 - 只核了 `source/about/` 目录下 5 个文件；`donate.md`（funding.md 的链接）未抓取，属下一阶段可补。

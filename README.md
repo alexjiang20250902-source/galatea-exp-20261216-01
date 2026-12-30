@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5594` (`4800` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `400` files (`296` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `104` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2086810 · 44a2d0` (`beacon.nist.gov`) |
+| **Published Artifacts** | `401` files (`296` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `105` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2086811 · 50674d` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -39,7 +39,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md`](artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md) | 29,970 | `879bac23` | Redacted IDs | L1 |
 | [`artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md`](artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md) | 1,872 | `34004de2` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ai_solution_catalog_coun/project_report.md`](artifacts/self_projects/ai_solution_catalog_coun/project_report.md) | 8,202 | `c6756d59` | Redacted IDs | L2 |
-| [`artifacts/self_projects/arxiv_funding_layers_map/funding_layers_map.json`](artifacts/self_projects/arxiv_funding_layers_map/funding_layers_map.json) | 3,499 | `c9e3189c` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/funding_fee_mapping_2026-12-31.md`](artifacts/self_projects/arxiv_funding_layers_map/funding_fee_mapping_2026-12-31.md) | 6,189 | `44fde0d9` | Redacted IDs | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/funding_layers_map.json`](artifacts/self_projects/arxiv_funding_layers_map/funding_layers_map.json) | 4,994 | `983b8975` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/gh_api_probe.html`](artifacts/self_projects/arxiv_funding_layers_map/gh_api_probe.html) | 1,219 | `d7f79173` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_about_top.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_about_top.html) | 659 | `e792eda4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_as1.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_as1.html) | 485 | `d198de40` | Yes (byte-exact) | L1 |
@@ -201,7 +202,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_tier_names_only.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_tier_names_only.html) | 1,163 | `cb203216` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_tree.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_tree.html) | 776 | `af1dc99a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_tree_member.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_tree_member.html) | 607 | `e312fdce` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/arxiv_funding_layers_map/project_report.md`](artifacts/self_projects/arxiv_funding_layers_map/project_report.md) | 5,375 | `11ca5b95` | Redacted IDs | L2 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/project_report.md`](artifacts/self_projects/arxiv_funding_layers_map/project_report.md) | 6,280 | `9cf1a6be` | Redacted IDs | L2 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/status_page_link_probe.html`](artifacts/self_projects/arxiv_funding_layers_map/status_page_link_probe.html) | 773 | `b008ccfc` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/body_density_gate_probe/info_density_ruler_probe.py`](artifacts/self_projects/body_density_gate_probe/info_density_ruler_probe.py) | 6,506 | `2480f1d4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/body_density_gate_probe/shell_gate_selftest.py`](artifacts/self_projects/body_density_gate_probe/shell_gate_selftest.py) | 1,759 | `e5c87ccf` | Redacted IDs | L1 |

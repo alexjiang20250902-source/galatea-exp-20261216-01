@@ -2,7 +2,29 @@
   "title": "arXiv 资助分层入口地图",
   "as_of": "2026-12-31",
   "source_of_truth": "https://github.com/arXiv/arxiv-docs (branch: develop, path: source/about/*.md)",
-  "naming_mismatch": "membership.md 费率表仅 3 档 (Top 100 / Frequent / Regular，由 Rank 区间定价)；ourmembers.md 名单却有 6 类 (Consortia / Champion / All Star / Top 100 Submitters / Frequent Submitters / Regular Submitters and Community)。Consortia、Champion、All Star 三类无对应费率行；费率表里也不含 Consortia 价格。",
+  "naming_mismatch": "已于 2026-12-31 06:5x 在 membership.md 正文里解开：Champion 明码 $10,000；All Star 是「standard rate 之上再加一个百分比」的溢价选项（无固定金额）；Consortia 是「全体成员 10% 费率折扣」机制（无固定金额）。费率表 3 档对应 Top 100 Submitters / Frequent Submitters / Regular Submitters and Community。",
+  "fee_mapping_2026-12-31": {
+    "source": "membership.md 正文（空白折叠后 5220 字符）",
+    "dollar_tokens_all": ["$6,500", "$5,000", "$3,250", "$2,500", "$1,400", "$1,000", "$10,000"],
+    "note_dollar_token_count": 7,
+    "champion": {"count": 23, "amount": 10000, "quote": "With a membership contribution of $10,000, Champion members make a strong statement of their support of arXiv"},
+    "all_star": {"count": 13, "pricing": "extra percentage above standard membership rate", "quote": "above and beyond their standard membership rate. By giving an extra percentage above standard membership", "amount": null},
+    "consortia": {"count": 8, "pricing": "10% membership rate discount for all consortia members", "quote": "receive a 10% membership rate discount for all consortia members", "amount": null},
+    "tier_to_roster": {"Top 100 Submitters": "Rank 1-100 -> Top 100 row", "Frequent Submitters": "Rank 101-500 -> Frequent row", "Regular Submitters and Community": "Rank 501+ -> Regular row"},
+    "sum_lower_bound_usd": 729500,
+    "sum_upper_bound_usd": 885050,
+    "sum_covered_members": 216,
+    "sum_excluded": "All Star 13 + Consortia 8 无公开金额行，公共文档层面无法精确求和",
+    "avg_per_member_lower_usd": 3378
+  },
+  "donate_md_verified": {
+    "chars": 1845,
+    "lines": 39,
+    "table_rows": 0,
+    "dollar_tokens": 0,
+    "headings": 0,
+    "verdict": "L0 出口页为纯劝募叙述页，不含任何金额"
+  },
   "note": "所有数字均来自对 arXiv 官方 docs 仓库源码的直接抓取（浏览器 fetch → 抛出异常回传切片），未做任何推测。",
   "layers": {
     "L1_major_funders": {
