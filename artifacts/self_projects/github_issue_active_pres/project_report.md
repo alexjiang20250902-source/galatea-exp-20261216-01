@@ -52,6 +52,15 @@ Backlog 属 backlog 类），并声明 *Issue statuses are in public preview and
   `status:"in review",todo` → `Only one value allowed for status` → status: 单值、多词需引号，
   多状态只能 OR → Active 必为合成预设。
 
+## 3c. 19:1x 第五轮复核 + 泛化（2026-12-30）
+
+- 同日第 5 次一致：cli/cli 默认页 Open 1,117 / Active 6 / Closed 5,793；OR 串回显 Open 6 / Active 6。
+- 补缺口：github/docs OR 串 → Open 0 / Active 0（页面「No results matched」），与默认页 Active 0 吻合。
+- 新仓库泛化（第 6 个样本）：astral-sh/uv 默认页 Open 2,390 / Active 19；OR 串 = 19 ✓；
+  补集查询 Open 2,371，2,371 + 19 = 2,390 ✓。
+- 否定样本：vercel/turborepo Open 0 / Active 0（退化，不作判据）。
+- 仍待：跨日复测（Q4，需 ≥2026-12-31，第一次可做窗口为次日）；Active 标签 href 字面。
+
 ## 3. 稳定性（本轮已做 / 未做）
 
 已做：同日内多次探测，Active 计数无漂移（cli/cli 6、next.js 8 稳定；17:45 第 4 次复核仍 6 / 8 / terminal 6）；OR 查询两种写法（带括号 / 不带括号）返回同 8 条同一列表。
