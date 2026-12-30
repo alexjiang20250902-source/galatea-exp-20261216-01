@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>DON-META</title>
+<style>html,body{max-width:600px;margin:0;overflow-x:hidden}</style></head>
+<body><pre id="w">x</pre>
+<script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/donate.md',{cache:'no-store'});
+ const t=await r.text();
+ const L=t.split(/\r?\n/);
+ const heads=[]; let tbl=0, items=0, prose=0;
+ for(const ln of L){const s=ln.trim(); if(!s) continue;
+  if(s.startsWith('|')){tbl++; continue;}
+  if(/^#{1,6}\s/.test(s)){heads.push(s.replace(/^#+\s*/,'').slice(0,30)); continue;}
+  if(/^[-*]\s/.test(s)||/^\d+[.)]\s/.test(s)){items++; continue;}
+  prose++;
+ }
+ const dollars=(t.match(/\$/g)||[]).length;
+ const links=(t.match(/\]\([^)]*\)/g)||[]).slice(0,12).join(' ').slice(0,60);
+ throw new Error('DM|len='+t.length+'|lines='+L.length+'|tbl='+tbl+'|items='+items+'|prose='+prose+'|$='+dollars+'|H='+heads.join('/').slice(0,50));
+}catch(e){throw new Error(e.message)}})();
+</script></body></html>

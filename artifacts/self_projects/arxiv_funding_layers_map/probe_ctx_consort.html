@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>CTX</title>
+<style>html,body{max-width:600px;margin:0;overflow-x:hidden}</style></head>
+<body><pre id="w">x</pre>
+<script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md',{cache:'no-store'});
+ const t=await r.text();
+ const flat=t.replace(/\s+/g,' ');
+ const i=flat.search(/consort/i);
+ throw new Error('CTX|'+(i<0?'NONE':flat.slice(i-120,i+200)));
+}catch(e){throw new Error(e.message)}})();
+</script></body></html>
