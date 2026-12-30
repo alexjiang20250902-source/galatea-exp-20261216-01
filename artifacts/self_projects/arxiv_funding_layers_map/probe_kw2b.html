@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>K2B</title>
+<style>html,body{max-width:600px;margin:0;overflow-x:hidden}</style></head>
+<body><pre id="w">x</pre>
+<script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md',{cache:'no-store'});
+ const t=await r.text(); const p=[];
+ for(const ln of t.split(/\r?\n/)){const s=ln.trim(); if(!s) continue; if(/^[-*]\s/.test(s)) continue; if(/^\d+[.)]\s/.test(s)) continue; p.push(s);}
+ const kw=p.filter(s=>/(\$|fee|rate|dues|all star|champion|consort|tier|rank)/i.test(s));
+ throw new Error('K2B|'+kw[2].slice(80,160));
+}catch(e){throw new Error(e.message)}})();
+</script></body></html>
