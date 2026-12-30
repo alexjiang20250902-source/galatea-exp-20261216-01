@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm api report</title>
+<style>
+body{margin:0;font:26px/1.6 monospace;background:#fff;color:#000}
+h1{font-size:34px;margin:8px 0}
+.row{padding:2px 8px;border-bottom:1px solid #999}
+</style></head>
+<body>
+<h1>GFM API RESULT</h1>
+<div id="out">loading</div>
+<script>
+var CASES = [
+ ["C1ALERT", "> [!NOTE]\n> Useful info\n"],
+ ["C2FOOT", "Here[^1]\n\n[^1]: note text\n"],
+ ["C3MATH", "$$\na^2\n$$\n"],
+ ["C4TABLE", "| a | b |\n|---|---|\n| 1 | 2 |\n"],
+ ["C5TASK", "- [ ] todo\n- [x] done\n"],
+ ["C6TILDE", "~~del~~ and ~single~\n"],
+ ["C7TF", "<scr" + "ipt>alert(1)</scr" + "ipt>\n"],
+ ["C8AUTO", "www.example.com and https://example.com\n"],
+ ["C9ISS", "fixed #123 @user\n"],
+ ["C10HTML", "<div>\n*em?*\n</div>\n"]
+];
+var lines = [], html = "";
+var rl = "";
+for (var i=0;i<CASES.length;i++){
+  try {
+    var x = new XMLHttpRequest();
+    x.open("POST", "https://api.github.com/markdown", false);
+    x.setRequestHeader("Content-Type", "application/json");
+    x.setRequestHeader("Accept", "application/vnd.github+json");
+    x.send(JSON.stringify({text: CASES[i][1], mode: "gfm", context: "github/docs"}));
+    if (i===0) rl = "limit " + x.getResponseHeader("x-ratelimit-limit") + " left " + x.getResponseHeader("x-ratelimit-remaining");
+    lines.push(CASES[i][0] + " S=" + x.status + " :: " + x.responseText.replace(/\n/g, " "));
+  } catch(e) { lines.push(CASES[i][0] + " ERR " + e.name); }
+}
+var h = "<h1>RL " + rl + "</h1>";
+for (var j=0;j<lines.length;j++){
+  h += "<div class='row' data-i='" + j + "'>" + lines[j].replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;") + "</div>";
+}
+document.body.insertAdjacentHTML("beforeend", h);
+document.title = "done";
+</script></body></html>
