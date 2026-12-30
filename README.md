@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5591` (`4798` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `336` files (`232` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `104` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2086793 · f4a9cf` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5593` (`4799` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `337` files (`233` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `104` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2086796 · 75b8ca` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -97,6 +97,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_mt_80.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_mt_80.html) | 426 | `7e81a7ce` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_mt_ctx.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_mt_ctx.html) | 399 | `b69c7301` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_mtb.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_mtb.html) | 518 | `723b3e08` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_om_digest.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_om_digest.html) | 1,097 | `8e94e198` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_om_sum.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_om_sum.html) | 422 | `349b5404` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_om_verify.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_om_verify.html) | 566 | `a627467d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_om_verify2.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_om_verify2.html) | 569 | `1b00302c` | Yes (byte-exact) | L1 |

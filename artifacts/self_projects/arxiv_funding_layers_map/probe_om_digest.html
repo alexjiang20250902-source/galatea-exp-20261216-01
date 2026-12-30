@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>OM-DIGEST</title>
+<style>html,body{max-width:600px;margin:0;overflow-x:hidden}body{white-space:pre-wrap;word-break:break-all;font-size:12px}</style>
+</head><body><pre id="w">loading</pre>
+<script>
+(async()=>{
+ const w=document.getElementById('w');
+ try{
+  const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md',{cache:'no-store'});
+  const t=await r.text();
+  const lines=t.split(/\r?\n/);
+  // non-list lines = headings + explanatory prose (not "  - item" nor "1. item")
+  const prose=[];
+  for(const ln of lines){
+    const s=ln.trim();
+    if(!s) continue;
+    if(/^[-*]\s/.test(s)) continue;
+    if(/^\d+[.)]\s/.test(s)) continue;
+    prose.push(s);
+  }
+  const digest='OMG st='+r.status+' len='+t.length+' lines='+lines.length+' nprose='+prose.length+'\n'+prose.join('\n');
+  w.textContent=digest;
+  document.title='OMG '+r.status+' len '+t.length+' prose '+prose.length+' dlen '+digest.length;
+ }catch(e){ w.textContent='ERR '+e.name+' '+e.message; }
+})();
+</script></body></html>
