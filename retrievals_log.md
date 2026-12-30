@@ -1,10 +1,22 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5564` (searches: `43`, fetches: `5521`, unique queries/URLs: `4776`)
+- **Total Authentic Retrievals & Fetches**: `5578` (searches: `43`, fetches: `5535`, unique queries/URLs: `4788`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T06:19:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.statuspage.io/api/v2/components.json` |
+| `2026-12-31T06:19:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.arxiv.org%20api%20v2%20components.json%20statuspage&rows=4` |
+| `2026-12-31T06:19:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%20blog%20%22system%20status%22%20page%20launch%20operational%20status%20page%20announcement%202024%202025&start=0&max_resu` |
+| `2026-12-31T06:18:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22status.arxiv.org%22%20arXiv%20status%20page%20components%20incident&start=0&max_results=3` |
+| `2026-12-31T06:17:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20launches%20system%20status%20page%20status.arxiv.org%20instatus%20statuspage%20announcement&rows=4` |
+| `2026-12-31T06:17:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20launches%20system%20status%20page%20status.arxiv.org%20instatus%20statuspage%20announcement&per-page=4&select=id,display_name,publicat` |
+| `2026-12-31T06:17:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.arxiv.org%20status%20page%20source%20%22edit%20this%20status%20page%22%20components%20API&start=0&max_results=3` |
+| `2026-12-31T06:04:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20API%20rate%20limit%20headers%20Retry-After%20429&start=0&max_results=3` |
+| `2026-12-31T05:42:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=CORE%20Recommender%20arXivLabs%20participant%20info.arxiv.org%20labs%20showcase&sort=stars&order=desc&per_page=6` |
+| `2026-12-31T05:42:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=CORE%20Recommender%20arXiv%20Labs%20browser%20extension%20full%20text&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted` |
+| `2026-12-31T05:42:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv-docs%20arXivLabs%20labs.json%20endpoints%20arXiv%20status%20page%20JSON%20API&start=0&max_results=3` |
+| `2026-12-31T05:42:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv-docs%20arXivLabs%20entries%20json%20endpoint%20status%20page%20structured%20API&rows=4` |
 | `2026-12-31T05:39:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E9%A1%B5%E9%9D%A2%E7%A9%BA%E7%99%BD%20JS%20%E6%8A%A5%E9%94%99%20%E5%88%A4%E6%96%AD%20%E5%86%85%E5%AE%B9%E6%9C%AA%E5%8A%A0%E8%BD%BD%20%E8%BF%98` |
 | `2026-12-31T05:39:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E9%A1%B5%E9%9D%A2%E7%A9%BA%E7%99%BD%20JS%20%E6%8A%A5%E9%94%99%20%E5%88%A4%E6%96%AD%20%E5%86%85%E5%AE%B9%E6%9C%` |
 | `2026-12-31T05:30:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Our%20Major%20Funders%20arXiv%20info%20funding&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
@@ -113,15 +125,3 @@
 | `2026-12-31T01:41:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Chapter_agreements&action=raw&section=1` |
 | `2026-12-31T01:40:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Bioconductor%20%22chapter%20agreements%22&rows=4` |
 | `2026-12-31T01:40:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3ABioconductor%2FBiocCheck+%22chapter%22&per_page=20` |
-| `2026-12-31T01:39:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=BiocCheck%20GitHub%20issue%20%22agreements%22%20chapter&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary` |
-| `2026-12-31T01:39:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=30&sort=updated` |
-| `2026-12-31T01:39:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Bioconductor%20BiocCheck%20issue%20chapter_agreements%204%20rows&rows=4` |
-| `2026-12-31T01:16:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Sverige%5B%20%5D%2A%5C%7C%5C%7C%2F&srlimit=3&format=json&srprop=snippet` |
-| `2026-12-31T01:14:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=BiocCheck%20R%20package%20check%20source%20code%20GitHub%20Bioconductor&rows=4` |
-| `2026-12-31T01:10:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=1&sort=created&direction=desc` |
-| `2026-12-31T01:10:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=3&sort=created&direction=desc` |
-| `2026-12-31T01:08:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3AFundraising&srlimit=40&format=json&srnamespace=0&srsort=last_edit_desc` |
-| `2026-12-31T01:08:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/Bioconductor/BiocCheck/issues?q=is%3Aissue+sort%3Acreated-desc` |
-| `2026-12-31T01:08:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Bioconductor%20BiocCheck%20GitHub%20issues%20pull%20request&rows=4` |
-| `2026-12-31T01:08:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=15&sort=created&direction=desc` |
-| `2026-12-31T01:03:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Open+Access+to+Publications+Policy%22+hhmi+effective+January+1+2022` |

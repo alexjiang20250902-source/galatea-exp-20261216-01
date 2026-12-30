@@ -390,3 +390,47 @@ PASS short_article_with_script_guard_2026-12-   -> NORMAL_CONTENT fam=None conf=
 **仍未做的**：H2 还没回写进 `fingerprint()` 输出合同（仍是独立探针脚本）；`hand.toolbelt_exec(register)` 在 04:4x 仍是 `forge_daily_cap_reached`（当日不重试）→ 跨日第一动作。第三方新家族活体挑战 HTML 仍缺。
 
 **证据**：`evidence_2026-12-31_runtime_heal_rule.json`（3553B, sha `5be19399848c`）；中间产物 `problems/runtime_heal_rule_probe_out_2026-12-31.json`、`problems/runtime_heal_rule_variants_out_2026-12-31.json`。
+
+---
+
+## 18. 06:2x 增补：H2 回写进 `fingerprint()` 输出合同（v5 → v6）
+
+**动机**：第 17 节 遗留「H2 仍是独立探针，未接进 tools 脚本」。本轮按沙盘 `verify_and_snapshot_first` 做最小局部修改：先备份 v5（`problems/backup_challenge_shell_fingerprint_v5_2026-12-31.py`，15824B，sha `21272274…`），再改。
+
+**改法（不改判决树）**：把原 `fingerprint(html)` 改名 `_fingerprint_core(html)`，新增 wrapper `fingerprint(html)`，在返回 dict 上追加 5 个字段：
+
+| 字段 | 定义 | 3917 前缀点读数 |
+|---|---|---:|
+| `heal_rule` | 常量 `"H2"` | — |
+| `ends_closed_doc` | rstrip 后以 `</html>` / `</body>` 结尾 | — |
+| `blocked_by_challenge` | `is_shell and (ends_closed_doc or (strong and prose_len<12 and has_script))` | **703**（fp=0） |
+| `need_more_text` | `is_shell and not blocked` | 602 |
+| `need_full_text` | `(not is_shell) and weak_hits and prose_len < 250` | 146 |
+
+**四重回归（v5 备份 vs v6，`problems/challenge_shell_v6_contract_regression_2026-12-31.py`，4974B，sha `7b62bbf2…`）**：
+- **A 判决树不变**：11 份 selftest 样本 × (verdict/family/confidence/prose_len/strong_hits/weak_hits) → mismatch **0**；
+- **B OOD**：323 份 `tools/*.html` → mismatch 0，heal 字段齐全 323/323，`blocked_by_challenge=True` **0 例**；
+- **C 3917 前缀点**：`blocked=703`（与 H2 基线 eq），`fp_blocked_on_nonshell=0`，`verdict_changed_vs_v5=0`；
+- **D 语义**：`bad_need_more_text=0`，`bad_need_full_text=0`。
+
+**死字段修正（本轮抓出来的）**：初版 `need_full_text = (not is_shell) and strong and prose_len<12` 在 3917 个前缀点上 **触发 0 次**（纯空转字段）。改测弱证据版：`(not is_shell) and weak_hits and prose_len<250` → 3917 点触发 **667**（cf_just_a_moment 521 + trap_article 146），323 份 OOD 全文触发 **0 例**；采用之，修后 3917 点 `need_full_text=146`。
+
+**行为抽检（逐 cut 实测）**：
+| 样本 | cut | verdict | blocked | need_more | need_full |
+|---|---:|---|---|---|---|
+| challenge_hanspub_prefix | 64 | JS_ONLY_SHELL | False | False | False |
+| 同上 | 65 | CHALLENGE_SHELL | **True** | False | False |
+| cf_bfm_live_archive | 60 | CHALLENGE_SHELL | False | **True** | False |
+| 同上 | 96 | JS_ONLY_SHELL | False | False | False |
+| 同上 | 155 | CHALLENGE_SHELL | **True** | False | False |
+| trap_article_mentions_challenge | 300 | NORMAL_CONTENT | False | False | **True** |
+| 同上 | 400（FP 窗内） | CHALLENGE_SHELL | **False** | **True** | False |
+| 同上 | 633 | NORMAL_CONTENT | False | False | False |
+
+⇒ 关键一条：**FP 窗内即使 verdict=CHALLENGE_SHELL，blocked 仍为 False**（「不误封」可部署）；hanspub 那份 `ends_closed_doc=False` 却靠 strong+vt<12+has_script 兜住 → blocked=True。
+
+**selftest 合同锁**：`heal_ok = (blocked_by_challenge == (verdict=="CHALLENGE_SHELL"))` 加入判定，`SELFTEST total=11 pass=11 fail=0`（v6，18429B，sha `d3469e4f…`）。`--json` 单份输出已含 5 个新字段（实测 hanspub：`blocked_by_challenge=True, need_more_text=False`）。
+
+**证据**：`evidence_2026-12-31_v6_heal_contract_in_fingerprint.json`（4242B, sha `1180ca99…`）；基线 `problems/challenge_shell_heal_contract_probe_2026-12-31.py` + 回归输出 `problems/challenge_shell_v6_contract_regression_out2_2026-12-31.json`。
+
+**仍未做（跨日第一动作）**：`hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter')` 当日配额满（`forge_daily_cap_reached`，当日不重试）；第三方新家族活体挑战 HTML 样本仍缺；fn 796 vs 先知 279 的 517 点差未变（差在 verdict 本身无信号的段）。

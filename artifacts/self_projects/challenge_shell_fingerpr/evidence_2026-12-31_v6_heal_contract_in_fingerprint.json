@@ -1,0 +1,55 @@
+{
+  "evidence_id": "evidence_2026-12-31_v6_heal_contract_written_into_fingerprint",
+  "created_at": "2026-12-31T06:2x+08:00",
+  "project": "[project-id]",
+  "phase": "phase_2_fingerprinter_v2_live_sample",
+  "what": "把 H2 运行时自愈判据回写进 tools/challenge_shell_fingerprint_2026-12-31.py 的输出合同（v5 → v6）：fingerprint() 变成 wrapper，追加 heal_rule / ends_closed_doc / blocked_by_challenge / need_more_text / need_full_text 五个字段，判决树本体未改。",
+  "tool_under_test": {
+    "path": "tools/challenge_shell_fingerprint_2026-12-31.py",
+    "version": "v6",
+    "bytes": 18429,
+    "sha256": "d3469e4fc266310c48e74892b18c1a7216f9618eb0e3b8d274fb8654410ad47b",
+    "backup_v5": "problems/backup_challenge_shell_fingerprint_v5_2026-12-31.py (15824B, sha 21272274a378)"
+  },
+  "changes": [
+    "def fingerprint(html) 改为 _fingerprint_core(html) + wrapper fingerprint(html)（不改 6 个 return 点）",
+    "新增 HEAL_PROSE_MAX = 12 常量和 H2 判据：blocked = is_shell and (ends_closed_doc or (strong and prose_len<12 and has_script))",
+    "need_more_text = is_shell and not blocked；need_full_text = (not is_shell) and weak_hits and prose_len<SHELL_PROSE_MAX",
+    "selftest 增加 heal_ok 合同锁：blocked_by_challenge 必须等于 (verdict==CHALLENGE_SHELL)，11/11 PASS"
+  ],
+  "new_scripts": [
+    {"path": "problems/challenge_shell_heal_contract_probe_2026-12-31.py", "bytes": 3437, "sha256": "6b92c0422777446cdbfb9f79ace8def40cc3e163b426046ab95edfc80c208b38",
+     "role": "改前基线：全文上 H2 与 EXPECT 的一致性 + OOD blocked 计数"},
+    {"path": "problems/challenge_shell_v6_contract_regression_2026-12-31.py", "bytes": 4974, "sha256": "7b62bbf243f88bb9fd2bfe171d28a2fa125e073dde19dae8f70b0bb178ef49a6",
+     "role": "v5 vs v6 四重回归：判决树不变 / heal 字段齐全 / 3917 前缀点 fp=0 / 语义自洽"}
+  ],
+  "baseline_before_edit": {
+    "h2_vs_expect_mismatch": [],
+    "ood_n": 323, "ood_blocked_true": 0,
+    "verdict_dist": {"NORMAL_CONTENT": 184, "JS_ONLY_SHELL": 139}
+  },
+  "regression_after_edit": {
+    "A_verdict_tree_unchanged": {"n": 11, "mismatch": []},
+    "B_ood": {"n_ood": 323, "mismatch": 0, "heal_keys_present": 323, "blocked_true": 0},
+    "C_prefix_scan": {"points": 3917, "blocked": 703, "fp_blocked_on_nonshell": 0,
+                       "need_more_text": 602, "need_full_text": 146, "verdict_changed_vs_v5": 0},
+    "D_semantics": {"bad_need_more_text": 0, "bad_need_full_text": 0}
+  },
+  "dead_field_fix": {
+    "issue": "初版 need_full_text = (not is_shell) and strong and vt<12 在 3917 个前缀点上触发 0 次（死字段）。",
+    "alternative_tested": "弱证据版 (not is_shell) and weak_hits and prose_len<250 → 3917 点触发 667（cf_just_a_moment 521 + trap_article 146），323 份 OOD 全文触发 0 例。",
+    "chosen": "采用弱证据版（阈值 SHELL_PROSE_MAX=250 复用现有壳性阈值）；修后 3917 点 need_full_text=146，OOD 0 例。"
+  },
+  "behaviour_spot_check": {
+    "challenge_hanspub_prefix": {"cut_64": "JS_ONLY_SHELL blocked=False", "cut_65": "CHALLENGE_SHELL blocked=True", "cut_483": "blocked=True"},
+    "cf_bfm_live_archive": {"cut_60": "CHALLENGE_SHELL blocked=False need_more_text=True", "cut_96": "JS_ONLY_SHELL", "cut_155": "blocked=True", "cut_434": "blocked=True"},
+    "trap_article_mentions_challenge": {"cut_300": "NORMAL_CONTENT need_full_text=True", "cut_400": "CHALLENGE_SHELL(FP窗) blocked=False need_more_text=True", "cut_633": "NORMAL_CONTENT"}
+  },
+  "closed_gap": "H2 已从独立探针回写进 fingerprint() 输出合同（原 §17 的『H2 还没回写』缺口关闭）。",
+  "still_open": [
+    "hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter') 当日配额仍满 → 跨日第一动作",
+    "第三方新家族活体挑战 HTML 样本仍缺（challenge 语料全是自建）",
+    "H2 的 fn=796 vs 先知 279 的 517 点差未变（差在 verdict 本身无信号的段，非判据缺陷）"
+  ],
+  "honest_boundary": "所有读数来自 11 份自建 selftest 样本（其中 3 份真壳）+ 323 份 OOD 外域 HTML；OOD 里没有挑战壳真样本，故只证『零误封』不证『漏检率』。"
+}
