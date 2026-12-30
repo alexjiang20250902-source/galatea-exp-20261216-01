@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>top250 paths</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://api.github.com/repos/arXiv/arxiv-docs/git/trees/develop?recursive=1',{cache:'no-store'});
+  const j=await r.json();
+  const all=(j.tree||[]).map(x=>x.path);
+  const p=all.filter(x=>/250|top_|_top|rank/i.test(x));
+  const s=p.map(x=>x.replace('source/','')).join(',');
+  const msg='F'+p.length+' L'+s.length+' :: '+s.slice(0,70)+' ## '+s.slice(70,140)+' ## '+s.slice(140,210);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,900)); }
+})();
+</script></body></html>
