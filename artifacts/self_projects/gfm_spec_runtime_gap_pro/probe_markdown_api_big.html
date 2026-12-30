@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm verdict</title>
+<style>
+html,body{margin:0;padding:0;background:#fff}
+#out{font:64px/1.35 monospace;font-weight:bold;color:#000;white-space:pre-wrap;padding:10px}
+</style></head>
+<body>
+<div id="out">loading</div>
+<script>
+var CASES = [
+ ["C1 alert", "> [!NOTE]\n> Useful info\n"],
+ ["C2 foot", "Here[^1]\n\n[^1]: note text\n"],
+ ["C3 math", "$$\na^2\n$$\n"],
+ ["C4 table", "| a | b |\n|---|---|\n| 1 | 2 |\n"],
+ ["C5 task", "- [ ] todo\n- [x] done\n"],
+ ["C6 tilde", "~~del~~ and ~single~\n"],
+ ["C7 tfilt", "<scr" + "ipt>alert(1)</scr" + "ipt>\n"],
+ ["C8 auto", "www.example.com\n"],
+ ["C9 issue", "fixed #123 @user\n"],
+ ["C10 html", "<div>\n*em?*\n</div>\n"]
+];
+var out = [], rl = "";
+for (var i=0;i<CASES.length;i++){
+  try{
+    var x = new XMLHttpRequest();
+    x.open("POST","https://api.github.com/markdown",false);
+    x.setRequestHeader("Content-Type","application/json");
+    x.setRequestHeader("Accept","application/vnd.github+json");
+    x.send(JSON.stringify({text:CASES[i][1], mode:"gfm", context:"github/docs"}));
+    if(i===0) rl = "RL " + x.getResponseHeader("x-ratelimit-remaining");
+    var r = x.responseText;
+    if (i===0) out.push(CASES[i][0] + " " + ((r.indexOf("markdown-alert")>=0)?"ALERTYES":"alertno"));
+    if (i===1) out.push(CASES[i][0] + " " + ((r.indexOf("footnote")>=0)?"FOOTYES":"footno"));
+    if (i===2) out.push(CASES[i][0] + " " + ((r.indexOf("math")>=0)?"MATHYES":"mathno"));
+    if (i===3) out.push(CASES[i][0] + " " + ((r.indexOf("<table")>=0)?"TABLEYES":"tableno"));
+    if (i===4) out.push(CASES[i][0] + " " + ((r.indexOf("task-list-item")>=0)?"TASKYES":"taskno"));
+    if (i===5) out.push(CASES[i][0] + " " + ((r.indexOf("<del>single")>=0)?"SINGLEDELYES":"singledelno"));
+    if (i===6) out.push(CASES[i][0] + " " + ((r.indexOf("<script")>=0)?"RAWTAGYES":"tagfiltered"));
+    if (i===7) out.push(CASES[i][0] + " " + ((r.indexOf("http://www.example.com")>=0)?"WWWLINKYES":"wwwlinkno"));
+    if (i===8) out.push(CASES[i][0] + " " + ((r.indexOf("#123")>=0)?"HASHPLAIN":"hashchanged"));
+    if (i===9) out.push(CASES[i][0] + " " + ((r.indexOf("<em>")>=0)?"EMYES":"emno"));
+  }catch(e){ out.push(CASES[i][0] + " ERR"); }
+}
+document.getElementById("out").textContent = rl + "\n" + out.join("\n");
+</script></body></html>
