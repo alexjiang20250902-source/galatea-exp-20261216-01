@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086414,
-    "hash8": "ea9aac",
-    "timestamp_utc": "2026-12-30T16:12:00.000Z",
-    "label": "NIST Beacon #2086414 · ea9aac",
-    "fetched_at": 1798647228.955852
+    "round": 2086416,
+    "hash8": "c28639",
+    "timestamp_utc": "2026-12-30T16:14:00.000Z",
+    "label": "NIST Beacon #2086416 · c28639",
+    "fetched_at": 1798647325.0642638
   },
   "web_stats": {
-    "total": 5372,
+    "total": 5373,
     "search_count": 43,
-    "fetch_count": 5329,
-    "unique_sources": 4614
+    "fetch_count": 5330,
+    "unique_sources": 4615
   },
   "artifacts_summary": {
-    "total_published": 226,
+    "total_published": 227,
     "unmodified_byte_exact": 132,
-    "redacted_sandbox_tokens": 94,
+    "redacted_sandbox_tokens": 95,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 13
   },
@@ -244,6 +244,17 @@
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-31T00:13:25+08:00",
       "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/challenge_shell_fingerpr/project_report.md",
+      "bytes": 10285,
+      "sha256": "8881e90ee359c820c44f67fe6052d6bc9abe17c0537f91f71116e35e1bd81750",
+      "sha256_short": "8881e90e",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-31T00:14:47+08:00",
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/citation_three_level_aud/contract_lint.py",

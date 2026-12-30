@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5372` (searches: `43`, fetches: `5329`, unique queries/URLs: `4614`)
+- **Total Authentic Retrievals & Fetches**: `5373` (searches: `43`, fetches: `5330`, unique queries/URLs: `4615`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T00:14:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%8A%A0%E9%80%9F%E4%B9%90%20%E5%8F%8D%E7%88%AC%20var%20arg1%20%E6%B7%B7%E6%B7%86%20JS%20challenge%20jsl_clearance%20cookie&rows=4` |
 | `2026-12-31T00:10:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hanspub.org/journal/paperinformation?paperid=23580` |
 | `2026-12-31T00:09:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper` |
 | `2026-12-31T00:09:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper%20detection&ro` |
@@ -124,4 +125,3 @@
 | `2026-12-30T17:01:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issues%20filter%20%22Active%22%20status%3Atodo%20%22in%20progress%22%20%22in%20review%22%20URL%20query%20string&rows=4` |
 | `2026-12-30T16:59:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issue%20search%20default%20preset%20predicates%20active%20expansion%20behavior%20changes&rows=3` |
 | `2026-12-30T16:58:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search+by+issue+status%22&version=free-pro-team%40latest&language=en` |
-| `2026-12-30T16:43:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1007/979-8-8688-1460-0_13` |
