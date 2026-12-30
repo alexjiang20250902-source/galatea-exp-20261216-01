@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md',{cache:'no-store'});
+ const t=await r.text();
+ const names=t.split(/^## /m).slice(1).map(p=>p.split('\n')[0].trim()).join(' | ');
+ throw new Error('SN2-'+names.slice(85,170));
+}catch(e){throw new Error(e.message)}})();
+</script></body>

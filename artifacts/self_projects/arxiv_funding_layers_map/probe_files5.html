@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const out=[];
+ for(const f of ['donate.md','supporters.md','ourmembers.md','major_funders.md','membership.md','funding.md']){
+  const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/'+f,{cache:'no-store'});
+  out.push(f.replace('.md','')+':'+r.status+':'+(await r.text()).length);
+ }
+ throw new Error('FILES '+out.join(' ').slice(0,75));
+}catch(e){throw new Error(e.message)}})();
+</script></body>
+</html>
