@@ -20,7 +20,7 @@
     "hash8": "1e8a0a",
     "timestamp_utc": "2026-12-30T21:19:00.000Z",
     "label": "NIST Beacon #2086721 · 1e8a0a",
-    "fetched_at": 1798665634.1092649
+    "fetched_at": 1798665662.819238
   },
   "web_stats": {
     "total": 5558,
@@ -93,13 +93,13 @@
     },
     {
       "path": "artifacts/self_projects/arxiv_funding_layers_map/probe_funding_tiers.html",
-      "bytes": 1116,
-      "sha256": "f3cf18a4e2f174490812888ca276be251d1b2feb5d5d239f3ea6836c83f412ba",
-      "sha256_short": "f3cf18a4",
+      "bytes": 1569,
+      "sha256": "912b4026c5687f4b5abef591b85bf87e77724c295bfb6a1694ef94ba09421b53",
+      "sha256_short": "912b4026",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-31T05:20:09+08:00",
+      "last_modified_utc8": "2026-12-31T05:20:37+08:00",
       "verification_tier": "L1"
     },
     {

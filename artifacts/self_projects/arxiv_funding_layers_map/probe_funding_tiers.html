@@ -1,26 +1,36 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>arxiv funding tiers probe</title>
-<style>body{margin:12px;font:15px/1.45 system-ui,sans-serif} pre{white-space:pre-wrap;word-break:break-word}</style></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>arXiv membership tiers probe</title>
+<style>body{margin:14px;font:15px/1.5 system-ui,sans-serif}
+pre{white-space:pre-wrap;word-break:break-word;font:13px/1.45 ui-monospace,monospace}
+h1{font-size:19px}</style></head>
 <body>
-<h1>arXiv funding.md — headings / money / bullets</h1>
+<h1>membership.md / funding.md / major_funders.md — money lines</h1>
 <pre id="out">loading...</pre>
 <script>
 (async () => {
-  const u = 'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md';
-  try {
-    const ctl = new AbortController();
-    setTimeout(() => ctl.abort(), 12000);
-    const r = await fetch(u, {cache: 'no-store', signal: ctl.signal});
-    const t = await r.text();
-    const out = ['bytes=' + t.length];
-    for (const ln of t.split(/\r?\n/)) {
-      if (/^\s*#{1,5}\s/.test(ln) || /\$/.test(ln) || /^\s*(\d+\.|[-*])\s/.test(ln) || /^<li/.test(ln)) {
-        out.push(ln.trim().slice(0, 200));
+  const urls = [
+    'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md',
+    'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md',
+    'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/major_funders.md'
+  ];
+  const out = [];
+  for (const u of urls) {
+    try {
+      const ctl = new AbortController(); setTimeout(() => ctl.abort(), 12000);
+      const r = await fetch(u, {cache: 'no-store', signal: ctl.signal});
+      const t = await r.text();
+      out.push('=== ' + u.split('/').pop() + ' bytes=' + t.length);
+      for (const ln of t.split(/\r?\n/)) {
+        const s = ln.trim();
+        if (!s) continue;
+        if (/^\s*#{1,5}\s/.test(ln) || /\$/.test(s) || /^<h/.test(s) || /^<li/.test(s) || /^[-*]\s/.test(s) || /\|/.test(s)) {
+          out.push(s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').slice(0, 190));
+        }
       }
-    }
-    document.getElementById('out').textContent = out.join('\n');
-  } catch (e) { document.getElementById('out').textContent = 'ERR ' + e; }
+    } catch (e) { out.push('ERR ' + u + ' ' + e); }
+  }
+  document.getElementById('out').textContent = out.join('\n');
 })();
 </script>
 </body>
