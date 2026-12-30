@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>tree narrow</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://api.github.com/repos/arXiv/arxiv-docs/git/trees/develop?recursive=1',{cache:'no-store'});
+  const j=await r.json();
+  const all=(j.tree||[]).map(x=>x.path);
+  const p=all.filter(x=>/report|annual|statist|rank|institut|top100|top_100|submission/i.test(x));
+  const s=p.map(x=>x.replace('source/','').replace('.md','')).join(',');
+  const msg='N'+all.length+' F'+p.length+' L'+s.length+' :: '+s.slice(0,60);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,900)); }
+})();
+</script></body></html>

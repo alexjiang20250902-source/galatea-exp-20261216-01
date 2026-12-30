@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>tree report/stat/anual</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://api.github.com/repos/arXiv/arxiv-docs/git/trees/develop?recursive=1',{cache:'no-store'});
+  const j=await r.json();
+  const all=(j.tree||[]).map(x=>x.path);
+  const p=all.filter(x=>/report|statist|annual|rank|institut|submission/i.test(x));
+  const msg='N'+all.length+' F'+p.length+' :: '+p.join(' | ').slice(0,300);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,900)); }
+})();
+</script></body></html>

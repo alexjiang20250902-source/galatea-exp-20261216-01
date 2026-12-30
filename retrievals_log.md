@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5594` (searches: `43`, fetches: `5551`, unique queries/URLs: `4800`)
+- **Total Authentic Retrievals & Fetches**: `5600` (searches: `43`, fetches: `5557`, unique queries/URLs: `4806`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T07:14:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=info.arxiv.org%20annual%20report&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-31T07:13:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=arXiv%20annual%20report%202024%20pdf%20submissions%20institutions&sort=stars&order=desc&per_page=6` |
+| `2026-12-31T07:13:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arxiv.org%20stat%20submission%20statistics%20by%20institution&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
+| `2026-12-31T07:13:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20annual%20report%20submissions%20by%20institution%20ranking%20top%20100%20submitters%20membership%20tier&rows=4` |
+| `2026-12-31T07:13:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20submission%20statistics%20top%20100%20institutions%20ranking%20annual%20report&start=0&max_results=3` |
+| `2026-12-31T07:05:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:B3340%20JavaScript%20error%20interactive%20page%20probe&start=0&max_results=3` |
 | `2026-12-31T06:36:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20membership%20tiers%20Champion%20All%20Star%20Top%20100%20Submitters%20Frequent%20fee&start=0&max_results=3` |
 | `2026-12-31T06:32:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20paper%20funding%20acknowledgment%20metadata%20arXiv%20API%20bulk%20access&start=0&max_results=3` |
 | `2026-12-31T06:26:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22arxiv-status%22%20OR%20%22arxiv%20status%20page%22%20github%20repository%20site%3Agithub.com&per-page=4&select=id,display_name,publication_` |
@@ -119,9 +125,3 @@
 | `2026-12-31T02:00:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BiocCheck%20vignette%20machine-readable%20output%20JSON%20example%20Bioconductor&start=0&max_results=3` |
 | `2026-12-31T02:00:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/vignettes/BiocCheck.Rmd` |
 | `2026-12-31T01:59:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=BiocCheck%20%22machine-readable%20output%22%20json&rows=4` |
-| `2026-12-31T01:58:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html` |
-| `2026-12-31T01:58:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/README.md` |
-| `2026-12-31T01:58:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://contributions.bioconductor.org/pages/build-check-bioccheck.html` |
-| `2026-12-31T01:58:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=contributions.bioconductor.org%20%22Build%20%2F%20Check%20%2F%20BiocCheck%22&rows=4` |
-| `2026-12-31T01:57:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=BiocCheck%20check%20categories%20reproducible%20R%20CMD%20check%20Bioconductor&rows=4` |
-| `2026-12-31T01:57:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BiocCheck%20Bioconductor%20package%20checks%20documentation&start=0&max_results=3` |

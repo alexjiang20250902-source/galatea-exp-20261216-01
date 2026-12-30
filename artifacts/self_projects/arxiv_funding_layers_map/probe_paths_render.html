@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>paths list</title>
+<style>body{font:16px/1.4 monospace}h3{margin:4px 0}</style></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://api.github.com/repos/arXiv/arxiv-docs/git/trees/develop?recursive=1',{cache:'no-store'});
+  const j=await r.json();
+  const all=(j.tree||[]).map(x=>x.path);
+  const p=all.filter(x=>/submission|statist|institution|ranking|rank/i.test(x) && !/images\//.test(x));
+  const box=document.getElementById('w');
+  box.innerHTML='<h3>TOTAL '+all.length+' HIT '+p.length+'</h3>';
+  p.slice(0,60).forEach(x=>{const d=document.createElement('div'); d.textContent=x.replace('source/',''); box.appendChild(d);});
+  throw new Error('RENDERED '+p.length+' paths in DOM');
+ }catch(e){ document.getElementById('w').insertAdjacentHTML('beforeend','<p>'+e.message+'</p>'); throw new Error(e.message.slice(0,90)); }
+})();
+</script></body></html>

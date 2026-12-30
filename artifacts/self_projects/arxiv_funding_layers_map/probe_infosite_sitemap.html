@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>info sitemap</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://info.arxiv.org/sitemap.xml',{cache:'no-store'});
+  const t=await r.text();
+  const locs=(t.match(/<loc>([^<]+)<\/loc>/g)||[]).map(s=>s.replace(/<\/?loc>/g,''));
+  const p=locs.filter(x=>/report|annual|statist|fund|member|rank|institut/i.test(x));
+  const msg='S'+locs.length+' F'+p.length+' :: '+p.join(' | ').slice(0,300);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,900)); }
+})();
+</script></body></html>
