@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm booleans P1</title>
+<style>html,body{margin:0;background:#fff;color:#000}
+#out{font:96px/1.15 monospace;font-weight:bold;padding:4px;white-space:pre}
+</style></head>
+<body><pre id="out">loading</pre>
+<script>
+var CASES = [
+ ["1 ALERT", "> [!NOTE]\n> Useful info\n", "markdown-alert"],
+ ["2 FOOT", "Here[^1]\n\n[^1]: note text\n", "footnote"],
+ ["3 MATH", "$$\na^2\n$$\n", "math"],
+ ["4 TABLE", "| a | b |\n|---|---|\n| 1 | 2 |\n", "<table"],
+ ["5 TASK", "- [ ] todo\n- [x] done\n", "task-list-item"]
+];
+var lines = [];
+for (var i=0;i<CASES.length;i++){
+  var x = new XMLHttpRequest();
+  x.open("POST","https://api.github.com/markdown",false);
+  x.setRequestHeader("Content-Type","application/json");
+  x.setRequestHeader("Accept","application/vnd.github+json");
+  x.send(JSON.stringify({text:CASES[i][1], mode:"gfm", context:"github/docs"}));
+  var r = x.responseText || "";
+  lines.push(CASES[i][0] + "=" + (r.indexOf(CASES[i][2])>=0 ? "Y" : "N"));
+}
+document.getElementById("out").textContent = lines.join("\n");
+</script></body></html>

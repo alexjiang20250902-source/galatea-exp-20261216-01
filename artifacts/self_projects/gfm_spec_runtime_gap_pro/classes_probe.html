@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm classes probe</title>
+<style>html,body{margin:0;background:#fff;color:#000}
+#out{font:40px/1.25 monospace;font-weight:bold;padding:4px;white-space:pre-wrap;word-break:break-all}
+</style></head>
+<body><pre id="out">loading</pre>
+<script>
+var TEXT = [
+"## K1", "> [!NOTE]", "> Useful info", "",
+"## K2", "Here[^1]", "", "[^1]: note text", "",
+"## K3", "$$", "a^2", "$$", "",
+"## K4", "| a | b |", "|---|---|", "| 1 | 2 |", "",
+"## K5", "- [ ] todo", "- [x] done", "",
+"## K6", "~~del~~ and ~single~", "",
+"## K7", "<scr" + "ipt>alert(1)</scr" + "ipt>", "",
+"## K8", "www.example.com", "",
+"## K9", "fixed #123 @user", "",
+"## K10", "<div>", "*em?*", "</div>", ""
+].join("\n");
+
+function summarize(seg){
+  var cls = [], m, re = /class="([^"]*)"/g;
+  while ((m = re.exec(seg)) !== null){ if (cls.indexOf(m[1]) < 0) cls.push(m[1]); }
+  var tags = [], re2 = /<([a-zA-Z0-9]+)[\s>]/g;
+  while ((m = re2.exec(seg)) !== null){ if (tags.indexOf(m[1]) < 0) tags.push(m[1]); }
+  return "C=" + (cls.join("|") || "-") + " T=" + (tags.join("|") || "-");
+}
+
+try{
+  var x = new XMLHttpRequest();
+  x.open("POST","https://api.github.com/markdown",false);
+  x.setRequestHeader("Content-Type","application/json");
+  x.setRequestHeader("Accept","application/vnd.github+json");
+  x.send(JSON.stringify({text:TEXT, mode:"gfm", context:"github/docs"}));
+  var st = x.status, body = x.responseText || "", lines = ["HTTP " + st + " left " + x.getResponseHeader("x-ratelimit-remaining")];
+  if (st === 200){
+    var parts = body.split("<h2");
+    for (var i=1;i<=10;i++){
+      var seg = "";
+      for (var j=0;j<parts.length;j++){ if (parts[j].indexOf(">K" + i + "<") >= 0) seg = parts[j]; }
+      lines.push("K" + i + " " + summarize(seg));
+    }
+  }
+  document.getElementById("out").textContent = lines.join("\n");
+}catch(e){ document.getElementById("out").textContent = "EXC " + e.name; }
+</script></body></html>
