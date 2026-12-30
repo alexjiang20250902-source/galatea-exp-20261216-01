@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5559` (`4771` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `238` files (`137` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `101` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2086723 · 6569f3` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2086724 · 71c6d4` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -41,7 +41,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ai_solution_catalog_coun/project_report.md`](artifacts/self_projects/ai_solution_catalog_coun/project_report.md) | 8,202 | `c6756d59` | Redacted IDs | L2 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_fee_text.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_fee_text.html) | 1,221 | `36b9c44f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_funding_tiers.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_funding_tiers.html) | 1,210 | `b33dd3a4` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/arxiv_funding_layers_map/probe_membership_fee_table.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_membership_fee_table.html) | 1,717 | `763d2489` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_membership_fee_table.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_membership_fee_table.html) | 1,604 | `2707e942` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_ourmembers_structure.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_ourmembers_structure.html) | 1,614 | `7756f731` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/body_density_gate_probe/info_density_ruler_probe.py`](artifacts/self_projects/body_density_gate_probe/info_density_ruler_probe.py) | 6,506 | `2480f1d4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/body_density_gate_probe/shell_gate_selftest.py`](artifacts/self_projects/body_density_gate_probe/shell_gate_selftest.py) | 1,759 | `e5c87ccf` | Redacted IDs | L1 |

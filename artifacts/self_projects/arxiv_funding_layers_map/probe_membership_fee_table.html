@@ -1,36 +1,29 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>arXiv membership fee tiers</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>arXiv membership fee table</title>
 <style>
-body{margin:16px;background:#fff;color:#111;font:18px/1.6 system-ui,sans-serif}
-h1{font-size:22px}
-table{border-collapse:collapse;font-size:22px;margin-top:10px}
-td,th{border:1px solid #444;padding:6px 14px}
-th{background:#e8eefc}
-p.note{font-size:15px;color:#333;max-width:760px}
+html,body{margin:0;padding:0;background:#fff}
+body{padding:12px;font:20px/1.35 system-ui,sans-serif;color:#000}
+h1{font-size:22px;margin:0 0 10px}
+table{border-collapse:collapse;width:100%;font-size:20px}
+th,td{border:1px solid #333;padding:8px 10px;text-align:left}
+th{background:#dde7fb;font-weight:700}
 </style></head>
 <body>
-<h1>arXiv Membership — fee tiers (parsed from docs source)</h1>
+<h1 id="h">arXiv membership tiers &amp; fees</h1>
 <table id="t"></table>
-<p class="note" id="src"></p>
 <script>
 (async () => {
   const u = 'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md';
   try {
     const r = await fetch(u, {cache: 'no-store'});
     const t = await r.text();
-    const lines = t.split(/\r?\n/);
-    const rows = [];
-    for (const ln of lines) {
-      const s = ln.trim();
-      if (s.startsWith('|') && s.split('|').length > 3) {
-        const cells = s.replace(/^\||\|$/g, '').split('|').map(c => c.trim().replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '));
-        if (cells.every(c => /^[-:\s]*$/.test(c))) continue;
-        rows.push(cells);
-      }
-    }
+    let rows = t.split(/\r?\n/).map(s => s.trim())
+      .filter(s => s.startsWith('|') && s.split('|').length > 3)
+      .filter(s => !/^\|[\s\-:|]+\|$/.test(s));
     const tb = document.getElementById('t');
-    rows.forEach((cells, i) => {
+    rows.forEach((s, i) => {
+      const cells = s.replace(/^\||\|$/g, '').split('|').map(c => c.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
       const tr = document.createElement('tr');
       cells.forEach(c => {
         const el = document.createElement(i === 0 ? 'th' : 'td');
@@ -39,8 +32,8 @@ p.note{font-size:15px;color:#333;max-width:760px}
       });
       tb.appendChild(tr);
     });
-    document.getElementById('src').textContent = 'rows=' + rows.length + ' bytes=' + t.length;
-  } catch (e) { document.body.textContent = 'ERR ' + e; }
+    document.getElementById('h').textContent = 'arXiv membership tiers & fees · rows=' + rows.length;
+  } catch (e) { document.getElementById('h').textContent = 'ERR ' + e; }
 })();
 </script>
 </body>
