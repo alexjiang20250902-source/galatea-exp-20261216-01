@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2085816,
-    "hash8": "3ed768",
-    "timestamp_utc": "2026-12-30T06:14:00.000Z",
-    "label": "NIST Beacon #2085816 · 3ed768",
-    "fetched_at": 1798611340.871549
+    "round": 2085860,
+    "hash8": "041d05",
+    "timestamp_utc": "2026-12-30T06:58:00.000Z",
+    "label": "NIST Beacon #2085860 · 041d05",
+    "fetched_at": 1798613978.485816
   },
   "web_stats": {
-    "total": 5092,
+    "total": 5132,
     "search_count": 43,
-    "fetch_count": 5049,
-    "unique_sources": 4379
+    "fetch_count": 5089,
+    "unique_sources": 4413
   },
   "artifacts_summary": {
-    "total_published": 221,
+    "total_published": 222,
     "unmodified_byte_exact": 132,
-    "redacted_sandbox_tokens": 89,
-    "exact_broadcast_l2_matches": 22,
+    "redacted_sandbox_tokens": 90,
+    "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 13
   },
   "artifacts": [
@@ -922,10 +922,10 @@
       "sha256": "61768f6759bf2239dccc82de368fb5109d46cc01927c14ebabc3880a7eb510a8",
       "sha256_short": "61768f67",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-30T14:10:02+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/github_docs_machine_entr/notes_step1_search_api_2026-12-29.md",
@@ -992,6 +992,17 @@
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-29T18:42:34+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/github_issue_active_pres/project_report.md",
+      "bytes": 3857,
+      "sha256": "969c1826c51e09dcb22ce2d575cde0f971d03b0812e875517a5fce476ab77699",
+      "sha256_short": "969c1826",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-30T14:59:10+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/githubuniverse_sessionca/notes_step1_flow_api_param_ladder_2026-12-29.md",

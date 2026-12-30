@@ -1,10 +1,45 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5092` (searches: `43`, fetches: `5049`, unique queries/URLs: `4379`)
+- **Total Authentic Retrievals & Fetches**: `5132` (searches: `43`, fetches: `5089`, unique queries/URLs: `4413`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T14:59:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/docs/main/content/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests.md` |
+| `2026-12-30T14:58:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=public%20sandbox%20web%20fetch%20global%20rate%20limit%20window%20quota%20backoff&rows=3` |
+| `2026-12-30T14:58:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20Issues%20filter%20search%20syntax%20Wikipedia&start=0&max_results=3` |
+| `2026-12-30T14:57:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/github/docs/contents/content/issues/tracking-your-work-with-issues/using-issues?ref=main` |
+| `2026-12-30T14:57:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:docs.github.com%20issues%20filtering%20searching%20%22preset%20filters%22&start=0&max_results=3` |
+| `2026-12-30T14:56:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20docs%20filtering%20and%20searching%20issues%20%22Active%22%20preset&start=0&max_results=3` |
+| `2026-12-30T14:56:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issues%20%22Active%22%20filter%20preset%20is%3Aopen%20query%20expansion&rows=4` |
+| `2026-12-30T14:50:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo:github/cmark-gfm+tasklist+blockquote&per_page=10` |
+| `2026-12-30T14:49:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/github/cmark-gfm/contents/extensions/tasklist.c?ref=0.29.0.gfm.2` |
+| `2026-12-30T14:48:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22cmark-gfm%22%20tasklist%20nested%20list%20first%20item%20checkbox%20not%20rendered%20issue&start=0&max_results=3` |
+| `2026-12-30T14:48:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Task%20list%20items%20%28extension%29%22%20GFM%20spec%20example%20blockquote%20checkbox&rows=4` |
+| `2026-12-30T14:47:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/github/cmark-gfm/0.29.0.gfm.2/extensions/tasklist.c` |
+| `2026-12-30T14:43:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cmark-gfm%20tasklist%20checkbox%20blockquote%20not%20rendered&start=0&max_results=3` |
+| `2026-12-30T14:43:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=cmark-gfm%20tasklist%20checkbox%20blockquote%20not%20rendered&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
+| `2026-12-30T14:43:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20extension%20blockquote%20checkbox%20not%20rendered%20issue&rows=4` |
+| `2026-12-30T14:33:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20210814160601%2Fhttps%3A%2F%2Fwww.hhmi.org%2Fabout%2Fpolicies%2Fopen-access-policy-faqs&meta=false&data.text.se` |
+| `2026-12-30T14:33:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?format=rss&count=1&q=%22HHMI%22+%22accepted+for+publication%22+%22January+1%2C+2022%22` |
+| `2026-12-30T14:31:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20210814160601%2Fhttps%3A%2F%2Fwww.hhmi.org%2Fabout%2Fpolicies%2Fopen-access-policy-faqs&text=true&meta=false` |
+| `2026-12-30T14:31:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%22accepted+for+publication+on+or+after+January+1%2C+2022%22&retmode=json&retmax=10` |
+| `2026-12-30T14:31:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?format=rss&q=%22Open+Access+to+Publications+Policy%22+%22accepted+for+publication%22+HHMI` |
+| `2026-12-30T14:29:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20open%20access%20policy%20FAQ%20%22applies%20to%22%20articles%20%22on%20or%20after%20January%201%2C%202022%22%20accepted&rows=4` |
+| `2026-12-30T14:28:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22accepted%22%20AND%20%22January%20%201%2C%202022%22&format=json&pageSize=5&resultType=lite` |
+| `2026-12-30T14:28:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?format=rss&q=%22HHMI%22+%22accepted+for+publication+on+or+after+January+1%2C+2022%22` |
+| `2026-12-30T14:26:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20210814160601id_/https://www.hhmi.org/about/policies/open-access-policy-faqs` |
+| `2026-12-30T14:25:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/open-access-policy-faqs&fl=timestamp,statuscode&limit=20` |
+| `2026-12-30T14:25:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Open%20Access%20to%20Publications%20Policy%22%20AND%20%22January%201%2C%202022%22&format=json&pageSize=10&resultTyp` |
+| `2026-12-30T14:24:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&fl=timestamp,statuscode&limit=20` |
+| `2026-12-30T14:23:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22accepted%20for%20publication%20on%20or%20after%20January%201%2C%202022%22%20AND%20HHMI&format=json&pageSize=10&resu` |
+| `2026-12-30T14:22:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%27s%20Open%20Access%20to%20Publications%20Policy%22&format=json&pageSize=10&resultType=lite` |
+| `2026-12-30T14:22:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22HHMI%22%20open%20access%20policy%20%22effective%20January%201%2C%202022%22%20articles%20%22accepted%20for%20publication%22&per-page=4&selec` |
+| `2026-12-30T14:22:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20Open%20Access%20to%20Publications%20Policy%20FAQ%20%22accepted%20for%20publication%22%20January%201%202022%20applies&rows=4` |
+| `2026-12-30T14:21:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20230530141513id_/https://www.hhmi.org/about/policies/scientific-publishing` |
+| `2026-12-30T14:21:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22Open%20Access%20to%20Publications%20Policy%22&format=json&pageSize=5&resultType=lite` |
+| `2026-12-30T14:21:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&pageid=417993&section=8&prop=wikitext&format=json&formatversion=2` |
+| `2026-12-30T14:17:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&pageid=417993&prop=sections&format=json&formatversion=2` |
 | `2026-12-30T14:14:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.wikimedia.org/core/v1/meta/page/Fundraising_2011%2FChapters%2FFundraising_Agreement` |
 | `2026-12-30T14:13:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.m.wikimedia.org/w/api.php?action=query&pageids=417993&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2` |
 | `2026-12-30T14:13:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20privacy%20policy%20IP%20address%20geolocation%20estimation%20disclosure%20obligation&rows=4` |
@@ -90,38 +125,3 @@
 | `2026-12-30T12:16:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20policy%22%20insource%3A%22affiliates%22&srlimit=2&srnamespace=0&srprop=snippet&for` |
 | `2026-12-30T12:15:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20policy%22%20insource%3A%22chapter%22&srlimit=2&srnamespace=0&srprop=snippet&format` |
 | `2026-12-30T12:15:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Wikimedia%20Europe/Fundraising%20policy&prop=wikitext&section=2&format=json&formatversion=2` |
-| `2026-12-30T12:14:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Wikimedia_Europe/Fundraising_policy&action=raw&section=2` |
-| `2026-12-30T12:13:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20policy%22%20insource%3A%22members%22&srlimit=3&srnamespace=0&srprop=snippet&format` |
-| `2026-12-30T12:12:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&titles=Wikimedia%20Europe/Fundraising%20policy&rvprop=content&rvsection=1&rvslots=main&format=json&formatversion=2` |
-| `2026-12-30T12:12:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Wikimedia%20Europe%2FFundraising%20policy%22%20insource%3A%22banner%22&srlimit=3&srnamespace=0&s` |
-| `2026-12-30T12:11:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Fundraising%20policy%22%20insource%3A%22banner%22%20insource%3A%22member%22&srlimit=5&srnamespa` |
-| `2026-12-30T12:10:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Wikimedia_Europe/Fundraising_policy&action=raw&section=1` |
-| `2026-12-30T12:10:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Wikimedia_Europe/Fundraising_policy&action=raw` |
-| `2026-12-30T12:09:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=fundraising%20agreement%202025&srlimit=10&srnamespace=0&srprop=size&format=json&formatversion=2` |
-| `2026-12-30T12:08:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising&prop=sections&format=json&formatversion=2` |
-| `2026-12-30T12:08:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=section%3D0&titles=Fundraising&rvprop=content&rvslots=main&format=json&formatversion=2` |
-| `2026-12-30T12:07:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/w/index.php?title=Special:LandingPage&country=IN&uselang=zh&wmf_medium=spontaneous&wmf_source=fr-redir&wmf_campaign=spontaneous` |
-| `2026-12-30T12:06:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/w/index.php?title=Special:FundraiserRedirector&uselang=zh&country=US` |
-| `2026-12-30T12:06:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/w/index.php?title=Special:FundraiserRedirector&uselang=zh&country=IN` |
-| `2026-12-30T12:05:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/w/index.php?title=Special:FundraiserRedirector&uselang=zh&country=AU` |
-| `2026-12-30T12:04:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/w/index.php?title=Special:FundraiserRedirector&uselang=zh&country=CA` |
-| `2026-12-30T12:04:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22fundraising%20agreement%22&srlimit=20&srnamespace=0&srsort=last_edit_desc&format=json` |
-| `2026-12-30T12:03:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20chapter%20fundraising%20agreement%202024%202025%20current%20list%20meta&rows=4` |
-| `2026-12-30T12:03:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3Afundraising&srlimit=25&srnamespace=0&format=json` |
-| `2026-12-30T12:02:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Markdown%20definition%20list%20raw%20syntax%20rendering%20checkbox&rows=3` |
-| `2026-12-30T11:58:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E6%B3%95%E8%AF%AD%20%E5%90%A6%E5%AE%9A%E8%AF%8D%20%E8%BD%AC%E5%86%99%20%E6%88%AA%E6%96%AD%20%E7%BC%BA%E5%A4%B1%20%E8%AF%AD%E6%96%99&rows=3` |
-| `2026-12-30T11:54:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.4324/9781003327776-13` |
-| `2026-12-30T11:54:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=prison%20cell%20toilet%20privacy%20regulations%20countries&rows=3` |
-| `2026-12-30T11:52:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%20(FR)%22%20insource%3A%22IP%20address%22&format=json&formatversion=2&sr` |
-| `2026-12-30T11:50:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&rvsection=0&titles=2012-13%20Fundraising%20Agreement%20(FR)%7C2012-13%20Fundraising%20A` |
-| `2026-12-30T11:48:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%2209-10%20Fundraising%20Agreement%22%20OR%20intitle%3A%22Fundraising%20Agreement%20(SE)%22%20OR%20` |
-| `2026-12-30T11:47:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%222012-13%20Fundraising%20Agreement%22%20insource%3A%22IP%20address%22&format=json&formatversion=2` |
-| `2026-12-30T11:46:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=2012-13_Fundraising_Agreement_(Master)&action=raw` |
-| `2026-12-30T11:44:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%22&format=json&formatversion=2&srlimit=10&srprop=` |
-| `2026-12-30T11:43:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=2012-13%20Fundraising%20Agreement%20(Master)&prop=sections&format=json` |
-| `2026-12-30T11:43:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=PL` |
-| `2026-12-30T11:42:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%22&format=json&srlimit=2&sroffset=5&srprop=size` |
-| `2026-12-30T11:41:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Sverige%22%20insource%3A%22agreement%22%20intitle%3A%22Chapter%20agreements%22&format=json&srli` |
-| `2026-12-30T11:40:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&rvsection=1&titles=Chapter_agreements&format=json&formatversion=2` |
-| `2026-12-30T11:38:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Fundraising_agreements&action=raw` |
-| `2026-12-30T11:37:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%22&format=json&srlimit=30&srprop=size` |
