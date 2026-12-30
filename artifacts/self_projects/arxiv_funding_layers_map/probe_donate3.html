@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><body><pre id="w">loading</pre><script>
+(async()=>{try{
+ const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/donate.md';
+ const r=await fetch(u,{cache:'no-store'});
+ const t=(await r.text()).replace(/\s+/g,' ');
+ document.getElementById('w').textContent='D3|'+t.slice(320,720);
+ document.title='D3 len '+t.length;
+}catch(e){document.getElementById('w').textContent='ERR '+e.message}})();
+</script></body></html>
