@@ -1,10 +1,21 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5373` (searches: `43`, fetches: `5330`, unique queries/URLs: `4615`)
+- **Total Authentic Retrievals & Fetches**: `5389` (searches: `43`, fetches: `5346`, unique queries/URLs: `4626`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T00:44:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia%20fundraising%20banner%20localization&rows=3` |
+| `2026-12-31T00:36:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c-sys%20MD_DIALECT_GITHUB%20constant%20value%20docs.rs&rows=4` |
+| `2026-12-31T00:36:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://codesearch.debian.net/api/v1/search?q=MD_DIALECT_GITHUB` |
+| `2026-12-31T00:35:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://sources.debian.org/data/main/m/md4c/0.5.3-1/src/md4c.h` |
+| `2026-12-31T00:35:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4r%20flag%20registry%20predicate%20expansion&rows=4` |
+| `2026-12-31T00:34:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c%20md4c.h%20source%20code%20MD_FLAG_ADMONITIONS&rows=4` |
+| `2026-12-31T00:32:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=md4c.h%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB&format=json&utf8=1&srlimit=4` |
+| `2026-12-31T00:32:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:md4c.h%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB&start=0&max_results=3` |
+| `2026-12-31T00:32:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c.h%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB&rows=4` |
+| `2026-12-31T00:24:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Super%20Bowl%20LXV%20Wikipedia&start=0&max_results=3` |
+| `2026-12-31T00:24:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=attention%20is%20all%20you%20need%20transformer&rows=4` |
 | `2026-12-31T00:14:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%8A%A0%E9%80%9F%E4%B9%90%20%E5%8F%8D%E7%88%AC%20var%20arg1%20%E6%B7%B7%E6%B7%86%20JS%20challenge%20jsl_clearance%20cookie&rows=4` |
 | `2026-12-31T00:10:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hanspub.org/journal/paperinformation?paperid=23580` |
 | `2026-12-31T00:09:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper` |
@@ -114,14 +125,3 @@
 | `2026-12-30T17:25:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Markdown` |
 | `2026-12-30T17:24:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/CommonMark` |
 | `2026-12-30T17:23:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/Markdown` |
-| `2026-12-30T17:10:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://pypi.org/pypi/cmarkgfm/2025.10.22/json` |
-| `2026-12-30T17:09:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:theacodes%20cmarkgfm%20CMARK_VERSION%20stale%20version%20string%20gfm&start=0&max_results=3` |
-| `2026-12-30T17:08:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://pypi.org/pypi/cmarkgfm/json` |
-| `2026-12-30T17:08:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cmarkgfm%202025.10.22%20release%20gfm.13&start=0&max_results=3` |
-| `2026-12-30T17:08:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmarkgfm%20CMARK_VERSION%20%220.29.0.gfm.2%22%20cmark.py&rows=4` |
-| `2026-12-30T17:03:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20host%20cooldown%20rate%20limit%20retry%20backoff&rows=3` |
-| `2026-12-30T17:02:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/docs/main/content/search-github/searching-on-github/searching-issues-and-pull-requests.md` |
-| `2026-12-30T17:02:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search%20by%20issue%20status%22&version=free-pro-team@latest&locale=en` |
-| `2026-12-30T17:01:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issues%20filter%20%22Active%22%20status%3Atodo%20%22in%20progress%22%20%22in%20review%22%20URL%20query%20string&rows=4` |
-| `2026-12-30T16:59:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issue%20search%20default%20preset%20predicates%20active%20expansion%20behavior%20changes&rows=3` |
-| `2026-12-30T16:58:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search+by+issue+status%22&version=free-pro-team%40latest&language=en` |
