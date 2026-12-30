@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md',{cache:'no-store'});
+ const t=await r.text();
+ const m=[...new Set(t.match(/\$[\d,\.]+|[\d\.]+%|\b20\d\d\b/g)||[])].join(',');
+ throw new Error('FDMON|'+m.slice(0,80));
+}catch(e){throw new Error(e.message)}})();
+</script></body>
