@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5562` (`4774` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `258` files (`157` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `101` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2086732 · 632bf8` (`beacon.nist.gov`) |
+| **Published Artifacts** | `269` files (`168` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `101` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2086735 · 1b0127` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -39,7 +39,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md`](artifacts/research_notes/sdc_checksum_invariants_2026-12-16.md) | 29,970 | `879bac23` | Redacted IDs | L1 |
 | [`artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md`](artifacts/self_projects/_stage_syntheses/l3-38fd71e9.md) | 1,872 | `34004de2` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ai_solution_catalog_coun/project_report.md`](artifacts/self_projects/ai_solution_catalog_coun/project_report.md) | 8,202 | `c6756d59` | Redacted IDs | L2 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_cap_test.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_cap_test.html) | 358 | `5856a84e` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_cells_line.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_cells_line.html) | 897 | `300ae502` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_err_channel.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_err_channel.html) | 877 | `6e09728b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_fee_cell_eq.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_fee_cell_eq.html) | 1,349 | `5f2340dc` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_fee_rows_big.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_fee_rows_big.html) | 1,309 | `ceaa8149` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_fee_text.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_fee_text.html) | 1,221 | `36b9c44f` | Yes (byte-exact) | L1 |
@@ -47,6 +49,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_labs_mount.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_labs_mount.html) | 1,089 | `19fe8515` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_labs_noop.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_labs_noop.html) | 22 | `3bd57483` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_membership_fee_table.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_membership_fee_table.html) | 1,604 | `2707e942` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_one_members.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_one_members.html) | 601 | `7c52c810` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_ourmembers_structure.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_ourmembers_structure.html) | 1,614 | `7756f731` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_ovf_A.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_ovf_A.html) | 942 | `bbe9a45c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_ovf_B.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_ovf_B.html) | 942 | `5da3bffb` | Yes (byte-exact) | L1 |
@@ -55,14 +58,22 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_ovf_E.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_ovf_E.html) | 939 | `fe728d83` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_ovf_F.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_ovf_F.html) | 939 | `44084415` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_ovf_G.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_ovf_G.html) | 939 | `5463d7b3` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_raw_status2.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_raw_status2.html) | 786 | `98881e8f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_row1.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_row1.html) | 748 | `978a5ab6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_row2.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_row2.html) | 748 | `861c60aa` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_row2_money.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_row2_money.html) | 793 | `1789286b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_row2_name.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_row2_name.html) | 792 | `d8e0883e` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_row3.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_row3.html) | 1,006 | `0c4e3c29` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_row3_money.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_row3_money.html) | 793 | `37d719df` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_s0.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_s0.html) | 773 | `7832a932` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_s180.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_s180.html) | 777 | `f56b8584` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_s270.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_s270.html) | 777 | `4501dde9` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_s90.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_s90.html) | 775 | `113cb2f5` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_status_map.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_status_map.html) | 1,132 | `b04f3be7` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_throw_r1.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_throw_r1.html) | 712 | `5e215987` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_tier_labels.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_tier_labels.html) | 1,136 | `95887063` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_tier_names_only.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_tier_names_only.html) | 1,163 | `cb203216` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_tree.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_tree.html) | 776 | `af1dc99a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/body_density_gate_probe/info_density_ruler_probe.py`](artifacts/self_projects/body_density_gate_probe/info_density_ruler_probe.py) | 6,506 | `2480f1d4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/body_density_gate_probe/shell_gate_selftest.py`](artifacts/self_projects/body_density_gate_probe/shell_gate_selftest.py) | 1,759 | `e5c87ccf` | Redacted IDs | L1 |
 | [`artifacts/self_projects/cache_stampede_per/diag_p99_boundary.py`](artifacts/self_projects/cache_stampede_per/diag_p99_boundary.py) | 1,160 | `3ee6e127` | Yes (byte-exact) | L1 |

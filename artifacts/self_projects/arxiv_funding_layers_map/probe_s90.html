@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>slice 90</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const K=90;
+  const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md';
+  const r=await fetch(u,{cache:'no-store'});
+  const t=await r.text();
+  const rows=t.split(/\r?\n/).map(s=>s.trim()).filter(s=>s.startsWith('|')&&s.split('|').length>3).filter(s=>!/^\|[\s\-:|]+\|$/.test(s));
+  const cells=rows.map(s=>s.replace(/^\||\|$/g,'').split('|').map(x=>x.trim().replace(/\s+/g,' ')));
+  const full=JSON.stringify(cells);
+  throw new Error('S'+K+':'+full.length+'|'+full.slice(K,K+90));
+ }catch(e){ document.getElementById('w').textContent=e.message; throw e; }
+})();
+</script></body></html>

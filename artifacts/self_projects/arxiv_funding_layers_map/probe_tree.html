@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>file tree</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://data.jsdelivr.com/v1/packages/gh/arXiv/arxiv-docs@develop',{cache:'no-store'});
+  const j=await r.json();
+  const paths=[];
+  (function walk(nodes,pre){
+    (nodes||[]).forEach(n=>{
+      const p=pre+'/'+n.name;
+      if(n.type==='directory') walk(n.files,p);
+      else paths.push(p);
+    });
+  })(j.files||[],'');
+  const hit=paths.filter(p=>/about|fund|member|sponsor|donor/i.test(p));
+  const s=hit.join('\n');
+  throw new Error('TOT'+paths.length+' HIT'+hit.length+' :: '+s.slice(0,80));
+ }catch(e){ document.getElementById('w').textContent=e.message; throw e; }
+})();
+</script></body></html>

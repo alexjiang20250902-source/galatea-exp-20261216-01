@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>cap test</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ const s = '0123456789'.repeat(30); // 300 chars
+ const msg = 'LEN'+s.length+'|'+s;
+ try{ throw new Error(msg); }catch(e){ document.getElementById('w').textContent = e.message; throw e; }
+})();
+</script></body></html>

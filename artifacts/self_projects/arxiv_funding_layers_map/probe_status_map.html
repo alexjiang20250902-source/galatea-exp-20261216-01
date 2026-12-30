@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>status map</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ const urls=[
+  'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md',
+  'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md',
+  'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/our_members.md',
+  'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/who_we_are.md',
+  'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/index.md',
+  'https://info.arxiv.org/about/our_members.html',
+  'https://info.arxiv.org/about/funding.html',
+  'https://info.arxiv.org/about/who_we_are.html'
+ ];
+ const out=[];
+ for(const u of urls){
+  try{
+   const r=await fetch(u,{cache:'no-store'});
+   const t=await r.text();
+   out.push(u.replace(/^https?:\/\//,'').replace('raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/','GH:')+'='+r.status+','+t.length);
+  }catch(e){ out.push(u.slice(-30)+'=ERR'); }
+ }
+ throw new Error(out.join(' | '));
+})();
+</script></body></html>

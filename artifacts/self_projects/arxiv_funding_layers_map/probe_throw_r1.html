@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>throw r1</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md';
+  const r=await fetch(u,{cache:'no-store'});
+  const t=await r.text();
+  const rows=t.split(/\r?\n/).map(s=>s.trim()).filter(s=>s.startsWith('|')&&s.split('|').length>3).filter(s=>!/^\|[\s\-:|]+\|$/.test(s));
+  const cells=rows.map(s=>s.replace(/^\||\|$/g,'').split('|').map(x=>x.trim().replace(/\s+/g,' ')));
+  throw new Error('R1 '+cells[1].join(' ~ '));
+ }catch(e){
+  document.getElementById('w').textContent=e.message;
+  throw e;
+ }
+})();
+</script></body></html>

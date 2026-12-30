@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>raw status 2</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ const base='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/';
+ const cands=['about/funding.md','about/our_members.md','about/who_we_are.md','about/index.md','about/membership.md','about/sponsors.md','about/donors.md','about/support.md','about/index.md','about/governance.md'];
+ const out=[];
+ for(const c of cands){
+  try{
+   const r=await fetch(base+c,{cache:'no-store'});
+   const t=await r.text();
+   out.push(c+'='+r.status+','+t.length);
+  }catch(e){ out.push(c+'=ERR'); }
+ }
+ const msg=out.join(' | ');
+ document.getElementById('w').textContent=msg;
+ throw new Error(msg.slice(0,200));
+})();
+</script></body></html>

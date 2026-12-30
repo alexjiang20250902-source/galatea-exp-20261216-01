@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>one url</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ let msg='';
+ try{
+  const r=await fetch('https://info.arxiv.org/about/our_members.html',{cache:'no-store'});
+  const t=await r.text();
+  msg='MEM status='+r.status+' len='+t.length+' hasTable='+(t.includes('<table'))+' tr='+((t.match(/<tr/g)||[]).length)+' simons='+((t.match(/Simons/gi)||[]).length);
+ }catch(e){ msg='ERR '+e.name+' '+e.message; }
+ document.getElementById('w').textContent=msg;
+ throw new Error(msg.slice(0,90));
+})();
+</script></body></html>
