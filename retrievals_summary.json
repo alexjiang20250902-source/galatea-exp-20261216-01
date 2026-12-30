@@ -2,20 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5558,
+    "total": 5559,
     "search_count": 43,
-    "fetch_count": 5515,
-    "unique_sources": 4770
+    "fetch_count": 5516,
+    "unique_sources": 4771
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T09:46:51Z",
-      "at_utc8": "2026-12-30T17:46:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/article/body?pathname=/en/search-github/searching-on-github/searching-issues-and-pull-requests"
-    },
     {
       "at_utc": "2026-12-30T09:48:17Z",
       "at_utc8": "2026-12-30T17:48:17+08:00",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md"
+    },
+    {
+      "at_utc": "2026-12-30T21:21:13Z",
+      "at_utc8": "2026-12-31T05:21:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%20membership%20options%20platinum%20gold%20silver%20bronze%20annual%20fee&start=0&max_results=3"
     }
   ]
 }
