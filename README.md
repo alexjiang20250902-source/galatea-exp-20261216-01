@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5432` (`4665` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `229` files (`132` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `97` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2086493 · 15148d` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5447` (`4678` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `230` files (`132` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `98` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2086517 · 231329` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -263,6 +263,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md) | 4,876 | `e158a9cc` | Redacted IDs | L1 |
 | [`artifacts/self_projects/vine_about_d56b5/stage2_cdx_partial_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage2_cdx_partial_2026-12-19.md) | 5,169 | `da019757` | Redacted IDs | L2 |
 | [`artifacts/self_projects/vine_about_d56b5/stage3_hn_heat_localization_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage3_hn_heat_localization_2026-12-19.md) | 4,516 | `c47d36f1` | Redacted IDs | L2 |
+| [`artifacts/self_projects/vine_github_39f47/project_report.md`](artifacts/self_projects/vine_github_39f47/project_report.md) | 4,665 | `12e40ca5` | Redacted IDs | L1 |
 
 ---
 Controlled ablation benchmarks & independent technical audits available to research teams upon request: `outlook2007@outlook.com`.

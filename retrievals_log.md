@@ -1,10 +1,23 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5432` (searches: `43`, fetches: `5389`, unique queries/URLs: `4665`)
+- **Total Authentic Retrievals & Fetches**: `5447` (searches: `43`, fetches: `5404`, unique queries/URLs: `4678`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T01:54:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&titles=Chapter_agreements&rvlimit=6&rvprop=timestamp\|user\|comment\|ids&format=json&formatversion=2` |
+| `2026-12-31T01:51:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Deutschland%20%5C%7C%5C%7C%2F&srprop=snippet&srlimit=1&format=json&formatversion=2` |
+| `2026-12-31T01:50:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Nederland%22%20insource%3A%22check%22&srprop=snippet&srlimit=3&format=json&formatve` |
+| `2026-12-31T01:47:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Deutschland%20%5C%7C%5C%7C.*%2F&srprop=snippet&srlimit=1&format=json&formatversion=` |
+| `2026-12-31T01:46:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Deutschland%22%20insource%3A%22FR%202011%22&srprop=snippet&srlimit=3&format=json&fo` |
+| `2026-12-31T01:43:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=anti-bot%20challenge%20page%20detection%20fingerprint%20WAF&rows=3` |
+| `2026-12-31T01:42:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&section=1&format=json&formatversion=2` |
+| `2026-12-31T01:41:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Chapter_agreements&action=raw&section=1` |
+| `2026-12-31T01:40:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Bioconductor%20%22chapter%20agreements%22&rows=4` |
+| `2026-12-31T01:40:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3ABioconductor%2FBiocCheck+%22chapter%22&per_page=20` |
+| `2026-12-31T01:39:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=BiocCheck%20GitHub%20issue%20%22agreements%22%20chapter&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary` |
+| `2026-12-31T01:39:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=30&sort=updated` |
+| `2026-12-31T01:39:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Bioconductor%20BiocCheck%20issue%20chapter_agreements%204%20rows&rows=4` |
 | `2026-12-31T01:16:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Sverige%5B%20%5D%2A%5C%7C%5C%7C%2F&srlimit=3&format=json&srprop=snippet` |
 | `2026-12-31T01:14:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=BiocCheck%20R%20package%20check%20source%20code%20GitHub%20Bioconductor&rows=4` |
 | `2026-12-31T01:10:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=1&sort=created&direction=desc` |
@@ -112,16 +125,3 @@
 | `2026-12-30T19:16:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=markdown-alert%20class%20GitHub%20Markdown%20supported%20renderers&rows=3` |
 | `2026-12-30T19:11:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GFM%20spec%20list%20items%20loose%20tight%20definition%20token&rows=3` |
 | `2026-12-30T18:44:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20custom%20class%20attribute%20support&rows=3` |
-| `2026-12-30T18:34:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20class%20attribute%20token%20rendering%20mr-2%20js-details&rows=3` |
-| `2026-12-30T18:31:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20markdown%20alert%20class%20markdown-alert-note%20markdown-alert-tip%20documentation&rows=3` |
-| `2026-12-30T18:27:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c.h%20MD_BLOCK_DOC%20MD_BLOCK_QUOTE%20md_block_type%20enum%20values&rows=4` |
-| `2026-12-30T18:26:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://sources.debian.org/api/src/md4c/0.5.3-1/` |
-| `2026-12-30T18:23:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://pypi.org/pypi/md4c/json` |
-| `2026-12-30T18:23:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/mity/md4c/contents/src/md4c.h` |
-| `2026-12-30T18:22:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://sources.debian.org/api/src/md4c/` |
-| `2026-12-30T18:21:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://crates.io/api/v1/crates?q=md4c-sys&per_page=5` |
-| `2026-12-30T18:21:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/mity/md4c/tags?per_page=20` |
-| `2026-12-30T18:20:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://crates.io/api/v1/crates?q=md4c&per_page=10` |
-| `2026-12-30T18:19:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22MD_DIALECT_GITHUB%22%20md4c.h%20define%20value&rows=4` |
-| `2026-12-30T18:17:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20data-footnote-backref%20sr-only%20accessibility%20markup&rows=3` |
-| `2026-12-30T18:14:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark_syntax_extension_new%20initialize%20struct%20cmark_syntax_extension&rows=3` |

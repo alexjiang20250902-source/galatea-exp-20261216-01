@@ -2,104 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5432,
+    "total": 5447,
     "search_count": 43,
-    "fetch_count": 5389,
-    "unique_sources": 4665
+    "fetch_count": 5404,
+    "unique_sources": 4678
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T07:00:34Z",
-      "at_utc8": "2026-12-30T15:00:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=Active%20preset%20filters%20issues&size=3"
-    },
-    {
-      "at_utc": "2026-12-30T07:01:08Z",
-      "at_utc8": "2026-12-30T15:01:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=%22Active%22%20preset%20issues&size=1"
-    },
-    {
-      "at_utc": "2026-12-30T07:02:00Z",
-      "at_utc8": "2026-12-30T15:02:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.statically.io/gh/github/docs/main/content/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests.md"
-    },
-    {
-      "at_utc": "2026-12-30T07:02:07Z",
-      "at_utc8": "2026-12-30T15:02:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=issues%20list%20preset%20filters%20Active&size=1"
-    },
-    {
-      "at_utc": "2026-12-30T07:02:27Z",
-      "at_utc8": "2026-12-30T15:02:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/cli/cli/issues"
-    },
-    {
-      "at_utc": "2026-12-30T07:02:43Z",
-      "at_utc8": "2026-12-30T15:02:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=%22Active%22%20tab%20issue%20list%20filter&size=3"
-    },
-    {
-      "at_utc": "2026-12-30T07:03:08Z",
-      "at_utc8": "2026-12-30T15:03:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/cli/cli/issues?state=open&per_page=1&sort=updated"
-    },
-    {
-      "at_utc": "2026-12-30T07:03:32Z",
-      "at_utc8": "2026-12-30T15:03:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20changelog%20issues%20list%20%22Active%22%20tab%20filter%20new%20issues%20experience&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T07:04:21Z",
-      "at_utc8": "2026-12-30T15:04:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aopen+updated%3A%3E%3D2026-11-30&per_page=1"
-    },
-    {
-      "at_utc": "2026-12-30T07:04:36Z",
-      "at_utc8": "2026-12-30T15:04:36+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.statically.io/gh/github/docs/main/content/issues/tracking-your-work-with-issues/using-issues/issue-status-webhooks-and-workflows.md"
-    },
-    {
-      "at_utc": "2026-12-30T07:04:55Z",
-      "at_utc8": "2026-12-30T15:04:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=about%20issue%20status%20Active&size=2"
-    },
-    {
-      "at_utc": "2026-12-30T07:05:39Z",
-      "at_utc8": "2026-12-30T15:05:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=issue%20status%20field%20Active&size=1"
-    },
-    {
-      "at_utc": "2026-12-30T07:05:41Z",
-      "at_utc8": "2026-12-30T15:05:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.statically.io/gh/github/docs/main/content/issues/tracking-your-work-with-issues/using-issues/viewing-all-of-your-issues-and-pull-requests.md"
-    },
     {
       "at_utc": "2026-12-30T07:07:25Z",
       "at_utc8": "2026-12-30T15:07:25+08:00",
@@ -1758,6 +1667,97 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Sverige%5B%20%5D%2A%5C%7C%5C%7C%2F&srlimit=3&format=json&srprop=snippet"
+    },
+    {
+      "at_utc": "2026-12-30T17:39:12Z",
+      "at_utc8": "2026-12-31T01:39:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Bioconductor%20BiocCheck%20issue%20chapter_agreements%204%20rows&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T17:39:18Z",
+      "at_utc8": "2026-12-31T01:39:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=30&sort=updated"
+    },
+    {
+      "at_utc": "2026-12-30T17:39:20Z",
+      "at_utc8": "2026-12-31T01:39:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=BiocCheck%20GitHub%20issue%20%22agreements%22%20chapter&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary"
+    },
+    {
+      "at_utc": "2026-12-30T17:40:34Z",
+      "at_utc8": "2026-12-31T01:40:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/issues?q=repo%3ABioconductor%2FBiocCheck+%22chapter%22&per_page=20"
+    },
+    {
+      "at_utc": "2026-12-30T17:40:48Z",
+      "at_utc8": "2026-12-31T01:40:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Bioconductor%20%22chapter%20agreements%22&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T17:41:01Z",
+      "at_utc8": "2026-12-31T01:41:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Chapter_agreements&action=raw&section=1"
+    },
+    {
+      "at_utc": "2026-12-30T17:42:05Z",
+      "at_utc8": "2026-12-31T01:42:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&section=1&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T17:43:57Z",
+      "at_utc8": "2026-12-31T01:43:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=anti-bot%20challenge%20page%20detection%20fingerprint%20WAF&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T17:46:05Z",
+      "at_utc8": "2026-12-31T01:46:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Deutschland%22%20insource%3A%22FR%202011%22&srprop=snippet&srlimit=3&format=json&fo"
+    },
+    {
+      "at_utc": "2026-12-30T17:47:48Z",
+      "at_utc8": "2026-12-31T01:47:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Deutschland%20%5C%7C%5C%7C.*%2F&srprop=snippet&srlimit=1&format=json&formatversion="
+    },
+    {
+      "at_utc": "2026-12-30T17:50:30Z",
+      "at_utc8": "2026-12-31T01:50:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Nederland%22%20insource%3A%22check%22&srprop=snippet&srlimit=3&format=json&formatve"
+    },
+    {
+      "at_utc": "2026-12-30T17:51:27Z",
+      "at_utc8": "2026-12-31T01:51:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Deutschland%20%5C%7C%5C%7C%2F&srprop=snippet&srlimit=1&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T17:54:37Z",
+      "at_utc8": "2026-12-31T01:54:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&titles=Chapter_agreements&rvlimit=6&rvprop=timestamp|user|comment|ids&format=json&formatversion=2"
     }
   ]
 }
