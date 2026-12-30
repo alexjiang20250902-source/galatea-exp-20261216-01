@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md',{cache:'no-store'});
+ const t=await r.text();
+ const parts=t.split(/^## /m).slice(1);
+ const s=parts.map(p=>p.split('\n')[0].trim().slice(0,12)+':num='+((p.match(/^\s*1\. /gm)||[]).length)+',logo='+((p.match(/logo/gi)||[]).length)+',li='+((p.match(/^\s*[-*] /gm)||[]).length)).join(' ; ');
+ throw new Error('V2-'+s.slice(0,85));
+}catch(e){throw new Error(e.message)}})();
+</script></body>

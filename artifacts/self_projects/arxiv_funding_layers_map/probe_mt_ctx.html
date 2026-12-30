@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md',{cache:'no-store'});
+ const t=await r.text();
+ const i=t.indexOf('Top 10');
+ throw new Error('CTX-'+t.slice(i-40,i+40).replace(/\n/g,'\\n').replace(/\s+/g,' '));
+}catch(e){throw new Error(e.message)}})();
+</script></body>
