@@ -2,34 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5587,
+    "total": 5591,
     "search_count": 43,
-    "fetch_count": 5544,
-    "unique_sources": 4795
+    "fetch_count": 5548,
+    "unique_sources": 4798
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T10:14:08Z",
-      "at_utc8": "2026-12-30T18:14:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=cmark_syntax_extension_new%20initialize%20struct%20cmark_syntax_extension&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T10:17:18Z",
-      "at_utc8": "2026-12-30T18:17:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20data-footnote-backref%20sr-only%20accessibility%20markup&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T10:19:44Z",
-      "at_utc8": "2026-12-30T18:19:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22MD_DIALECT_GITHUB%22%20md4c.h%20define%20value&rows=4"
-    },
     {
       "at_utc": "2026-12-30T10:20:54Z",
       "at_utc8": "2026-12-30T18:20:54+08:00",
@@ -1758,6 +1737,27 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.github.com/orgs/arXiv/repos?per_page=10"
+    },
+    {
+      "at_utc": "2026-12-30T22:25:54Z",
+      "at_utc8": "2026-12-31T06:25:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:site%3Agithub.com%20arxiv%20status%20page%20github.io%20repository&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T22:26:17Z",
+      "at_utc8": "2026-12-31T06:26:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=status.arxiv.org%20github%20pages%20repository%20arxiv%20status%20page&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T22:26:19Z",
+      "at_utc8": "2026-12-31T06:26:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22arxiv-status%22%20OR%20%22arxiv%20status%20page%22%20github%20repository%20site%3Agithub.com&per-page=4&select=id,display_name,publication_"
     }
   ]
 }

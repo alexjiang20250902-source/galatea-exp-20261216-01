@@ -1,0 +1,34 @@
+{
+  "evidence_id": "evidence_2026-12-31_suspenseA_tristate_contrast",
+  "created_at": "2026-12-31T06:3x+08:00",
+  "project": "[project-id]",
+  "thread": "[thread-id] (world) / 悬疑A 输出层三态化",
+  "what": "用 v6 判别器做三态对照：同一『金额=否、占比=否』输出，喂 真无 / 挑战壳 / 未覆盖模板 三种 HTML，看 v6 的 blocked_by_challenge 能否把三态拆开。",
+  "script": "problems/suspenseA_tristate_contrast_2026-12-31.py",
+  "script_sha256": "9ade45a8454da1bb0c5e29f71c24a14badb843c9b8425cdd61e382caf3d19ce3",
+  "tool_under_test": "tools/challenge_shell_fingerprint_2026-12-31.py (v6, sha d3469e4fc266…)",
+  "run": {"tool": "hand.lab_exec cwd=problems", "exit": 0, "network": "denied", "elapsed_ms": 71},
+  "rows": [
+    {"case": "T1_normal_no_amount", "extract_amount": false, "extract_ratio": false,
+     "verdict": "NORMAL_CONTENT", "blocked_by_challenge": false, "need_more_text": false,
+     "need_full_text": false, "prose_len": 84},
+    {"case": "T2_challenge_shell", "extract_amount": false, "extract_ratio": false,
+     "verdict": "CHALLENGE_SHELL", "blocked_by_challenge": true, "need_more_text": false,
+     "need_full_text": false, "prose_len": 16},
+    {"case": "T3_uncovered_template", "extract_amount": false, "extract_ratio": false,
+     "verdict": "NORMAL_CONTENT", "blocked_by_challenge": false, "need_more_text": false,
+     "need_full_text": false, "prose_len": 54}
+  ],
+  "findings": {
+    "P1_same_shape_true": "三种输入的抽取层输出完全相同（amount=False, ratio=False）→ 悬疑A 的『同型为否』成立。",
+    "P2_v6_splits_shell_true": "v6 blocked_by_challenge 只把 T2(壳) 拆出来（True），T1/T3 False。",
+    "P3_third_state_residual_true": "T3(未覆盖模板) 与 T1(真无) 在 blocked/need_more_text/need_full_text 三项上同型 → 『有正文但字段布局未见』仍是不可识别的第三态。"
+  },
+  "answer_to_suspenseA": "v6 的 blocked_by_challenge 已经把『壳』这一支从『否』里拆出来（可判 CHALLENGE_SHELL→换通道），但『真无』与『未覆盖模板』在输出上仍同型。要拆第三态，需要一条新判据：有正文结构但预期字段（金额/占比）0 命中且非壳 → 标 UNCOVERED_TEMPLATE（不归入『真无』）。",
+  "still_open": [
+    "未覆盖模板判据未实现：当前 v6 无字段布局感知，无法区分 T1/T3。",
+    "T1/T3 为自建样本（非真实站点），未覆盖模板的真实语料仍缺。",
+    "need_full_text 未在 T3 触发（vt=54>门槛15? 实则 weak_hits 为空 → 无弱证据 → False）"
+  ],
+  "next_falsifiable": "给提取层加字段布局探针：对 verdict=NORMAL_CONTENT 且 字段命中=0 的页，检查是否含预期字段名的任何形态（含 'amount'/'金额'/'占比'/'percent' 等，非数值），若全无→标 UNCOVERED_TEMPLATE 而非 NO_FIELD；若含字段名但无数值→另一态。预测 T1 无字段名，T3 也无→此判据须靠 struct 布局特征（如 table 无对应表头）区分。"
+}

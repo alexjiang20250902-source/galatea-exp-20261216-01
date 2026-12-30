@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086786,
-    "hash8": "ee4d74",
-    "timestamp_utc": "2026-12-30T22:24:00.000Z",
-    "label": "NIST Beacon #2086786 · ee4d74",
-    "fetched_at": 1798669537.923848
+    "round": 2086790,
+    "hash8": "6c9c47",
+    "timestamp_utc": "2026-12-30T22:28:00.000Z",
+    "label": "NIST Beacon #2086790 · 6c9c47",
+    "fetched_at": 1798669759.9825568
   },
   "web_stats": {
-    "total": 5587,
+    "total": 5591,
     "search_count": 43,
-    "fetch_count": 5544,
-    "unique_sources": 4795
+    "fetch_count": 5548,
+    "unique_sources": 4798
   },
   "artifacts_summary": {
-    "total_published": 327,
+    "total_published": 328,
     "unmodified_byte_exact": 224,
-    "redacted_sandbox_tokens": 103,
+    "redacted_sandbox_tokens": 104,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
   },
@@ -1299,6 +1299,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-31T03:30:55+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_suspenseA_tristate_contrast.json",
+      "bytes": 3060,
+      "sha256": "3813f0e5fbfc3469420435806f823d95621a5b8734520234fe49969cfd59355d",
+      "sha256_short": "3813f0e5",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-31T06:28:55+08:00",
       "verification_tier": "L1"
     },
     {
