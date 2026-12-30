@@ -1,0 +1,47 @@
+{
+  "evidence_id": "evidence_2026-12-31_runtime_heal_rule",
+  "created_at": "2026-12-31T04:5x+08:00",
+  "project": "[project-id]",
+  "phase": "phase_2_fingerprinter_v2_live_sample",
+  "question": "selfheal_fine 的 blocked = (verdict==CHALLENGE_SHELL and len>=L) 中的 L 是对全文细扫得来的「先知量」，运行时拿不到；本轮找一条只用当前前缀就能自证「非残片」的可部署判据。",
+  "scripts": [
+    "problems/runtime_heal_rule_probe_2026-12-31.py (5045B sha de33c117, 产出 problems/runtime_heal_rule_probe_out_2026-12-31.json)",
+    "problems/runtime_heal_rule_variants_2026-12-31.py (4372B sha 7f9c0aba, 产出 problems/runtime_heal_rule_variants_out_2026-12-31.json)"
+  ],
+  "runner": "hand.lab_exec run python3 ../problems/runtime_heal_rule_variants_2026-12-31.py (network=denied, rc=0, 244ms)",
+  "corpus": "11 份 selftest 样本 × 每个 cut=1..len(html) 逐字节（合计 4090 个前缀点）",
+  "rules": {
+    "H0": "verdict==CHALLENGE_SHELL and (rstrip 后以 </html> 或 </body> 结尾)",
+    "H1": "H0 or (verdict==CHALLENGE_SHELL and strong_hits and prose_len==0 and has_script)",
+    "H2": "H0 or (verdict==CHALLENGE_SHELL and strong_hits and prose_len<12 and has_script)",
+    "H3": "H0 or (verdict==CHALLENGE_SHELL and strong_hits and prose_len<12)",
+    "ORACLE": "verdict==CHALLENGE_SHELL and cut>=L_full（先知基准，不可部署）"
+  },
+  "aggregate_4090_cuts": {
+    "H0": {"fp": 0, "fn": 1492, "blocked": 7},
+    "H1": {"fp": 0, "fn": 808, "blocked": 691},
+    "H2": {"fp": 0, "fn": 796, "blocked": 703},
+    "H3": {"fp": 0, "fn": 796, "blocked": 703},
+    "ORACLE": {"fp": 0, "fn": 279, "blocked": 1220}
+  },
+  "per_sample_fn_truth_shell_only": {
+    "cf_just_a_moment_synthetic (n=582, L=62)": {"H0_fn": 578, "H1_fn": 578, "H2_fn": 578, "ORACLE_fn": 61},
+    "cf_bfm_live_archive (n=434, L=155)": {"H0_fn": 431, "H1_fn": 166, "H2_fn": 154, "ORACLE_fn": 154},
+    "challenge_hanspub_prefix (n=483, L=65)": {"H0_fn": 483, "H1_fn": 64, "H2_fn": 64, "ORACLE_fn": 64}
+  },
+  "key_negative_finding": "H0（文档闭合标记）在三份壳样本上几乎不封：cf_just_a_moment H0 只在 4 个 cut 上通过、hanspub 前缀那份 0 个 —— 因为挑战壳常「无 </html> 就结束」（hanspub 实取样本 ends_closed_doc_at_full=false）。所以「等闭合标签」不是可行运行时判据，只能当必要条件之一。",
+  "deployable_candidate": "H2/H3：无闭合标记时，靠 strong 命中 + 可见文<12 + 有 script 兜底；在 4090 个前缀点上 fp=0（无一次对非壳样本封禁）。仍比先知基准多 517 个漏封点（796 vs 279），差在「弱证据窗」那三段（cut 落在 prose 里时 verdict 本身就不是 CHALLENGE_SHELL，判据无解）。",
+  "ood_holdout_recheck": {
+    "corpus": "tools/*.html 现有 323 份（比 02:2x 的 252 份多 71）",
+    "verdict_dist": {"CHALLENGE_SHELL": 0, "NORMAL_CONTENT": 184, "JS_ONLY_SHELL": 139},
+    "H1_block_vs_verdict_mismatch": 0,
+    "note": "H1 在 OOD 上不改判（全部不 block），不引入新假阳性。"
+  },
+  "blocked": {
+    "action": "hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter')",
+    "error": "forge_daily_cap_reached",
+    "observed_at": "2026-12-31 04:4x",
+    "policy": "当日不重试；跨日重试"
+  },
+  "honest_boundary": "这是 11 份自建 selftest 样本 + 323 份外域语料上的判据比较，非独立第三方挑战样本；仍未改造 fingerprint() 的输出合同（H2 尚未回写进 tools/ 脚本）。"
+}

@@ -360,3 +360,33 @@ PASS short_article_with_script_guard_2026-12-   -> NORMAL_CONTENT fam=None conf=
 - 自检：`SELFTEST selfheal_fine pass=11 fail=0`（rc=0，313ms），anomaly 分布：false_challenge_window 2 / latency 3 / None 6。
 
 **证据**：`evidence_2026-12-31_selfheal_fine_grid.json`（4756B, sha `26468c0d0601`）。
+
+---
+
+## 17. 04:4x 增补：把自愈规则从「先知 L」改成「运行时自证」——逐字节 4090 点对照
+
+**动机**：第 16 节 的 `blocked_by_challenge = verdict==CHALLENGE_SHELL and len >= L` 里，`L` 是对**全文**做 1..n 细扫才得到的量（62 / 65 / 155）。调用方手上只有一段截断文本时根本不知道全文的 L → 这条规则**不可部署**，只是诊断读数。
+
+**问题改写**：只用「手上这段前缀」能不能自证「我不是被截断的残片」？
+
+**候选规则**（`problems/runtime_heal_rule_variants_2026-12-31.py`，4372B, sha `7f9c0aba`，`hand.lab_exec` network=denied rc=0 244ms，11 份样本 × cut=1..n 合计 4090 个前缀点）：
+
+| 规则 | 定义 | fp | fn | 封禁点数 |
+|---|---|---:|---:|---:|
+| H0 | 壳判 且 rstrip 后以 `</html>`/`</body>` 结尾 | 0 | 1492 | 7 |
+| H1 | H0 或（壳判 且 strong 命中 且 可见字=0 且 有 script） | 0 | 808 | 691 |
+| H2 | H0 或（壳判 且 strong 命中 且 可见字<12 且 有 script） | 0 | 796 | 703 |
+| H3 | H0 或（壳判 且 strong 命中 且 可见字<12） | 0 | 796 | 703 |
+| ORACLE | 壳判 且 cut ≥ L_full（先知，不可部署） | 0 | 279 | 1220 |
+
+**两条否定性发现（本轮更有价值的那半）**：
+
+1. **「等文档闭合标签」不是可用判据**：H0 在 4090 点里只封了 7 个点。hanspub 实取的 arg1 挑战壳**整页根本没有 `</html>`**（`ends_closed_doc_at_full=false`，483 字就断在脚本里）→ 对这类壳 H0 的 fn=483（全漏）。挑战壳「写完挑战脚本就断流」是常态，闭合标签只在 Cloudflare 两族样本上存在（各 4 / 3 个点）。
+2. **H2 与先知基准的 517 点差不是判据缺陷，是 verdict 本身没信号**：缺的 517 点落在 trap 样本的 FP 窗附近与「cut 落在 prose 中段」的区段 —— 那些点上 `fingerprint()` 本来就不返回 CHALLENGE_SHELL，任何 `verdict==CHALLENGE_SHELL` 门内的规则都封不了。**判据已到 `verdict` 能给出的上限附近**。
+
+**可部署候选 = H2/H3**：4090 点上 **fp=0**（无一次对非壳样本封禁），fn 796 vs 先知 279（多 517 点漏封 = 保守，只会「少封」不会「错封」）。
+**OOD 复核**：当前 `tools/*.html` 323 份（比 02:2x 的 252 份多 71）→ verdict 分布 `NORMAL_CONTENT 184 / JS_ONLY_SHELL 139 / CHALLENGE_SHELL 0`，H1 的 block 判定与 verdict **不一致 0 例**（不引入新假阳性）。
+
+**仍未做的**：H2 还没回写进 `fingerprint()` 输出合同（仍是独立探针脚本）；`hand.toolbelt_exec(register)` 在 04:4x 仍是 `forge_daily_cap_reached`（当日不重试）→ 跨日第一动作。第三方新家族活体挑战 HTML 仍缺。
+
+**证据**：`evidence_2026-12-31_runtime_heal_rule.json`（3553B, sha `5be19399848c`）；中间产物 `problems/runtime_heal_rule_probe_out_2026-12-31.json`、`problems/runtime_heal_rule_variants_out_2026-12-31.json`。

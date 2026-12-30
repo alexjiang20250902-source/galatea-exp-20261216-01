@@ -1,10 +1,31 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5513` (searches: `43`, fetches: `5470`, unique queries/URLs: `4732`)
+- **Total Authentic Retrievals & Fetches**: `5539` (searches: `43`, fetches: `5496`, unique queries/URLs: `4753`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T04:41:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=_Incapsula_Resource%20incapsula%20incident%20id%20html%20test%20fixture%20github&sort=stars&order=desc&per_page=6` |
+| `2026-12-31T04:41:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=_Incapsula_Resource%20incapsula%20incident%20id%20html%20test%20fixture%20github&per-page=4&select=id,display_name,publication_year,doi,abstra` |
+| `2026-12-31T04:41:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22captcha-delivery.com%22%20datadome%20challenge%20html%20sample%20github%20raw%20fixture&rows=4` |
+| `2026-12-31T04:41:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20test%20fixture%20html%20%22incapsula%22%20OR%20%22datadome%22%20OR%20%22perimeterx%22%20challenge%20page%20sample%20raw` |
+| `2026-12-31T04:38:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=org:arXiv+status&per_page=10` |
+| `2026-12-31T04:38:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.arxiv.org/` |
+| `2026-12-31T04:37:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=arxiv+status+page&sort=stars&order=desc&per_page=5` |
+| `2026-12-31T04:37:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22status.arxiv.org%22%20api%20json&rows=4` |
+| `2026-12-31T04:37:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%20status%20page%20%22status.arxiv.org%22%20instatus%20OR%20statuspage.io%20provider&start=0&max_results=3` |
+| `2026-12-31T04:26:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.arxiv.org%20status%20page%20API%20JSON%20components&rows=4` |
+| `2026-12-31T04:26:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.arxiv.org%20components.json%20API%20statuspage&start=0&max_results=3` |
+| `2026-12-31T04:25:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%20status%20page%20github%20repository%20arxiv-status%20site%20source&start=0&max_results=3` |
+| `2026-12-31T04:25:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.arxiv.org/` |
+| `2026-12-31T04:25:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%20status%20page%20github%20repository%20%22Edit%20this%20status%20page%22%20static&start=0&max_results=3` |
+| `2026-12-31T04:24:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22status.arxiv.org%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-31T04:24:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20operational%20status%20page%20incident%20service%20status&rows=4` |
+| `2026-12-31T04:24:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20status%20page%20status.arxiv.org%20component%20API&start=0&max_results=3` |
+| `2026-12-31T04:03:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:forge%20toolbelt_exec%20daily%20cap%20rate%20limit&start=0&max_results=3` |
+| `2026-12-31T03:45:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2Fnot%20yet%2F%20Chapter%20agreements&srlimit=2&format=json&formatversion=2&srprop=snippet` |
+| `2026-12-31T03:44:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=extlinks&ellimit=100&titles=Chapter%20agreements&format=json&formatversion=2` |
+| `2026-12-31T03:38:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&section=1&format=json` |
 | `2026-12-31T03:13:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:DataDome%20Akamai%20bot%20challenge%20HTML%20fixture%20sample%20github%20captcha%20page&start=0&max_results=3` |
 | `2026-12-31T02:59:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&format=json&formatversion=2` |
 | `2026-12-31T02:55:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.qwant.com/?q=%2200BiocCheck.json%22&t=web` |
@@ -104,24 +125,3 @@
 | `2026-12-31T00:53:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&output=json&filter=statuscode:200&collapse=digest&limit=200` |
 | `2026-12-31T00:53:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.scrapingcourse.com/` |
 | `2026-12-31T00:52:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&output=json&limit=20&filter=statuscode:200` |
-| `2026-12-31T00:52:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.cnki.net/` |
-| `2026-12-31T00:52:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.scirp.org/` |
-| `2026-12-31T00:52:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20open%20access%20policy%20effective%20date%20accepted%20for%20publication&rows=4` |
-| `2026-12-31T00:51:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HHMI%20open%20access%20policy%20effective%20date%20%22grants%20awarded%20on%20or%20after%22%20publication%20date&start=0&max_res` |
-| `2026-12-31T00:50:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HHMI%20open%20access%20policy%20effective%20date%20publication%20date%20Howard%20Hughes%20Medical%20Institute&start=0&max_result` |
-| `2026-12-31T00:50:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20%22Open%20Access%20to%20Publications%20Policy%22%20%22January%201%2C%202022%22%20articles%20published&rows=4` |
-| `2026-12-31T00:49:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.zillow.com/` |
-| `2026-12-31T00:44:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia%20fundraising%20banner%20localization&rows=3` |
-| `2026-12-31T00:36:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c-sys%20MD_DIALECT_GITHUB%20constant%20value%20docs.rs&rows=4` |
-| `2026-12-31T00:36:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://codesearch.debian.net/api/v1/search?q=MD_DIALECT_GITHUB` |
-| `2026-12-31T00:35:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://sources.debian.org/data/main/m/md4c/0.5.3-1/src/md4c.h` |
-| `2026-12-31T00:35:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4r%20flag%20registry%20predicate%20expansion&rows=4` |
-| `2026-12-31T00:34:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c%20md4c.h%20source%20code%20MD_FLAG_ADMONITIONS&rows=4` |
-| `2026-12-31T00:32:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=md4c.h%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB&format=json&utf8=1&srlimit=4` |
-| `2026-12-31T00:32:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:md4c.h%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB&start=0&max_results=3` |
-| `2026-12-31T00:32:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c.h%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB&rows=4` |
-| `2026-12-31T00:24:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Super%20Bowl%20LXV%20Wikipedia&start=0&max_results=3` |
-| `2026-12-31T00:24:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=attention%20is%20all%20you%20need%20transformer&rows=4` |
-| `2026-12-31T00:14:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%8A%A0%E9%80%9F%E4%B9%90%20%E5%8F%8D%E7%88%AC%20var%20arg1%20%E6%B7%B7%E6%B7%86%20JS%20challenge%20jsl_clearance%20cookie&rows=4` |
-| `2026-12-31T00:10:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hanspub.org/journal/paperinformation?paperid=23580` |
-| `2026-12-31T00:09:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper` |
