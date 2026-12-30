@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>MEMLI</title>
+<style>html,body{max-width:600px;margin:0;overflow-x:hidden}</style></head>
+<body><pre id="w">x</pre>
+<script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md',{cache:'no-store'});
+ const t=await r.text(); const li=[];
+ for(const ln of t.split(/\r?\n/)){const s=ln.trim(); if(!s) continue; if(s.startsWith('|')) continue; if(/^[-*]\s/.test(s)||/^\d+[.)]\s/.test(s)) li.push(s);}
+ const j=li.join(' ~ ');
+ throw new Error('MLI n='+li.length+' len='+j.length+' :: '+j.slice(0,50));
+}catch(e){throw new Error(e.message)}})();
+</script></body></html>
