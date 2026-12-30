@@ -2,139 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5313,
+    "total": 5333,
     "search_count": 43,
-    "fetch_count": 5270,
-    "unique_sources": 4563
+    "fetch_count": 5290,
+    "unique_sources": 4581
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T04:49:07Z",
-      "at_utc8": "2026-12-30T12:49:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apprefix=Fundraising_2011/Chapters&aplimit=50&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-30T04:50:14Z",
-      "at_utc8": "2026-12-30T12:50:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Fundraising_2011/Chapters_Agreement&action=raw"
-    },
-    {
-      "at_utc": "2026-12-30T04:50:42Z",
-      "at_utc8": "2026-12-30T12:50:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Finnish%20Money%20Collection%20Act%20rahanker%C3%A4yslaki%20online%20fundraising%20licence%20National%20Police%20Board&per-page=4&select=id,di"
-    },
-    {
-      "at_utc": "2026-12-30T04:50:44Z",
-      "at_utc8": "2026-12-30T12:50:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Finland%20Fundraising%20Act%20licence%20online%20fundraising%20Wikimedia%20rahanker%C3%A4yslaki&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T04:50:48Z",
-      "at_utc8": "2026-12-30T12:50:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Finnish%20Money%20Collection%20Act%20rahanker%C3%A4yslaki%20online%20fundraising%20licence%20National%20Police%20Board&start=0&m"
-    },
-    {
-      "at_utc": "2026-12-30T04:51:23Z",
-      "at_utc8": "2026-12-30T12:51:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.finlex.fi/fi/laki/ajantasa/2019/20190863"
-    },
-    {
-      "at_utc": "2026-12-30T04:51:52Z",
-      "at_utc8": "2026-12-30T12:51:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/index.php?search=Finland+Money+Collection+Act+rahanker%C3%A4yslaki&title=Special%3ASearch&fulltext=1"
-    },
-    {
-      "at_utc": "2026-12-30T04:53:05Z",
-      "at_utc8": "2026-12-30T12:53:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=Finland%20money%20collection%20fundraising&format=json&srlimit=10"
-    },
-    {
-      "at_utc": "2026-12-30T04:53:42Z",
-      "at_utc8": "2026-12-30T12:53:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22money%20collection%22%20Finland&format=json&srlimit=20&srwhat=text"
-    },
-    {
-      "at_utc": "2026-12-30T04:54:17Z",
-      "at_utc8": "2026-12-30T12:54:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=rahanker%C3%A4yslaki&format=json&srlimit=20"
-    },
-    {
-      "at_utc": "2026-12-30T04:55:18Z",
-      "at_utc8": "2026-12-30T12:55:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://foundation.wikimedia.org/w/api.php?action=query&list=search&srsearch=Finland%20money%20collection%20fundraising&format=json&srlimit=20"
-    },
-    {
-      "at_utc": "2026-12-30T04:55:52Z",
-      "at_utc8": "2026-12-30T12:55:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22money%20collection%22%20Finland%20Fundraising%20Act&format=json&srlimit=15"
-    },
-    {
-      "at_utc": "2026-12-30T04:57:20Z",
-      "at_utc8": "2026-12-30T12:57:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2019/863/fin@"
-    },
-    {
-      "at_utc": "2026-12-30T04:58:45Z",
-      "at_utc8": "2026-12-30T12:58:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/?s=rahanker%C3%A4ys"
-    },
-    {
-      "at_utc": "2026-12-30T04:59:26Z",
-      "at_utc8": "2026-12-30T12:59:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/search?search=rahanker%C3%A4ys&per_page=20&_fields=id,title,url,subtype"
-    },
-    {
-      "at_utc": "2026-12-30T05:00:04Z",
-      "at_utc8": "2026-12-30T13:00:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/posts/875?_fields=id,date,title,link,content"
-    },
-    {
-      "at_utc": "2026-12-30T05:01:25Z",
-      "at_utc8": "2026-12-30T13:01:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/search?search=Poliisihallitus&per_page=20&_fields=id,title,url,subtype"
-    },
-    {
-      "at_utc": "2026-12-30T05:03:09Z",
-      "at_utc8": "2026-12-30T13:03:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://wikimedia.fi/wp-json/wp/v2/posts/875?_fields=content.rendered"
-    },
     {
       "at_utc": "2026-12-30T05:04:34Z",
       "at_utc8": "2026-12-30T13:04:34+08:00",
@@ -1758,6 +1632,132 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20alerts%20syntax%20official%20docs&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T11:35:48Z",
+      "at_utc8": "2026-12-30T19:35:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=screenshot%20layout%20auto%20height%20avoid%20whitespace%20logging%20UI&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T11:44:14Z",
+      "at_utc8": "2026-12-30T19:44:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20alerts%20footnotes%20rendering%20raw%20HTML&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T12:11:42Z",
+      "at_utc8": "2026-12-30T20:11:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=tasklist%20%E6%B8%B2%E6%9F%93%20%E6%BA%90%E7%A0%81%E5%B0%BE%E9%83%A8%20%E6%88%AA%E6%96%AD%20VERDICT%20DEFECT&fo"
+    },
+    {
+      "at_utc": "2026-12-30T12:11:50Z",
+      "at_utc8": "2026-12-30T20:11:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=tasklist%20%E6%B8%B2%E6%9F%93%20%E6%BA%90%E7%A0%81%E5%B0%BE%E9%83%A8%20%E6%88%AA%E6%96%AD%20VERDICT%20DEFECT&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T12:11:51Z",
+      "at_utc8": "2026-12-30T20:11:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=tasklist%20%E6%B8%B2%E6%9F%93%20%E6%BA%90%E7%A0%81%E5%B0%BE%E9%83%A8%20%E6%88%AA%E6%96%AD%20VERDICT%20DEFECT&per-page=3&select=id,display_name"
+    },
+    {
+      "at_utc": "2026-12-30T12:11:52Z",
+      "at_utc8": "2026-12-30T20:11:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=tasklist%20VERDICT%20DEFECT&sort=stars&order=desc&per_page=3"
+    },
+    {
+      "at_utc": "2026-12-30T12:16:48Z",
+      "at_utc8": "2026-12-30T20:16:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/mity/md4c/contents/src/md4c.h?ref=v0.6.0"
+    },
+    {
+      "at_utc": "2026-12-30T12:16:57Z",
+      "at_utc8": "2026-12-30T20:16:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://cdn.jsdelivr.net/gh/mity/md4c@v0.6.0/src/md4c.h"
+    },
+    {
+      "at_utc": "2026-12-30T12:18:34Z",
+      "at_utc8": "2026-12-30T20:18:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42953981%20AND%20SRC:MED&format=json&resultType=core"
+    },
+    {
+      "at_utc": "2026-12-30T12:19:01Z",
+      "at_utc8": "2026-12-30T20:19:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42953981&rettype=abstract&retmode=text"
+    },
+    {
+      "at_utc": "2026-12-30T12:19:33Z",
+      "at_utc8": "2026-12-30T20:19:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=99999999999&retmode=json"
+    },
+    {
+      "at_utc": "2026-12-30T12:22:24Z",
+      "at_utc8": "2026-12-30T20:22:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&pageids=417993&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T12:28:19Z",
+      "at_utc8": "2026-12-30T20:28:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=forge_daily_cap_reached%20daily%20quota%20error&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T12:32:54Z",
+      "at_utc8": "2026-12-30T20:32:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=tool%20execution%20daily%20quota%20exceeded%20error%20payload%20best%20practice&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T12:36:07Z",
+      "at_utc8": "2026-12-30T20:36:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=jsdelivr%20CORS%20fetch%20headers%20Access-Control-Allow-Origin&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T12:42:07Z",
+      "at_utc8": "2026-12-30T20:42:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999&retmode=json"
+    },
+    {
+      "at_utc": "2026-12-30T12:43:35Z",
+      "at_utc8": "2026-12-30T20:43:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999,88888888888&retmode=json"
+    },
+    {
+      "at_utc": "2026-12-30T12:49:53Z",
+      "at_utc8": "2026-12-30T20:49:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aclosed&per_page=1"
     }
   ]
 }

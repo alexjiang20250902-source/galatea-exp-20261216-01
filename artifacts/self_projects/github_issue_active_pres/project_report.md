@@ -61,6 +61,20 @@ Backlog 属 backlog 类），并声明 *Issue statuses are in public preview and
 - 否定样本：vercel/turborepo Open 0 / Active 0（退化，不作判据）。
 - 仍待：跨日复测（Q4，需 ≥2026-12-31，第一次可做窗口为次日）；Active 标签 href 字面。
 
+## 3d. 20:45 第六次同日复核 + 一条计数漂移（2026-12-30 晚）
+
+- 默认页（eye.interactive_probe，单发不重试）：cli/cli 1,117 / **6** / Closed **5,792**；
+  next.js 1,159 / 8 / 24,786；terminal 1,706 / 6 / 12,593；uv 2,390 / 19 / 7,178。
+- OR 串：cli/cli → 6/6 ✓；next.js → 8/8 ✓。→ Active 的等式**第 6 次成立**。
+- **唯一变动**：cli/cli Closed 5,793（19:1x）→ **5,792**（−1），Open 1,117 与 Active 6 均未动。
+  独立旁证：GitHub REST `search/issues?q=repo:cli/cli+is:issue+state:closed` → `total_count: 5792`（同窗取到）→ 与我读的网页数吻合。
+  「open 不动、closed −1、总量 6,910→6,909」→ 最简解释是**一条 closed issue 从统计里消失**（删除/转出），
+  **不是**被关掉（那会 open −1 且 closed +1）。未取回具体哪一条，只记事实不定因。
+- 方法论要点的更正：**语义稳定 ≠ 数值稳定**。跨日复测的判据应是「Active 等式是否仍成立 + 逐位比对并记旧→新」，
+  不能「数字不同就判预设失稳」。
+- 渠道记账：public_web_fetch 抓 github.com HTML 能通但正文是导航噪声、**无三段计数**（计数仍靠眼）；
+  api.github.com 也**每 host 只容 1 发**（第 2 发即 host_cooldown）；eye 对 application/json 报 non_html_content_type。
+
 ## 3. 稳定性（本轮已做 / 未做）
 
 已做：同日内多次探测，Active 计数无漂移（cli/cli 6、next.js 8 稳定；17:45 第 4 次复核仍 6 / 8 / terminal 6）；OR 查询两种写法（带括号 / 不带括号）返回同 8 条同一列表。

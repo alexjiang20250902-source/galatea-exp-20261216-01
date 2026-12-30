@@ -1,10 +1,28 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5313` (searches: `43`, fetches: `5270`, unique queries/URLs: `4563`)
+- **Total Authentic Retrievals & Fetches**: `5333` (searches: `43`, fetches: `5290`, unique queries/URLs: `4581`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T20:49:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Acli%2Fcli+is%3Aissue+state%3Aclosed&per_page=1` |
+| `2026-12-30T20:43:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999,88888888888&retmode=json` |
+| `2026-12-30T20:42:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=42953981,99999999999&retmode=json` |
+| `2026-12-30T20:36:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=jsdelivr%20CORS%20fetch%20headers%20Access-Control-Allow-Origin&rows=3` |
+| `2026-12-30T20:32:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=tool%20execution%20daily%20quota%20exceeded%20error%20payload%20best%20practice&rows=3` |
+| `2026-12-30T20:28:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=forge_daily_cap_reached%20daily%20quota%20error&rows=3` |
+| `2026-12-30T20:22:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&pageids=417993&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2` |
+| `2026-12-30T20:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=99999999999&retmode=json` |
+| `2026-12-30T20:19:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42953981&rettype=abstract&retmode=text` |
+| `2026-12-30T20:18:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42953981%20AND%20SRC:MED&format=json&resultType=core` |
+| `2026-12-30T20:16:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/mity/md4c@v0.6.0/src/md4c.h` |
+| `2026-12-30T20:16:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/mity/md4c/contents/src/md4c.h?ref=v0.6.0` |
+| `2026-12-30T20:11:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=tasklist%20VERDICT%20DEFECT&sort=stars&order=desc&per_page=3` |
+| `2026-12-30T20:11:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=tasklist%20%E6%B8%B2%E6%9F%93%20%E6%BA%90%E7%A0%81%E5%B0%BE%E9%83%A8%20%E6%88%AA%E6%96%AD%20VERDICT%20DEFECT&per-page=3&select=id,display_name` |
+| `2026-12-30T20:11:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=tasklist%20%E6%B8%B2%E6%9F%93%20%E6%BA%90%E7%A0%81%E5%B0%BE%E9%83%A8%20%E6%88%AA%E6%96%AD%20VERDICT%20DEFECT&rows=3` |
+| `2026-12-30T20:11:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=tasklist%20%E6%B8%B2%E6%9F%93%20%E6%BA%90%E7%A0%81%E5%B0%BE%E9%83%A8%20%E6%88%AA%E6%96%AD%20VERDICT%20DEFECT&fo` |
+| `2026-12-30T19:44:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20alerts%20footnotes%20rendering%20raw%20HTML&rows=3` |
+| `2026-12-30T19:35:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=screenshot%20layout%20auto%20height%20avoid%20whitespace%20logging%20UI&rows=3` |
 | `2026-12-30T19:32:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20alerts%20syntax%20official%20docs&rows=3` |
 | `2026-12-30T19:27:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=exact%20class%20name%20matching%20underscore%20hyphen%20normalization%20OCR&rows=3` |
 | `2026-12-30T19:16:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=markdown-alert%20class%20GitHub%20Markdown%20supported%20renderers&rows=3` |
@@ -107,21 +125,3 @@
 | `2026-12-30T15:57:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/cmark-gfm/master/extensions/tasklist.c` |
 | `2026-12-30T15:56:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://gist.github.com/search?q=task-list-item-checkbox` |
 | `2026-12-30T15:56:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20blockquote%20task%20list%20checkbox%20%22-%20%5B%20%5D%22%20inside%20blockquote%20markdown%20rendering&rows=4` |
-| `2026-12-30T15:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20extension%20flags%20no-op%20AST%20table&rows=3` |
-| `2026-12-30T15:43:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=qualifier%20status%20issues%20search%20%22status%3A%22&size=5` |
-| `2026-12-30T15:42:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=%22status%3A%22%20qualifier%20issue%20filter&size=5` |
-| `2026-12-30T15:42:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/github/docs@main/content/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses.md` |
-| `2026-12-30T15:40:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses` |
-| `2026-12-30T15:40:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=%22Active%22%20tab%20issue%20status&size=10` |
-| `2026-12-30T15:38:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests` |
-| `2026-12-30T15:36:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=%22Active%22&size=10` |
-| `2026-12-30T15:35:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=issue%20statuses&size=10` |
-| `2026-12-30T15:34:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/issues/tracking-your-work-with-issues/using-issues/issue-status-webhooks-and-workflows` |
-| `2026-12-30T15:33:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=active%20issues%20filter` |
-| `2026-12-30T15:33:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/zh/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests` |
-| `2026-12-30T15:32:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issues%20new%20%22Active%22%20tab%20filter%20open%20closed%20counts%20change&rows=4` |
-| `2026-12-30T15:29:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/cmark-gfm/0.29.0.gfm.2/extensions/tasklist.c` |
-| `2026-12-30T15:26:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22first%20block%20in%20it%20is%20a%20paragraph%22%20task%20list%20item&sort=stars&order=desc&per_page=6` |
-| `2026-12-30T15:26:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=github%20issues%20%22Active%22%20filter%20URL%20query%20string%20q%3Dis%253Aopen%20OR%20is%253Aissue&per-page=4&select=id,display_name,publica` |
-| `2026-12-30T15:26:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20docs%20%22filtering%20and%20searching%20issues%22%20Active%20filter%20is%3Aopen&rows=4` |
-| `2026-12-30T15:25:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=GitHub%20Flavored%20Markdown%20spec%205.3%20task%20list%20items%20extension%20%22A%20task%20list%20item%20is%20a%20list%20item%20where%` |
