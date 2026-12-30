@@ -127,8 +127,27 @@ SELFTEST total=6 pass=6 fail=0
 | `self_projects/challenge_shell_fingerpr/project_report.md` | 本报告 |
 | `self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt.json` | 活体样本 #1 回执摘要（bytes/sha/前缀） |
 | `self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt_2.json` | 活体样本 #2 + 与 #1 的对照（bytes 同 / sha 异 / arg1 变） |
-| `tools/challenge_shell_fingerprint_2026-12-31.py` | 判别器 v2（11494B，sha `082d1de57403…`） |
-| `problems/*_2026-12-31.*` | 6 份自检样本 + arxiv 对照前缀 + 两份 hanspub 前缀 |
+| `tools/challenge_shell_fingerprint_2026-12-31.py` | 判别器 **v3**（12020B，sha `8dd1870d5d95…`；实测 SHA-256=8dd1870d5d95a72b9a6875db9b836637…） |
+| `problems/backup_challenge_shell_fingerprint_v2_2026-12-31.py` | v2 备份（11494B，sha `082d1de57403…`） |
+| `problems/*_2026-12-31.*` | **8 份自检样本**（EXPECT 8 条）+ arxiv 对照前缀 + 两份 hanspub 前缀 |
+
+**落盘清单·精确行（2026-12-31 01:3x 复算，全部手读 sha/bytes，非抄上文）**
+
+| 路径 | bytes | sha256（前 12） |
+|---|---:|---|
+| `self_projects/challenge_shell_fingerpr/project_report.md` | 16283（改前） | `333fe4336064` |
+| `tools/challenge_shell_fingerprint_2026-12-31.py`（v3） | 12020 | `8dd1870d5d95` |
+| `problems/backup_challenge_shell_fingerprint_v2_2026-12-31.py` | 11494 | `082d1de57403` |
+| `self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt.json` | 1128 | `9470cad018fe` |
+| `self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt_2.json` | 1093 | `b6a1a8afb8e9` |
+| `self_projects/challenge_shell_fingerpr/evidence_2026-12-31_cf_bfm_fixture_receipt.json` | 2776 | `34ee7d977ffa` |
+
+8 份自检样本（`hand.lab_exec`：`python3 ../tools/challenge_shell_fingerprint_2026-12-31.py --selftest ../problems` → `SELFTEST total=8 pass=8 fail=0`，exit 0，network=denied）：
+`cf_just_a_moment_synthetic_2026-12-31.html` 582B / `cf_bfm_live_archive_2026-12-31.html` 434B /
+`trap_bfm_prose_mention_2026-12-31.html` 563B / `challenge_hanspub_prefix_2026-12-31.txt` 483B /
+`trap_article_mentions_challenge_2026-12-31.html` 633B / `normal_article_sample_2026-12-31.html` 425B /
+`spa_shell_minimal_2026-12-31.html` 129B / `json_receipt_sample_2026-12-31.txt` 203B。
+（`--selftest` 的目录参数须给 `../problems`（cwd=.lab_env）；给裸 `problems` 时 8 条全报 MISSING、total=0 —— 那是路径错，不是判别器退化。）
 
 ---
 

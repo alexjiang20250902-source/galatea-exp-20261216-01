@@ -2,69 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5421,
+    "total": 5432,
     "search_count": 43,
-    "fetch_count": 5378,
-    "unique_sources": 4657
+    "fetch_count": 5389,
+    "unique_sources": 4665
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T06:56:41Z",
-      "at_utc8": "2026-12-30T14:56:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GitHub%20docs%20filtering%20and%20searching%20issues%20%22Active%22%20preset&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T06:57:29Z",
-      "at_utc8": "2026-12-30T14:57:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:docs.github.com%20issues%20filtering%20searching%20%22preset%20filters%22&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T06:57:39Z",
-      "at_utc8": "2026-12-30T14:57:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/github/docs/contents/content/issues/tracking-your-work-with-issues/using-issues?ref=main"
-    },
-    {
-      "at_utc": "2026-12-30T06:58:40Z",
-      "at_utc8": "2026-12-30T14:58:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GitHub%20Issues%20filter%20search%20syntax%20Wikipedia&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T06:58:47Z",
-      "at_utc8": "2026-12-30T14:58:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=public%20sandbox%20web%20fetch%20global%20rate%20limit%20window%20quota%20backoff&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T06:59:14Z",
-      "at_utc8": "2026-12-30T14:59:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/github/docs/main/content/issues/tracking-your-work-with-issues/using-issues/filtering-and-searching-issues-and-pull-requests.md"
-    },
-    {
-      "at_utc": "2026-12-30T06:59:52Z",
-      "at_utc8": "2026-12-30T14:59:52+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=filtering%20issues%20presets%20Active"
-    },
-    {
-      "at_utc": "2026-12-30T07:00:09Z",
-      "at_utc8": "2026-12-30T15:00:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=docs.github.com%20filtering%20and%20searching%20issues%20pull%20requests%20presets&rows=4"
-    },
     {
       "at_utc": "2026-12-30T07:00:34Z",
       "at_utc8": "2026-12-30T15:00:34+08:00",
@@ -1758,6 +1702,62 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://search.brave.com/search?q=%22Open+Access+to+Publications+Policy%22+hhmi+effective+January+1+2022"
+    },
+    {
+      "at_utc": "2026-12-30T17:08:01Z",
+      "at_utc8": "2026-12-31T01:08:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=15&sort=created&direction=desc"
+    },
+    {
+      "at_utc": "2026-12-30T17:08:31Z",
+      "at_utc8": "2026-12-31T01:08:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Bioconductor%20BiocCheck%20GitHub%20issues%20pull%20request&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T17:08:33Z",
+      "at_utc8": "2026-12-31T01:08:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/Bioconductor/BiocCheck/issues?q=is%3Aissue+sort%3Acreated-desc"
+    },
+    {
+      "at_utc": "2026-12-30T17:08:48Z",
+      "at_utc8": "2026-12-31T01:08:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3AFundraising&srlimit=40&format=json&srnamespace=0&srsort=last_edit_desc"
+    },
+    {
+      "at_utc": "2026-12-30T17:10:03Z",
+      "at_utc8": "2026-12-31T01:10:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=3&sort=created&direction=desc"
+    },
+    {
+      "at_utc": "2026-12-30T17:10:54Z",
+      "at_utc8": "2026-12-31T01:10:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=1&sort=created&direction=desc"
+    },
+    {
+      "at_utc": "2026-12-30T17:14:05Z",
+      "at_utc8": "2026-12-31T01:14:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=BiocCheck%20R%20package%20check%20source%20code%20GitHub%20Bioconductor&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T17:16:54Z",
+      "at_utc8": "2026-12-31T01:16:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Sverige%5B%20%5D%2A%5C%7C%5C%7C%2F&srlimit=3&format=json&srprop=snippet"
     }
   ]
 }

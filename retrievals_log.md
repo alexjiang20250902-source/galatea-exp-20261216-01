@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5421` (searches: `43`, fetches: `5378`, unique queries/URLs: `4657`)
+- **Total Authentic Retrievals & Fetches**: `5432` (searches: `43`, fetches: `5389`, unique queries/URLs: `4665`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T01:16:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2FWikimedia%20Sverige%5B%20%5D%2A%5C%7C%5C%7C%2F&srlimit=3&format=json&srprop=snippet` |
+| `2026-12-31T01:14:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=BiocCheck%20R%20package%20check%20source%20code%20GitHub%20Bioconductor&rows=4` |
+| `2026-12-31T01:10:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=1&sort=created&direction=desc` |
+| `2026-12-31T01:10:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=3&sort=created&direction=desc` |
+| `2026-12-31T01:08:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3AFundraising&srlimit=40&format=json&srnamespace=0&srsort=last_edit_desc` |
+| `2026-12-31T01:08:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/Bioconductor/BiocCheck/issues?q=is%3Aissue+sort%3Acreated-desc` |
+| `2026-12-31T01:08:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Bioconductor%20BiocCheck%20GitHub%20issues%20pull%20request&rows=4` |
+| `2026-12-31T01:08:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues?state=all&per_page=15&sort=created&direction=desc` |
 | `2026-12-31T01:03:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Open+Access+to+Publications+Policy%22+hhmi+effective+January+1+2022` |
 | `2026-12-31T01:03:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Open+Access+to+Publications+Policy%22+hhmi+site%3Ahhmi.org` |
 | `2026-12-31T01:03:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Open+Access+to+Publications+Policy%22+hhmi` |
@@ -117,11 +125,3 @@
 | `2026-12-30T18:19:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22MD_DIALECT_GITHUB%22%20md4c.h%20define%20value&rows=4` |
 | `2026-12-30T18:17:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20data-footnote-backref%20sr-only%20accessibility%20markup&rows=3` |
 | `2026-12-30T18:14:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark_syntax_extension_new%20initialize%20struct%20cmark_syntax_extension&rows=3` |
-| `2026-12-30T18:10:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=md4c.h%20MD_FLAG_ADMONITIONS%20MD_FLAG_FOOTNOTES%20MD_DIALECT_GITHUB&sort=stars&order=desc&per_page=6` |
-| `2026-12-30T18:10:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=md4c.h%20MD_FLAG_ADMONITIONS%20MD_FLAG_FOOTNOTES%20MD_DIALECT_GITHUB&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_` |
-| `2026-12-30T18:10:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:md4c.h%20MD_FLAG_ADMONITIONS%20MD_FLAG_FOOTNOTES%20MD_DIALECT_GITHUB&start=0&max_results=3` |
-| `2026-12-30T18:10:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c.h%20MD_FLAG_ADMONITIONS%20MD_FLAG_FOOTNOTES%20MD_DIALECT_GITHUB&rows=4` |
-| `2026-12-30T18:06:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MD_FLAG_ADMONITIONS%20MD_FLAG_FOOTNOTES%20md4c&start=0&max_results=3` |
-| `2026-12-30T18:06:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MD_FLAG_ADMONITIONS%20MD_FLAG_FOOTNOTES%20md4c&rows=4` |
-| `2026-12-30T18:05:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/mity/md4c@master/src/md4c.h` |
-| `2026-12-30T18:04:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://md4c.readthedocs.io/en/latest/` |
