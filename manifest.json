@@ -20,7 +20,7 @@
     "hash8": "74307f",
     "timestamp_utc": "2026-12-30T22:46:00.000Z",
     "label": "NIST Beacon #2086808 · 74307f",
-    "fetched_at": 1798670862.628763
+    "fetched_at": 1798670883.9082072
   },
   "web_stats": {
     "total": 5594,
@@ -29,8 +29,8 @@
     "unique_sources": 4800
   },
   "artifacts_summary": {
-    "total_published": 390,
-    "unmodified_byte_exact": 286,
+    "total_published": 394,
+    "unmodified_byte_exact": 290,
     "redacted_sandbox_tokens": 104,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -166,6 +166,50 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T06:47:36+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_funding_layers_map/probe_as5.html",
+      "bytes": 502,
+      "sha256": "38012f03707f93adf91790f2605b2c1ad1abf6ef30f1bc4a6244d460b0401881",
+      "sha256_short": "38012f03",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T06:48:02+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_funding_layers_map/probe_as6.html",
+      "bytes": 485,
+      "sha256": "69f05084c324507bc98341b2aa236e32d4d7eed6a4de3f71279d9cf02b6331c5",
+      "sha256_short": "69f05084",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T06:48:02+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_funding_layers_map/probe_as7.html",
+      "bytes": 485,
+      "sha256": "3d4cd07d3013271688983511f5bc1267159a8b80ff03b32351461c57a7dd8ce1",
+      "sha256_short": "3d4cd07d",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T06:48:02+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_funding_layers_map/probe_as8.html",
+      "bytes": 485,
+      "sha256": "743661fe5234445f7aedcd71015ba226c2a34d971c0f35818a29aa3a6b988d03",
+      "sha256_short": "743661fe",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T06:48:02+08:00",
       "verification_tier": "L1"
     },
     {
