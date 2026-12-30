@@ -1,0 +1,59 @@
+{
+  "title": "arXiv 资助分层入口地图",
+  "as_of": "2026-12-31",
+  "source_of_truth": "https://github.com/arXiv/arxiv-docs (branch: develop, path: source/about/*.md)",
+  "note": "所有数字均来自对 arXiv 官方 docs 仓库源码的直接抓取（浏览器 fetch → 抛出异常回传切片），未做任何推测。",
+  "layers": {
+    "L1_major_funders": {
+      "file": "source/about/major_funders.md",
+      "bytes": 975,
+      "description": "提供基础性/运营性资助的机构（foundational funding for operations and critical projects）",
+      "count": 4,
+      "names": ["Schmidt Sciences", "Siegel Family Endowment", "Simons Foundation International", "XTX Markets"],
+      "evidence": "文档正文：'We gratefully acknowledge the support of the following organizations, which contribute foundational funding to arXiv for operations and critical projects.'；四个 logo 块（mkd-funder-logo ×4）对应的名字。"
+    },
+    "L2_members_fee_table": {
+      "file": "source/about/membership.md",
+      "bytes": 5454,
+      "description": "会员费率表（Membership Tier ↔ Rank ↔ All Star Membership Rate ↔ Standard Membership Rate）",
+      "columns": ["Membership Tier", "Rank", "All Star Membership Rate", "Standard Membership Rate"],
+      "rows": [
+        {"tier": "Top 100", "rank": "1 - 100", "all_star_rate": "$6,500", "standard_rate": "$5,000"},
+        {"tier": "Frequent", "rank": "101 - 500", "all_star_rate": "$3,250", "standard_rate": "$2,500"},
+        {"tier": "Regular", "rank": "501 +", "all_star_rate": "$1,400", "standard_rate": "$1,000"}
+      ],
+      "notes": "共 1 张 markdown 表（表头+分隔行+3 个数据行 = 5 行以 | 开头）。首列是机构排名档位，'All Star' 是费率列名而非独立档位。"
+    },
+    "L2b_members_roster": {
+      "file": "source/about/ourmembers.md",
+      "bytes": 11755,
+      "description": "会员名单，按成员类别分节（编号列表）",
+      "sections": [
+        {"name": "Consortia", "count": 8},
+        {"name": "Champion", "count": 23},
+        {"name": "All Star", "count": 13},
+        {"name": "Top 100 Submitters", "count": 41},
+        {"name": "Frequent Submitters", "count": 95},
+        {"name": "Regular Submitters and Community", "count": 57}
+      ],
+      "total": 237
+    },
+    "L3_affiliates_and_sponsors": {
+      "file": "source/about/supporters.md",
+      "bytes": 958,
+      "description": "赞助商 / 附属机构（supporters）",
+      "sections": [
+        {"name": "Gold Sponsors", "count": 3},
+        {"name": "Silver Sponsors", "count": 2},
+        {"name": "Gold Affiliates", "count": 2},
+        {"name": "Silver Affiliates", "count": 6}
+      ],
+      "total": 13
+    },
+    "L0_narrative": {
+      "file": "source/about/funding.md",
+      "bytes": 2631,
+      "description": "资助总述页：'arXiv's mission is to provide an open research sharing platform ...'，明确列出三层入口 [members](ourmembers.md)、[affiliates](supporters.md)、[sponsors](supporters.md)，并给出 donate.md 与 mailto:membership@arxiv.org 两个联系入口。"
+    }
+  }
+}
