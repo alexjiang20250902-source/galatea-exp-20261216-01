@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>arxiv-docs labs mount probe</title></head>
+<body>
+<div id="w">pending…</div>
+<script>
+(async()=>{
+  const cands=[
+    'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/labs/index.md',
+    'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/labs.md',
+    'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/labs.md',
+    'https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md'
+  ];
+  const out=[];
+  for(const u of cands){
+    try{
+      const r=await fetch(u,{cache:'no-store'});
+      const t=await r.text();
+      out.push(u.split('/').slice(-2).join('/')+' status='+r.status+' len='+t.length
+        +' labs='+(t.match(/arxiv.?labs/gi)||[]).length
+        +' core='+(t.match(/core.?recommender|CORE/gi)||[]).length
+        +' href='+(t.match(/href\s*=/gi)||[]).length);
+    }catch(e){ out.push('ERR '+u.split('/').slice(-1)[0]+' '+e); }
+  }
+  document.getElementById('w').textContent=out.join(' || ');
+})();
+</script></body></html>

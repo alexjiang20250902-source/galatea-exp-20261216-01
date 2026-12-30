@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5559` (searches: `43`, fetches: `5516`, unique queries/URLs: `4771`)
+- **Total Authentic Retrievals & Fetches**: `5562` (searches: `43`, fetches: `5519`, unique queries/URLs: `4774`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T05:30:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Our%20Major%20Funders%20arXiv%20info%20funding&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-31T05:30:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20membership%20tiers%20fees%20contributing%20organizations%202025&rows=4` |
+| `2026-12-31T05:30:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXivLabs%20CORE%20Recommender%20arxiv-docs%20README&start=0&max_results=3` |
 | `2026-12-31T05:21:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20membership%20options%20platinum%20gold%20silver%20bronze%20annual%20fee&start=0&max_results=3` |
 | `2026-12-31T05:16:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md` |
 | `2026-12-31T05:16:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22arXiv%22%20%22Champions%22%20%22All%20Stars%22%20members%20ourmembers&start=0&max_results=3` |
@@ -122,6 +125,3 @@
 | `2026-12-31T01:03:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Open+Access+to+Publications+Policy%22+hhmi+effective+January+1+2022` |
 | `2026-12-31T01:03:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Open+Access+to+Publications+Policy%22+hhmi+site%3Ahhmi.org` |
 | `2026-12-31T01:03:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Open+Access+to+Publications+Policy%22+hhmi` |
-| `2026-12-31T01:03:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=%22Open+Access+to+Publications+Policy%22+hhmi+%22on+or+after%22` |
-| `2026-12-31T01:01:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/VeNoMouS/cloudscraper/master/tests/fixtures/bfm_07_01_2021.html` |
-| `2026-12-31T01:01:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20nonexclusive%20license%20agreement%20open%20access%20to%20publications&rows=4` |
