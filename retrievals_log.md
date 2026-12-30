@@ -1,10 +1,27 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5539` (searches: `43`, fetches: `5496`, unique queries/URLs: `4753`)
+- **Total Authentic Retrievals & Fetches**: `5558` (searches: `43`, fetches: `5515`, unique queries/URLs: `4770`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T05:16:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md` |
+| `2026-12-31T05:16:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22arXiv%22%20%22Champions%22%20%22All%20Stars%22%20members%20ourmembers&start=0&max_results=3` |
+| `2026-12-31T05:15:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=info.arxiv.org%20ourmembers%20members%20list%20arXiv&rows=4` |
+| `2026-12-31T05:15:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md` |
+| `2026-12-31T05:15:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22arXiv%22%20%22member%20institutions%22%202025%20list%20libraries%20academic%20institutions%20rate&start=0&max_results=3` |
+| `2026-12-31T05:14:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20institutional%20membership%20list%20member%20institutions&start=0&max_results=3` |
+| `2026-12-31T05:13:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/about` |
+| `2026-12-31T05:13:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs/blob/develop/source/about/funding.md` |
+| `2026-12-31T05:13:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md` |
+| `2026-12-31T05:12:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/arXiv/arxiv-docs@develop/source/about/major_funders.md` |
+| `2026-12-31T05:12:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs/blob/develop/source/about/major_funders.md` |
+| `2026-12-31T05:11:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/major_funders.md` |
+| `2026-12-31T05:11:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://info.arxiv.org/about/major_funders.html` |
+| `2026-12-31T05:11:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://info.arxiv.org/about/funding.html` |
+| `2026-12-31T05:10:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=info.arxiv.org%20about%20funding&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-31T05:10:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20major%20funders%20Simons%20Foundation%20Schmidt%20Foundation%20funding&rows=4` |
+| `2026-12-31T05:10:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20%22Our%20Major%20Funders%22%20funding%20disclosure&start=0&max_results=3` |
 | `2026-12-31T04:41:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=_Incapsula_Resource%20incapsula%20incident%20id%20html%20test%20fixture%20github&sort=stars&order=desc&per_page=6` |
 | `2026-12-31T04:41:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=_Incapsula_Resource%20incapsula%20incident%20id%20html%20test%20fixture%20github&per-page=4&select=id,display_name,publication_year,doi,abstra` |
 | `2026-12-31T04:41:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22captcha-delivery.com%22%20datadome%20challenge%20html%20sample%20github%20raw%20fixture&rows=4` |
@@ -108,20 +125,3 @@
 | `2026-12-31T01:01:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/VeNoMouS/cloudscraper/master/tests/fixtures/bfm_07_01_2021.html` |
 | `2026-12-31T01:01:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20nonexclusive%20license%20agreement%20open%20access%20to%20publications&rows=4` |
 | `2026-12-31T01:01:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/VeNoMouS/cloudscraper/contents/tests/fixtures` |
-| `2026-12-31T01:00:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/VeNoMouS/cloudscraper/master/tests/__init__.py` |
-| `2026-12-31T01:00:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/VeNoMouS/cloudscraper/contents/tests` |
-| `2026-12-31T00:59:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://arquivo.pt/wayback/cdx?url=nowsecure.nl&output=json&limit=20` |
-| `2026-12-31T00:59:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.wanfangdata.com.cn/` |
-| `2026-12-31T00:57:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=HHMI%20open%20access%20compliance%20OA.Report%20policy%20January%202022&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
-| `2026-12-31T00:57:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Open%20Access%20to%20Publications%20Policy%22%20HHMI&rows=4` |
-| `2026-12-31T00:56:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=hhmi.org%20open%20access%20to%20publications%20policy%20pdf%20laboratory%20heads&rows=4` |
-| `2026-12-31T00:56:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=nowsecure.nl&output=json&limit=50&filter=statuscode:403` |
-| `2026-12-31T00:55:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22effective%20January%201%2C%202022%22%20HHMI%20open%20access%20publications%20policy&rows=4` |
-| `2026-12-31T00:55:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=funder%20open%20access%20policy%20effective%20date%20award%20date%20publication%20date&per-page=4&select=id,display_name,publication_year,doi,` |
-| `2026-12-31T00:55:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20policy%20publications&rows=4` |
-| `2026-12-31T00:55:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Howard%20Hughes%20Medical%20Institute%20open%20access%20policy%20publication&start=0&max_results=3` |
-| `2026-12-31T00:54:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Sherpa%20Romeo%20Howard%20Hughes%20Medical%20Institute%20funder%20open%20access%20policy&start=0&max_results=3` |
-| `2026-12-31T00:54:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=headless%20browser%20render%20timeout%20page%20load%20troubleshooting&rows=3` |
-| `2026-12-31T00:53:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&output=json&filter=statuscode:200&collapse=digest&limit=200` |
-| `2026-12-31T00:53:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.scrapingcourse.com/` |
-| `2026-12-31T00:52:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&output=json&limit=20&filter=statuscode:200` |
