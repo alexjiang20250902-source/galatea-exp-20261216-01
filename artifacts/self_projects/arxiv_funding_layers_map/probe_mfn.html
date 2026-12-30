@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/major_funders.md',{cache:'no-store'});
+ const t=await r.text();
+ const n=(t.match(/mkd-funder-logo/g)||[]).length;
+ const names=(t.match(/\}\s*([A-Z][^0-9\n]{2,40}?)\s*1\./g)||[]).map(x=>x.replace(/^\}\s*/,'').replace(/\s*1\.$/,'').trim()).join(' ; ');
+ throw new Error('MFNlogo='+n+'|'+names.slice(0,80));
+}catch(e){throw new Error(e.message)}})();
+</script></body>

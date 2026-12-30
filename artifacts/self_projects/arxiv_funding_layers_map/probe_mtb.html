@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md',{cache:'no-store'});
+ const t=await r.text();
+ const lines=t.split('\n');
+ const tbl=lines.filter(s=>s.trim().startsWith('|')).length;
+ const hs=(t.match(/^#+ .*$/gm)||[]).map(s=>s.replace(/^#+ /,'').slice(0,26)).join(' / ');
+ throw new Error('MTB tbl='+tbl+' H:'+hs.slice(0,70));
+}catch(e){throw new Error(e.message)}})();
+</script></body>

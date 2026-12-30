@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/supporters.md',{cache:'no-store'});
+ const t=await r.text();
+ const parts=t.split(/^## /m).slice(1);
+ const s=parts.map(p=>p.split('\n')[0].trim().slice(0,22)+'='+((p.match(/^\s*[-*] /gm)||[]).length + (p.match(/^\s*\d+\. /gm)||[]).length)).join(' ; ');
+ throw new Error('SPC'+s.length+'|'+s.slice(0,80));
+}catch(e){throw new Error(e.message)}})();
+</script></body>
