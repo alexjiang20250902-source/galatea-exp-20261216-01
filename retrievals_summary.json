@@ -2,20 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5510,
+    "total": 5511,
     "search_count": 43,
-    "fetch_count": 5467,
-    "unique_sources": 4731
+    "fetch_count": 5468,
+    "unique_sources": 4732
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T08:11:13Z",
-      "at_utc8": "2026-12-30T16:11:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=cmark-gfm%20tasklist%20extension%20task-list-item%20class%20source%20HTML%20renderer&rows=4"
-    },
     {
       "at_utc": "2026-12-30T08:11:15Z",
       "at_utc8": "2026-12-30T16:11:15+08:00",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-30T19:13:04Z",
+      "at_utc8": "2026-12-31T03:13:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:DataDome%20Akamai%20bot%20challenge%20HTML%20fixture%20sample%20github%20captcha%20page&start=0&max_results=3"
     }
   ]
 }

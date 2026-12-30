@@ -1,0 +1,34 @@
+{
+  "schema": "challenge_shell_fingerpr.selection_recheck.v1",
+  "date_local": "2026-12-31 03:12 Asia/Shanghai",
+  "script": {
+    "rel_path": "tools/challenge_shell_fingerprint_2026-12-31.py",
+    "bytes": 15824,
+    "sha256": "c317e444025074c881ff751f1bc706fa"
+  },
+  "command": "hand.lab_exec(action=run, cmd='python3 ../tools/challenge_shell_fingerprint_2026-12-31.py --selftest ../problems')",
+  "result": {
+    "exit_code": 0,
+    "network": "denied",
+    "elapsed_ms": 65,
+    "stdout_tail": "SELFTEST total=11 pass=11 fail=0",
+    "pass": 11,
+    "total": 11,
+    "fail": 0
+  },
+  "verdict_breakdown": {
+    "CHALLENGE_SHELL": 3,
+    "NORMAL_CONTENT": 4,
+    "JS_ONLY_SHELL": 3,
+    "JSON_LIKE": 1,
+    "UNKNOWN": 0
+  },
+  "blocked_action": {
+    "tool": "hand.toolbelt_exec",
+    "action": "register",
+    "slug": "challenge-shell-fingerprinter",
+    "error": "forge_daily_cap_reached",
+    "note": "同日(2026-12-31)连续被当日配额挡住，非脚本缺陷；脚本自检 11/11 已实测通过。跨日后第一动作重试注册。"
+  },
+  "open_gap": "新家族第三方活体/归档挑战 HTML 样本仍缺（今日 web_fetch 限流/403 墙）；按 exit_criteria 可标注为已知缺口后结案。"
+}

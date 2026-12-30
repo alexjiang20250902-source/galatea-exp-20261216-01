@@ -264,3 +264,17 @@ PASS short_article_with_script_guard_2026-12-   -> NORMAL_CONTENT fam=None conf=
 **仍然卡着的一件事**：`hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter', script_path='tools/challenge_shell_fingerprint_2026-12-31.py', smoke_args=['--selftest','problems'])` → 又返 `forge_daily_cap_reached`（`repeat_failure_count=2`，按规则当日不再试）。**跨日第一动作仍是它，smoke 现应 11/11。**
 
 **诚实边界**：252 份留出语料是真文件、非合成，但它们是「探针壳」不是「反爬家族」，所以测出来的是**误判率（0）与 UNKNOWN 收敛（0）**，**不能**替代「新家族活体样本」这条缺口。若跨日仍拿不到第三方挑战 HTML，按既定 exit_criteria：标注为已知缺口后结案。
+
+---
+
+## 14. 03:1x 复核（仍属 2026-12-31 同日）
+
+- 重跑自检（`hand.lab_exec`，`network=denied`，rc=0，65ms）：
+  `SELFTEST total=11 pass=11 fail=0`。判决分布 CHALLENGE_SHELL 3 / JS_ONLY_SHELL 3 / NORMAL_CONTENT 4 / JSON_LIKE 1 / UNKNOWN 0。
+  脚本 SHA 未变：`c317e444025074c881ff751f1bc706fa`（15824B）。
+- 重试 `hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter', smoke_args=['--selftest','problems'])`
+  → **`forge_daily_cap_reached`**（当日注册配额已满，非脚本问题；同日不再重试）。
+- 换招试探：`public_web_search` 找第三方挑战页归档（DataDome/Akamai/CAPTCHA fixture）→ 只回 3 篇 arXiv 论文，**无可用 HTML 样本**。新家族活体样本今日仍缺。
+- 回执：`evidence_2026-12-31_v5_selftest_recheck.json`（1223B, sha `7ba108d7…`）。
+
+**下一步（唯一无阻塞动作）**：跨日后第一件事重试 `toolbelt_exec(action='register', slug='challenge-shell-fingerprinter')` —— 自检 11/11 已实测，预期一次通过；通过即按 exit_criteria 结案，仍未拿到的第三方挑战样本记为已知缺口。

@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5510` (searches: `43`, fetches: `5467`, unique queries/URLs: `4731`)
+- **Total Authentic Retrievals & Fetches**: `5511` (searches: `43`, fetches: `5468`, unique queries/URLs: `4732`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T03:13:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:DataDome%20Akamai%20bot%20challenge%20HTML%20fixture%20sample%20github%20captcha%20page&start=0&max_results=3` |
 | `2026-12-31T02:59:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&format=json&formatversion=2` |
 | `2026-12-31T02:55:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.qwant.com/?q=%2200BiocCheck.json%22&t=web` |
 | `2026-12-31T02:55:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%2200BiocCheck.json%22+sessionInfo+OR+R.version+OR+timestamp` |
@@ -124,4 +125,3 @@
 | `2026-12-31T00:14:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%8A%A0%E9%80%9F%E4%B9%90%20%E5%8F%8D%E7%88%AC%20var%20arg1%20%E6%B7%B7%E6%B7%86%20JS%20challenge%20jsl_clearance%20cookie&rows=4` |
 | `2026-12-31T00:10:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.hanspub.org/journal/paperinformation?paperid=23580` |
 | `2026-12-31T00:09:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper` |
-| `2026-12-31T00:09:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper%20detection&ro` |
