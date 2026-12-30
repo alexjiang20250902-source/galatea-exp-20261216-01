@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5594` (`4800` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `396` files (`292` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `104` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2086809 · da120e` (`beacon.nist.gov`) |
+| **Published Artifacts** | `400` files (`296` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `104` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2086810 · 44a2d0` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -51,6 +51,10 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_as7.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_as7.html) | 485 | `3d4cd07d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_as8.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_as8.html) | 485 | `743661fe` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_asidx.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_asidx.html) | 597 | `2bd47033` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_b3260.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_b3260.html) | 489 | `d3d0751a` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_b3340.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_b3340.html) | 489 | `bbd2a915` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_b3420.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_b3420.html) | 489 | `3c4be039` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_b3500.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_b3500.html) | 489 | `8b9d5ede` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_c10k_a.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_c10k_a.html) | 522 | `d7ecfdb9` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_c10k_b.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_c10k_b.html) | 521 | `582ea54c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_c10k_c.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_c10k_c.html) | 521 | `ad67e24d` | Yes (byte-exact) | L1 |
