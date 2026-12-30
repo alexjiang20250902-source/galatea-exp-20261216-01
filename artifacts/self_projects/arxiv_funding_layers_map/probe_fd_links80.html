@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md',{cache:'no-store'});
+ const t=await r.text();
+ const links=[...new Set((t.match(/\]\([^)]+\)/g)||[]).map(s=>s.slice(2,-1)))];
+ const links2=links.join(',');
+ throw new Error('LNK80|'+links2.slice(80,160));
+}catch(e){throw new Error(e.message)}})();
+</script></body>

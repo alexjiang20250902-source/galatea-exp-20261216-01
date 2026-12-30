@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>funding head</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md',{cache:'no-store'});
+  const t=await r.text();
+  const h=(t.match(/^#+ .*$/gm)||[]).join(' ; ');
+  throw new Error('F'+r.status+' len'+t.length+' H:'+h.slice(0,60));
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,95)); }
+})();
+</script></body></html>

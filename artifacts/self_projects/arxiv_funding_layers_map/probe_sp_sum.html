@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/supporters.md',{cache:'no-store'});
+ const t=await r.text();
+ throw new Error('SP'+r.status+' len'+t.length+' h2:'+((t.match(/^## .*/gm)||[]).join(' / ').slice(0,40)));
+}catch(e){throw new Error(e.message)}})();
+</script></body>

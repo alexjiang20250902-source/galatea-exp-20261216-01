@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>sitemap scan</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  let msg='';
+  const r=await fetch('https://info.arxiv.org/sitemap.xml',{cache:'no-store'});
+  const t=await r.text();
+  const urls=(t.match(/<loc>[^<]+<\/loc>/g)||[]).map(s=>s.replace(/<\/?loc>/g,''));
+  const kw=/fund|member|donor|sponsor|financial|support|budget|governance/i;
+  const hit=urls.filter(u=>kw.test(u));
+  msg='SM status='+r.status+' len='+t.length+' urls='+urls.length+' hit='+hit.length;
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,90)); }
+})();
+</script></body></html>

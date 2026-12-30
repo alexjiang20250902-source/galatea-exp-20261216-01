@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><body><script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md',{cache:'no-store'});
+ const t=await r.text();
+ const hs=(t.match(/^#+ .*$/gm)||[]).map(s=>s.replace(/^#+ /,'').slice(0,24)).join(' | ');
+ throw new Error('FH'+hs.length+'|'+hs.slice(0,80));
+}catch(e){throw new Error(e.message)}})();
+</script></body>

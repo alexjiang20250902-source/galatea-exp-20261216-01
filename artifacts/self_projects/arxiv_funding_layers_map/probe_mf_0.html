@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>mf 0</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/major_funders.md',{cache:'no-store'});
+  const t=await r.text();
+  const K=0;
+  throw new Error('MF'+r.status+' L'+t.length+' :: '+t.slice(K,K+80).replace(/\n/g,'\\n'));
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,98)); }
+})();
+</script></body></html>

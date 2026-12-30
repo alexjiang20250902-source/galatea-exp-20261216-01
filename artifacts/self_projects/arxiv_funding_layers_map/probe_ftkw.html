@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ftree kw</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://api.github.com/repos/arXiv/arxiv-docs/git/trees/develop?recursive=1',{cache:'no-store'});
+  const j=await r.json();
+  const p=(j.tree||[]).map(x=>x.path).filter(x=>/^source\/about\//.test(x)).map(x=>x.replace('source/about/','')).filter(x=>/fund|member|donor|sponsor|support|govern|budget|financ|fee|cost|money|tier|institution/i.test(x)).sort();
+  const s=p.join(' ')+' ##N='+p.length;
+  throw new Error('L'+s.length+'|'+s.slice(0,84));
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,95)); }
+})();
+</script></body></html>

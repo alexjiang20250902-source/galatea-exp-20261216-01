@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>gh tree about</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://api.github.com/repos/arXiv/arxiv-docs/git/trees/develop?recursive=1',{cache:'no-store'});
+  const j=await r.json();
+  const p=(j.tree||[]).map(x=>x.path).filter(x=>/about|fund|member|sponsor|donor|governance/i.test(x));
+  const msg='N'+(j.tree||[]).length+' F'+p.length+' ::: '+p.join('  ◆  ').slice(0,55);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,90)); }
+})();
+</script></body></html>

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>tree member files</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://api.github.com/repos/arXiv/arxiv-docs/git/trees/develop?recursive=1',{cache:'no-store'});
+  const j=await r.json();
+  const p=(j.tree||[]).map(x=>x.path).filter(x=>/member|funder|sponsor|donor|major/i.test(x));
+  const s=p.join(' ');
+  throw new Error('L'+s.length+'|'+s.slice(0,84));
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,95)); }
+})();
+</script></body></html>

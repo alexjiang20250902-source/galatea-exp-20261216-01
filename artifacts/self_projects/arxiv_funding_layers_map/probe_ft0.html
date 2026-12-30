@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ftree 0</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://api.github.com/repos/arXiv/arxiv-docs/git/trees/develop?recursive=1',{cache:'no-store'});
+  const j=await r.json();
+  const p=(j.tree||[]).map(x=>x.path).filter(x=>/^source\/about\//.test(x)).sort();
+  const s=p.join(' ').replace(/source\/about\//g,'');
+  const K=0;
+  throw new Error('L'+s.length+'|'+s.slice(K,K+84));
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,95)); }
+})();
+</script></body></html>

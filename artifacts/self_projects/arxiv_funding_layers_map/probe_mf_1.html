@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>mf slice</title></head>
+<body><div id="w" style="font:28px/1.4 system-ui;word-break:break-all">…</div>
+<script>
+(async()=>{
+ let msg='';
+ try{
+  const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/major_funders.md',{cache:'no-store'});
+  const t=await r.text();
+  msg='MF'+r.status+'LEN'+t.length+'::'+t.slice(0,60).replace(/[^ -~]/g,'?');
+ }catch(e){ msg='ERR '+e.name; }
+ document.getElementById('w').textContent = msg + ' ' + msg + ' ' + msg;
+ document.title = msg;
+ throw new Error(msg);
+})();
+</script></body></html>
