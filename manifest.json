@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086797,
-    "hash8": "61c36b",
-    "timestamp_utc": "2026-12-30T22:35:00.000Z",
-    "label": "NIST Beacon #2086797 · 61c36b",
-    "fetched_at": 1798670175.966754
+    "round": 2086798,
+    "hash8": "356880",
+    "timestamp_utc": "2026-12-30T22:36:00.000Z",
+    "label": "NIST Beacon #2086798 · 356880",
+    "fetched_at": 1798670232.752192
   },
   "web_stats": {
-    "total": 5593,
+    "total": 5594,
     "search_count": 43,
-    "fetch_count": 5550,
-    "unique_sources": 4799
+    "fetch_count": 5551,
+    "unique_sources": 4800
   },
   "artifacts_summary": {
-    "total_published": 339,
-    "unmodified_byte_exact": 235,
+    "total_published": 340,
+    "unmodified_byte_exact": 236,
     "redacted_sandbox_tokens": 104,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -782,6 +782,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T05:39:35+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_funding_layers_map/probe_omcap.html",
+      "bytes": 702,
+      "sha256": "665b2647171420f2fc7cc989842a02d53fbea8cbbc0a09e93bcb207c2b201808",
+      "sha256_short": "665b2647",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T06:36:47+08:00",
       "verification_tier": "L1"
     },
     {

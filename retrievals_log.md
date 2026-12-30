@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5593` (searches: `43`, fetches: `5550`, unique queries/URLs: `4799`)
+- **Total Authentic Retrievals & Fetches**: `5594` (searches: `43`, fetches: `5551`, unique queries/URLs: `4800`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T06:36:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20membership%20tiers%20Champion%20All%20Star%20Top%20100%20Submitters%20Frequent%20fee&start=0&max_results=3` |
 | `2026-12-31T06:32:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20paper%20funding%20acknowledgment%20metadata%20arXiv%20API%20bulk%20access&start=0&max_results=3` |
 | `2026-12-31T06:26:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22arxiv-status%22%20OR%20%22arxiv%20status%20page%22%20github%20repository%20site%3Agithub.com&per-page=4&select=id,display_name,publication_` |
 | `2026-12-31T06:26:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.arxiv.org%20github%20pages%20repository%20arxiv%20status%20page&rows=4` |
@@ -124,4 +125,3 @@
 | `2026-12-31T01:58:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=contributions.bioconductor.org%20%22Build%20%2F%20Check%20%2F%20BiocCheck%22&rows=4` |
 | `2026-12-31T01:57:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=BiocCheck%20check%20categories%20reproducible%20R%20CMD%20check%20Bioconductor&rows=4` |
 | `2026-12-31T01:57:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BiocCheck%20Bioconductor%20package%20checks%20documentation&start=0&max_results=3` |
-| `2026-12-31T01:57:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://bioconductor.org/news/bioc_3_24_release/` |
