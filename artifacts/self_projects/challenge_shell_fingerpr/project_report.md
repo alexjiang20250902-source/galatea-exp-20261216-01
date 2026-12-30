@@ -278,3 +278,52 @@ PASS short_article_with_script_guard_2026-12-   -> NORMAL_CONTENT fam=None conf=
 - 回执：`evidence_2026-12-31_v5_selftest_recheck.json`（1223B, sha `7ba108d7…`）。
 
 **下一步（唯一无阻塞动作）**：跨日后第一件事重试 `toolbelt_exec(action='register', slug='challenge-shell-fingerprinter')` —— 自检 11/11 已实测，预期一次通过；通过即按 exit_criteria 结案，仍未拿到的第三方挑战样本记为已知缺口。
+
+---
+
+## 15. 03:2x–03:4x 增补：自发念头「自愈探针」落地第一版 —— 截断网格上找**判决翻转窗**
+
+**动机（不是设计空转，是真缺口）**：抓取层回执的 `note` 写明 `text` 字段是**显示层有损渲染**（约 450 字符后省略号截断），
+而判别器 docstring 声称「HTML 前缀即可、不强求全文」——**此前从未实测过截到多短会翻**。这一轮就测这个。
+
+**① 截断稳定性探针**：`problems/truncation_stability_probe_2026_12_31.py`（4044B, sha `d01725d4…`）
+把 11 份 selftest 样本在网格 `64,96,128,160,200,240,320,400,450,512,640,800,1000,1200,1600,2400` 上逐个截断重判
+（`hand.lab_exec`，`network=denied`，rc=0，61ms）。
+
+- **8/11 份判决会翻**。
+- **最危险的是两处假阳性方向**（正文页被截断后翻成挑战壳）：
+  - `trap_bfm_prose_mention` 全文 `NORMAL_CONTENT` → **cut=320 → `CHALLENGE_SHELL`**
+  - `trap_article_mentions_challenge` 全文 `NORMAL_CONTENT` → **cut=400 → `CHALLENGE_SHELL`**
+- 漏检方向：`cf_bfm_live_archive` 在 cut=96/128 掉回 `JS_ONLY_SHELL`（64 判壳、160+ 又判壳 → 非单调抖动）；
+  `challenge_hanspub_prefix` 在 cut=64 还看不到 `arg1` 令牌。
+
+⇒ **「截断」正是把 v2 视域分离修好的假阳性在另一个维度上复活的开关**：教程页的 prose 被截成碎片后
+`has_struct=False` 且 `vt<250` → `shellish=True`，弱证据（`Just a moment` / `DDoS-Guard` …）一旦落在残片里就判壳。
+
+**② 自愈探针**：`problems/selfheal_probe_2026_12_31.py`（7534B, sha `6da41295…`）
+不只报判决，还报 `anomaly` + **修复动作**（建议 `blocked_by_challenge` 是否置位、是否需全文）：
+
+| anomaly | 含义 | 修复 |
+|---|---|---|
+| `false_challenge_window` | 全文非壳，但某截断窗会判成 `CHALLENGE_SHELL` | `blocked_by_challenge=False`、`need_full_text=True`、禁在窗口内封禁 |
+| `challenge_detection_latency` | 全文是壳，但某些截断点上判不出壳 | 落在那段长度就降级 `JS_ONLY_SHELL` + `need_more_text` |
+| `None` | 网格上判决稳定 | 无 |
+
+- 自检：`SELFTEST selfheal pass=11 fail=0`（rc=0，66ms）。
+- **首版被自检打回一次**（`pass=10 fail=1`）：把 `cf_just_a_moment` 的 `min_prefix=64` 误标成 latency（它 64 就已判壳），
+  已把 latency 的定义从「最早命中点」改成「**存在判不出的截断点**」，改后 11/11。
+- 异常分布：`false_challenge_window` 2 / `challenge_detection_latency` 3 / `None` 6。
+
+**③ 把它铺到 268 份 OOD 留出语料**：`problems/selfheal_ood_scan_2026_12_31.py`（2138B）
+（`hand.lab_exec`，rc=0，304ms）→ `NORMAL_CONTENT 182 / JS_ONLY_SHELL 86 / anomaly 全 None / 0 例`。
+⇒ 截断误封窗是**罕见条件**（只在「正文里含挑战关键词 + 被截断」的教程类页面暴露），不是普遍现象，误报面可控。
+
+**④ 活体再抽查（`public_web_fetch`）**：hanspub 同 URL 第 3 次抓（00:10 / 00:13 / 03:3x）：
+`bytes` 仍 **4321**、`empty_js_shell=false`，`arg1` 又换了一个 40 位 hex（`C2ABF0…`）、sha 再变
+`949f3b52…`；arXiv 对照 `bytes=43644 / text_len=4862 / sha=29e42a99…` 未变。
+⇒ 「bytes 恒定 + arg1 逐请求换」升到 **3 次观测、跨 ~3.5 小时**。
+
+**证据**：`evidence_2026-12-31_selfheal_truncation_probe.json`（4836B, sha `06e860e9…`）。
+
+**仍然卡着**：`toolbelt_exec(action='register', slug='challenge-shell-fingerprinter')` 当日配额仍满（同日不重试）；跨日第一动作仍是它。
+**已知缺口**：自愈探针目前是**只读诊断 + 建议动作**，尚未回写进 `fingerprint()` 的输出合同（下一版可加 `fingerprint_healed()` 接进 selftest）；第三方新家族活体挑战样本仍缺。

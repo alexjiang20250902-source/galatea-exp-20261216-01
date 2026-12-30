@@ -1,0 +1,57 @@
+{
+  "evidence_id": "evidence_2026-12-31_selfheal_truncation_probe",
+  "created_at": "2026-12-31T03:4x+08:00",
+  "project": "[project-id]",
+  "phase": "phase_2_fingerprinter_v2_live_sample",
+  "what": "自发念头「自愈探针」落地第一版：把判别器在截断网格上跑，找判决翻转窗口，并给出修复动作（blocked_by_challenge 是否该置位 / 是否需全文）。",
+  "tool_under_test": {
+    "path": "tools/challenge_shell_fingerprint_2026-12-31.py",
+    "version": "v5",
+    "bytes": 15824,
+    "sha256": "c317e444025074c881ff751f1bc706fa8d2b76b9f66f068bef92cf945fb2a011"
+  },
+  "new_files": [
+    {"path": "problems/truncation_stability_probe_2026_12_31.py", "bytes": 4044, "sha256": "d01725d41561705af0ad2586fbddf6d854ccbeb793be7d0f911c79fa010bcf0d"},
+    {"path": "problems/selfheal_probe_2026_12_31.py", "bytes": 7534, "sha256": "6da41295a4e3d8cabc8daa313a2e65fc4e0d7323f19c45a4149cd1c3dbffc702"},
+    {"path": "problems/selfheal_ood_scan_2026_12_31.py", "bytes": 2138, "sha256": "791dbe50a4e6e9e28baefc64e4e2609954c1af8e6493bd4e79610ff8374c6052"}
+  ],
+  "premise_found": "抓取层 text 字段是显示层有损渲染（约 450 字符后省略号截断，见 evidence_2026-12-31_hanspub_challenge_receipt.json 的 note）；判别器 docstring 声称「HTML 前缀即可、不强求全文」，此前无任何实测支持或反驳。",
+  "truncation_probe_result": {
+    "runner": "hand.lab_exec run python3 ../problems/truncation_stability_probe_2026_12_31.py (network=denied, rc=0, 61ms)",
+    "grid": [64, 96, 128, 160, 200, 240, 320, 400, 450, 512, 640, 800, 1000, 1200, 1600, 2400],
+    "n_samples": 11,
+    "samples_with_flips": 8,
+    "false_positive_direction_flips": [
+      {"sample": "trap_bfm_prose_mention_2026-12-31.html", "full": "NORMAL_CONTENT", "cut": 320, "truncated_verdict": "CHALLENGE_SHELL"},
+      {"sample": "trap_article_mentions_challenge_2026-12-31.html", "full": "NORMAL_CONTENT", "cut": 400, "truncated_verdict": "CHALLENGE_SHELL"}
+    ],
+    "note": "两份『讲 CAPTCHA 的教程』陷阱页在 cut=320/400 处被截断后翻成 CHALLENGE_SHELL —— 即『截断本身能把正文页变成假封禁』；这是 v2 视域分离修好的假阳性在截断维度上复活。"
+  },
+  "selfheal_probe_result": {
+    "runner": "hand.lab_exec run python3 ../problems/selfheal_probe_2026_12_31.py --selftest (network=denied, rc=0, 66ms)",
+    "selftest": "SELFTEST selfheal pass=11 fail=0",
+    "first_run": "SELFTEST selfheal pass=10 fail=1（首版把 cf_just_a_moment 的 min_prefix=64 误记为 latency；已改为『只有截断点上判不出壳才叫 latency』后 11/11）",
+    "anomaly_counts": {"false_challenge_window": 2, "challenge_detection_latency": 3, "none": 6},
+    "false_challenge_window_samples": ["trap_bfm_prose_mention", "trap_article_mentions_challenge"],
+    "challenge_detection_latency_samples": ["cf_bfm_live_archive (cut 96/128 掉回 JS_ONLY_SHELL)", "challenge_hanspub_prefix (cut 64 未现 arg1 令牌)", "cf_just_a_moment_synthetic"]
+  },
+  "ood_scan_result": {
+    "runner": "hand.lab_exec run python3 ../problems/selfheal_ood_scan_2026_12_31.py (network=denied, rc=0, 304ms)",
+    "n_files": 268,
+    "verdicts": {"NORMAL_CONTENT": 182, "JS_ONLY_SHELL": 86},
+    "anomalies": {"None": 268},
+    "false_challenge_window": 0,
+    "note": "268 份（比 v5 的 252 份多出当日新落盘的 16 份）留出语料上无任何截断异常——说明截断误封窗口只在『正文里提到挑战关键词』的教程类页面上暴露，不是普遍现象。"
+  },
+  "live_recheck": {
+    "channel": "public_web_fetch",
+    "hanspub": {"url": "https://www.hanspub.org/journal/paperinformation?paperid=23580", "bytes": 4321, "text_len": 4321, "empty_js_shell": false, "sha256": "949f3b524ff02023dccfa75499eaa64e40ba3152cd8281d51b4a7bda49e4dd06", "arg1_prefix_hex": "C2ABF0186BCA1B5CC82418B5A32E349F4CB72BCE"},
+    "arxiv_control": {"url": "https://arxiv.org/abs/1706.03762", "bytes": 43644, "text_len": 4862, "sha256": "29e42a996471db9c019f1122825cdac0e6d64c96767d9ee5c0b8891de6204bee"},
+    "note": "同一 hanspub URL 第 3 次抓取（00:10 / 00:13 / 03:3x）：bytes 仍 4321，arg1 40 位 hex 又换了一个（C2ABF0…），sha 再变 → 『bytes 恒定 + arg1 逐请求换』从 2 次观测升到 3 次，跨 ~3.5 小时仍成立。"
+  },
+  "open_gaps": [
+    "自愈探针只是『只读诊断 + 建议动作』，未回写进判别器（不回改 fingerprint() 的输出合同）——下一版可加 fingerprint_healed() 并接进 selftest。",
+    "hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter') 仍被 forge_daily_cap_reached 挡（同日），跨日后第一动作仍是重试注册。",
+    "第三方活体新家族挑战 HTML 样本仍缺（今日 web_fetch 多次 403/限流）。"
+  ]
+}
