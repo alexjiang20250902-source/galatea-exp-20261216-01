@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>stats capture cfg</title></head>
+<body><div id="w">…</div>
+<script>
+window.__cap=null;
+function __stub(sel){
+  var o={
+    DataTable:function(cfg){ window.__cap=cfg; return { }; },
+    dataTable:function(cfg){ window.__cap=cfg; return { }; },
+    html:function(){return o;}, text:function(){return o;}, append:function(){return o;}, on:function(){return o;}
+  };
+  return o;
+}
+window.$=__stub; window.jQuery=__stub;
+(async()=>{
+ try{
+  await new Promise((res,rej)=>{ const s=document.createElement('script'); s.src='https://storage.googleapis.com/info-arxiv-org-stats/2020_downloads_by_institution.js'; s.onload=res; s.onerror=()=>rej(new Error('script_load_err')); document.head.appendChild(s); setTimeout(()=>rej(new Error('timeout')),8000); });
+  const c=window.__cap;
+  if(!c) throw new Error('nocap');
+  const keys=Object.keys(c).join(',').slice(0,40);
+  const d=c.data||c.ajax||null;
+  const msg='K['+keys+'] D'+ (d? (Array.isArray(d)? d.length : JSON.stringify(d).length) : -1) +' :: '+JSON.stringify(d).slice(0,30);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,110)); }
+})();
+</script></body></html>

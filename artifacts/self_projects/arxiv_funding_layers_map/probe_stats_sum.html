@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>stats summary</title></head>
+<body><div id="w">…</div><div id="domain-filter"></div><div id="downloads"></div>
+<script>
+window.__cap=null;
+var __magic;
+(function(){ function mk(){ var f=function(){ return __magic; }; return new Proxy(f,{ get:function(t,p){ if(p==='then') return undefined; if(p===Symbol.toPrimitive) return function(){return '';}; return __magic; }, apply:function(){ return __magic; } }); } __magic=mk(); })();
+function __mk(sel){ var o={sel:sel}; function jq(){return o;} var h={get:function(t,p){ if(p==='ready') return function(fn){ try{fn();}catch(e){} return o; }; if(p==='DataTable'||p==='dataTable') return function(cfg){ window.__cap=cfg; return __magic; }; if(p==='length') return 0; if(p==='then') return undefined; if(p===Symbol.toPrimitive) return function(){return '';}; return jq; }}; return new Proxy(o,h); }
+window.$=window.jQuery=function(sel){ return __mk(sel); }; window.$.fn={};
+(async()=>{
+ try{
+  await new Promise((res,rej)=>{ const s=document.createElement('script'); s.src='https://storage.googleapis.com/info-arxiv-org-stats/2020_downloads_by_institution.js'; s.onload=res; s.onerror=()=>rej(new Error('script_load_err')); document.head.appendChild(s); setTimeout(()=>rej(new Error('timeout')),8000); });
+  await new Promise(r=>setTimeout(r,300));
+  const c=window.__cap; const d=c.data;
+  const n=d.length;
+  const last=d[n-1];
+  const r1=JSON.stringify(d[0]); const r2=JSON.stringify(d[1]);
+  const msg='R'+n+' LAST '+JSON.stringify(last).slice(0,40)+' R1 '+r1.slice(0,30);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,110)); }
+})();
+</script></body></html>

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>dataSet inspect</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  await new Promise((res,rej)=>{ const s=document.createElement('script'); s.src='https://storage.googleapis.com/info-arxiv-org-stats/institution_submissions_2025_top.js'; s.onload=res; s.onerror=()=>rej(new Error('script_load_err')); document.head.appendChild(s); setTimeout(()=>rej(new Error('timeout')),8000); });
+  const d=window.dataSet;
+  const t=typeof d;
+  const n=Array.isArray(d)? d.length : (d && typeof d==='object'? Object.keys(d).length : -1);
+  let first='', last='';
+  if(Array.isArray(d)){ first=JSON.stringify(d[0]).slice(0,34); last=JSON.stringify(d[d.length-1]).slice(0,30); }
+  const msg='T'+t+' N'+n+' F '+first+' L '+last;
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,110)); }
+})();
+</script></body></html>

@@ -2,34 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5600,
+    "total": 5603,
     "search_count": 43,
-    "fetch_count": 5557,
-    "unique_sources": 4806
+    "fetch_count": 5560,
+    "unique_sources": 4809
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T10:31:47Z",
-      "at_utc8": "2026-12-30T18:31:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20markdown%20alert%20class%20markdown-alert-note%20markdown-alert-tip%20documentation&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T10:34:57Z",
-      "at_utc8": "2026-12-30T18:34:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20class%20attribute%20token%20rendering%20mr-2%20js-details&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T10:44:11Z",
-      "at_utc8": "2026-12-30T18:44:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20custom%20class%20attribute%20support&rows=3"
-    },
     {
       "at_utc": "2026-12-30T11:11:40Z",
       "at_utc8": "2026-12-30T19:11:40+08:00",
@@ -1758,6 +1737,27 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.openalex.org/works?search=info.arxiv.org%20annual%20report&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2026-12-30T23:18:11Z",
+      "at_utc8": "2026-12-31T07:18:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=arXiv%20funding%20tiers%20institutions%20arXiv.org%20funding%20page%20Simons%20Sloan%20NSF&per-page=4&select=id,display_name,publication_year,"
+    },
+    {
+      "at_utc": "2026-12-30T23:22:31Z",
+      "at_utc8": "2026-12-31T07:22:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=single%20observation%20cannot%20establish%20reachability%20falsification%20checklist%20cross-line%20resonance&per-page=4&select=id,display_nam"
+    },
+    {
+      "at_utc": "2026-12-30T23:24:10Z",
+      "at_utc8": "2026-12-31T07:24:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=arXiv%20annual%20report%20top%20100%20institutional%20submitters%20ranking%20institutions%20membership%20tier&per-page=4&select=id,display_nam"
     }
   ]
 }

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>sub urls</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/reports/2025_institution_submissions.md';
+  const r=await fetch(u,{cache:'no-store'});
+  const t=await r.text();
+  const urls=(t.match(/https?:\/\/[^\s"'<>)]+/g)||[]).filter(x=>!/jquery|datatables/i.test(x));
+  const s=urls.join(' ');
+  const tit=(t.match(/^#\s.*$/m)||[''])[0].slice(0,40);
+  const msg='S'+r.status+' N'+t.length+' T['+tit+'] U'+s.length+' :: '+s.slice(0,40);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,110)); }
+})();
+</script></body></html>

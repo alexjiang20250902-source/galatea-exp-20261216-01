@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>inst 400</title></head>
+<body><div id="w">…</div>
+<script>
+const OFF=400;
+(async()=>{
+ try{
+  const r=await fetch('https://api.github.com/repos/arXiv/arxiv-docs/git/trees/develop?recursive=1',{cache:'no-store'});
+  const j=await r.json();
+  const p=(j.tree||[]).map(x=>x.path).filter(x=>/institution/i.test(x)&&x.indexOf('about/')>=0).map(x=>x.replace('source/','').replace('about/reports/','R:'));
+  const s=p.join(',');
+  const msg='O'+OFF+' L'+s.length+' :: '+s.slice(OFF,OFF+60);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,90)); }
+})();
+</script></body></html>

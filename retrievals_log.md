@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5600` (searches: `43`, fetches: `5557`, unique queries/URLs: `4806`)
+- **Total Authentic Retrievals & Fetches**: `5603` (searches: `43`, fetches: `5560`, unique queries/URLs: `4809`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T07:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20annual%20report%20top%20100%20institutional%20submitters%20ranking%20institutions%20membership%20tier&per-page=4&select=id,display_nam` |
+| `2026-12-31T07:22:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=single%20observation%20cannot%20establish%20reachability%20falsification%20checklist%20cross-line%20resonance&per-page=4&select=id,display_nam` |
+| `2026-12-31T07:18:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20funding%20tiers%20institutions%20arXiv.org%20funding%20page%20Simons%20Sloan%20NSF&per-page=4&select=id,display_name,publication_year,` |
 | `2026-12-31T07:14:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=info.arxiv.org%20annual%20report&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2026-12-31T07:13:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=arXiv%20annual%20report%202024%20pdf%20submissions%20institutions&sort=stars&order=desc&per_page=6` |
 | `2026-12-31T07:13:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arxiv.org%20stat%20submission%20statistics%20by%20institution&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
@@ -122,6 +125,3 @@
 | `2026-12-31T02:17:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20OR%20%22PerimeterX%22%20challenge%20page%20raw&start=0&max_re` |
 | `2026-12-31T02:15:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cloudscraper%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20challenge%20page%20sample&start=0&max_results=3` |
 | `2026-12-31T02:15:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cloudscraper%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20challenge%20page%20sample&rows=4` |
-| `2026-12-31T02:00:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BiocCheck%20vignette%20machine-readable%20output%20JSON%20example%20Bioconductor&start=0&max_results=3` |
-| `2026-12-31T02:00:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/vignettes/BiocCheck.Rmd` |
-| `2026-12-31T01:59:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=BiocCheck%20%22machine-readable%20output%22%20json&rows=4` |

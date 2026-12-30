@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>dl strip</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/reports/2020_institution_downloads.md';
+  const r=await fetch(u,{cache:'no-store'});
+  const t=await r.text();
+  const body=t.replace(/<script[\s\S]*?<\/script>/g,' ').replace(/\s+/g,' ').trim();
+  const msg='BODY N'+body.length+' :: '+body.slice(0,70);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,110)); }
+})();
+</script></body></html>

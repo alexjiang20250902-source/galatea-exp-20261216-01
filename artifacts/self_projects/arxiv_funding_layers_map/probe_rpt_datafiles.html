@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>reports datafiles</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const r=await fetch('https://api.github.com/repos/arXiv/arxiv-docs/git/trees/develop?recursive=1',{cache:'no-store'});
+  const j=await r.json();
+  const p=(j.tree||[]).map(x=>x.path).filter(x=>/about\/reports\//i.test(x) && /\.(csv|json|tsv|txt|js)$/i.test(x));
+  const s=p.map(x=>x.replace('source/about/reports/','')).join(',');
+  const msg='D'+p.length+' L'+s.length+' :: '+s.slice(0,60);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,110)); }
+})();
+</script></body></html>

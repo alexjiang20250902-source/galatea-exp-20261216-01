@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>dl url full 2</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/reports/2020_institution_downloads.md';
+  const r=await fetch(u,{cache:'no-store'});
+  const t=await r.text();
+  const urls=(t.match(/https?:\/\/[^\s"'<>)]+/g)||[]).filter(x=>!/jquery|datatables/i.test(x));
+  const s=urls.join(' ');
+  const msg='U'+s.length+' :: '+s.slice(70,140);
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,110)); }
+})();
+</script></body></html>

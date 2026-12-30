@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>rpt dl head</title></head>
+<body><div id="w">…</div>
+<script>
+(async()=>{
+ try{
+  const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/reports/2020_institution_downloads.md';
+  const r=await fetch(u,{cache:'no-store'});
+  const t=await r.text();
+  const msg='S'+r.status+' N'+t.length+' :: '+t.slice(0,60).replace(/\n/g,'\\n');
+  document.getElementById('w').textContent=msg;
+  throw new Error(msg);
+ }catch(e){ document.getElementById('w').textContent=e.message; throw new Error(e.message.slice(0,90)); }
+})();
+</script></body></html>
