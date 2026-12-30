@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm verdict A</title>
+<style>html,body{margin:0}#out{font:44px/1.4 monospace;font-weight:bold;color:#000;padding:8px;white-space:pre-wrap}</style></head>
+<body><div id="out">loading</div>
+<script>
+var CASES = [
+ ["C1 alert", "> [!NOTE]\n> Useful info\n", "markdown-alert"],
+ ["C2 foot", "Here[^1]\n\n[^1]: note text\n", "footnote"],
+ ["C3 math", "$$\na^2\n$$\n", "math"],
+ ["C4 table", "| a | b |\n|---|---|\n| 1 | 2 |\n", "<table"],
+ ["C5 task", "- [ ] todo\n- [x] done\n", "task-list-item"]
+];
+var lines = [];
+for (var i=0;i<CASES.length;i++){
+  try{
+    var x = new XMLHttpRequest();
+    x.open("POST","https://api.github.com/markdown",false);
+    x.setRequestHeader("Content-Type","application/json");
+    x.setRequestHeader("Accept","application/vnd.github+json");
+    x.send(JSON.stringify({text:CASES[i][1], mode:"gfm", context:"github/docs"}));
+    var hit = x.responseText.indexOf(CASES[i][2]) >= 0;
+    lines.push(CASES[i][0] + " = " + (hit ? "YES" : "NO") + " (status " + x.status + ")");
+  }catch(e){ lines.push(CASES[i][0] + " ERR " + e.name); }
+}
+document.getElementById("out").textContent = lines.join("\n");
+</script></body></html>
