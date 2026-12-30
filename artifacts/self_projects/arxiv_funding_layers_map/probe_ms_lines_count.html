@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>MS-LINES</title>
+<style>html,body{max-width:600px;margin:0;overflow-x:hidden}</style></head>
+<body><pre id="w">x</pre>
+<script>
+(async()=>{try{
+ const r=await fetch('https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md',{cache:'no-store'});
+ const t=await r.text(); const L=t.split(/\r?\n/);
+ const all=[]; for(const ln of L){const s=ln.trim(); if(!s) continue; if(s.startsWith('|')) continue; all.push(s);}
+ const j=all.join(' \u00b6 ');
+ throw new Error('MSL n='+all.length+' len='+j.length);
+}catch(e){throw new Error(e.message)}})();
+</script></body></html>
