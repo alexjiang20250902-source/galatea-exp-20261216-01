@@ -1,10 +1,37 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5236` (searches: `43`, fetches: `5193`, unique queries/URLs: `4501`)
+- **Total Authentic Retrievals & Fetches**: `5273` (searches: `43`, fetches: `5230`, unique queries/URLs: `4528`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T17:50:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://rundel.github.io/md4r/reference/flags.html` |
+| `2026-12-30T17:50:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/rundel/md4r/main/R/flags.R` |
+| `2026-12-30T17:49:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=md4r%20rust%20markdown%20flag%20registry&sort=stars&order=desc&per_page=6` |
+| `2026-12-30T17:49:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=md4r%20rust%20markdown%20flag%20registry&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2026-12-30T17:49:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:md4r%20R%20package%20md4c%20github%20source%20MD_FLAG&start=0&max_results=3` |
+| `2026-12-30T17:49:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4r%20markdown%20flags%20extension%20options&rows=4` |
+| `2026-12-30T17:48:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github.blog%20changelog%20issue%20statuses%20%22in%20progress%22%20%22in%20review%22%20backlog%20preview&rows=4` |
+| `2026-12-30T17:46:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/article/body?pathname=/en/search-github/searching-on-github/searching-issues-and-pull-requests` |
+| `2026-12-30T17:46:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20changelog%20issue%20statuses%20public%20preview%20backlog%20todo%20in%20progress%20in%20review%20search&rows=4` |
+| `2026-12-30T17:45:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20issue%20statuses%20%22Active%22%20filter%20search%20status%3Atodo%20%22in%20progress%22%20%22in%20review%22&start=0&max` |
+| `2026-12-30T17:43:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=cmarkgfm%20CMARK_VERSION%20%220.29.0.gfm.2%22%20github%20theacodes&sort=stars&order=desc&per_page=4` |
+| `2026-12-30T17:43:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=cmarkgfm%20CMARK_VERSION%20%220.29.0.gfm.2%22%20github%20theacodes&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_in` |
+| `2026-12-30T17:43:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20issues%20search%20%22no%20issues%20match%22%20state%3Aopen%20filter&start=0&max_results=3` |
+| `2026-12-30T17:42:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/theacodes/cmarkgfm` |
+| `2026-12-30T17:42:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmarkgfm%20CMARK_VERSION%200.29.0.gfm.2%200.29.0.gfm.13%20issue%20github&rows=4` |
+| `2026-12-30T17:40:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issue%20statuses%20public%20preview%20%22Active%22%20filter%20status%3Atodo%20status%3Ain%20review&rows=4` |
+| `2026-12-30T17:32:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20search%20qualifiers%20label%20comma%20AND%20OR%20grouping%20parentheses&start=0&max_results=3` |
+| `2026-12-30T17:30:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/theacodes/cmarkgfm` |
+| `2026-12-30T17:27:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Large_language_model` |
+| `2026-12-30T17:25:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Markdown` |
+| `2026-12-30T17:24:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/CommonMark` |
+| `2026-12-30T17:23:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/Markdown` |
+| `2026-12-30T17:10:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://pypi.org/pypi/cmarkgfm/2025.10.22/json` |
+| `2026-12-30T17:09:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:theacodes%20cmarkgfm%20CMARK_VERSION%20stale%20version%20string%20gfm&start=0&max_results=3` |
+| `2026-12-30T17:08:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://pypi.org/pypi/cmarkgfm/json` |
+| `2026-12-30T17:08:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cmarkgfm%202025.10.22%20release%20gfm.13&start=0&max_results=3` |
+| `2026-12-30T17:08:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmarkgfm%20CMARK_VERSION%20%220.29.0.gfm.2%22%20cmark.py&rows=4` |
 | `2026-12-30T17:03:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20host%20cooldown%20rate%20limit%20retry%20backoff&rows=3` |
 | `2026-12-30T17:02:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/docs/main/content/search-github/searching-on-github/searching-issues-and-pull-requests.md` |
 | `2026-12-30T17:02:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search%20by%20issue%20status%22&version=free-pro-team@latest&locale=en` |
@@ -98,30 +125,3 @@
 | `2026-12-30T14:58:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20Issues%20filter%20search%20syntax%20Wikipedia&start=0&max_results=3` |
 | `2026-12-30T14:57:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/github/docs/contents/content/issues/tracking-your-work-with-issues/using-issues?ref=main` |
 | `2026-12-30T14:57:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:docs.github.com%20issues%20filtering%20searching%20%22preset%20filters%22&start=0&max_results=3` |
-| `2026-12-30T14:56:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20docs%20filtering%20and%20searching%20issues%20%22Active%22%20preset&start=0&max_results=3` |
-| `2026-12-30T14:56:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issues%20%22Active%22%20filter%20preset%20is%3Aopen%20query%20expansion&rows=4` |
-| `2026-12-30T14:50:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo:github/cmark-gfm+tasklist+blockquote&per_page=10` |
-| `2026-12-30T14:49:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/github/cmark-gfm/contents/extensions/tasklist.c?ref=0.29.0.gfm.2` |
-| `2026-12-30T14:48:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22cmark-gfm%22%20tasklist%20nested%20list%20first%20item%20checkbox%20not%20rendered%20issue&start=0&max_results=3` |
-| `2026-12-30T14:48:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Task%20list%20items%20%28extension%29%22%20GFM%20spec%20example%20blockquote%20checkbox&rows=4` |
-| `2026-12-30T14:47:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/github/cmark-gfm/0.29.0.gfm.2/extensions/tasklist.c` |
-| `2026-12-30T14:43:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cmark-gfm%20tasklist%20checkbox%20blockquote%20not%20rendered&start=0&max_results=3` |
-| `2026-12-30T14:43:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=cmark-gfm%20tasklist%20checkbox%20blockquote%20not%20rendered&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
-| `2026-12-30T14:43:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20extension%20blockquote%20checkbox%20not%20rendered%20issue&rows=4` |
-| `2026-12-30T14:33:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20210814160601%2Fhttps%3A%2F%2Fwww.hhmi.org%2Fabout%2Fpolicies%2Fopen-access-policy-faqs&meta=false&data.text.se` |
-| `2026-12-30T14:33:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?format=rss&count=1&q=%22HHMI%22+%22accepted+for+publication%22+%22January+1%2C+2022%22` |
-| `2026-12-30T14:31:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Fweb.archive.org%2Fweb%2F20210814160601%2Fhttps%3A%2F%2Fwww.hhmi.org%2Fabout%2Fpolicies%2Fopen-access-policy-faqs&text=true&meta=false` |
-| `2026-12-30T14:31:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pmc&term=%22accepted+for+publication+on+or+after+January+1%2C+2022%22&retmode=json&retmax=10` |
-| `2026-12-30T14:31:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?format=rss&q=%22Open+Access+to+Publications+Policy%22+%22accepted+for+publication%22+HHMI` |
-| `2026-12-30T14:29:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20open%20access%20policy%20FAQ%20%22applies%20to%22%20articles%20%22on%20or%20after%20January%201%2C%202022%22%20accepted&rows=4` |
-| `2026-12-30T14:28:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22accepted%22%20AND%20%22January%20%201%2C%202022%22&format=json&pageSize=5&resultType=lite` |
-| `2026-12-30T14:28:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?format=rss&q=%22HHMI%22+%22accepted+for+publication+on+or+after+January+1%2C+2022%22` |
-| `2026-12-30T14:26:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20210814160601id_/https://www.hhmi.org/about/policies/open-access-policy-faqs` |
-| `2026-12-30T14:25:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/open-access-policy-faqs&fl=timestamp,statuscode&limit=20` |
-| `2026-12-30T14:25:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22Open%20Access%20to%20Publications%20Policy%22%20AND%20%22January%201%2C%202022%22&format=json&pageSize=10&resultTyp` |
-| `2026-12-30T14:24:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&fl=timestamp,statuscode&limit=20` |
-| `2026-12-30T14:23:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22accepted%20for%20publication%20on%20or%20after%20January%201%2C%202022%22%20AND%20HHMI&format=json&pageSize=10&resu` |
-| `2026-12-30T14:22:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%27s%20Open%20Access%20to%20Publications%20Policy%22&format=json&pageSize=10&resultType=lite` |
-| `2026-12-30T14:22:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22HHMI%22%20open%20access%20policy%20%22effective%20January%201%2C%202022%22%20articles%20%22accepted%20for%20publication%22&per-page=4&selec` |
-| `2026-12-30T14:22:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20Open%20Access%20to%20Publications%20Policy%20FAQ%20%22accepted%20for%20publication%22%20January%201%202022%20applies&rows=4` |
-| `2026-12-30T14:21:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20230530141513id_/https://www.hhmi.org/about/policies/scientific-publishing` |

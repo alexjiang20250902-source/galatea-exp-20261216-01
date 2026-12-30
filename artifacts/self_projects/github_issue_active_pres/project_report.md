@@ -54,8 +54,11 @@ Backlog 属 backlog 类），并声明 *Issue statuses are in public preview and
 
 ## 3. 稳定性（本轮已做 / 未做）
 
-已做：同日内多次探测，Active 计数无漂移（cli/cli 6、next.js 8 稳定）；OR 查询两种写法（带括号 / 不带括号）返回同 8 条同一列表。
+已做：同日内多次探测，Active 计数无漂移（cli/cli 6、next.js 8 稳定；17:45 第 4 次复核仍 6 / 8 / terminal 6）；OR 查询两种写法（带括号 / 不带括号）返回同 8 条同一列表。
 未做：**跨日复测**（Q4）—— 留作下次窗口第一件事（同查询串 + 同仓库，比对计数与列表）。
+17:45 复核另记：eye.interactive_probe 在同窗口后段出现 `ok:true 但 text 空`（疑似抓取配额），
+且对 raw .md 返回 non_html_content_type → 改走 public_web_fetch 可用（docs 文章 API 68992B）。
+githu b.blog/changelog/label/issues/ → 404，勿再用；public_web_search 对 GitHub 词只回 arXiv/Crossref 噪音，勿用于 changelog 检索。
 
 ## 4. 文档缺口（诚实）
 `filtering-and-searching-issues-and-pull-requests` 正文（经 docs 文章 API 与 jsdelivr raw 两种渠道取到，17704B）
