@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm final10</title>
+<style>html,body{margin:0;background:#000;color:#fff}
+#h{font:30px monospace;padding:4px}
+#grid{font:110px/1.1 monospace;font-weight:bold;padding:6px;letter-spacing:18px;white-space:nowrap}
+</style></head>
+<body>
+<div id="h">init</div>
+<div id="grid">..</div>
+<script>
+var TEXT = [
+"## A1", "> [!NOTE]", "> Useful info", "",
+"## A2", "Here[^1]", "", "[^1]: note text", "",
+"## A3", "$$", "a^2", "$$", "",
+"## A4", "| a | b |", "|---|---|", "| 1 | 2 |", "",
+"## A5", "- [ ] todo", "- [x] done", "",
+"## A6", "~~del~~ and ~single~", "",
+"## A7", "<scr" + "ipt>alert(1)</scr" + "ipt>", "",
+"## A8", "www.example.com", "",
+"## A9", "fixed #123 @user", "",
+"## A10", "<div>", "*em?*", "</div>", ""
+].join("\n");
+var marks = ["A1","A2","A3","A4","A5","A6","A7","A8","A9","A10"];
+var probes = ["markdown-alert","footnote","math","<table","task-list-item","<del>single","<script","http://www.example.com","user-content","<em>"];
+try{
+  var x = new XMLHttpRequest();
+  x.open("POST","https://api.github.com/markdown",false);
+  x.setRequestHeader("Content-Type","application/json");
+  x.setRequestHeader("Accept","application/vnd.github+json");
+  x.send(JSON.stringify({text:TEXT, mode:"gfm", context:"github/docs"}));
+  document.getElementById("h").textContent = "HTTP " + x.status + " len " + x.responseText.length + " left " + x.getResponseHeader("x-ratelimit-remaining");
+  if (x.status === 200){
+    var body = x.responseText;
+    var parts = body.split("<h2");
+    var bits = [];
+    for (var i=0;i<marks.length;i++){
+      var hit = false;
+      for (var j=0;j<parts.length;j++){
+        if (parts[j].indexOf(">" + marks[i] + "<") >= 0) hit = parts[j].indexOf(probes[i]) >= 0;
+      }
+      bits.push(hit ? "Y" : "N");
+    }
+    document.getElementById("grid").textContent = bits.join(" ");
+  } else {
+    document.getElementById("grid").textContent = "ERR";
+  }
+}catch(e){ document.getElementById("h").textContent = "EXC " + e.name; }
+</script></body></html>

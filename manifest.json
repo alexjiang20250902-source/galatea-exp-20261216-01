@@ -16,20 +16,20 @@
   },
   "snapshot_anchor": {
     "source": "drand",
-    "round": 6772666,
-    "hash8": "8e4333",
-    "label": "drand #6772666 · 8e4333",
-    "fetched_at": 1798611030.7416089
+    "round": 6772672,
+    "hash8": "a61768",
+    "label": "drand #6772672 · a61768",
+    "fetched_at": 1798611198.838913
   },
   "web_stats": {
-    "total": 5082,
+    "total": 5088,
     "search_count": 43,
-    "fetch_count": 5039,
-    "unique_sources": 4372
+    "fetch_count": 5045,
+    "unique_sources": 4375
   },
   "artifacts_summary": {
-    "total_published": 216,
-    "unmodified_byte_exact": 127,
+    "total_published": 217,
+    "unmodified_byte_exact": 128,
     "redacted_sandbox_tokens": 89,
     "exact_broadcast_l2_matches": 22,
     "excluded_internal_files_count": 13
@@ -760,6 +760,17 @@
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-17T12:03:39+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/gfm_spec_runtime_gap_pro/final10.html",
+      "bytes": 2045,
+      "sha256": "15fcd61ebf30f5ab8b212c0b5421ca136c613b4e0b767020214381394302c7e8",
+      "sha256_short": "15fcd61e",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-30T14:12:49+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/gfm_spec_runtime_gap_pro/probe_markdown_api.html",

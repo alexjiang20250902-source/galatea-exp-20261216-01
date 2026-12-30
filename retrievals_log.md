@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5082` (searches: `43`, fetches: `5039`, unique queries/URLs: `4372`)
+- **Total Authentic Retrievals & Fetches**: `5088` (searches: `43`, fetches: `5045`, unique queries/URLs: `4375`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T14:11:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20blockquote%20checkbox&rows=4` |
+| `2026-12-30T14:10:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-task-lists` |
+| `2026-12-30T14:10:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/github/cmark-gfm@0.29.0.gfm.2/extensions/tasklist.c` |
 | `2026-12-30T14:10:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20blockquote%20not%20converted%20issue%20github&rows=4` |
 | `2026-12-30T14:09:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/github/cmark-gfm/raw/master/test/extensions.txt` |
 | `2026-12-30T14:09:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20spec%200.29%20alerts%20footnotes%20math%20not%20part%20of%20specification%20cmark-gfm&rows=4` |
@@ -122,6 +125,3 @@
 | `2026-12-30T11:36:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Sverige%22%20insource%3A%22fundraising%20agreement%22&format=json&srlimit=10&srprop` |
 | `2026-12-30T11:36:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.org.il/` |
 | `2026-12-30T11:35:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Wikimedia%20Sverige%22%20insource%3A%22fundraising%20agreement%22&format=json&srlimit=10` |
-| `2026-12-30T11:34:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.se/wp-json/wp/v2/pages?search=donera&_fields=link,title&per_page=10` |
-| `2026-12-30T11:32:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.se/wp-json/wp/v2/pages?search=g%C3%A5va&_fields=id,link,title` |
-| `2026-12-30T11:32:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=IL` |

@@ -2,34 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5082,
+    "total": 5088,
     "search_count": 43,
-    "fetch_count": 5039,
-    "unique_sources": 4372
+    "fetch_count": 5045,
+    "unique_sources": 4375
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-29T23:21:09Z",
-      "at_utc8": "2026-12-30T07:21:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=HHMI%20preprint%20policy%20funded%20authors&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-29T23:22:31Z",
-      "at_utc8": "2026-12-30T07:22:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://web.archive.org/web/2015/http://www.hhmi.org/about/policies/open-access"
-    },
-    {
-      "at_utc": "2026-12-29T23:24:33Z",
-      "at_utc8": "2026-12-30T07:24:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://archive.org/wayback/available?url=hhmi.org/news/hhmi-announces-open-access-publishing-policy"
-    },
     {
       "at_utc": "2026-12-29T23:24:59Z",
       "at_utc8": "2026-12-30T07:24:59+08:00",
@@ -1758,6 +1737,27 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=cmark-gfm%20tasklist%20blockquote%20not%20converted%20issue%20github&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T06:10:56Z",
+      "at_utc8": "2026-12-30T14:10:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://cdn.jsdelivr.net/gh/github/cmark-gfm@0.29.0.gfm.2/extensions/tasklist.c"
+    },
+    {
+      "at_utc": "2026-12-30T06:10:57Z",
+      "at_utc8": "2026-12-30T14:10:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/about-task-lists"
+    },
+    {
+      "at_utc": "2026-12-30T06:11:59Z",
+      "at_utc8": "2026-12-30T14:11:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=cmark-gfm%20tasklist%20blockquote%20checkbox&rows=4"
     }
   ]
 }
