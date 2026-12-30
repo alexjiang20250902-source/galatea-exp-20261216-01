@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5091` (searches: `43`, fetches: `5048`, unique queries/URLs: `4378`)
+- **Total Authentic Retrievals & Fetches**: `5092` (searches: `43`, fetches: `5049`, unique queries/URLs: `4379`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T14:14:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.wikimedia.org/core/v1/meta/page/Fundraising_2011%2FChapters%2FFundraising_Agreement` |
 | `2026-12-30T14:13:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.m.wikimedia.org/w/api.php?action=query&pageids=417993&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2` |
 | `2026-12-30T14:13:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20privacy%20policy%20IP%20address%20geolocation%20estimation%20disclosure%20obligation&rows=4` |
 | `2026-12-30T14:13:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&pageids=417993&prop=info\|revisions&rvprop=content&rvslots=main&format=json&formatversion=2` |
@@ -124,4 +125,3 @@
 | `2026-12-30T11:40:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&rvsection=1&titles=Chapter_agreements&format=json&formatversion=2` |
 | `2026-12-30T11:38:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Fundraising_agreements&action=raw` |
 | `2026-12-30T11:37:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=intitle%3A%22Fundraising%20Agreement%22&format=json&srlimit=30&srprop=size` |
-| `2026-12-30T11:37:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Chapter_agreements&action=raw` |

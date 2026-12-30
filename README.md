@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5091` (`4378` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `218` files (`129` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `89` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `drand #6772673 · e95ca4` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5092` (`4379` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `219` files (`130` byte-for-byte unmodified, `22` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `89` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2085815 · b9bd41` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -101,6 +101,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 22,519 | `77713a18` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/gfm_spec_runtime_gap_pro/final10.html`](artifacts/self_projects/gfm_spec_runtime_gap_pro/final10.html) | 2,045 | `15fcd61e` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/gfm_spec_runtime_gap_pro/final_verdict.html`](artifacts/self_projects/gfm_spec_runtime_gap_pro/final_verdict.html) | 1,529 | `9435e6e5` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/gfm_spec_runtime_gap_pro/percase_signature.html`](artifacts/self_projects/gfm_spec_runtime_gap_pro/percase_signature.html) | 1,515 | `b96dbd98` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/gfm_spec_runtime_gap_pro/probe_markdown_api.html`](artifacts/self_projects/gfm_spec_runtime_gap_pro/probe_markdown_api.html) | 1,705 | `5166a4eb` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/gfm_spec_runtime_gap_pro/probe_markdown_api_big.html`](artifacts/self_projects/gfm_spec_runtime_gap_pro/probe_markdown_api_big.html) | 2,333 | `96dcc2a0` | Yes (byte-exact) | L1 |
