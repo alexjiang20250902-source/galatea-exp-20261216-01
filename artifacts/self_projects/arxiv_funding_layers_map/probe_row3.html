@@ -1,11 +1,18 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>row3</title>
-<style>body{margin:0;padding:6px;font:110px/1.15 system-ui,sans-serif}#b p{margin:0;padding:0}</style></head>
+<html lang="en"><head><meta charset="utf-8"><title>row3 chk</title>
+<style>body{margin:0;padding:6px;font:90px/1.1 system-ui,sans-serif}#b p{margin:0;padding:0}small{font-size:22px}</style></head>
 <body><div id="b">…</div>
 <script>
-(async()=>{const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md';
-const r=await fetch(u,{cache:'no-store'});const t=await r.text();
-const rows=t.split(/\r?\n/).map(s=>s.trim()).filter(s=>s.startsWith('|')&&s.split('|').length>3).filter(s=>!/^\|[\s\-:|]+\|$/.test(s));
-const c=rows[3].replace(/^\||\|$/g,'').split('|').map(x=>x.trim());
-document.getElementById('b').innerHTML='<p>ROW3</p><p>'+c[0]+'</p><p>'+c[1]+'</p><p>'+c[2]+'</p><p>'+c[3]+'</p>';})();
+(async()=>{
+ try{
+  const u='https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md';
+  const r=await fetch(u,{cache:'no-store'});const t=await r.text();
+  const rows=t.split(/\r?\n/).map(s=>s.trim()).filter(s=>s.startsWith('|')&&s.split('|').length>3).filter(s=>!/^\|[\s\-:|]+\|$/.test(s));
+  let html='<p><small>nrows='+rows.length+'</small></p>';
+  if(rows[3]){const c=rows[3].replace(/^\||\|$/g,'').split('|').map(x=>x.trim());
+    html+='<p>'+c[0]+'</p><p>'+c[1]+'</p><p>'+c[2]+'</p><p>'+c[3]+'</p>';}
+  else {html+='<p>NO4</p><p>'+rows.map(x=>x.slice(0,30)).join(' ~ ')+'</p>';}
+  document.getElementById('b').innerHTML=html;
+ }catch(e){document.getElementById('b').textContent='ERR '+e;}
+})();
 </script></body></html>
