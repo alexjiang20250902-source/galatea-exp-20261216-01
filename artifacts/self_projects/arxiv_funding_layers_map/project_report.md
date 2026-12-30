@@ -69,6 +69,11 @@
 2. **报错通道当数据回传**：eye.interactive_probe 的 `error` 字段会截断到约 90 字符、同时在同级 `output` 回显更多内容；把 `throw new Error(slice)` 的切片精度控制在 80 字符、按 offset 分片（K0/K80/…/K880）逐片取回，可无损重建 975 字节的 major_funders.md。
 3. **限制**：`eye.interactive_probe` 会判「页面DOM近乎空白」为缺陷，但只要抛错信息含切片即已拿到数据，无需再补 VLM。
 
+## 三点五、一个值得记下的命名错位（实测）
+- `membership.md` 的费率表只有 3 档：**Top 100 / Frequent / Regular**（由 Rank 区间决定费率）。
+- `ourmembers.md` 的名单却有 **6 个类别**：Consortia、Champion、All Star、Top 100 Submitters、Frequent Submitters、Regular Submitters and Community。
+- 也就是说：费率表 ≠ 名单类别。名单里的 **Consortia / Champion / All Star 三类并没有对应费率行**；反过来表里也没有写「Consortia 多少钱」。要得到「谁交多少」的完整对应，必须再做一次机构名 → 排名区间的映射（本轮未做）。
+
 ## 四、边界与未做事项
 - 只核了 `source/about/` 目录下 5 个文件；`donate.md`（funding.md 的链接）未抓取，属下一阶段可补。
 - 未核「All Star」在 supporters/ourmembers 两表语义是否一致（仅确认「费率列 All Star」≠「会员类别 All Star」）。

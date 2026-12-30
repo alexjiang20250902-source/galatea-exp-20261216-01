@@ -2,6 +2,7 @@
   "title": "arXiv 资助分层入口地图",
   "as_of": "2026-12-31",
   "source_of_truth": "https://github.com/arXiv/arxiv-docs (branch: develop, path: source/about/*.md)",
+  "naming_mismatch": "membership.md 费率表仅 3 档 (Top 100 / Frequent / Regular，由 Rank 区间定价)；ourmembers.md 名单却有 6 类 (Consortia / Champion / All Star / Top 100 Submitters / Frequent Submitters / Regular Submitters and Community)。Consortia、Champion、All Star 三类无对应费率行；费率表里也不含 Consortia 价格。",
   "note": "所有数字均来自对 arXiv 官方 docs 仓库源码的直接抓取（浏览器 fetch → 抛出异常回传切片），未做任何推测。",
   "layers": {
     "L1_major_funders": {
