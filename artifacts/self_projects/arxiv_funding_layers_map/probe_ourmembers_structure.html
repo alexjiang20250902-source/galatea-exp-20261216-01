@@ -1,9 +1,17 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ourmembers structure probe</title>
-<style>body{margin:10px;font:12px/1.5 system-ui,sans-serif} pre{white-space:pre-wrap;word-break:break-word;max-width:100%}</style></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>arXiv Our Members layers</title>
+<style>
+body{margin:16px;font:16px/1.5 system-ui,sans-serif;color:#111}
+h1{font-size:20px;margin:0 0 12px}
+ul{list-style:none;padding:0;margin:0;max-width:900px}
+li{padding:6px 8px;border-bottom:1px solid #ddd;font-size:20px}
+b{float:right}
+</style></head>
 <body>
-<pre id="out">loading...</pre>
+<h1>arXiv Our Members — layer counts (live raw md)</h1>
+<ul id="l"></ul>
+<p id="meta"></p>
 <script>
 (async () => {
   try {
@@ -11,30 +19,25 @@
     const r = await fetch(u, {cache: 'no-store'});
     const t = await r.text();
     const lines = t.split(/\r?\n/);
-    let cur = '(top)';
-    const secs = []; const byName = {};
+    let cur = null; const order = []; const m = {};
     for (const ln of lines) {
-      const h = ln.match(/^#{1,4}\s+(.*)$/);
-      if (h) {
-        cur = h[1].trim();
-        const o = {name: cur, n: 0, ex: []};
-        secs.push(o); byName[cur] = o;
-      } else if (/^\s*(\d+\.|[-*])\s+/.test(ln) && byName[cur]) {
-        const item = ln.replace(/^\s*(\d+\.|[-*])\s+/, '').trim();
-        byName[cur].n++;
-        if (byName[cur].ex.length < 3) byName[cur].ex.push(item);
-      }
+      const h = ln.match(/^#{2,5}\s+(.*)$/);
+      if (h) { cur = h[1].trim(); if (!m[cur]) { m[cur] = 0; order.push(cur); } }
+      else if (/^\s*\d+\.\s+/.test(ln) && cur) { m[cur]++; }
     }
-    const out = [];
-    out.push('len=' + t.length + ' lines=' + lines.length + ' totalItems=' +
-      secs.reduce((a, s) => a + s.n, 0));
-    for (const s of secs) {
-      out.push(s.name + ' :: n=' + s.n + ' :: ' + s.ex.join(' / '));
+    const ul = document.getElementById('l');
+    let total = 0;
+    const parts = [];
+    for (const k of order) {
+      total += m[k];
+      parts.push(k + '=' + m[k]);
+      const li = document.createElement('li');
+      li.textContent = k + '  ' + m[k];
+      ul.appendChild(li);
     }
-    document.getElementById('out').textContent = out.join('\n');
-  } catch (e) {
-    document.getElementById('out').textContent = 'ERR ' + e;
-  }
+    document.getElementById('meta').textContent = 'TOTAL=' + total + ' sections=' + order.length + ' bytes=' + t.length;
+    document.title = parts.join(' | ') + ' TOTAL=' + total;
+  } catch (e) { document.body.textContent = 'ERR ' + e; }
 })();
 </script>
 </body>
