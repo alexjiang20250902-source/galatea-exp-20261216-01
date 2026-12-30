@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5225` (searches: `43`, fetches: `5182`, unique queries/URLs: `4493`)
+- **Total Authentic Retrievals & Fetches**: `5236` (searches: `43`, fetches: `5193`, unique queries/URLs: `4501`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T17:03:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20host%20cooldown%20rate%20limit%20retry%20backoff&rows=3` |
+| `2026-12-30T17:02:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/docs/main/content/search-github/searching-on-github/searching-issues-and-pull-requests.md` |
+| `2026-12-30T17:02:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search%20by%20issue%20status%22&version=free-pro-team@latest&locale=en` |
+| `2026-12-30T17:01:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issues%20filter%20%22Active%22%20status%3Atodo%20%22in%20progress%22%20%22in%20review%22%20URL%20query%20string&rows=4` |
+| `2026-12-30T16:59:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issue%20search%20default%20preset%20predicates%20active%20expansion%20behavior%20changes&rows=3` |
+| `2026-12-30T16:58:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search+by+issue+status%22&version=free-pro-team%40latest&language=en` |
+| `2026-12-30T16:43:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1007/979-8-8688-1460-0_13` |
+| `2026-12-30T16:42:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmarkgfm%200.29%20GFM%20JavaScript%20error&rows=3` |
 | `2026-12-30T16:20:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search+by+issue+status%22+quotation+marks+comma-separated&version=free-pro-team@latest&language=en&size=1` |
 | `2026-12-30T16:20:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=status%3ATodo%2CBacklog%20return%20an%20error%20quotation%20marks&version=free-pro-team@latest&language=en&size=1` |
 | `2026-12-30T16:19:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?query=%22Search%20by%20issue%20status%22%20status%3Atodo%20status%3A%22in%20progress%22&version=free-pro-team@latest&language=en&size=1` |
@@ -117,11 +125,3 @@
 | `2026-12-30T14:22:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22HHMI%22%20open%20access%20policy%20%22effective%20January%201%2C%202022%22%20articles%20%22accepted%20for%20publication%22&per-page=4&selec` |
 | `2026-12-30T14:22:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20Open%20Access%20to%20Publications%20Policy%20FAQ%20%22accepted%20for%20publication%22%20January%201%202022%20applies&rows=4` |
 | `2026-12-30T14:21:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20230530141513id_/https://www.hhmi.org/about/policies/scientific-publishing` |
-| `2026-12-30T14:21:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22Open%20Access%20to%20Publications%20Policy%22&format=json&pageSize=5&resultType=lite` |
-| `2026-12-30T14:21:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&pageid=417993&section=8&prop=wikitext&format=json&formatversion=2` |
-| `2026-12-30T14:17:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&pageid=417993&prop=sections&format=json&formatversion=2` |
-| `2026-12-30T14:14:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.wikimedia.org/core/v1/meta/page/Fundraising_2011%2FChapters%2FFundraising_Agreement` |
-| `2026-12-30T14:13:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.m.wikimedia.org/w/api.php?action=query&pageids=417993&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2` |
-| `2026-12-30T14:13:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20privacy%20policy%20IP%20address%20geolocation%20estimation%20disclosure%20obligation&rows=4` |
-| `2026-12-30T14:13:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&pageids=417993&prop=info\|revisions&rvprop=content&rvslots=main&format=json&formatversion=2` |
-| `2026-12-30T14:11:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20blockquote%20checkbox&rows=4` |

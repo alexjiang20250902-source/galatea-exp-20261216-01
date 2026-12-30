@@ -60,7 +60,11 @@ Backlog 属 backlog 类），并声明 *Issue statuses are in public preview and
 ## 4. 文档缺口（诚实）
 `filtering-and-searching-issues-and-pull-requests` 正文（经 docs 文章 API 与 jsdelivr raw 两种渠道取到，17704B）
 只列 4 个「默认筛选器」（所有打开的 / 我创建的 / 分配给我的 / @提及我的），**没有把 Active 写成谓词，也没有公开 `status:` 限定符定义**。
-→ 「已稳定运行但未文档化」的预设。该文后续段落是否另有 Active 叙述未逐字通读（web_fetch 截断 + 429 冷却）。
+→ 「已稳定运行但未文档化」的预设。
+
+**定位更正（2026-12-30 16:59 后补）**：docs 站内检索（query="Search by issue status", found=1）命中
+`/en/search-github/searching-on-github/searching-issues-and-pull-requests`（另一篇文章，42647B，可经 raw.githubusercontent 取到）
+→ 「Search by issue status」小节在该文，不在 filtering-and-searching 一文；后者的「没有 Active 谓词条文」结论不受影响。
 
 ## 5. 方法局限
 - 未登录态的文本提取不保留链接 href → 未拿到 Active 标签的 URL 字面；展开式是「行为等价」而非「字面原文」。
