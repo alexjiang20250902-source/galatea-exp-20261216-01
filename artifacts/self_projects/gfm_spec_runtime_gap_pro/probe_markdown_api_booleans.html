@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gfm api boolean probe</title>
+<style>pre{font:14px/1.5 monospace}</style></head>
+<body><pre id="out">init</pre>
+<script>
+var out = document.getElementById("out");
+var CASES = [
+ ["C1 alert", "> [!NOTE]\n> Useful info\n", function(r){ return "alertCls=" + (r.indexOf("markdown-alert")>=0) + " bracket=" + (r.indexOf("[!NOTE]")>=0); }],
+ ["C2 footnote", "Here[^1]\n\n[^1]: note text\n", function(r){ return "footnote=" + (r.indexOf("footnote")>=0) + " raw=" + (r.indexOf("[^1]")>=0); }],
+ ["C3 math", "$$\na^2\n$$\n", function(r){ return "math=" + (r.indexOf("math")>=0) + " dollar=" + (r.indexOf("$$")>=0); }],
+ ["C4 table", "| a | b |\n|---|---|\n| 1 | 2 |\n", function(r){ return "table=" + (r.indexOf("<table>")>=0); }],
+ ["C5 tasklist", "- [ ] todo\n- [x] done\n", function(r){ return "taskItem=" + (r.indexOf("task-list-item")>=0) + " checkbox=" + (r.indexOf("checkbox")>=0); }],
+ ["C6 tilde", "~~del~~ and ~single~\n", function(r){ return "del=" + (r.split("<del>").length-1) + " singleDel=" + (r.indexOf("<del>single</del>")>=0); }],
+ ["C7 tagfilter", "<scr" + "ipt>alert(1)</scr" + "ipt>\n", function(r){ return "script=" + (r.indexOf("<script")>=0) + " esc=" + (r.indexOf("&lt;script")>=0); }],
+ ["C8 autolink", "www.example.com and https://example.com\n", function(r){ return "www=" + (r.indexOf("http://www.example.com")>=0) + " https=" + (r.indexOf("https://example.com")>=0); }],
+ ["C9 issue", "fixed #123 @user\n", function(r){ return "hash=" + (r.indexOf("#123")>=0) + " at=" + (r.indexOf("@user")>=0); }],
+ ["C10 htmlblock", "<div>\n*em?*\n</div>\n", function(r){ return "div=" + (r.indexOf("<div>")>=0) + " em=" + (r.indexOf("<em>")>=0) + " omitted=" + (r.indexOf("omitted")>=0); }]
+];
+var lines = [];
+var rl = "";
+for (var i=0;i<CASES.length;i++){
+  try {
+    var x = new XMLHttpRequest();
+    x.open("POST", "https://api.github.com/markdown", false);
+    x.setRequestHeader("Content-Type", "application/json");
+    x.setRequestHeader("Accept", "application/vnd.github+json");
+    x.send(JSON.stringify({text: CASES[i][1], mode: "gfm", context: "github/docs"}));
+    if (i===0) rl = "RL " + x.getResponseHeader("x-ratelimit-remaining") + "/" + x.getResponseHeader("x-ratelimit-limit");
+    lines.push(CASES[i][0] + " S" + x.status + " " + CASES[i][2](x.responseText));
+  } catch(e) { lines.push(CASES[i][0] + " ERR " + e.name); }
+}
+out.textContent = rl + "\n" + lines.join("\n");
+document.title = "done";
+</script></body></html>
