@@ -2,188 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5188,
+    "total": 5216,
     "search_count": 43,
-    "fetch_count": 5145,
-    "unique_sources": 4460
+    "fetch_count": 5173,
+    "unique_sources": 4485
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T02:43:27Z",
-      "at_utc8": "2026-12-30T10:43:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/wikimedia/mediawiki-extensions-DonationInterface/git/trees/master?recursive=1"
-    },
-    {
-      "at_utc": "2026-12-30T02:52:31Z",
-      "at_utc8": "2026-12-30T10:52:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=GB"
-    },
-    {
-      "at_utc": "2026-12-30T02:52:43Z",
-      "at_utc8": "2026-12-30T10:52:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20UK%20chapter%20donation%20page%20donate.wikimedia.org.uk&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T02:53:14Z",
-      "at_utc8": "2026-12-30T10:53:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/wiki/Wikimedia_UK"
-    },
-    {
-      "at_utc": "2026-12-30T02:54:39Z",
-      "at_utc8": "2026-12-30T10:54:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20FundraiserRedirector%20country%20chapter%20redirect%20spenden.wikimedia.de%20source%20code&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T02:55:32Z",
-      "at_utc8": "2026-12-30T10:55:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=text%20layer%20vs%20OCR%20digit%20error%20rate%20comparison%20tool&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T02:58:41Z",
-      "at_utc8": "2026-12-30T10:58:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=OSTI%2015013535%20STATES%20mechanism%20applications&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T03:02:33Z",
-      "at_utc8": "2026-12-30T11:02:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=probe%20recovery%20lower%20bound%20retrieval%20element%20distinctness%20history%20independence&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T03:05:43Z",
-      "at_utc8": "2026-12-30T11:05:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=distinctness%20condition%20probed%20recovery%20lower%20bound&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T03:06:46Z",
-      "at_utc8": "2026-12-30T11:06:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=NL"
-    },
-    {
-      "at_utc": "2026-12-30T03:07:22Z",
-      "at_utc8": "2026-12-30T11:07:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=IT"
-    },
-    {
-      "at_utc": "2026-12-30T03:08:20Z",
-      "at_utc8": "2026-12-30T11:08:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=ES"
-    },
-    {
-      "at_utc": "2026-12-30T03:08:43Z",
-      "at_utc8": "2026-12-30T11:08:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20chapters%20fundraising%20agreement%20local%20donations%20Wikimedia%20Deutschland%20Wikimedia%20CH%20Austria&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T03:08:59Z",
-      "at_utc8": "2026-12-30T11:08:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=fundraising%20agreement%20chapter%20local%20donation&srlimit=12&format=json"
-    },
-    {
-      "at_utc": "2026-12-30T03:09:43Z",
-      "at_utc8": "2026-12-30T11:09:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&titles=Fundraising%202011/Chapters/Fundraising%20Agreement"
-    },
-    {
-      "at_utc": "2026-12-30T03:11:04Z",
-      "at_utc8": "2026-12-30T11:11:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=chapters%20that%20fundraise%20locally%20payment%20processing%20chapter%20fundraising&srlimit=10&srprop=size&f"
-    },
-    {
-      "at_utc": "2026-12-30T03:12:27Z",
-      "at_utc8": "2026-12-30T11:12:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Fundraising_2011/Chapters/Fundraising_Agreement&action=raw"
-    },
-    {
-      "at_utc": "2026-12-30T03:13:37Z",
-      "at_utc8": "2026-12-30T11:13:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising_2011/Chapters/Fundraising_Agreement&prop=sections&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-30T03:14:53Z",
-      "at_utc8": "2026-12-30T11:14:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Fundraising_2011/Chapters/Fundraising_Agreement&prop=wikitext&section=2&format=json&formatversion=2&disablelimitreport=1&disa"
-    },
-    {
-      "at_utc": "2026-12-30T03:15:49Z",
-      "at_utc8": "2026-12-30T11:15:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22direct%20local%20potential%20donors%22&srlimit=5&srprop=snippet&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-30T03:16:49Z",
-      "at_utc8": "2026-12-30T11:16:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22estimated%20geographic%20location%22%20insource%3A%22IP%20address%22&srlimit=4&format=json&form"
-    },
-    {
-      "at_utc": "2026-12-30T03:18:19Z",
-      "at_utc8": "2026-12-30T11:18:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserRedirector?uselang=zh&country=SE"
-    },
-    {
-      "at_utc": "2026-12-30T03:18:32Z",
-      "at_utc8": "2026-12-30T11:18:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Sverige%20donera%20st%C3%B6d%20g%C3%A5va%20wikimedia.se&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T03:18:33Z",
-      "at_utc8": "2026-12-30T11:18:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=chapter%20fundraising%20agreement%20Sverige%20OR%20Sverige%20st%C3%B6d%20donation&srlimit=10&format=json"
-    },
-    {
-      "at_utc": "2026-12-30T03:18:33Z",
-      "at_utc8": "2026-12-30T11:18:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Wikimedia%20Israel%20donate%20%D7%AA%D7%A8%D7%95%D7%9E%D7%94%20wikimedia.org.il&per-page=4&select=id,display_name,publication_year,doi,abstrac"
-    },
     {
       "at_utc": "2026-12-30T03:19:30Z",
       "at_utc8": "2026-12-30T11:19:30+08:00",
@@ -1758,6 +1583,181 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=qualifier%20status%20issues%20search%20%22status%3A%22&size=5"
+    },
+    {
+      "at_utc": "2026-12-30T07:55:59Z",
+      "at_utc8": "2026-12-30T15:55:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=cmark-gfm%20extension%20flags%20no-op%20AST%20table&rows=3"
+    },
+    {
+      "at_utc": "2026-12-30T07:56:44Z",
+      "at_utc8": "2026-12-30T15:56:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=github%20blockquote%20task%20list%20checkbox%20%22-%20%5B%20%5D%22%20inside%20blockquote%20markdown%20rendering&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T07:56:46Z",
+      "at_utc8": "2026-12-30T15:56:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://gist.github.com/search?q=task-list-item-checkbox"
+    },
+    {
+      "at_utc": "2026-12-30T07:57:06Z",
+      "at_utc8": "2026-12-30T15:57:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/github/cmark-gfm/master/extensions/tasklist.c"
+    },
+    {
+      "at_utc": "2026-12-30T07:57:56Z",
+      "at_utc8": "2026-12-30T15:57:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/issues?q=%22%3E%20-%20%5B%20%5D%22%20in%3Abody&per_page=8&sort=updated"
+    },
+    {
+      "at_utc": "2026-12-30T07:58:18Z",
+      "at_utc8": "2026-12-30T15:58:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/search?q=blockquote+tasklist+in%3Abody&type=issues"
+    },
+    {
+      "at_utc": "2026-12-30T07:58:39Z",
+      "at_utc8": "2026-12-30T15:58:39+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20tasklist%20inside%20blockquote%20checkbox%20renders%20issue%20comment&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T07:58:40Z",
+      "at_utc8": "2026-12-30T15:58:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=cmark-gfm%20tasklist%20blockquote%20checkbox%20not%20rendered%20bug%20issue&per-page=4&select=id,display_name,publication_year,doi,abstract_in"
+    },
+    {
+      "at_utc": "2026-12-30T07:59:48Z",
+      "at_utc8": "2026-12-30T15:59:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/issues?q=%22task+list%22+blockquote+in%3Abody&per_page=5"
+    },
+    {
+      "at_utc": "2026-12-30T08:00:20Z",
+      "at_utc8": "2026-12-30T16:00:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/issues?q=blockquote+tasklist+in%3Atitle&per_page=8"
+    },
+    {
+      "at_utc": "2026-12-30T08:00:45Z",
+      "at_utc8": "2026-12-30T16:00:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://html.duckduckgo.com/html/?q=github+blockquote+task+list+checkbox+renders+%22%3E+-+%5B+%5D%22"
+    },
+    {
+      "at_utc": "2026-12-30T08:01:22Z",
+      "at_utc8": "2026-12-30T16:01:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/koodauspaja/workbench/issues/24"
+    },
+    {
+      "at_utc": "2026-12-30T08:02:40Z",
+      "at_utc8": "2026-12-30T16:02:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/issues?q=repo%3Agithub%2Fcmark-gfm+blockquote+%22task+list%22&per_page=5"
+    },
+    {
+      "at_utc": "2026-12-30T08:03:16Z",
+      "at_utc8": "2026-12-30T16:03:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/koodauspaja/workbench/issues/24"
+    },
+    {
+      "at_utc": "2026-12-30T08:04:13Z",
+      "at_utc8": "2026-12-30T16:04:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://gist.github.com/search?q=%22-%20%5B%20%5D%22+blockquote"
+    },
+    {
+      "at_utc": "2026-12-30T08:05:12Z",
+      "at_utc8": "2026-12-30T16:05:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.bing.com/search?q=site%3Agist.github.com+%22-%5B+%5D%22+tasklist+blockquote"
+    },
+    {
+      "at_utc": "2026-12-30T08:07:14Z",
+      "at_utc8": "2026-12-30T16:07:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/issues?q=%22contains-task-list%22+blockquote&per_page=10&sort=created"
+    },
+    {
+      "at_utc": "2026-12-30T08:07:49Z",
+      "at_utc8": "2026-12-30T16:07:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/issues?q=%22contains-task-list%22+blockquote&per_page=3&sort=created"
+    },
+    {
+      "at_utc": "2026-12-30T08:07:55Z",
+      "at_utc8": "2026-12-30T16:07:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=web%20search%20no_results_found%20%E5%B8%B8%E8%A7%81%E5%8E%9F%E5%9B%A0&format=json&utf8=1&srlimit=3"
+    },
+    {
+      "at_utc": "2026-12-30T08:08:25Z",
+      "at_utc8": "2026-12-30T16:08:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20issues%20%22status%22%20filter%20%22Active%22%20todo%20%22in%20progress%22%20%22in%20review%22%20changelog&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T08:09:43Z",
+      "at_utc8": "2026-12-30T16:09:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=cmark-gfm%20%22task-list-item%22%20%22contains-task-list%22%20html.c%20renderer%20class&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T08:11:13Z",
+      "at_utc8": "2026-12-30T16:11:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=cmark-gfm%20tasklist%20extension%20task-list-item%20class%20source%20HTML%20renderer&rows=4"
+    },
+    {
+      "at_utc": "2026-12-30T08:11:15Z",
+      "at_utc8": "2026-12-30T16:11:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=github%20html-pipeline%20task%20list%20item%20class%20task-list-item%20post-process%20markdown&per-page=4&select=id,display_name,publication_y"
+    },
+    {
+      "at_utc": "2026-12-30T08:11:19Z",
+      "at_utc8": "2026-12-30T16:11:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:github%20cmark-gfm%20tasklist%20extension%20html_render%20%22task-list-item%22%20class%20source&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-30T08:13:49Z",
+      "at_utc8": "2026-12-30T16:13:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=grep.app%20api%20search%20cmark-gfm%20tasklist.c%20open_block%20matches%20extension&rows=4"
     }
   ]
 }

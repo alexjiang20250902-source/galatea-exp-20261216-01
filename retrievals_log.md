@@ -1,10 +1,35 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5188` (searches: `43`, fetches: `5145`, unique queries/URLs: `4460`)
+- **Total Authentic Retrievals & Fetches**: `5216` (searches: `43`, fetches: `5173`, unique queries/URLs: `4485`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-30T16:13:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=grep.app%20api%20search%20cmark-gfm%20tasklist.c%20open_block%20matches%20extension&rows=4` |
+| `2026-12-30T16:11:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20cmark-gfm%20tasklist%20extension%20html_render%20%22task-list-item%22%20class%20source&start=0&max_results=3` |
+| `2026-12-30T16:11:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=github%20html-pipeline%20task%20list%20item%20class%20task-list-item%20post-process%20markdown&per-page=4&select=id,display_name,publication_y` |
+| `2026-12-30T16:11:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20tasklist%20extension%20task-list-item%20class%20source%20HTML%20renderer&rows=4` |
+| `2026-12-30T16:09:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20%22task-list-item%22%20%22contains-task-list%22%20html.c%20renderer%20class&rows=4` |
+| `2026-12-30T16:08:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20issues%20%22status%22%20filter%20%22Active%22%20todo%20%22in%20progress%22%20%22in%20review%22%20changelog&rows=4` |
+| `2026-12-30T16:07:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=web%20search%20no_results_found%20%E5%B8%B8%E8%A7%81%E5%8E%9F%E5%9B%A0&format=json&utf8=1&srlimit=3` |
+| `2026-12-30T16:07:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22contains-task-list%22+blockquote&per_page=3&sort=created` |
+| `2026-12-30T16:07:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22contains-task-list%22+blockquote&per_page=10&sort=created` |
+| `2026-12-30T16:05:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=site%3Agist.github.com+%22-%5B+%5D%22+tasklist+blockquote` |
+| `2026-12-30T16:04:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://gist.github.com/search?q=%22-%20%5B%20%5D%22+blockquote` |
+| `2026-12-30T16:03:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/koodauspaja/workbench/issues/24` |
+| `2026-12-30T16:02:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo%3Agithub%2Fcmark-gfm+blockquote+%22task+list%22&per_page=5` |
+| `2026-12-30T16:01:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/koodauspaja/workbench/issues/24` |
+| `2026-12-30T16:00:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=github+blockquote+task+list+checkbox+renders+%22%3E+-+%5B+%5D%22` |
+| `2026-12-30T16:00:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=blockquote+tasklist+in%3Atitle&per_page=8` |
+| `2026-12-30T15:59:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22task+list%22+blockquote+in%3Abody&per_page=5` |
+| `2026-12-30T15:58:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=cmark-gfm%20tasklist%20blockquote%20checkbox%20not%20rendered%20bug%20issue&per-page=4&select=id,display_name,publication_year,doi,abstract_in` |
+| `2026-12-30T15:58:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20tasklist%20inside%20blockquote%20checkbox%20renders%20issue%20comment&rows=4` |
+| `2026-12-30T15:58:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/search?q=blockquote+tasklist+in%3Abody&type=issues` |
+| `2026-12-30T15:57:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=%22%3E%20-%20%5B%20%5D%22%20in%3Abody&per_page=8&sort=updated` |
+| `2026-12-30T15:57:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/cmark-gfm/master/extensions/tasklist.c` |
+| `2026-12-30T15:56:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://gist.github.com/search?q=task-list-item-checkbox` |
+| `2026-12-30T15:56:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20blockquote%20task%20list%20checkbox%20%22-%20%5B%20%5D%22%20inside%20blockquote%20markdown%20rendering&rows=4` |
+| `2026-12-30T15:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20extension%20flags%20no-op%20AST%20table&rows=3` |
 | `2026-12-30T15:43:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=qualifier%20status%20issues%20search%20%22status%3A%22&size=5` |
 | `2026-12-30T15:42:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://docs.github.com/api/search/v1?version=free-pro-team@latest&language=en&query=%22status%3A%22%20qualifier%20issue%20filter&size=5` |
 | `2026-12-30T15:42:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/github/docs@main/content/issues/tracking-your-work-with-issues/learning-about-issues/about-issue-statuses.md` |
@@ -100,28 +125,3 @@
 | `2026-12-30T14:08:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://spec.commonmark.org/0.29/` |
 | `2026-12-30T13:57:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/r-lib/commonmark/issues` |
 | `2026-12-30T13:53:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Flavored%20Markdown%20block%20elements%20spec%20differences&rows=3` |
-| `2026-12-30T13:53:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=cmark-gfm%20block%20parser%20phase%201%20document%20structure%20fenced%20code%20blocks&sort=stars&order=desc&per_page=5` |
-| `2026-12-30T13:53:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GitHub%20Flavored%20Markdown%20spec%20block%20structure%20fenced%20code%20block%20parsing&per-page=4&select=id,display_name,publication_year,d` |
-| `2026-12-30T13:51:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.finlex.fi/fi/lainsaadanto/2006/255` |
-| `2026-12-30T13:48:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/wp-json/wp/v2/comments/16?_fields=date,author_name,content` |
-| `2026-12-30T13:47:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id` |
-| `2026-12-30T13:41:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute/2006/255/fin@` |
-| `2026-12-30T13:40:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,date,author_name` |
-| `2026-12-30T13:38:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,date,author_name,parent` |
-| `2026-12-30T13:35:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=1&page=1&order=asc&orderby=date&_fields=id,date,author_name,content` |
-| `2026-12-30T13:34:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,date,author_name,content&page=1` |
-| `2026-12-30T13:30:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Finlex%20kumottu%20laki%20vanha%20lainnumero%202014%20%C3%85n%C3%A4s%20wikimedia.fi&rows=4` |
-| `2026-12-30T13:27:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,parent,author_name,date` |
-| `2026-12-30T13:25:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/2014/02/08/rahankeruusta/?replytocom=16` |
-| `2026-12-30T13:25:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=github%20flavored%20markdown%20spec%20examples%20json%20test%20suite%20spec.json%20download&rows=4` |
-| `2026-12-30T13:25:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/cmark-gfm/master/test/extensions.txt` |
-| `2026-12-30T13:24:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20&_fields=id,parent,author_name,date,content` |
-| `2026-12-30T13:23:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category:Wikimedia_chapters&cmlimit=100&format=json&formatversion=2` |
-| `2026-12-30T13:23:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/wp-json/wp/v2/comments?post=875&per_page=20` |
-| `2026-12-30T13:21:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/github/cmark-gfm/master/test/spec.txt` |
-| `2026-12-30T13:21:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.github.com/gfm/` |
-| `2026-12-30T13:19:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=rahanker%C3%A4yslaki%20863%2F2019&rows=4` |
-| `2026-12-30T13:18:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Wikimedia_chapters&prop=sections&format=json` |
-| `2026-12-30T13:17:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://wikimedia.fi/wp-json/wp/v2/comments?post=875` |
-| `2026-12-30T13:16:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&titles=Wikimedia%20Argentina%7CWikimedia%20M%C3%A9xico%7CWikimedia%20South%20Africa&prop=info&format=json` |
-| `2026-12-30T13:16:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=rahanker%C3%A4yslaki%20Finland%20money%20collection%20act&rows=4` |

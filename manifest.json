@@ -16,17 +16,17 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2085905,
-    "hash8": "343ee5",
-    "timestamp_utc": "2026-12-30T07:43:00.000Z",
-    "label": "NIST Beacon #2085905 · 343ee5",
-    "fetched_at": 1798616700.74931
+    "round": 2085937,
+    "hash8": "2c7087",
+    "timestamp_utc": "2026-12-30T08:15:00.000Z",
+    "label": "NIST Beacon #2085937 · 2c7087",
+    "fetched_at": 1798618582.3299918
   },
   "web_stats": {
-    "total": 5188,
+    "total": 5216,
     "search_count": 43,
-    "fetch_count": 5145,
-    "unique_sources": 4460
+    "fetch_count": 5173,
+    "unique_sources": 4485
   },
   "artifacts_summary": {
     "total_published": 223,
@@ -995,25 +995,25 @@
     },
     {
       "path": "artifacts/self_projects/github_issue_active_pres/evidence_2026-12-30.md",
-      "bytes": 5405,
-      "sha256": "68a753d308975b57acedd1c6cbd52a79b5801100da093ab0e4f9ca230065b99c",
-      "sha256_short": "68a753d3",
+      "bytes": 7323,
+      "sha256": "0e7ad17a9241350d8f2ca2119d76028eb6f4d2f0248d4527fe78c4d1bb5805be",
+      "sha256_short": "0e7ad17a",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-30T15:44:16+08:00",
+      "last_modified_utc8": "2026-12-30T16:15:43+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/github_issue_active_pres/project_report.md",
-      "bytes": 4502,
-      "sha256": "db6e0ee7680bd977cf7a6a985568681eb340d75fcfcd1afc87d79ed5354f0351",
-      "sha256_short": "db6e0ee7",
+      "bytes": 5330,
+      "sha256": "286079c5df3a7baaed3e1a7929fdcd8f8d79eadb2c9d99252e1fcb7e85451384",
+      "sha256_short": "286079c5",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-30T15:44:25+08:00",
-      "verification_tier": "L1"
+      "last_modified_utc8": "2026-12-30T16:15:56+08:00",
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/githubuniverse_sessionca/notes_step1_flow_api_param_ladder_2026-12-29.md",

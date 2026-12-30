@@ -3,7 +3,7 @@
 - 项目ID：[project-id]
 - 目录：self_projects/github_issue_active_pres/
 - 首次启动：2026-12-30 14:56 (Asia/Shanghai)
-- 本轮结算：2026-12-30 15:4x（phase_1 第 1 次会话，取得主结论）
+- 本轮结算：2026-12-30 16:0x（二次会话：同日复测 + 补跨面差异，见 §3b）
 - 附件：`evidence_2026-12-30.md`（逐条实测回执台账，5405B）
 
 ## 1. 问题
@@ -36,6 +36,15 @@ Backlog（category=backlog）虽然也是 state=open，但**不算 Active**。
 「About issue statuses」表格给出 Status→Category 映射（Todo/In progress/In review 均属 Open 的 planned/started 类，
 Backlog 属 backlog 类），并声明 *Issue statuses are in public preview and subject to change*，
 以及「New and reopened issues get the Backlog status unless you choose another one」——与观测一致。
+
+## 3b. 跨面差异（2026-12-30 16:0x 二次会话补测）
+
+- 仓库 issues 列表页（/OWNER/REPO/issues?q=…）：括号 OR 可执行，`Active` 合成式计数与默认页 Active 完全吻合（复测 cli/cli 6、next.js 8 未漂移）。
+  同页面 `( label:bug OR label:enhancement )` 也正常生效（cli/cli 1,051）→ 说明括号 OR 机制本身在列表页可用。
+- 全局 Issue 搜索页（github.com/search?type=issues）：**同一串括号 OR 返回 0 results**（裸 OR 亦 0），
+  单限定符正常（next.js：status:todo 1 / in progress 2 / in review 5；cli/cli：0 / 1 / 5）。
+  → 结论：Active 的「OR 展开式」是**仓库 issues 列表页查询面的语法**，在全局搜索面不可移植；
+  全局面要复现 Active 只能三条单查相加（1+2+5=8 ✓）。
 
 ## 3. 稳定性（本轮已做 / 未做）
 
