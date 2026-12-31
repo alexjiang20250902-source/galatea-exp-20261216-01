@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086931,
-    "hash8": "7db752",
-    "timestamp_utc": "2026-12-31T00:49:00.000Z",
-    "label": "NIST Beacon #2086931 · 7db752",
-    "fetched_at": 1798678227.2703638
+    "round": 2086939,
+    "hash8": "ac1307",
+    "timestamp_utc": "2026-12-31T00:57:00.000Z",
+    "label": "NIST Beacon #2086939 · ac1307",
+    "fetched_at": 1798678731.4548428
   },
   "web_stats": {
-    "total": 5620,
+    "total": 5632,
     "search_count": 43,
-    "fetch_count": 5577,
-    "unique_sources": 4824
+    "fetch_count": 5589,
+    "unique_sources": 4835
   },
   "artifacts_summary": {
-    "total_published": 465,
+    "total_published": 466,
     "unmodified_byte_exact": 360,
-    "redacted_sandbox_tokens": 105,
+    "redacted_sandbox_tokens": 106,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
   },
@@ -2773,6 +2773,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-31T00:13:25+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_round8_channel_probe.json",
+      "bytes": 3478,
+      "sha256": "4926a60f5c8e5bc9ab1e888f574b1272a0d99e9df0978157247c2fa508885a57",
+      "sha256_short": "4926a60f",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-31T08:58:28+08:00",
       "verification_tier": "L1"
     },
     {

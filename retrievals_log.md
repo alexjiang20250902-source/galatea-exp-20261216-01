@@ -1,10 +1,21 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5620` (searches: `43`, fetches: `5577`, unique queries/URLs: `4824`)
+- **Total Authentic Retrievals & Fetches**: `5632` (searches: `43`, fetches: `5589`, unique queries/URLs: `4835`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T08:57:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.walmart.com/` |
+| `2026-12-31T08:57:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=datadome+captcha&per_page=10` |
+| `2026-12-31T08:56:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.x.com/` |
+| `2026-12-31T08:54:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=memorystatus_vm_pressure_level%20sysctl%20macOS%20memory%20pressure%20level&format=json&utf8=1&srlimit=5` |
+| `2026-12-31T08:54:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=memorystatus_vm_pressure_level%20sysctl%20macOS%20memory%20pressure%20level&per-page=4&select=id,display_name,publication_year,doi,abstract_in` |
+| `2026-12-31T08:54:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=macOS%20vm_stat%20%22Pages%20free%22%20always%20low%20meaning%20free%20list%20reclaimable%20inactive&rows=4` |
+| `2026-12-31T08:54:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:kern.memorystatus_vm_pressure_level%20values%201%20normal%202%20warning%204%20critical%20macOS&start=0&max_results=3` |
+| `2026-12-31T08:52:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://m.weibo.cn/` |
+| `2026-12-31T08:51:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://flibusta.is/` |
+| `2026-12-31T08:51:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://rutracker.org/forum/index.php` |
+| `2026-12-31T08:50:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:sandbox%20host%20cooldown%20rate%20limit%20retry%20backoff%20proxy%20rotation&start=0&max_results=3` |
 | `2026-12-31T08:48:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.taobao.com/` |
 | `2026-12-31T08:47:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.weibo.com/` |
 | `2026-12-31T08:45:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cloudscraper%20fixtures%20challenge%20html%20test%20folder%20repository&start=0&max_results=3` |
@@ -114,14 +125,3 @@
 | `2026-12-31T02:50:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues/258/comments` |
 | `2026-12-31T02:50:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:00BiocCheck.json%20BiocCheck%20machine-readable%20output%20section%20vignette&start=0&max_results=3` |
 | `2026-12-31T02:50:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Machine-readable+output%22+BiocCheck+00BiocCheck.json` |
-| `2026-12-31T02:49:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues/258` |
-| `2026-12-31T02:48:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=1` |
-| `2026-12-31T02:48:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://rdrr.io/bioc/BiocCheck/f/vignettes/BiocCheck.Rmd` |
-| `2026-12-31T02:47:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=100` |
-| `2026-12-31T02:47:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/Bioconductor/BiocCheck/pull/258.diff` |
-| `2026-12-31T02:45:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258` |
-| `2026-12-31T02:45:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://rdrr.io/bioc/BiocCheck/man/BiocCheck.html` |
-| `2026-12-31T02:45:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://github.com/Bioconductor/BiocCheck/issues/258` |
-| `2026-12-31T02:43:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/Bioconductor/BiocCheck/devel/R/BiocCheck-class.R` |
-| `2026-12-31T02:43:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo:Bioconductor/BiocCheck+%22machine-readable%22&per_page=10` |
-| `2026-12-31T02:41:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html?x-target-selector=%23machine-readable-output` |

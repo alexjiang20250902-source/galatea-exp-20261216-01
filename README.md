@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5620` (`4824` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `465` files (`360` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `105` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2086931 · 7db752` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5632` (`4835` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `466` files (`360` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `106` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2086939 · ac1307` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -283,6 +283,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_cf_bfm_fixture_receipt.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_cf_bfm_fixture_receipt.json) | 2,778 | `4b895623` | Redacted IDs | L1 |
 | [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt.json) | 1,130 | `abbebc01` | Redacted IDs | L1 |
 | [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt_2.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_hanspub_challenge_receipt_2.json) | 1,095 | `1c1dceee` | Redacted IDs | L1 |
+| [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_round8_channel_probe.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_round8_channel_probe.json) | 3,478 | `4926a60f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_runtime_heal_rule.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_runtime_heal_rule.json) | 3,551 | `99aa5def` | Redacted IDs | L1 |
 | [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_selfheal_fine_grid.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_selfheal_fine_grid.json) | 4,754 | `dcb73da2` | Redacted IDs | L1 |
 | [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_selfheal_truncation_probe.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_selfheal_truncation_probe.json) | 4,836 | `8f85e465` | Redacted IDs | L1 |
