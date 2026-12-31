@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5923` (searches: `43`, fetches: `5880`, unique queries/URLs: `5089`)
+- **Total Authentic Retrievals & Fetches**: `5928` (searches: `43`, fetches: `5885`, unique queries/URLs: `5094`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T03:19:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Markdown%20ordered%20list%20markdown%3D1%20raw%20HTML%20leak%20kramdown&rows=3` |
+| `2027-01-01T03:08:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=screenshot%20evidence%20reporting%20text%20layout%20whitespace%20defect&rows=3` |
+| `2027-01-01T03:03:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20membership%20percentage%20policy&rows=3` |
+| `2027-01-01T02:59:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=headless%20%E6%88%AA%E5%9B%BE%20loading%20%E7%A9%BA%E7%99%BD%20%E6%8E%92%E6%9F%A5%20networkidle%20%E7%AD%89%E5%BE%85%E7%AD%96%E7%95%A5&rows=3` |
+| `2027-01-01T02:59:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=headless%20%E6%88%AA%E5%9B%BE%20loading%20%E7%A9%BA%E7%99%BD%20%E6%8E%92%E6%9F%A5%20networkidle%20%E7%AD%89%E5%` |
 | `2027-01-01T02:55:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=interactive%20web%20probe%20detect%20automation%20dynamic%20content&rows=3` |
 | `2027-01-01T02:51:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1201/9781420031065.sec6` |
 | `2027-01-01T02:51:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20shared%20rate%20limit%20backoff%20caching%20best%20practices&rows=3` |
@@ -120,8 +125,3 @@
 | `2026-12-31T16:29:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/commits?per_page=2` |
 | `2026-12-31T16:29:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs` |
 | `2026-12-31T16:25:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Springer%20Nature%20institutional%20ebook%20subscription%20licensing&start=0&max_results=3` |
-| `2026-12-31T16:24:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ar5iv%20LaTeXML%20structural%20fidelity%20evaluation%20sections%20equations%20arxiv%20HTML%20conversion%20loss&rows=4` |
-| `2026-12-31T16:18:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2301.00001v1` |
-| `2026-12-31T16:17:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=dashboard%20layout%20visual%20balance%20whitespace%20guidelines&rows=3` |
-| `2026-12-31T16:12:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Fundraising%2011%22%20geolocation&srlimit=5&format=json&formatversion=2` |
-| `2026-12-31T16:06:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=1` |

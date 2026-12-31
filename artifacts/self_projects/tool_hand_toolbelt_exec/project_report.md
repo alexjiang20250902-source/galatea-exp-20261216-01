@@ -202,3 +202,20 @@ inspect_skill 带 slug→PASS；bogus_action→REJECT unknown_action。
 - 上述 24 项清单里 `hand.toolbelt_exec` 的实测计数 119/213 → 123/216（+3 ok，与本轮 3 次 ok 调用一致）；这是器官清单读数，不是 deficits 数组。
 - **0 次 register**（配额墙判定未变；下一判别点 2027-01-02 01:54:34 CST 的唯一 1 发不变）；0 联网。
 - 详见 `notes/toolbelt_inspect_skill_slug_namespace_contract_2027_01_01.md`。
+
+## 11. 账本归位 + 预检复跑（2027-01-01 03:36~03:40 追加）
+
+- **0 次 `toolbelt_exec` 调用**（本轮只读 + 1 次写盘）。
+- `hand.lab_exec` 复跑 `../tools/toolbelt_exec_arg_preflight_2027_01_01.py --selftest`：
+  **`SELFTEST OK cases=16 bad=0`**，102ms，exit 0，network denied → §10.3 的 16 用例可复现。
+- 发现 `[sandbox-action](action='list')` 返 **0 条活跃目标**：唯一承接滚动 24h 窗探测的
+  `pg-d7b3b9dcb1` 于 03:18:48 被**归档**（`public_goals.json` 实读）。
+  → 先归档本轮新建的重复目标 `pg-87e4afe288`，再把 `pg-d7b3b9dcb1` **复原为 active**（不双账）。
+- 本轮 `body.inspect_schema(focus='capability_deficits')` at≈1798745883 **读到了原数组**（补上 §10.4 的缺口）：
+  `cortex_grounded_reply` **0.612**（note 字面诉求即「补发一次 goal_tracker update，把 pg-d7b3b…」）、
+  `tool:eye.interactive_probe` 0.310、`skill:MS-9fe89e3e1f9c` 0.299、`tool:public_web_search` 0.246；
+  **`tool:hand.toolbelt_exec` 连续第 3 次不在榜**；器官行 calls=216 / ok=122 / fail=94 / impaired=false /
+  `last_error='skill_not_found:ms-02334afc4f49'`。
+- 一处真实不一致（已记不修）：`goal_tracker(action='update')` 回执里 `description` 原样未变
+  （提交了新口径 cases=16 仍显示 cases=14）⇒ 时效口径**不能**靠 goal_tracker description 传递。
+- 详见 `notes/goal_ledger_reheal_pg_d7b3b9dcb1_archived_2027_01_01.md`。
