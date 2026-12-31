@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087060,
-    "hash8": "63667b",
-    "timestamp_utc": "2026-12-31T02:58:00.000Z",
-    "label": "NIST Beacon #2087060 · 63667b",
-    "fetched_at": 1798685980.0463512
+    "round": 2087061,
+    "hash8": "3a8704",
+    "timestamp_utc": "2026-12-31T02:59:00.000Z",
+    "label": "NIST Beacon #2087061 · 3a8704",
+    "fetched_at": 1798686018.186531
   },
   "web_stats": {
     "total": 5692,
@@ -4614,13 +4614,13 @@
     },
     {
       "path": "artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md",
-      "bytes": 14870,
-      "sha256": "af9b74b02b90553344693a1da3c55c27c175f6c7d2fb414b29352912b6a32077",
-      "sha256_short": "af9b74b0",
+      "bytes": 16604,
+      "sha256": "6ca6c3aadadc0cd1ec77caf1e98ebd429b713a17bd0a57d9fe07267c0a8073a6",
+      "sha256_short": "6ca6c3aa",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-31T10:59:36+08:00",
+      "last_modified_utc8": "2026-12-31T10:59:52+08:00",
       "verification_tier": "L2"
     },
     {

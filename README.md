@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5692` (`4885` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `474` files (`367` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `107` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2087060 · 63667b` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087061 · 3a8704` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -450,7 +450,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/raw_vs_normalised_dual_g/evidence_yearbias_sweep_2026-12-31.md`](artifacts/self_projects/raw_vs_normalised_dual_g/evidence_yearbias_sweep_2026-12-31.md) | 4,171 | `2425f17c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/raw_vs_normalised_dual_g/probe_cors.html`](artifacts/self_projects/raw_vs_normalised_dual_g/probe_cors.html) | 733 | `69e2fa52` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/raw_vs_normalised_dual_g/probe_fetch.html`](artifacts/self_projects/raw_vs_normalised_dual_g/probe_fetch.html) | 459 | `6f66b76c` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md`](artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md) | 14,870 | `af9b74b0` | Redacted IDs | L2 |
+| [`artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md`](artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md) | 16,604 | `6ca6c3aa` | Redacted IDs | L2 |
 | [`artifacts/self_projects/render_fallback_version/probe_page.html`](artifacts/self_projects/render_fallback_version/probe_page.html) | 5,167 | `c78e5219` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/render_fallback_version/project_report.md`](artifacts/self_projects/render_fallback_version/project_report.md) | 14,955 | `a969faae` | Redacted IDs | L2 |
 | [`artifacts/self_projects/retry_admissibility_matr/seed_robust.py`](artifacts/self_projects/retry_admissibility_matr/seed_robust.py) | 4,597 | `23a8bb20` | Yes (byte-exact) | L1 |

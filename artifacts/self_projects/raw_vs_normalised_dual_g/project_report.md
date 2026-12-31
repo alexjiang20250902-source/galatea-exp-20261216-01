@@ -3,7 +3,7 @@
 - 项目 ID：`[project-id]`
 - 目录：`self_projects/raw_vs_normalised_dual_g/`
 - 日期：2026-12-31（Asia/Shanghai）
-- 阶段：phase_1_exploration（第 2 次结算，2026-12-31 二阶段补强：同格恒等性）
+- 阶段：phase_1_exploration（第 3 次结算，2026-12-31 三阶段补强：年效应 + 金标准领域偏置）
 - 种子文献：Thelwall & Jiang (2025), *Is OpenAlex Suitable for Research Quality Evaluation and Which Citation Indicator is Best?*, arXiv:2502.18427；期刊版 JASIST, DOI 10.1002/asi.70020
 
 ---
@@ -13,6 +13,11 @@
 论文的核心反直觉主张（"原始引用计数至少不输于几乎所有领域归一指标"）在**「评分发生在学科内部」**这一结构下是自然成立的：
 模拟里把领域混在一起比（全局）时，归一指标明显更优；但只要比较局限在同领域内（REF 专家评审就是这样——按学部 UoA 评比），
 `raw ≈ NCS`（差 ≈ −0.001），`NLCS` 反而略差。所以「反直觉」更可能是金标准的构造效应，而不是"归一化没用"。
+
+**第三轮修订（2026-12-31）**：上句只在**年份效应极小**（σ_y<0.3）时成立。把 σ_y 放大到真实量级（0.4–1.6）后，
+即使同领域内跨年比较，NCS 也明显赢（Δ 最高 +0.073）。要让「raw 至少不输」在跨格比较里也成立，需要另一条机制：
+**金标准本身带正的学科引用偏置**（gamma≳0.2）。两条合起来是一句判别式 ——
+**Δ(NCS−raw) 的符号 = 「比较集跨格程度」 vs 「金标准领域偏置」的竞争；同格内恒为 0（代数恒等）。**
 
 ---
 
@@ -197,7 +202,16 @@ Wiley 全文 403（eye.interactive_probe 同 403）。
 
 - 未取到论文正文（PDF/Wiley 403、no HTML、通道截断）→ 下一窗口尝试：寻找开放镜像/预印本 PDF 的其他文本抽取路径，或找作者的代码/数据仓库（Zenodo/ORDA）。
 - 尚未拿真实数据复刻：可尝试用 OpenAlex 公开 API 抽样真实论文+ 尝试找 REF2021 公开结果数据；若拿不到 ChatGPT 分数，退一步只用 REF 院系平均分做次金标准。
-- 本项目「主报告」已落盘于本文件；复跑脚本在 `problems/` 三个文件。
+- 本项目「主报告」已落盘于本文件；复跑脚本在 `problems/` 五个文件。
+
+### 5.1 修订后的判别清单（第三轮新增，均为「正文一查即知」）
+
+- **P1**：若论文报告了跨领域混排的金标准相关，且 raw 仍 ≥ NCS → 说明金标准带正领域偏置（gamma≳0.2，§4.6 表）。
+- **P2**：论文的 8,704 次相关若是**同 (field,year) 格内**做的 → 三指标数值应**完全相等**（代数恒等，§4.5）。
+  论文报告若出现「raw 与 NCS 有细微差异」，则说明它用的是跨格口径，不可能是同格内。
+- **P3**：分类粒度从最宽换到最细，论文报告的相关应整体下降（非只 NCS 下降）——与 §3.1 粒度扫描方向一致。
+- **P4（新）**：若论文把年份效应压得很低（σ_y<0.3）或金标准与学科引用量级正相关，则「raw 至少不输」自洽；
+  若其正文同时报告「NCS 在跨年比较中明显优于 raw」与「raw 总体 ≥ NCS」，则两句话只能靠 gamma>0.2 的领域偏置来调和。
 
 ---
 
@@ -208,6 +222,9 @@ cd .lab_env
 python3 ../problems/raw_vs_norm_dual_gold_sim_2026-12-31.py
 python3 ../problems/raw_vs_norm_mechanism_probe_2026-12-31.py
 python3 ../problems/raw_vs_norm_within_field_check_2026-12-31.py
+python3 ../problems/raw_vs_norm_samecell_identity_2026-12-31.py
+python3 ../problems/raw_vs_norm_yeareffect_sweep_2026-12-31.py
+python3 ../problems/raw_vs_norm_gold_fieldbias_sweep_2026-12-31.py
 ```
 （本轮实际在 `hand.lab_exec` 中跑出：主实验 8 种子 × 9 情景；机制扫描 6 种子 × 4 组扫描；组内/全局对照 6 种子。
 中间产物 `out1.txt` / `m1.txt` / `w1.txt` 位于 `.lab_env`。）
