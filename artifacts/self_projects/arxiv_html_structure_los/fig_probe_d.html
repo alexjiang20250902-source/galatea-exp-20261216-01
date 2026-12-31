@@ -1,0 +1,9 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>fig probe D</title></head>
+<body><pre id="o">x</pre>
+<script src="./fig_probe_core3.js"></script>
+<script>
+var s = figprobe3("2404.14219");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 112));
+</script></body></html>

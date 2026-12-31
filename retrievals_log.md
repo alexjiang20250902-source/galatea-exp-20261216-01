@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5756` (searches: `43`, fetches: `5713`, unique queries/URLs: `4944`)
+- **Total Authentic Retrievals & Fetches**: `5758` (searches: `43`, fetches: `5715`, unique queries/URLs: `4946`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T15:43:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:crossref%20%22figure%22%20DOI%20type%20component%20%2210.1371%2Fjournal.pone%22%20g001&start=0&max_results=3` |
+| `2026-12-31T15:43:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PLOS%20figure%20DOI%20%22journals.plos.org%22%20%22figure%3Fid%3D10.1371%2Fjournal.pone%22&rows=4` |
 | `2026-12-31T15:42:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.7717/peerj.4375/fig-3` |
 | `2026-12-31T15:42:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=peerj%20figure%20doi%2010.7717%20fig-1%20component%20crossref&rows=4` |
 | `2026-12-31T15:42:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Springer%20figure-level%20DOI%20%22Fig.%201%22%20link.springer.com%2010.1007%20_1%20figure%20landing%20page&start=0&max_results=` |
@@ -123,5 +125,3 @@
 | `2026-12-31T08:54:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:kern.memorystatus_vm_pressure_level%20values%201%20normal%202%20warning%204%20critical%20macOS&start=0&max_results=3` |
 | `2026-12-31T08:52:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://m.weibo.cn/` |
 | `2026-12-31T08:51:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://flibusta.is/` |
-| `2026-12-31T08:51:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://rutracker.org/forum/index.php` |
-| `2026-12-31T08:50:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:sandbox%20host%20cooldown%20rate%20limit%20retry%20backoff%20proxy%20rotation&start=0&max_results=3` |
