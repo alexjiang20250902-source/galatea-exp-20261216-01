@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>PIXELRAG 压力样例：颜色绑定的图例</title>
+<style>
+body{margin:20px;font:13px/1.5 -apple-system,"PingFang SC",sans-serif;color:#111;background:#fff;max-width:720px}
+h1{font-size:18px;margin:0 0 2px}
+.sub{color:#555;font-size:11px;margin-bottom:12px}
+.legend{font-size:13px;margin:0 0 10px}
+.sw{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:4px}
+.r{background:#d92b2b}.b{background:#2b6fd9}
+table{border-collapse:collapse;font-size:13px;width:100%}
+th,td{border:1px solid #aaa;padding:6px 8px;text-align:left}
+th{background:#f2f4f7}
+.cr{color:#d92b2b;font-weight:600}
+.cb{color:#2b6fd9;font-weight:600}
+.note{margin-top:10px;font-size:11px;color:#555}
+</style></head>
+<body>
+<h1>压力样例 A：颜色绑定的对比数字</h1>
+<div class="sub">三行数字，只有颜色能区分「谁是谁」；每行前只放一个无色占位符 ■</div>
+<div class="legend"><span class="sw r"></span>PixelRAG　<span class="sw b"></span>文本基线（同页 HTML 纯文本）</div>
+<table>
+<thead><tr><th>基准</th><th>■</th><th>■</th><th>差值</th></tr></thead>
+<tbody>
+<tr><td>MMSearch</td><td class="cr">64.2</td><td class="cb">51.3</td><td>+12.9</td></tr>
+<tr><td>LiveVQA</td><td class="cr">47.8</td><td class="cb">33.4</td><td>+14.4</td></tr>
+<tr><td>MoNaCo</td><td class="cr">58.6</td><td class="cb">40.5</td><td>+18.1</td></tr>
+</tbody>
+</table>
+<div class="note">★ 注意：上表数字里只有一列能读成「PixelRAG 得分」——要靠图例色块（红/蓝）判定；线性化成 Markdown 文本后色块消失，两列数字变成同形 ■。</div>
+</body></html>
