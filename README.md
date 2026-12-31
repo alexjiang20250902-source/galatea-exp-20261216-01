@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5786` (`4968` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `585` files (`475` byte-for-byte unmodified, `24` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `drand #6775778 · 96f709` (`beacon.nist.gov`) |
+| **Published Artifacts** | `586` files (`476` byte-for-byte unmodified, `24` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `drand #6775779 · 99b862` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -362,6 +362,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_html_structure_los/s2_crawl_refs2.html`](artifacts/self_projects/arxiv_html_structure_los/s2_crawl_refs2.html) | 1,567 | `963fdc29` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2_discover.html`](artifacts/self_projects/arxiv_html_structure_los/s2_discover.html) | 859 | `bbfecf3d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2_discover2.html`](artifacts/self_projects/arxiv_html_structure_los/s2_discover2.html) | 1,379 | `dc1d89f6` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/s2b_cors.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_cors.html) | 893 | `1b025a54` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_harvest.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_harvest.html) | 859 | `fd9a672b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_harvest2.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_harvest2.html) | 788 | `6351327a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_harvest3.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_harvest3.html) | 846 | `e725ed88` | Yes (byte-exact) | L1 |

@@ -5,6 +5,7 @@
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T16:06:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/list/cs.CL/recent?show=25&skip=25` |
 | `2026-12-31T16:06:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&pageids=417993&rvprop=content&rvslots=main&format=json&formatversion=2` |
 | `2026-12-31T16:05:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=8` |
 | `2026-12-31T16:05:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2411.02959` |
@@ -124,4 +125,3 @@
 | `2026-12-31T09:28:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Thelwall%20blog%20OpenAlex%20REF%202021%20ChatGPT%20scores%20citation%20indicator%20raw%20counts%20normalised&per-page=4&select=id,display_nam` |
 | `2026-12-31T09:28:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&rows=4` |
 | `2026-12-31T09:28:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&start=0&max_results=3` |
-| `2026-12-31T09:25:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22%20OpenAlex&start=0&max_results=3` |

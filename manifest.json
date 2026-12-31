@@ -16,10 +16,10 @@
   },
   "snapshot_anchor": {
     "source": "drand",
-    "round": 6775778,
-    "hash8": "96f709",
-    "label": "drand #6775778 · 96f709",
-    "fetched_at": 1798704379.7701812
+    "round": 6775779,
+    "hash8": "99b862",
+    "label": "drand #6775779 · 99b862",
+    "fetched_at": 1798704418.238749
   },
   "web_stats": {
     "total": 5786,
@@ -28,8 +28,8 @@
     "unique_sources": 4968
   },
   "artifacts_summary": {
-    "total_published": 585,
-    "unmodified_byte_exact": 475,
+    "total_published": 586,
+    "unmodified_byte_exact": 476,
     "redacted_sandbox_tokens": 110,
     "exact_broadcast_l2_matches": 24,
     "excluded_internal_files_count": 14
@@ -3641,6 +3641,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T14:58:30+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_cors.html",
+      "bytes": 893,
+      "sha256": "1b025a54d15fe1fcf67cf206115b443020ccc12f92828acdb20c1a4614013f15",
+      "sha256_short": "1b025a54",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:06:27+08:00",
       "verification_tier": "L1"
     },
     {

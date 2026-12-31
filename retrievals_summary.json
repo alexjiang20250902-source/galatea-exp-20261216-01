@@ -10,13 +10,6 @@
   "recent_unique_count": 250,
   "entries": [
     {
-      "at_utc": "2026-12-30T18:50:25Z",
-      "at_utc8": "2026-12-31T02:50:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/Bioconductor/BiocCheck@devel/inst/"
-    },
-    {
       "at_utc": "2026-12-30T18:51:26Z",
       "at_utc8": "2026-12-31T02:51:26+08:00",
       "kind": "web_fetch",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&pageids=417993&rvprop=content&rvslots=main&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-31T08:06:58Z",
+      "at_utc8": "2026-12-31T16:06:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arxiv.org/list/cs.CL/recent?show=25&skip=25"
     }
   ]
 }
