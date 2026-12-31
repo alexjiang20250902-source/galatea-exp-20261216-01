@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2b list harvest</title></head>
+<body><pre id="o">x</pre>
+<script>
+function g(u){ try { var x=new XMLHttpRequest(); x.open("GET",u,false); x.send(null); return "S"+x.status+":"+(x.responseText||""); } catch(e){ return "FAIL:"+(e.name||"E"); } }
+var r = g("https://arxiv.org/list/cs.CL/recent?show=50");
+var s = "";
+if (r.indexOf("FAIL") === 0) { s = "FAIL " + r.slice(0,60); }
+else {
+  var st = r.slice(0, r.indexOf(":")); var t = r.slice(r.indexOf(":")+1);
+  var ids = [], m, re = /arXiv:(\d{4}\.\d{4,5})/g;
+  while ((m = re.exec(t))) ids.push(m[1]);
+  s = st + " len" + t.length + " n" + ids.length + " " + ids.slice(0, 8).join(",");
+}
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>

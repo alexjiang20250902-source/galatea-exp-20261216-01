@@ -2,55 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5779,
+    "total": 5786,
     "search_count": 43,
-    "fetch_count": 5736,
-    "unique_sources": 4962
+    "fetch_count": 5743,
+    "unique_sources": 4968
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T18:48:00Z",
-      "at_utc8": "2026-12-31T02:48:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://rdrr.io/bioc/BiocCheck/f/vignettes/BiocCheck.Rmd"
-    },
-    {
-      "at_utc": "2026-12-30T18:48:45Z",
-      "at_utc8": "2026-12-31T02:48:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=1"
-    },
-    {
-      "at_utc": "2026-12-30T18:49:19Z",
-      "at_utc8": "2026-12-31T02:49:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/issues/258"
-    },
-    {
-      "at_utc": "2026-12-30T18:50:01Z",
-      "at_utc8": "2026-12-31T02:50:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://lite.duckduckgo.com/lite/?q=%22Machine-readable+output%22+BiocCheck+00BiocCheck.json"
-    },
-    {
-      "at_utc": "2026-12-30T18:50:02Z",
-      "at_utc8": "2026-12-31T02:50:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:00BiocCheck.json%20BiocCheck%20machine-readable%20output%20section%20vignette&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T18:50:24Z",
-      "at_utc8": "2026-12-31T02:50:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/issues/258/comments"
-    },
     {
       "at_utc": "2026-12-30T18:50:25Z",
       "at_utc8": "2026-12-31T02:50:25+08:00",
@@ -1758,6 +1716,48 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://ar5iv.labs.arxiv.org/html/2507.02357v1"
+    },
+    {
+      "at_utc": "2026-12-31T08:04:37Z",
+      "at_utc8": "2026-12-31T16:04:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Foundation%20fundraising%20banner%20IP%20address%20geolocation%20data%20collection&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T08:04:46Z",
+      "at_utc8": "2026-12-31T16:04:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=25"
+    },
+    {
+      "at_utc": "2026-12-31T08:05:29Z",
+      "at_utc8": "2026-12-31T16:05:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=arxiv%20cs.CL%20December%202026%20new%20submissions&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T08:05:38Z",
+      "at_utc8": "2026-12-31T16:05:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arxiv.org/abs/2411.02959"
+    },
+    {
+      "at_utc": "2026-12-31T08:05:59Z",
+      "at_utc8": "2026-12-31T16:05:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=8"
+    },
+    {
+      "at_utc": "2026-12-31T08:06:06Z",
+      "at_utc8": "2026-12-31T16:06:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&pageids=417993&rvprop=content&rvslots=main&format=json&formatversion=2"
     }
   ]
 }

@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5779` (searches: `43`, fetches: `5736`, unique queries/URLs: `4962`)
+- **Total Authentic Retrievals & Fetches**: `5786` (searches: `43`, fetches: `5743`, unique queries/URLs: `4968`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T16:06:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&pageids=417993&rvprop=content&rvslots=main&format=json&formatversion=2` |
+| `2026-12-31T16:05:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=8` |
+| `2026-12-31T16:05:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2411.02959` |
+| `2026-12-31T16:05:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20cs.CL%20December%202026%20new%20submissions&rows=4` |
+| `2026-12-31T16:04:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=25` |
+| `2026-12-31T16:04:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20fundraising%20banner%20IP%20address%20geolocation%20data%20collection&rows=4` |
 | `2026-12-31T16:00:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2507.02357v1` |
 | `2026-12-31T16:00:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2507.02357v1` |
 | `2026-12-31T15:58:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2407.21783` |
@@ -119,9 +125,3 @@
 | `2026-12-31T09:28:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&rows=4` |
 | `2026-12-31T09:28:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&start=0&max_results=3` |
 | `2026-12-31T09:25:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22%20OpenAlex&start=0&max_results=3` |
-| `2026-12-31T09:24:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W4413433525?select=abstract_inverted_index` |
-| `2026-12-31T09:24:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2502.18427%20counterintuitively%20raw%20citation%20counts%20best%20indicators%20abstract%20results&rows=4` |
-| `2026-12-31T09:24:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22raw%20citation%20counts%20are%20at%20least%20as%20good%20as%22%20Thelwall%20OpenAlex&start=0&max_results=3` |
-| `2026-12-31T09:22:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22OpenAlex%20provides%20better%20citation%20counts%20than%20Scopus%22%20raw%20citation%20counts%20best%20indicator&start=0&max_` |
-| `2026-12-31T09:22:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Counterintuitively%2C%20raw%20citation%20counts%22%20OpenAlex%20indicators&rows=4` |
-| `2026-12-31T09:22:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Counterintuitively%22%20raw%20citation%20counts%20best%20indicator%20OpenAlex%20REF%202021%20NCS%20NLCS%20Thelwall%20Jiang&st` |
