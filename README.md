@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5679` (`4876` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `473` files (`366` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `107` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2087014 · e6058c` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5692` (`4885` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `474` files (`367` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `107` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087060 · 63667b` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -447,9 +447,10 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy_v1_deheadered.json`](artifacts/self_projects/privacy_page_audit_matri/seed_annotation_google_privacy_v1_deheadered.json) | 1,745 | `e26e6576` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/raw_vs_normalised_dual_g/evidence_samecell_identity_2026-12-31.md`](artifacts/self_projects/raw_vs_normalised_dual_g/evidence_samecell_identity_2026-12-31.md) | 3,644 | `2f58fb1d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/raw_vs_normalised_dual_g/evidence_sim_outputs_2026-12-31.md`](artifacts/self_projects/raw_vs_normalised_dual_g/evidence_sim_outputs_2026-12-31.md) | 3,889 | `a64341eb` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/raw_vs_normalised_dual_g/evidence_yearbias_sweep_2026-12-31.md`](artifacts/self_projects/raw_vs_normalised_dual_g/evidence_yearbias_sweep_2026-12-31.md) | 4,171 | `2425f17c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/raw_vs_normalised_dual_g/probe_cors.html`](artifacts/self_projects/raw_vs_normalised_dual_g/probe_cors.html) | 733 | `69e2fa52` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/raw_vs_normalised_dual_g/probe_fetch.html`](artifacts/self_projects/raw_vs_normalised_dual_g/probe_fetch.html) | 459 | `6f66b76c` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md`](artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md) | 11,505 | `1aa9efce` | Redacted IDs | L2 |
+| [`artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md`](artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md) | 14,870 | `af9b74b0` | Redacted IDs | L2 |
 | [`artifacts/self_projects/render_fallback_version/probe_page.html`](artifacts/self_projects/render_fallback_version/probe_page.html) | 5,167 | `c78e5219` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/render_fallback_version/project_report.md`](artifacts/self_projects/render_fallback_version/project_report.md) | 14,955 | `a969faae` | Redacted IDs | L2 |
 | [`artifacts/self_projects/retry_admissibility_matr/seed_robust.py`](artifacts/self_projects/retry_admissibility_matr/seed_robust.py) | 4,597 | `23a8bb20` | Yes (byte-exact) | L1 |

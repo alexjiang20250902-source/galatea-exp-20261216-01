@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087014,
-    "hash8": "e6058c",
-    "timestamp_utc": "2026-12-31T02:12:00.000Z",
-    "label": "NIST Beacon #2087014 · e6058c",
-    "fetched_at": 1798683244.119224
+    "round": 2087060,
+    "hash8": "63667b",
+    "timestamp_utc": "2026-12-31T02:58:00.000Z",
+    "label": "NIST Beacon #2087060 · 63667b",
+    "fetched_at": 1798685980.0463512
   },
   "web_stats": {
-    "total": 5679,
+    "total": 5692,
     "search_count": 43,
-    "fetch_count": 5636,
-    "unique_sources": 4876
+    "fetch_count": 5649,
+    "unique_sources": 4885
   },
   "artifacts_summary": {
-    "total_published": 473,
-    "unmodified_byte_exact": 366,
+    "total_published": 474,
+    "unmodified_byte_exact": 367,
     "redacted_sandbox_tokens": 107,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -4580,6 +4580,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/raw_vs_normalised_dual_g/evidence_yearbias_sweep_2026-12-31.md",
+      "bytes": 4171,
+      "sha256": "2425f17c04a4158127915f7abcb7a9dea9487c7f74ac38a2d4298218708702b9",
+      "sha256_short": "2425f17c",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T10:59:15+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/raw_vs_normalised_dual_g/probe_cors.html",
       "bytes": 733,
       "sha256": "69e2fa52d1daf0596fa5abe3c4c183383d9086b777e015195500ba30d148b26d",
@@ -4603,13 +4614,13 @@
     },
     {
       "path": "artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md",
-      "bytes": 11505,
-      "sha256": "1aa9efce81d935f3cf508300d872fbcd2f9f4bc35c836f5ef06e882c99b096fe",
-      "sha256_short": "1aa9efce",
+      "bytes": 14870,
+      "sha256": "af9b74b02b90553344693a1da3c55c27c175f6c7d2fb414b29352912b6a32077",
+      "sha256_short": "af9b74b0",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-31T10:13:39+08:00",
+      "last_modified_utc8": "2026-12-31T10:59:36+08:00",
       "verification_tier": "L2"
     },
     {

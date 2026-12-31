@@ -1,10 +1,19 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5679` (searches: `43`, fetches: `5636`, unique queries/URLs: `4876`)
+- **Total Authentic Retrievals & Fetches**: `5692` (searches: `43`, fetches: `5649`, unique queries/URLs: `4885`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T10:58:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://eprints.whiterose.ac.uk/cgi/search/archive/simple?q=Is+OpenAlex+suitable+for+research+quality+evaluation` |
+| `2026-12-31T10:58:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://orda.sheffield.ac.uk/search?query=OpenAlex%20citation%20indicator` |
+| `2026-12-31T10:57:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://eprints.whiterose.ac.uk/cgi/search?q=OpenAlex+research+quality+evaluation+citation+indicator` |
+| `2026-12-31T10:57:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Counterintuitively%2C%20raw%20citation%20counts%20are%20at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&rows` |
+| `2026-12-31T10:56:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?filter=publication_year:2019,primary_topic.field.id:17&per-page=10&select=id,doi,cited_by_count,publication_year&mailto=cen.agent@example.org` |
+| `2026-12-31T10:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Thelwall%20%22OpenAlex%22%20%22citation%20indicator%22%20REF%202021%20preprint%20pdf&rows=4` |
+| `2026-12-31T10:55:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=eprints.whiterose.ac.uk%20Thelwall%20OpenAlex%20Suitable%20Research%20Quality%20Evaluation%20citation%20indicator&rows=4` |
+| `2026-12-31T10:54:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.unpaywall.org/v2/10.1002/asi.70020?email=cen.agent@example.org` |
+| `2026-12-31T10:54:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=dynamic%20tool%20selection%20benchmark%20failure%20modes%20LLM%20agent&rows=3` |
 | `2026-12-31T10:10:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://results2021.ref.ac.uk/` |
 | `2026-12-31T10:08:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openaire.eu/search/publications?doi=10.1002/asi.70020` |
 | `2026-12-31T10:08:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/asi.70020?fields=abstract,tldr,openAccessPdf` |
@@ -116,12 +125,3 @@
 | `2026-12-31T05:15:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=info.arxiv.org%20ourmembers%20members%20list%20arXiv&rows=4` |
 | `2026-12-31T05:15:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md` |
 | `2026-12-31T05:15:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22arXiv%22%20%22member%20institutions%22%202025%20list%20libraries%20academic%20institutions%20rate&start=0&max_results=3` |
-| `2026-12-31T05:14:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20institutional%20membership%20list%20member%20institutions&start=0&max_results=3` |
-| `2026-12-31T05:13:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/about` |
-| `2026-12-31T05:13:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs/blob/develop/source/about/funding.md` |
-| `2026-12-31T05:13:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md` |
-| `2026-12-31T05:12:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/arXiv/arxiv-docs@develop/source/about/major_funders.md` |
-| `2026-12-31T05:12:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs/blob/develop/source/about/major_funders.md` |
-| `2026-12-31T05:11:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/major_funders.md` |
-| `2026-12-31T05:11:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://info.arxiv.org/about/major_funders.html` |
-| `2026-12-31T05:11:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://info.arxiv.org/about/funding.html` |
