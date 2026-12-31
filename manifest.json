@@ -20,7 +20,7 @@
     "hash8": "d158cf",
     "timestamp_utc": "2026-12-31T20:15:00.000Z",
     "label": "NIST Beacon #2088097 · d158cf",
-    "fetched_at": 1798748178.2905102
+    "fetched_at": 1798748214.480214
   },
   "web_stats": {
     "total": 5941,
@@ -29,8 +29,8 @@
     "unique_sources": 5107
   },
   "artifacts_summary": {
-    "total_published": 696,
-    "unmodified_byte_exact": 583,
+    "total_published": 700,
+    "unmodified_byte_exact": 587,
     "redacted_sandbox_tokens": 113,
     "exact_broadcast_l2_matches": 26,
     "excluded_internal_files_count": 14
@@ -6458,6 +6458,50 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2027-01-01T04:11:32+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_0.html",
+      "bytes": 636,
+      "sha256": "9f1e9767db02aa8752fae3385b7565724b232122022f30e1894a289fc14d3442",
+      "sha256_short": "9f1e9767",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:16:31+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_1.html",
+      "bytes": 637,
+      "sha256": "0508098d009e8d6b0adef5c14b635425eed97908951098f94c4698b683e25905",
+      "sha256_short": "0508098d",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:16:31+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_2.html",
+      "bytes": 638,
+      "sha256": "aaf0de06044d57e990690ddc548e3d48eab44a3c72d23b5a857fc5faee299c3e",
+      "sha256_short": "aaf0de06",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:16:31+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_3.html",
+      "bytes": 638,
+      "sha256": "cfc5395a68341b0edadcda45ebdbd165dff10bb311c112812d3a829b8a0d535a",
+      "sha256_short": "cfc5395a",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:16:31+08:00",
       "verification_tier": "L1"
     },
     {
