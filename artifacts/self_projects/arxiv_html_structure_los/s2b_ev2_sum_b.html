@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>e-v2 sums b</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function zoneOf(el){
+  var nd = el;
+  while (nd && nd.tagName){
+    if (/^(HEADER|FOOTER|NAV)$/.test(nd.tagName)) return "chrome";
+    var c = (nd.getAttribute && (nd.getAttribute("class")||"")) || "";
+    if (/ltx_page_header|ltx_page_footer|ltx_page_navbar|ltx_page_logo|ltx_TOC/.test(c)) return "chrome";
+    if (/ltx_bib/.test(c)) return "bib";
+    nd = nd.parentNode;
+  }
+  return "body";
+}
+function ev3(id){
+  var doc = gfetch(id); if (!doc) return [0,0,0];
+  var flat = gflat(doc);
+  var as = doc.querySelectorAll("a[href]");
+  var nb=0, alive=0, ext=0;
+  for (var i=0;i<as.length;i++){
+    var h = as[i].getAttribute("href") || "";
+    if (!/^https?:\/\//.test(h)) continue;
+    ext++;
+    if (zoneOf(as[i]) !== "body") continue;
+    nb++;
+    var t = gnorm(as[i].textContent || "");
+    if (t && flat.indexOf(t.slice(0,60)) >= 0) alive++;
+  }
+  return [nb, alive, ext];
+}
+var ids = ["2612.48085","2612.48151","2612.47800","2612.45939","2612.47620","2612.47186","2612.46430","2612.43824","2612.31360","2612.45391"];
+var tn=0, ta=0, te=0, rem=[];
+for (var k=0;k<ids.length;k++){ var r=ev3(ids[k]); tn+=r[0]; ta+=r[1]; te+=r[2]; if (r[1]!==r[0]) rem.push(ids[k].slice(-5)+":"+r[0]+"/"+r[1]); }
+var s = "B: body=" + tn + " alive=" + ta + " ext=" + te + " miss[" + rem.join(",") + "]";
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>
