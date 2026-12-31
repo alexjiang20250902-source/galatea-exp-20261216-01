@@ -1,10 +1,29 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5633` (searches: `43`, fetches: `5590`, unique queries/URLs: `4836`)
+- **Total Authentic Retrievals & Fetches**: `5655` (searches: `43`, fetches: `5612`, unique queries/URLs: `4855`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T09:29:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Thelwall%20REF%202021%20ChatGPT%20scores%20dataset%20repository%20ORDA%20dataset%20download&rows=4` |
+| `2026-12-31T09:29:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:attention%20is%20all%20you%20need%20transformer%20arxiv&start=0&max_results=3` |
+| `2026-12-31T09:28:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Thelwall%20blog%20OpenAlex%20REF%202021%20ChatGPT%20scores%20citation%20indicator%20raw%20counts%20normalised&sort=stars&order=desc&per` |
+| `2026-12-31T09:28:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Thelwall%20blog%20OpenAlex%20REF%202021%20ChatGPT%20scores%20citation%20indicator%20raw%20counts%20normalised&per-page=4&select=id,display_nam` |
+| `2026-12-31T09:28:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&rows=4` |
+| `2026-12-31T09:28:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&start=0&max_results=3` |
+| `2026-12-31T09:25:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22%20OpenAlex&start=0&max_results=3` |
+| `2026-12-31T09:24:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W4413433525?select=abstract_inverted_index` |
+| `2026-12-31T09:24:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2502.18427%20counterintuitively%20raw%20citation%20counts%20best%20indicators%20abstract%20results&rows=4` |
+| `2026-12-31T09:24:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22raw%20citation%20counts%20are%20at%20least%20as%20good%20as%22%20Thelwall%20OpenAlex&start=0&max_results=3` |
+| `2026-12-31T09:22:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22OpenAlex%20provides%20better%20citation%20counts%20than%20Scopus%22%20raw%20citation%20counts%20best%20indicator&start=0&max_` |
+| `2026-12-31T09:22:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Counterintuitively%2C%20raw%20citation%20counts%22%20OpenAlex%20indicators&rows=4` |
+| `2026-12-31T09:22:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Counterintuitively%22%20raw%20citation%20counts%20best%20indicator%20OpenAlex%20REF%202021%20NCS%20NLCS%20Thelwall%20Jiang&st` |
+| `2026-12-31T09:22:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Counterintuitively%22%20raw%20citation%20counts%20best%20indicator%20OpenAlex%20REF%202021%20NCS%20NLCS%20Thelwall%20Jiang&per-page=4&selec` |
+| `2026-12-31T09:21:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/pdf/2502.18427` |
+| `2026-12-31T09:20:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAlex%20citation%20indicator%20best%202502.18427%20Thelwall%20abstract&per-page=4&select=id,display_name,publication_year,doi,abstract_inve` |
+| `2026-12-31T09:20:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Thelwall%20Jiang%202025%20OpenAlex%20research%20quality%20evaluation%20citation%20indicator%20best&rows=4` |
+| `2026-12-31T09:20:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2502.18427` |
+| `2026-12-31T09:20:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2502.18427` |
 | `2026-12-31T09:00:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20membership%20%22All%20Star%22%20extra%20percentage%20above%20standard%20membership%20rate&rows=4` |
 | `2026-12-31T08:57:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.walmart.com/` |
 | `2026-12-31T08:57:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=datadome+captcha&per_page=10` |
@@ -106,22 +125,3 @@
 | `2026-12-31T04:24:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20operational%20status%20page%20incident%20service%20status&rows=4` |
 | `2026-12-31T04:24:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20status%20page%20status.arxiv.org%20component%20API&start=0&max_results=3` |
 | `2026-12-31T04:03:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:forge%20toolbelt_exec%20daily%20cap%20rate%20limit&start=0&max_results=3` |
-| `2026-12-31T03:45:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%2Fnot%20yet%2F%20Chapter%20agreements&srlimit=2&format=json&formatversion=2&srprop=snippet` |
-| `2026-12-31T03:44:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=extlinks&ellimit=100&titles=Chapter%20agreements&format=json&formatversion=2` |
-| `2026-12-31T03:38:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&section=1&format=json` |
-| `2026-12-31T03:13:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:DataDome%20Akamai%20bot%20challenge%20HTML%20fixture%20sample%20github%20captcha%20page&start=0&max_results=3` |
-| `2026-12-31T02:59:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&format=json&formatversion=2` |
-| `2026-12-31T02:55:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.qwant.com/?q=%2200BiocCheck.json%22&t=web` |
-| `2026-12-31T02:55:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%2200BiocCheck.json%22+sessionInfo+OR+R.version+OR+timestamp` |
-| `2026-12-31T02:54:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=4` |
-| `2026-12-31T02:54:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%2200BiocCheck.json%22` |
-| `2026-12-31T02:53:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=3` |
-| `2026-12-31T02:53:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/Bioconductor/BiocCheck/devel/NAMESPACE` |
-| `2026-12-31T02:52:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%2200BiocCheck.json%22&setlang=en-US&mkt=en-US&cc=US` |
-| `2026-12-31T02:52:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=2` |
-| `2026-12-31T02:51:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/merge` |
-| `2026-12-31T02:51:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://searx.be/search?q=%22Machine-readable+output%22+BiocCheck+json&format=json` |
-| `2026-12-31T02:51:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Machine-readable+output%22+BiocCheck+%2200BiocCheck.json%22` |
-| `2026-12-31T02:50:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/Bioconductor/BiocCheck@devel/inst/` |
-| `2026-12-31T02:50:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues/258/comments` |
-| `2026-12-31T02:50:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:00BiocCheck.json%20BiocCheck%20machine-readable%20output%20section%20vignette&start=0&max_results=3` |

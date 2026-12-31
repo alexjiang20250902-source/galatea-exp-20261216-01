@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>chunk fetch probe</title>
+<pre id="out">loading...</pre>
+<script>
+(async () => {
+  try {
+    const r = await fetch('https://api.openalex.org/works/W4413433525?select=id,title,cited_by_count');
+    const t = await r.text();
+    document.getElementById('out').textContent = 'LEN=' + t.length + '\n' + t.slice(0, 600);
+  } catch (e) {
+    document.getElementById('out').textContent = 'ERR ' + e;
+  }
+})();
+</script>
