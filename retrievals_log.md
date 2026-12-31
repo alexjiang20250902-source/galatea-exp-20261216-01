@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5732` (searches: `43`, fetches: `5689`, unique queries/URLs: `4922`)
+- **Total Authentic Retrievals & Fetches**: `5737` (searches: `43`, fetches: `5694`, unique queries/URLs: `4926`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T14:20:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1145%2F3696410.3714546%20WWW%202025%20paper&start=0&max_results=3` |
+| `2026-12-31T14:18:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/%E7%94%B2%E9%AA%A8%E6%96%87` |
+| `2026-12-31T14:18:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&format=json&prop=info&pageids=417993` |
+| `2026-12-31T14:18:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://archive.org/wayback/available?url=arxiv.org/html/2411.02959v2` |
 | `2026-12-31T14:16:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:2411.02959%20arXiv%20abstract&start=0&max_results=3` |
 | `2026-12-31T14:16:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv.org%2Fhtml%202025%20paper%20html%20version%20large%20language%20model&start=0&max_results=3` |
 | `2026-12-31T14:14:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2411.02959v2` |
@@ -121,7 +125,3 @@
 | `2026-12-31T07:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20annual%20report%20top%20100%20institutional%20submitters%20ranking%20institutions%20membership%20tier&per-page=4&select=id,display_nam` |
 | `2026-12-31T07:22:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=single%20observation%20cannot%20establish%20reachability%20falsification%20checklist%20cross-line%20resonance&per-page=4&select=id,display_nam` |
 | `2026-12-31T07:18:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20funding%20tiers%20institutions%20arXiv.org%20funding%20page%20Simons%20Sloan%20NSF&per-page=4&select=id,display_name,publication_year,` |
-| `2026-12-31T07:14:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=info.arxiv.org%20annual%20report&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-31T07:13:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=arXiv%20annual%20report%202024%20pdf%20submissions%20institutions&sort=stars&order=desc&per_page=6` |
-| `2026-12-31T07:13:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arxiv.org%20stat%20submission%20statistics%20by%20institution&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
-| `2026-12-31T07:13:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20annual%20report%20submissions%20by%20institution%20ranking%20top%20100%20submitters%20membership%20tier&rows=4` |

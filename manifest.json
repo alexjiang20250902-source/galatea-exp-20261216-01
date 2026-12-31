@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087258,
-    "hash8": "39d058",
-    "timestamp_utc": "2026-12-31T06:16:00.000Z",
-    "label": "NIST Beacon #2087258 · 39d058",
-    "fetched_at": 1798697870.422792
+    "round": 2087261,
+    "hash8": "0b442b",
+    "timestamp_utc": "2026-12-31T06:19:00.000Z",
+    "label": "NIST Beacon #2087261 · 0b442b",
+    "fetched_at": 1798698014.705618
   },
   "web_stats": {
-    "total": 5732,
+    "total": 5737,
     "search_count": 43,
-    "fetch_count": 5689,
-    "unique_sources": 4922
+    "fetch_count": 5694,
+    "unique_sources": 4926
   },
   "artifacts_summary": {
-    "total_published": 476,
-    "unmodified_byte_exact": 369,
+    "total_published": 477,
+    "unmodified_byte_exact": 370,
     "redacted_sandbox_tokens": 107,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -2652,6 +2652,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T14:17:27+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/probe_syncxhr_dom_v2.html",
+      "bytes": 2057,
+      "sha256": "ca28a2b74f08a417b5c633f40eef9a61745dc265dfbb0110c436f00b8a9abb09",
+      "sha256_short": "ca28a2b7",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:19:47+08:00",
       "verification_tier": "L1"
     },
     {

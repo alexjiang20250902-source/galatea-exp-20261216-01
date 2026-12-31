@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>arxiv html count probe v2</title>
+<style>body{margin:0;padding:6px;font:12px monospace;white-space:pre-wrap}</style></head>
+<body><pre id="o">loading</pre>
+<script>
+var TARGET = "https://arxiv.org/html/2411.02959v2";
+var CAND = [
+  "https://corsproxy.io/?url=" + encodeURIComponent(TARGET),
+  "https://api.allorigins.win/raw?url=" + encodeURIComponent(TARGET)
+];
+function sxhr(u){
+  try {
+    var x = new XMLHttpRequest();
+    x.open("GET", u, false);
+    x.send(null);
+    return {st: x.status, len: (x.responseText||"").length, body: x.responseText||"", err: ""};
+  } catch(e) { return {st:-1, len:0, body:"", err: (e.name||"E") + ":" + (e.message||"")}; }
+}
+var best=null, used="", log=[];
+for (var i=0;i<CAND.length;i++){
+  var t = sxhr(CAND[i]);
+  log.push("C"+i+" st="+t.st+" len="+t.len+" err="+t.err.slice(0,60));
+  if (t.st===200 && t.len>2000){ best=t; used=CAND[i]; break; }
+}
+var out = {used: used.slice(0,40), st: best?best.st:-1, len: best?best.len:0, log: log.join(" | ")};
+if (best) {
+  var raw = best.body;
+  var doc = new DOMParser().parseFromString(raw, "text/html");
+  var all = doc.querySelectorAll("*");
+  var c = {};
+  for (var k=0;k<all.length;k++){ var n=all[k].tagName.toLowerCase(); c[n]=(c[n]||0)+1; }
+  out.total = all.length;
+  out.title = (doc.title||"").slice(0,80);
+  out.h = (c.h1||0)+"/"+(c.h2||0)+"/"+(c.h3||0)+"/"+(c.h4||0)+"/"+(c.h6||0);
+  out.tbl = (c.table||0)+" tr="+(c.tr||0)+" td="+(c.td||0)+" th="+(c.th||0);
+  out.math = "math="+(c.math||0)+" ann="+(c.annotation||0)+" mi="+(c.mi||0)+" mrow="+(c.mrow||0);
+  out.fig = (c.figure||0)+" sec="+(c.section||0)+" a="+(c.a||0)+" sup="+(c.sup||0)+" li="+(c.li||0);
+  var ltx = [];
+  for (var kk in c) if (kk.indexOf("ltx")===0) ltx.push(kk+":"+c[kk]);
+  out.ltx = ltx.length + " :: " + ltx.slice(0, 24).join(",");
+  out.head = raw.slice(0, 100).replace(/\s+/g, " ");
+}
+var s = JSON.stringify(out);
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 1500));
+</script></body></html>
