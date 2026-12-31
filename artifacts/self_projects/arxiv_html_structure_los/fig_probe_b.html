@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>fig probe B</title></head>
+<body><pre id="o">x</pre>
+<script src="./fig_probe_core.js"></script>
+<script>
+var FIGID = "2404.14219";
+var s = figprobe(FIGID);
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 112));
+</script></body></html>
