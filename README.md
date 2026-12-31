@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5771` (`4957` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `570` files (`460` byte-for-byte unmodified, `24` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2087356 · 3a7113` (`beacon.nist.gov`) |
+| **Published Artifacts** | `574` files (`464` byte-for-byte unmodified, `24` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087357 · a297fe` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -295,6 +295,10 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_html_structure_los/fp_c0.html`](artifacts/self_projects/arxiv_html_structure_los/fp_c0.html) | 488 | `5ddb09e8` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/fp_c1.html`](artifacts/self_projects/arxiv_html_structure_los/fp_c1.html) | 489 | `84ae4582` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/fp_compact.js`](artifacts/self_projects/arxiv_html_structure_los/fp_compact.js) | 909 | `e4af4bcf` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fp_g0.html`](artifacts/self_projects/arxiv_html_structure_los/fp_g0.html) | 420 | `f7e01fb7` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fp_g1.html`](artifacts/self_projects/arxiv_html_structure_los/fp_g1.html) | 416 | `9e88d452` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fp_g2.html`](artifacts/self_projects/arxiv_html_structure_los/fp_g2.html) | 416 | `f13c73a5` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fp_gap.js`](artifacts/self_projects/arxiv_html_structure_los/fp_gap.js) | 1,456 | `6c53aa46` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/fp_ids.js`](artifacts/self_projects/arxiv_html_structure_los/fp_ids.js) | 254 | `726dd9e8` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/fp_p0.html`](artifacts/self_projects/arxiv_html_structure_los/fp_p0.html) | 447 | `47255864` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/fp_p1.html`](artifacts/self_projects/arxiv_html_structure_los/fp_p1.html) | 447 | `367d2beb` | Yes (byte-exact) | L1 |
