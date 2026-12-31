@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5968` (`5132` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `717` files (`597` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `120` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2088211 · 42309b` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5973` (`5137` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `719` files (`599` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `120` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2088216 · 76c8d5` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -631,6 +631,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe.html) | 341 | `d657787f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe2.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe2.html) | 346 | `a0201c4c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe3.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe3.html) | 210 | `7bf4e692` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_abs_0.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_abs_0.html) | 523 | `972e6389` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_view.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_view.html) | 933 | `9ce8731c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s1_pixelrag_extract.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s1_pixelrag_extract.md) | 5,567 | `6d58edeb` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s1c_benchmark_provenance_recheck_2027_01_01.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s1c_benchmark_provenance_recheck_2027_01_01.md) | 3,608 | `d55fadd0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s5_footnote_scoring.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s5_footnote_scoring.md) | 5,989 | `6f3245c0` | Redacted IDs | L1 |

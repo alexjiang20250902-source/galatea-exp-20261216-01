@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5968` (searches: `43`, fetches: `5925`, unique queries/URLs: `5132`)
+- **Total Authentic Retrievals & Fetches**: `5973` (searches: `43`, fetches: `5930`, unique queries/URLs: `5137`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T06:14:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MI-MMSearch%20dataset%20huggingface%20339%20questions%20benchmark&rows=4` |
+| `2027-01-01T06:14:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MI-MMSearch%20multi-image%20benchmark%20dataset%20huggingface&start=0&max_results=3` |
+| `2027-01-01T06:14:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2612.17347` |
+| `2027-01-01T06:14:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=MI-MMSearch%20multi-image%20vision%20centric%20benchmark%20multimodal%20agentic%20search&per-page=4&select=id,display_name,publication_year,do` |
+| `2027-01-01T06:10:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=zero%20results%20web%20search%20query%20reformulation%20recall&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,` |
 | `2027-01-01T06:09:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=MoNaCo%20multimodal%20benchmark&sort=stars&order=desc&per_page=4` |
 | `2027-01-01T06:09:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LiveVQA%20multimodal%20live%20visual%20question%20answering%20benchmark&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
 | `2027-01-01T06:09:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MMSearch%20benchmark%20evaluating%20multimodal%20large%20language%20models%20searching&start=0&max_results=3` |
@@ -120,8 +125,3 @@
 | `2026-12-31T19:38:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix%3A%22Fundraising%2FTranslation%2F%22&srlimit=1&srinfo=totalhits&srnamespace=0&format=json` |
 | `2026-12-31T19:36:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apprefix=Fundraising%2FTranslation%2F&apnamespace=0&aplimit=500&format=json` |
 | `2026-12-31T19:33:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=shared%20web%20fetch%20sandbox%20host%20cooldown%20rate%20limit%20recovery%20headers&rows=3` |
-| `2026-12-31T19:30:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising/Translation&prop=langlinks&lllimit=500&format=json` |
-| `2026-12-31T19:26:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/schneiderkamplab/syntheval` |
-| `2026-12-31T19:25:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=429%20Too%20Many%20Requests%20Retry-After%20backoff%20best%20practice&rows=3` |
-| `2026-12-31T18:51:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.1016%2Fj.ijmedinf.2024.105413%20%E6%91%98%E8%A6%81%20%E7%BB%93%E8%AE%BA&rows=3` |
-| `2026-12-31T18:45:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage?country=CL&uselang=en` |
