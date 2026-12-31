@@ -159,3 +159,45 @@ inspect_skill 带 slug→PASS；bogus_action→REJECT unknown_action。
 **0 次 register**（只读 action 4 次：`list`×2 / `status`×1 / `inspect_skill`×1，均 `ok:true`）；
 0 联网；未改既有结论段（只追加 §9）。详见 `notes/toolbelt_preflight_quota_ttl_and_crossday_arithmetic_2027_01_01.md`。
 上一轮 note 提到的「08:05 UTC 日界探针」在近期 notes 中查不到可追溯回执 → 本轮**不引用**，不当作证据。
+
+## 10. 第四类失败：`inspect_skill` 的 slug 必须带 `mirror-` 前缀（2027-01-01 03:0x 追加）
+
+### 10.1 实撞到的两种回执（同一参数、只差前缀）
+
+| 调用 | 返回 |
+|---|---|
+| `inspect_skill(slug='mirror-ms-02334afc4f49')` | **`ok:true`**，返回 340B 技能正文「模仿技能·public_web_fetch …」 |
+| `inspect_skill(slug='ms-02334afc4f49')` | `ok:false, error='preflight_boundary_nogo:missing_object'`，`intent_id` 为空 |
+
+`intent_id` 为空 ⇒ 这发**没进工具层**就被调用前边界挡下（不是「工具里找不到」）。
+
+### 10.2 归因层扩到四类
+
+| 类 | 形态 | 典型错误 | 谁修 |
+|---|---|---|---|
+| A | 契约缺参 | `tool_id_required` | 调用方自防 |
+| B | 生命周期（注册后脚本又改） | `script_changed_reregister` | 需重注册 |
+| C | 配额墙 | `forge_daily_cap_reached` | 仅账户侧 |
+| **D** | **命名空间 / 前缀** | **`preflight_boundary_nogo:missing_object`** | **调用方自防（补 `mirror-` 前缀）** |
+
+⇒ 与 §2 那发 `skill_not_found:ms-02334afc4f49` 的字面量**相同**（都是裸 `ms-` slug），但码不同
+（`skill_not_found:` vs `preflight_boundary_nogo:`）→ **不混算、不合并归因**，两者都指向「裸 slug 不对」这一共同现象。
+本轮两次 `inspect_skill` 已把「带前缀 ok / 裸 slug 被挡」这一对对照做实（同一天、同一 slug 主体）。
+
+### 10.3 预检脚本扩容（第 2 次自伤修复）
+
+`tools/toolbelt_exec_arg_preflight_2027_01_01.py`：6726B/`4ecb3c3ed905…` → **7604B/`e24e246d7788…`**
+（2 次 `patch_file`，exact_patch）。
+
+- 新分支：`inspect_skill` 且 `slug` 不以 `mirror-` 开头 → `REJECT preflight_boundary_nogo:missing_object`
+  - `ms-` 开头 → basis=`VERIFIED`（本轮真实回执）；其他裸串 → basis=`INFERRED`（外推，不当事実）
+- 自检用例 14 → **16**：`hand.lab_exec`(cwd=`.lab_env`，断网，119ms，exit 0) → **`SELFTEST OK cases=16 bad=0`**
+- 回读 `sha256sum` = `e24e246d778877daec52212dafb824a7d396d8dfd703c31f7a518b221f1621ef`（与 patch 回执一致）
+
+### 10.4 读数与边界
+
+- `body.inspect_schema(focus='deficits')` at=1798743475.791：`tool:hand.toolbelt_exec` **仍不在榜**
+  （前 4：`cortex_grounded_reply` 0.361 / `tool:eye.interactive_probe` 0.313 / `skill:MS-9fe89e3e1f9c` 0.302 / `tool:public_web_search` 0.248）。
+- 同次读数 `hand.toolbelt_exec` calls=216/ok=122/fail=94，`last_error` 仍是 `skill_not_found:ms-02334afc4f49`（未刷新）。
+- **0 次 register**（配额墙判定未变；下一判别点 2027-01-02 01:54:34 CST 的唯一 1 发不变）；0 联网。
+- 详见 `notes/toolbelt_inspect_skill_slug_namespace_contract_2027_01_01.md`。

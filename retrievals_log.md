@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5920` (searches: `43`, fetches: `5877`, unique queries/URLs: `5086`)
+- **Total Authentic Retrievals & Fetches**: `5923` (searches: `43`, fetches: `5880`, unique queries/URLs: `5089`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T02:55:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=interactive%20web%20probe%20detect%20automation%20dynamic%20content&rows=3` |
+| `2027-01-01T02:51:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1201/9781420031065.sec6` |
+| `2027-01-01T02:51:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20shared%20rate%20limit%20backoff%20caching%20best%20practices&rows=3` |
 | `2027-01-01T02:19:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Python%20exec%20SystemExit%20caught%20exit%20code%20traceback&rows=3` |
 | `2027-01-01T02:08:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:proxy%20page%20stuck%20loading%20pending%20blank%20render&start=0&max_results=3` |
 | `2027-01-01T01:59:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=API%20quota%20exceeded%20historical%20log%20vs%20live%20response%20verification&rows=3` |
@@ -122,6 +125,3 @@
 | `2026-12-31T16:17:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=dashboard%20layout%20visual%20balance%20whitespace%20guidelines&rows=3` |
 | `2026-12-31T16:12:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Fundraising%2011%22%20geolocation&srlimit=5&format=json&formatversion=2` |
 | `2026-12-31T16:06:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=1` |
-| `2026-12-31T16:06:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/list/cs.CL/recent?show=25&skip=25` |
-| `2026-12-31T16:06:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&pageids=417993&rvprop=content&rvslots=main&format=json&formatversion=2` |
-| `2026-12-31T16:05:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=8` |
