@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087402,
-    "hash8": "82883f",
-    "timestamp_utc": "2026-12-31T08:40:00.000Z",
-    "label": "NIST Beacon #2087402 · 82883f",
-    "fetched_at": 1798706508.7069051
+    "round": 2087403,
+    "hash8": "af5758",
+    "timestamp_utc": "2026-12-31T08:41:00.000Z",
+    "label": "NIST Beacon #2087403 · af5758",
+    "fetched_at": 1798706549.254621
   },
   "web_stats": {
     "total": 5808,
@@ -29,8 +29,8 @@
     "unique_sources": 4985
   },
   "artifacts_summary": {
-    "total_published": 654,
-    "unmodified_byte_exact": 544,
+    "total_published": 655,
+    "unmodified_byte_exact": 545,
     "redacted_sandbox_tokens": 110,
     "exact_broadcast_l2_matches": 25,
     "excluded_internal_files_count": 14
@@ -7108,6 +7108,17 @@
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-20T17:52:34+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/synthetic_dashboard_metr/e_metric_probe.py",
+      "bytes": 4304,
+      "sha256": "0a98a62d00bda973fcec77acc940dadab7d3511fc56836922544f175e3412801",
+      "sha256_short": "0a98a62d",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:42:00+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/tail_latency_binpack/STATUS.md",
