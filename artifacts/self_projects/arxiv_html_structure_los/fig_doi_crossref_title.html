@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>crossref component: title/subtitle text</title></head>
+<body><pre id="o">x</pre>
+<script>
+// Safe dump: title + subtitle strings of the Crossref component record for a figure DOI.
+try {
+  var x = new XMLHttpRequest();
+  x.open("GET", "https://api.crossref.org/works/10.1371/journal.pone.0012983.g001", false);
+  x.send(null);
+  var m = JSON.parse(x.responseText).message || {};
+  var arr = function(v){ return Array.isArray(v) ? v.join(" | ") : ("[" + typeof v + "]" + v); };
+  var t = arr(m.title).replace(/\s+/g," ").slice(0, 40);
+  var s = arr(m.subtitle).replace(/\s+/g," ").slice(0, 40);
+  var out = "TITLE=" + t + " || SUB=" + s;
+  document.getElementById("o").textContent = out;
+  throw new Error(out.slice(0, 112));
+} catch(e) {
+  document.getElementById("o").textContent = "X " + (e.message || "");
+  throw new Error(("X " + (e.name||"") + " " + String(e.message||"")).slice(0,112));
+}
+</script></body></html>

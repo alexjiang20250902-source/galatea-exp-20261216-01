@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>figure-level DOI -> Crossref component fields</title></head>
+<body><pre id="o">x</pre>
+<script>
+// What does the Crossref record for a figure-level DOI actually contain?
+// (type=component, is-component-of -> so far. Now: does it carry the caption / figure text?)
+try {
+  var x = new XMLHttpRequest();
+  x.open("GET", "https://api.crossref.org/works/10.1371/journal.pone.0012983.g001", false);
+  x.send(null);
+  var j = JSON.parse(x.responseText), m = j.message || {};
+  var keys = Object.keys(m).join(",");
+  var desc = m.description || "(none)";
+  var ttl = (m.title && m.title[0]) || "(none)";
+  var rel = JSON.stringify(m["relation"] || {});
+  var out = "K[" + keys + "] T=" + String(ttl).slice(0,30) +
+            " D=" + String(desc).slice(0,60) + " R=" + rel.slice(0,40);
+  document.getElementById("o").textContent = out;
+  throw new Error(out.slice(0, 112));
+} catch(e) {
+  document.getElementById("o").textContent = "X " + (e.message || "");
+  throw new Error(("X " + (e.name||"") + " " + String(e.message||"")).slice(0,112));
+}
+</script></body></html>

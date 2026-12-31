@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5758` (searches: `43`, fetches: `5715`, unique queries/URLs: `4946`)
+- **Total Authentic Retrievals & Fetches**: `5760` (searches: `43`, fetches: `5717`, unique queries/URLs: `4948`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T15:43:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.7717/peerj.4375/fig-3?select=id,doi,type,title,is_paratext,publication_year,ids` |
+| `2026-12-31T15:43:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://journals.plos.org/plosone/article/figure?id=10.1371/journal.pone.0012983.g001` |
 | `2026-12-31T15:43:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:crossref%20%22figure%22%20DOI%20type%20component%20%2210.1371%2Fjournal.pone%22%20g001&start=0&max_results=3` |
 | `2026-12-31T15:43:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PLOS%20figure%20DOI%20%22journals.plos.org%22%20%22figure%3Fid%3D10.1371%2Fjournal.pone%22&rows=4` |
 | `2026-12-31T15:42:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.7717/peerj.4375/fig-3` |
@@ -123,5 +125,3 @@
 | `2026-12-31T08:54:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=memorystatus_vm_pressure_level%20sysctl%20macOS%20memory%20pressure%20level&per-page=4&select=id,display_name,publication_year,doi,abstract_in` |
 | `2026-12-31T08:54:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=macOS%20vm_stat%20%22Pages%20free%22%20always%20low%20meaning%20free%20list%20reclaimable%20inactive&rows=4` |
 | `2026-12-31T08:54:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:kern.memorystatus_vm_pressure_level%20values%201%20normal%202%20warning%204%20critical%20macOS&start=0&max_results=3` |
-| `2026-12-31T08:52:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://m.weibo.cn/` |
-| `2026-12-31T08:51:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://flibusta.is/` |

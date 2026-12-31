@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>crossref component: does it carry caption?</title></head>
+<body><pre id="o">x</pre>
+<script>
+// Compact: flags only. Does the Crossref record for a figure-level DOI carry a caption-like field?
+try {
+  var x = new XMLHttpRequest();
+  x.open("GET", "https://api.crossref.org/works/10.1371/journal.pone.0012983.g001", false);
+  x.send(null);
+  var m = JSON.parse(x.responseText).message || {};
+  var has = function(k){ return (k in m) ? 1 : 0; };
+  var flags = "desc" + has("description") + " title" + has("title") +
+              " rel" + has("relation") + " sub" + has("subtitle") +
+              " auth" + has("author") + " page" + has("page") +
+              " nkey" + Object.keys(m).length;
+  var d = m.description ? String(m.description).replace(/\s+/g," ").slice(0,40) : "-";
+  var t = m.title ? String(m.title[0]).replace(/\s+/g," ").slice(0,40) : "-";
+  var out = "F " + flags + " D:" + d + " T:" + t;
+  document.getElementById("o").textContent = out;
+  throw new Error(out.slice(0, 112));
+} catch(e) {
+  document.getElementById("o").textContent = "X " + (e.message || "");
+  throw new Error(("X " + (e.name||"") + " " + String(e.message||"")).slice(0,112));
+}
+</script></body></html>

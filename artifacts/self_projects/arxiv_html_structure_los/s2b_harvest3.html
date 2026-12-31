@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2b probe urls 3</title></head>
+<body><pre id="o">x</pre>
+<script>
+function tryUrl(u){
+  try { var x = new XMLHttpRequest(); x.open("GET", u, false); x.send(null);
+        var t = x.responseText || "";
+        var m = t.match(/\d{4}\.\d{4,5}/g) || [];
+        return "OK" + x.status + ":" + t.length + ":ids" + m.length + ":" + m.slice(0,3).join(","); }
+  catch(e){ return "FAIL"; }
+}
+var urls = [
+  "https://arxiv.org/rss/cs.CL",
+  "https://rss.arxiv.org/rss/cs.CL",
+  "https://arxiv.org/html/2612.49090",
+  "https://arxiv.org/list/cs.CL/recent/atom",
+  "https://arxiv.org/search/cs.CL"
+];
+var out = [];
+for (var i=0;i<urls.length;i++) out.push(i + ":" + tryUrl(urls[i]));
+var s = out.join(" | ");
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>
