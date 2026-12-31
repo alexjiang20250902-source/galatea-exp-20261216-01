@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>d-new2 b</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function flat2(doc){
+  var cl = doc.body.cloneNode(true);
+  var k = cl.querySelectorAll("script,style,nav,header,footer,annotation");
+  for (var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+  return gnorm(cl.textContent);
+}
+function dn2(id){
+  var doc = gfetch(id); if (!doc) return null;
+  var f2 = flat2(doc);
+  var ms = doc.querySelectorAll("math");
+  var m=0, fid=0, d6=0, d12=0, d20=0, miss=[];
+  for (var i=0;i<ms.length;i++){
+    var an = ms[i].querySelector("annotation"); if (!an) continue;
+    var A = gnorm(an.textContent).length; if (!A) continue;
+    m++;
+    var cl = ms[i].cloneNode(true);
+    var kn = cl.querySelectorAll("annotation");
+    for (var j=0;j<kn.length;j++) kn[j].parentNode.removeChild(kn[j]);
+    var G = gnorm(cl.textContent);
+    if (!G) continue;
+    var c = f2.split(G).length - 1;
+    if (c >= 1) fid++;
+    else if (miss.length < 3) miss.push(G.slice(0,24));
+    if (G.length >= 6 && c >= 2) d6++;
+    if (G.length >= 12 && c >= 2) d12++;
+    if (G.length >= 20 && c >= 2) d20++;
+  }
+  return [m, fid, d6, d12, d20, miss.join(" ~ ")];
+}
+var ids = ["2612.48085","2612.48151","2612.47800","2612.45939","2612.47620","2612.47186","2612.46430","2612.43824","2612.31360","2612.45391"];
+var t=[0,0,0,0,0], mm=[];
+for (var k=0;k<ids.length;k++){ var r=dn2(ids[k]); if(!r) continue; for(var j=0;j<5;j++) t[j]+=r[j]; if(r[5]) mm.push(ids[k].slice(-5)+":"+r[5]); }
+var s = "B m" + t[0] + " fid " + t[1] + " dup6 " + t[2] + " dup12 " + t[3] + " dup20 " + t[4] + " | miss " + mm.join(" || ");
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>

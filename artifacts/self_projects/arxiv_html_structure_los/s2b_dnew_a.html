@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>d-new a</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function dn(id){
+  var doc = gfetch(id); if (!doc) return null;
+  var flat = gflat(doc);
+  var ms = doc.querySelectorAll("math");
+  var m=0, noann=0, d16=0, dupG=0, fid=0, miss=[], rep=[], lit=0, lit0=0;
+  for (var i=0;i<ms.length;i++){
+    var an = ms[i].querySelector("annotation");
+    var L = gnorm(ms[i].textContent).length;
+    if (!an){ noann++; continue; }
+    var A = gnorm(an.textContent).length; if (!A) continue;
+    m++;
+    if (L >= 1.6*A) d16++;
+    // 字形流 G = 去掉 annotation 之后的 textContent
+    var cl = ms[i].cloneNode(true);
+    var kn = cl.querySelectorAll("annotation");
+    for (var j=0;j<kn.length;j++) kn[j].parentNode.removeChild(kn[j]);
+    var G = gnorm(cl.textContent);
+    if (G.length < 6) continue;
+    var c = flat.split(G).length - 1;
+    if (c >= 1) fid++;
+    if (c >= 2) { dupG++; rep.push(id.slice(-5)+":"+G.slice(0,12)+"x"+c); }
+  }
+  return [m, noann, d16, dupG, fid, rep.join(";")];
+}
+var ids = ["2612.48898","2612.46857","2612.48821","2612.48799","2612.47164","2612.47616","2612.46912","2612.48731","2612.46283","2612.48994"];
+var t=[0,0,0,0,0], reps=[];
+for (var k=0;k<ids.length;k++){ var r=dn(ids[k]); if(!r) continue; for(var j=0;j<5;j++) t[j]+=r[j]; if(r[5]) reps.push(ids[k].slice(-5)+"["+r[5]+"]"); }
+var s = "A m" + t[0] + " noann" + t[1] + " d16 " + t[2] + " dupG " + t[3] + " fid " + t[4] + " | rep " + reps.join(" ");
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>
