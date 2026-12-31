@@ -1,0 +1,8 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>len probe</title></head>
+<body><pre id="o">x</pre>
+<script>
+var s = "0123456789".repeat(20); // 200 chars
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>

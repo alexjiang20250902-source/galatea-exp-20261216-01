@@ -1,0 +1,53 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>figure-block probe (arXiv HTML)</title>
+<style>body{margin:0;padding:2px;font:10px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script>
+// Figure-block structure probe for arXiv HTML (LaTeXML rendering).
+// Question: are <figure> blocks internally consistent -- one img, one caption,
+// caption present EXACTLY once in flattened text (no duplicate reading)?
+// Output is compressed to <=110 chars so it survives the probe error channel.
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+
+function figprobe(id){
+  try {
+    var x = new XMLHttpRequest();
+    x.open("GET", "https://arxiv.org/html/" + id, false); x.send(null);
+    if (x.status !== 200) return "st" + x.status;
+    var raw = x.responseText || "";
+    var doc = new DOMParser().parseFromString(raw, "text/html");
+    var cl = doc.body.cloneNode(true);
+    var k = cl.querySelectorAll("script,style,nav,header,footer");
+    for (var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+    var flat = norm(cl.textContent);
+
+    var fs = doc.querySelectorAll("figure"), n = fs.length;
+    var nimg=0, ncap=0, dup=0, zero=0, wfig=0, alt=0, iv=0;
+    for (var i=0;i<fs.length;i++){
+      var f = fs[i];
+      var im = f.querySelectorAll("img");
+      if (im.length) nimg++;
+      for (var j=0;j<im.length;j++) if (im[j].getAttribute("alt")) alt++;
+      if (f.getAttribute("id")) iv++;
+      var c = f.querySelector("figcaption");
+      if (c){
+        var ct = norm(c.textContent);
+        if (ct){
+          ncap++;
+          var occ = flat.split(ct).length - 1;
+          if (occ >= 2) dup++;
+          if (occ === 0) zero++;
+          if (/^Figure\s*\d/.test(ct)) wfig++;
+        }
+      }
+    }
+    return "FIG " + id + " n=" + n + " img=" + nimg + " alt=" + alt +
+           " cap=" + ncap + " dup=" + dup + " zero=" + zero +
+           " id=" + iv + " wfig=" + wfig;
+  } catch(e){ return "E" + (e.name || ""); }
+}
+var ID = (typeof FIGID !== "undefined") ? FIGID : "2411.02959v2";
+var s = figprobe(ID);
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 110));
+</script></body></html>

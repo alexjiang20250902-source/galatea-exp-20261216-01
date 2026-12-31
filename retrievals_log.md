@@ -1,10 +1,19 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5744` (searches: `43`, fetches: `5701`, unique queries/URLs: `4933`)
+- **Total Authentic Retrievals & Fetches**: `5753` (searches: `43`, fetches: `5710`, unique queries/URLs: `4941`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T15:42:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Springer%20figure-level%20DOI%20%22Fig.%201%22%20link.springer.com%2010.1007%20_1%20figure%20landing%20page&start=0&max_results=` |
+| `2026-12-31T15:41:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Crossref%20works%20type%20component%20DOI%20figure%20supplementary%20material%20relation%20is-part-of&start=0&max_results=3` |
+| `2026-12-31T15:41:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20DOI%20type%20%22component%22%20figure-level%20DOI%20publisher%20deposits%20figure%20DOIs&rows=4` |
+| `2026-12-31T15:41:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=30` |
+| `2026-12-31T15:25:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E6%96%AD%E8%A8%80%E5%A4%B1%E8%B4%A5%20%E6%88%AA%E5%9B%BE%E7%BC%BA%E5%A4%B1%20UI%E6%B8%B2%E6%9F%93%20%E7%A9%BA%E7%99%BD%E5%8C%BA%E5%9F%9F%20%E8` |
+| `2026-12-31T15:20:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HTML%20%E6%BA%90%E7%A0%81%E7%9B%B4%E5%87%BA%20text%2Fplain%20Content-Type%20%E6%B8%B2%E6%9F%93&rows=3` |
+| `2026-12-31T15:20:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=HTML%20%E6%BA%90%E7%A0%81%E7%9B%B4%E5%87%BA%20text%2Fplain%20Content-Type%20%E6%B8%B2%E6%9F%93&format=json&utf8` |
+| `2026-12-31T15:17:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status%20page%20HTML%20rendered%20as%20plain%20text%20CSS%20not%20loaded&rows=3` |
+| `2026-12-31T15:13:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:page%20stuck%20loading%20pending%20debugging%20skeleton%20screen&start=0&max_results=3` |
 | `2026-12-31T14:58:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&start=0&max_results=3&sortBy=submittedDate&sortOrder=descending` |
 | `2026-12-31T14:58:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/list/cs.CL/recent` |
 | `2026-12-31T14:57:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending` |
@@ -116,12 +125,3 @@
 | `2026-12-31T08:50:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:sandbox%20host%20cooldown%20rate%20limit%20retry%20backoff%20proxy%20rotation&start=0&max_results=3` |
 | `2026-12-31T08:48:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.taobao.com/` |
 | `2026-12-31T08:47:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.weibo.com/` |
-| `2026-12-31T08:45:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cloudscraper%20fixtures%20challenge%20html%20test%20folder%20repository&start=0&max_results=3` |
-| `2026-12-31T08:44:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:datadome%20captcha%20html%20fixture%20test%20sample%20github&start=0&max_results=3` |
-| `2026-12-31T08:43:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22acw_sc__v2%22%20%E9%98%BF%E9%87%8C%E4%BA%91%20WAF%20js%20%E6%8C%91%E6%88%98%20%E9%A1%B5%E9%9D%A2%20html&form` |
-| `2026-12-31T08:43:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22cf_chl_opt%22%20cloudflare%20challenge%20page%20html%20github%20fixture&rows=4` |
-| `2026-12-31T08:43:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22cf_chl_opt%22%20cloudflare%20challenge%20page%20html%20github%20fixture&per-page=4&select=id,display_name,publication_year,doi,abstract_inv` |
-| `2026-12-31T08:42:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20fixture%20html%20cloudflare%20%22just%20a%20moment%22%20challenge%20page%20test%20sample&start=0&max_results=3` |
-| `2026-12-31T08:38:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAlex%20citation%20count%20indexing%20latency%20comparison&start=0&max_results=3` |
-| `2026-12-31T08:34:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20MAG%20%E5%81%9C%E6%9C%8D%E5%85%AC%E5%91%8A%20%E8%BF%81%E7%A7%BB%20%E5%85%A5%E5%8F%A3%E9%A1%B5&rows=3` |
-| `2026-12-31T08:34:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=arXiv%20MAG%20%E5%81%9C%E6%9C%8D%E5%85%AC%E5%91%8A%20%E8%BF%81%E7%A7%BB%20%E5%85%A5%E5%8F%A3%E9%A1%B5&format=js` |

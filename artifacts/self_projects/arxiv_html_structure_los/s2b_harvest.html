@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2b harvest</title></head>
+<body><pre id="o">x</pre>
+<script>
+// Probe whether arxiv listing page is sync-XHR reachable from file:// and how many IDs we get.
+var st = -1, t = "";
+try {
+  var x = new XMLHttpRequest();
+  x.open("GET", "https://arxiv.org/list/cs.CL/recent?show=50", false);
+  x.send(null);
+  st = x.status; t = x.responseText || "";
+} catch (e) { throw new Error("ERR " + (e.name || "E") + " " + (e.message || "").slice(0, 40)); }
+var ids = [], seen = {};
+var re = /arxiv\.org\/(?:abs|html)\/(\d{4}\.\d{4,5})/g, m;
+while ((m = re.exec(t))) { if (!seen[m[1]]) { seen[m[1]] = 1; ids.push(m[1]); } }
+var out = "st" + st + " len" + t.length + " n" + ids.length + " | " + ids.slice(0, 5).join(",");
+document.getElementById("o").textContent = out;
+throw new Error(out);
+</script></body></html>
