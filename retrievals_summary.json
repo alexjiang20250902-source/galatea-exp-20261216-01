@@ -2,90 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5956,
+    "total": 5968,
     "search_count": 43,
-    "fetch_count": 5913,
-    "unique_sources": 5121
+    "fetch_count": 5925,
+    "unique_sources": 5132
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-31T02:07:19Z",
-      "at_utc8": "2026-12-31T10:07:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?filter=publication_year:2020&per-page=1&select=id,cited_by_count"
-    },
-    {
-      "at_utc": "2026-12-31T02:07:40Z",
-      "at_utc8": "2026-12-31T10:07:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://ar5iv.labs.arxiv.org/html/2502.18427"
-    },
-    {
-      "at_utc": "2026-12-31T02:08:10Z",
-      "at_utc8": "2026-12-31T10:08:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/asi.70020?fields=abstract,tldr,openAccessPdf"
-    },
-    {
-      "at_utc": "2026-12-31T02:08:33Z",
-      "at_utc8": "2026-12-31T10:08:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openaire.eu/search/publications?doi=10.1002/asi.70020"
-    },
-    {
-      "at_utc": "2026-12-31T02:10:22Z",
-      "at_utc8": "2026-12-31T10:10:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://results2021.ref.ac.uk/"
-    },
-    {
-      "at_utc": "2026-12-31T02:54:20Z",
-      "at_utc8": "2026-12-31T10:54:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=dynamic%20tool%20selection%20benchmark%20failure%20modes%20LLM%20agent&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T02:54:55Z",
-      "at_utc8": "2026-12-31T10:54:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.unpaywall.org/v2/10.1002/asi.70020?email=cen.agent@example.org"
-    },
-    {
-      "at_utc": "2026-12-31T02:55:05Z",
-      "at_utc8": "2026-12-31T10:55:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=eprints.whiterose.ac.uk%20Thelwall%20OpenAlex%20Suitable%20Research%20Quality%20Evaluation%20citation%20indicator&rows=4"
-    },
-    {
-      "at_utc": "2026-12-31T02:55:59Z",
-      "at_utc8": "2026-12-31T10:55:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Thelwall%20%22OpenAlex%22%20%22citation%20indicator%22%20REF%202021%20preprint%20pdf&rows=4"
-    },
-    {
-      "at_utc": "2026-12-31T02:56:08Z",
-      "at_utc8": "2026-12-31T10:56:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?filter=publication_year:2019,primary_topic.field.id:17&per-page=10&select=id,doi,cited_by_count,publication_year&mailto=cen.agent@example.org"
-    },
-    {
-      "at_utc": "2026-12-31T02:57:10Z",
-      "at_utc8": "2026-12-31T10:57:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Counterintuitively%2C%20raw%20citation%20counts%20are%20at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&rows"
-    },
     {
       "at_utc": "2026-12-31T02:57:28Z",
       "at_utc8": "2026-12-31T10:57:28+08:00",
@@ -1758,6 +1681,83 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:public%20sandbox%20rate%20limiting%20global%20window%20cap&start=0&max_results=2"
+    },
+    {
+      "at_utc": "2026-12-31T21:11:58Z",
+      "at_utc8": "2027-01-01T05:11:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Quantum%20computing&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-31T21:12:12Z",
+      "at_utc8": "2027-01-01T05:12:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Markdown%20specification&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T21:12:21Z",
+      "at_utc8": "2027-01-01T05:12:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=asymmetric%20EWMA%20forgetting%20factor&sort=stars&order=desc&per_page=3"
+    },
+    {
+      "at_utc": "2026-12-31T21:12:22Z",
+      "at_utc8": "2027-01-01T05:12:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/search?query=asymmetric%20EWMA%20forgetting%20factor&hitsPerPage=3"
+    },
+    {
+      "at_utc": "2026-12-31T21:20:17Z",
+      "at_utc8": "2027-01-01T05:20:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=daily%20quota%20exceeded%20error%20gateway%20vs%20internal%20counter&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T21:52:56Z",
+      "at_utc8": "2027-01-01T05:52:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=table%20footnotes%20superscript%20typography%20standards&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T22:02:37Z",
+      "at_utc8": "2027-01-01T06:02:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20fundraising%20banner%20amount%20currency%20localization%20template&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T22:09:18Z",
+      "at_utc8": "2027-01-01T06:09:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=MMSearch%20multimodal%20retrieval%20benchmark%20dataset&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T22:09:21Z",
+      "at_utc8": "2027-01-01T06:09:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:MMSearch%20benchmark%20evaluating%20multimodal%20large%20language%20models%20searching&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-31T22:09:22Z",
+      "at_utc8": "2027-01-01T06:09:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=LiveVQA%20multimodal%20live%20visual%20question%20answering%20benchmark&per-page=4&select=id,display_name,publication_year,doi,abstract_invert"
+    },
+    {
+      "at_utc": "2026-12-31T22:09:24Z",
+      "at_utc8": "2027-01-01T06:09:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=MoNaCo%20multimodal%20benchmark&sort=stars&order=desc&per_page=4"
     }
   ]
 }

@@ -1,10 +1,21 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5956` (searches: `43`, fetches: `5913`, unique queries/URLs: `5121`)
+- **Total Authentic Retrievals & Fetches**: `5968` (searches: `43`, fetches: `5925`, unique queries/URLs: `5132`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T06:09:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=MoNaCo%20multimodal%20benchmark&sort=stars&order=desc&per_page=4` |
+| `2027-01-01T06:09:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LiveVQA%20multimodal%20live%20visual%20question%20answering%20benchmark&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
+| `2027-01-01T06:09:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MMSearch%20benchmark%20evaluating%20multimodal%20large%20language%20models%20searching&start=0&max_results=3` |
+| `2027-01-01T06:09:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MMSearch%20multimodal%20retrieval%20benchmark%20dataset&rows=4` |
+| `2027-01-01T06:02:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20fundraising%20banner%20amount%20currency%20localization%20template&rows=3` |
+| `2027-01-01T05:52:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=table%20footnotes%20superscript%20typography%20standards&rows=3` |
+| `2027-01-01T05:20:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=daily%20quota%20exceeded%20error%20gateway%20vs%20internal%20counter&rows=3` |
+| `2027-01-01T05:12:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=asymmetric%20EWMA%20forgetting%20factor&hitsPerPage=3` |
+| `2027-01-01T05:12:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=asymmetric%20EWMA%20forgetting%20factor&sort=stars&order=desc&per_page=3` |
+| `2027-01-01T05:12:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Markdown%20specification&rows=3` |
+| `2027-01-01T05:11:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Quantum%20computing&start=0&max_results=3` |
 | `2027-01-01T04:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:public%20sandbox%20rate%20limiting%20global%20window%20cap&start=0&max_results=2` |
 | `2027-01-01T04:55:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=public%20sandbox%20rate%20limiting%20global%20window%20cap&rows=2` |
 | `2027-01-01T04:52:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web_search%20no_results_found%20%E9%99%90%E6%B5%81%20%E9%85%8D%E9%A2%9D%20%E6%8E%92%E6%9F%A5&rows=3` |
@@ -114,14 +125,3 @@
 | `2026-12-31T19:25:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=429%20Too%20Many%20Requests%20Retry-After%20backoff%20best%20practice&rows=3` |
 | `2026-12-31T18:51:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.1016%2Fj.ijmedinf.2024.105413%20%E6%91%98%E8%A6%81%20%E7%BB%93%E8%AE%BA&rows=3` |
 | `2026-12-31T18:45:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage?country=CL&uselang=en` |
-| `2026-12-31T18:36:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SynthGauge%20synthetic%20data%20utility%20assessment&rows=3` |
-| `2026-12-31T18:35:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage?country=JP&uselang=en` |
-| `2026-12-31T18:33:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.1016%2Fj.compbiomed.2024.108288%20%E6%91%98%E8%A6%81%20%E6%96%B9%E6%B3%95&rows=3` |
-| `2026-12-31T18:22:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage?country=BR&uselang=en` |
-| `2026-12-31T18:09:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20chapter%20fundraising%20agreement%20chapters%20local%20payment%20processor&start=0&max_results=3` |
-| `2026-12-31T18:09:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Sverige%20insamlingskontroll%2090-konto%20giva%20donation&rows=4` |
-| `2026-12-31T18:09:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&pageid=417993&prop=tocdata&format=json` |
-| `2026-12-31T18:09:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/w/index.php?title=Special:FundraiserLandingPage&country=ID&uselang=en` |
-| `2026-12-31T18:02:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Sverige%20%22Ge%20en%20g%C3%A5va%22%20donation%20blimedlem&rows=4` |
-| `2026-12-31T17:51:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=synthetic%20data%20benchmark%20discriminative%20power%20evaluation%20dashboard%20metrics&rows=3` |
-| `2026-12-31T17:43:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/commits?path=.vscode/settings.json&per_page=1` |
