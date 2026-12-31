@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087422,
-    "hash8": "cb2f72",
-    "timestamp_utc": "2026-12-31T09:00:00.000Z",
-    "label": "NIST Beacon #2087422 · cb2f72",
-    "fetched_at": 1798707692.410302
+    "round": 2087439,
+    "hash8": "c42dca",
+    "timestamp_utc": "2026-12-31T09:17:00.000Z",
+    "label": "NIST Beacon #2087439 · c42dca",
+    "fetched_at": 1798708721.85458
   },
   "web_stats": {
-    "total": 5813,
+    "total": 5817,
     "search_count": 43,
-    "fetch_count": 5770,
-    "unique_sources": 4987
+    "fetch_count": 5774,
+    "unique_sources": 4991
   },
   "artifacts_summary": {
-    "total_published": 668,
-    "unmodified_byte_exact": 558,
+    "total_published": 669,
+    "unmodified_byte_exact": 559,
     "redacted_sandbox_tokens": 110,
     "exact_broadcast_l2_matches": 26,
     "excluded_internal_files_count": 14
@@ -7250,6 +7250,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T16:44:02+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/synthetic_dashboard_metr/d_metric_probe.py",
+      "bytes": 4347,
+      "sha256": "6760c713e193ae9c54d2d3fa7b7bb0f549179b9ee1add2678c6e9a0e9b0c1b02",
+      "sha256_short": "6760c713",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T17:18:38+08:00",
       "verification_tier": "L1"
     },
     {

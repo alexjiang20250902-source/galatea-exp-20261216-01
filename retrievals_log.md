@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5813` (searches: `43`, fetches: `5770`, unique queries/URLs: `4987`)
+- **Total Authentic Retrievals & Fetches**: `5817` (searches: `43`, fetches: `5774`, unique queries/URLs: `4991`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T17:13:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/contents/.vscode?ref=develop` |
+| `2026-12-31T17:12:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://github.com/arXiv/arxiv-docs/tree/develop/.vscode` |
+| `2026-12-31T17:12:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/.vscode/settings.json` |
+| `2026-12-31T17:12:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/vscode-icons/vscode-icons/commits/main/` |
 | `2026-12-31T16:56:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/United_States` |
 | `2026-12-31T16:46:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB%20value&rows=4` |
 | `2026-12-31T16:37:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Generation%20of%20Test%20Samples%20for%20Construction%20of%20Dashboard%20Design%20Guidelines%20Impact%20of%20Color&rows=4` |
@@ -121,7 +125,3 @@
 | `2026-12-31T10:08:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/asi.70020?fields=abstract,tldr,openAccessPdf` |
 | `2026-12-31T10:07:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2502.18427` |
 | `2026-12-31T10:07:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?filter=publication_year:2020&per-page=1&select=id,cited_by_count` |
-| `2026-12-31T10:06:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://eprints.whiterose.ac.uk/cgi/search/archive/simple?title=OpenAlex&creators_name=Thelwall` |
-| `2026-12-31T10:06:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://eprints.whiterose.ac.uk/cgi/search?q=OpenAlex+suitable+research+quality+evaluation` |
-| `2026-12-31T10:05:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://papers.cool/arxiv/2502.18427` |
-| `2026-12-31T10:04:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://scholar.archive.org/search?q=%22Is+OpenAlex+suitable+for+research+quality+evaluation%22` |

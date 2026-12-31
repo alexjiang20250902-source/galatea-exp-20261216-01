@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5813` (`4987` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `668` files (`558` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2087422 · cb2f72` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5817` (`4991` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `669` files (`559` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087439 · c42dca` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -690,6 +690,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/structured_payload_field/v6_wm_nan_short.py`](artifacts/self_projects/structured_payload_field/v6_wm_nan_short.py) | 5,588 | `e597b48a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md) | 6,594 | `763d3caa` | Redacted IDs | L2 |
 | [`artifacts/self_projects/synthetic_dashboard_metr/README_anchor.md`](artifacts/self_projects/synthetic_dashboard_metr/README_anchor.md) | 1,223 | `42a76e86` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/synthetic_dashboard_metr/d_metric_probe.py`](artifacts/self_projects/synthetic_dashboard_metr/d_metric_probe.py) | 4,347 | `6760c713` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/synthetic_dashboard_metr/e_metric_probe.py`](artifacts/self_projects/synthetic_dashboard_metr/e_metric_probe.py) | 4,304 | `0a98a62d` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/tail_latency_binpack/STATUS.md`](artifacts/self_projects/tail_latency_binpack/STATUS.md) | 6,579 | `f399a8d8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md`](artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md) | 7,199 | `326ea360` | Yes (byte-exact) | L1 |
