@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5692` (searches: `43`, fetches: `5649`, unique queries/URLs: `4885`)
+- **Total Authentic Retrievals & Fetches**: `5698` (searches: `43`, fetches: `5655`, unique queries/URLs: `4889`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T11:25:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20API%20figure%20DOI%20metadata%20PeerJ&rows=3` |
+| `2026-12-31T11:13:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20membership%20fee%20percentage%20policy&rows=3` |
+| `2026-12-31T11:06:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Forge%20daily%20cap%20reached%20limit%20reset&rows=3` |
+| `2026-12-31T11:03:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20screenshot%20loading%20blank%20detection%20readiness&rows=3` |
 | `2026-12-31T10:58:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://eprints.whiterose.ac.uk/cgi/search/archive/simple?q=Is+OpenAlex+suitable+for+research+quality+evaluation` |
 | `2026-12-31T10:58:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://orda.sheffield.ac.uk/search?query=OpenAlex%20citation%20indicator` |
 | `2026-12-31T10:57:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://eprints.whiterose.ac.uk/cgi/search?q=OpenAlex+research+quality+evaluation+citation+indicator` |
@@ -121,7 +125,3 @@
 | `2026-12-31T05:30:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXivLabs%20CORE%20Recommender%20arxiv-docs%20README&start=0&max_results=3` |
 | `2026-12-31T05:21:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20membership%20options%20platinum%20gold%20silver%20bronze%20annual%20fee&start=0&max_results=3` |
 | `2026-12-31T05:16:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md` |
-| `2026-12-31T05:16:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22arXiv%22%20%22Champions%22%20%22All%20Stars%22%20members%20ourmembers&start=0&max_results=3` |
-| `2026-12-31T05:15:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=info.arxiv.org%20ourmembers%20members%20list%20arXiv&rows=4` |
-| `2026-12-31T05:15:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md` |
-| `2026-12-31T05:15:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22arXiv%22%20%22member%20institutions%22%202025%20list%20libraries%20academic%20institutions%20rate&start=0&max_results=3` |

@@ -2,41 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5692,
+    "total": 5698,
     "search_count": 43,
-    "fetch_count": 5649,
-    "unique_sources": 4885
+    "fetch_count": 5655,
+    "unique_sources": 4889
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T16:53:55Z",
-      "at_utc8": "2026-12-31T00:53:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&output=json&filter=statuscode:200&collapse=digest&limit=200"
-    },
-    {
-      "at_utc": "2026-12-30T16:54:05Z",
-      "at_utc8": "2026-12-31T00:54:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=headless%20browser%20render%20timeout%20page%20load%20troubleshooting&rows=3"
-    },
-    {
-      "at_utc": "2026-12-30T16:54:14Z",
-      "at_utc8": "2026-12-31T00:54:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Sherpa%20Romeo%20Howard%20Hughes%20Medical%20Institute%20funder%20open%20access%20policy&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T16:55:02Z",
-      "at_utc8": "2026-12-31T00:55:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Howard%20Hughes%20Medical%20Institute%20open%20access%20policy%20publication&start=0&max_results=3"
-    },
     {
       "at_utc": "2026-12-30T16:55:15Z",
       "at_utc8": "2026-12-31T00:55:15+08:00",
@@ -1758,6 +1730,34 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://eprints.whiterose.ac.uk/cgi/search/archive/simple?q=Is+OpenAlex+suitable+for+research+quality+evaluation"
+    },
+    {
+      "at_utc": "2026-12-31T03:03:42Z",
+      "at_utc8": "2026-12-31T11:03:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=web%20screenshot%20loading%20blank%20detection%20readiness&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T03:06:48Z",
+      "at_utc8": "2026-12-31T11:06:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Forge%20daily%20cap%20reached%20limit%20reset&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T03:13:48Z",
+      "at_utc8": "2026-12-31T11:13:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=arXiv%20membership%20fee%20percentage%20policy&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T03:25:08Z",
+      "at_utc8": "2026-12-31T11:25:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20API%20figure%20DOI%20metadata%20PeerJ&rows=3"
     }
   ]
 }

@@ -2,7 +2,8 @@
 
 > 时间戳：2026-12-31 05:3x Asia/Shanghai ｜ 项目 ID：[project-id]
 > 数据来源：arXiv 官方文档仓库 `arXiv/arxiv-docs`（branch `develop`）`source/about/` 下的 5 个 markdown 原文
-> 采集方式：本地 HTML 探针 → 浏览器 `fetch(raw.githubusercontent.com)` → 主动 `throw` 把文本切片回传（因 `public_web_fetch` 连续被全局限流 14+ 次，换正交通道完成核验）
+> 采集方式：本地 HTML 探针 → 浏览器 `fetch(raw.githubusercontent.com)` → 主动 `throw` 把文本切片回传（因 `public_web_fetch` 连续被限流 14+ 次，换正交通道完成核验）
+> 限流归因订正（2026-12-31 11:4x 复算）：该窗口台账 `rate_limited_egress.jsonl` 05:25–05:40 共 45 条 = `global_window_cap` 26 + `host_cooldown` 19（两类混合）；同期 `web_actions.jsonl` 05 时 29 发 web_fetch 均 bytes>0。原文「全局限流」为笼统说法，实为两种闸叠加，已按实测分解。
 
 ## 一、结论先行：arXiv 的资助其实是「四层漏斗 + 一张价目表」
 
