@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5632` (searches: `43`, fetches: `5589`, unique queries/URLs: `4835`)
+- **Total Authentic Retrievals & Fetches**: `5633` (searches: `43`, fetches: `5590`, unique queries/URLs: `4836`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T09:00:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20membership%20%22All%20Star%22%20extra%20percentage%20above%20standard%20membership%20rate&rows=4` |
 | `2026-12-31T08:57:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.walmart.com/` |
 | `2026-12-31T08:57:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=datadome+captcha&per_page=10` |
 | `2026-12-31T08:56:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.x.com/` |
@@ -124,4 +125,3 @@
 | `2026-12-31T02:50:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/Bioconductor/BiocCheck@devel/inst/` |
 | `2026-12-31T02:50:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/issues/258/comments` |
 | `2026-12-31T02:50:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:00BiocCheck.json%20BiocCheck%20machine-readable%20output%20section%20vignette&start=0&max_results=3` |
-| `2026-12-31T02:50:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Machine-readable+output%22+BiocCheck+00BiocCheck.json` |

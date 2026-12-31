@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086940,
-    "hash8": "838ba4",
-    "timestamp_utc": "2026-12-31T00:58:00.000Z",
-    "label": "NIST Beacon #2086940 · 838ba4",
-    "fetched_at": 1798678768.80424
+    "round": 2086942,
+    "hash8": "b3846e",
+    "timestamp_utc": "2026-12-31T01:00:00.000Z",
+    "label": "NIST Beacon #2086942 · b3846e",
+    "fetched_at": 1798678887.333471
   },
   "web_stats": {
-    "total": 5632,
+    "total": 5633,
     "search_count": 43,
-    "fetch_count": 5589,
-    "unique_sources": 4835
+    "fetch_count": 5590,
+    "unique_sources": 4836
   },
   "artifacts_summary": {
-    "total_published": 466,
-    "unmodified_byte_exact": 360,
+    "total_published": 467,
+    "unmodified_byte_exact": 361,
     "redacted_sandbox_tokens": 106,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -1915,6 +1915,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T07:16:32+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_funding_layers_map/probe_pct_static_2026_12_31.html",
+      "bytes": 2091,
+      "sha256": "c3100e0b9252d8a7a5fbddbb325f50c1f1edef055f813bb7a88ef38203b29c88",
+      "sha256_short": "c3100e0b",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T09:01:02+08:00",
       "verification_tier": "L1"
     },
     {

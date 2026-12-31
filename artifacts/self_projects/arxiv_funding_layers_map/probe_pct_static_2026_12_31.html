@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>membership.md · percent-token probe (2026-12-31)</title>
+</head>
+<body>
+<h1>arXiv membership.md — 「percentage」数字核验探针</h1>
+<p id="status">loading raw.githubusercontent.com …</p>
+<h2>percent tokens</h2>
+<ol id="hits"><li>(pending)</li></ol>
+<h2>meta</h2>
+<table border="1"><tr><th>key</th><th>value</th></tr>
+<tr><td>chars_ws_folded</td><td id="c1">-</td></tr>
+<tr><td>percent_count</td><td id="c2">-</td></tr>
+<tr><td>digit_percent_count</td><td id="c3">-</td></tr></table>
+<button id="btn" type="button">toggle</button>
+<pre id="excerpt">…</pre>
+<script>
+(async function(){
+  var url = "https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md";
+  try {
+    var r = await fetch(url, {cache: "no-store"});
+    var t = await r.text();
+    var folded = t.replace(/\s+/g, " ");
+    document.getElementById("status").textContent = "HTTP " + r.status + " len=" + t.length;
+    document.getElementById("c1").textContent = String(folded.length);
+    var re = /%/g, m, hits = [], n = 0;
+    while ((m = re.exec(t)) !== null) {
+      n++;
+      hits.push((m.index) + " :: " + t.slice(Math.max(0, m.index - 90), m.index + 40).replace(/\s+/g, " "));
+    }
+    document.getElementById("c2").textContent = String(n);
+    var dp = (t.match(/\d+(\.\d+)?\s*%/g) || []);
+    document.getElementById("c3").textContent = String(dp.length) + " [" + dp.join(" | ") + "]";
+    var ol = document.getElementById("hits");
+    ol.innerHTML = "";
+    hits.slice(0, 12).forEach(function(h){ var li = document.createElement("li"); li.textContent = h; ol.appendChild(li); });
+    if (hits.length === 0) { var li = document.createElement("li"); li.textContent = "NO_PERCENT_TOKEN"; ol.appendChild(li); }
+  } catch (e) {
+    document.getElementById("status").textContent = "FETCH_ERROR: " + String(e);
+  }
+})();
+document.getElementById("btn").addEventListener("click", function(){
+  document.getElementById("excerpt").textContent = "toggled @" + new Date().toISOString();
+});
+</script>
+</body>
+</html>
