@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>arxiv html sync-xhr dom probe</title>
+<style>body{margin:0;padding:6px;font:12px monospace}</style></head>
+<body><pre id="o">loading</pre>
+<script>
+var TARGET = "https://arxiv.org/html/2411.02959v2";
+var PROXIES = [
+  "https://api.allorigins.win/raw?url=" + encodeURIComponent(TARGET),
+  "https://api.allorigins.win/get?url=" + encodeURIComponent(TARGET)
+];
+function sxhr(u){
+  try{
+    var x = new XMLHttpRequest();
+    x.open("GET", u, false);
+    x.send(null);
+    return {st:x.status, len:(x.responseText||"").length, body:x.responseText||"", err:""};
+  }catch(e){ return {st:0, len:0, body:"", err:e.name + ":" + e.message}; }
+}
+var r=null, used="", log=[];
+for (var i=0;i<PROXIES.length;i++){
+  var t = sxhr(PROXIES[i]);
+  log.push("P"+i+" st="+t.st+" len="+t.len+" err="+t.err);
+  if (t.st===200 && t.len>2000){ r=t; used=PROXIES[i]; break; }
+  if (!r) r=t;
+}
+var out = {used: used ? used.slice(0,50) : "(none)", st:r.st, len:r.len, err:r.err, log:log};
+if (r && r.st===200 && r.len>2000){
+  var raw = r.body;
+  if (raw.charAt(0)==="{" && raw.indexOf("\\u")>=0) {
+    try { var j=JSON.parse(raw); raw = j.contents || raw; out.unwrapped="ok"; } catch(e){ out.unwrap_err=String(e); }
+  }
+  out.sample = raw.slice(0, 120) + " ... " + raw.slice(-80);
+  var doc = new DOMParser().parseFromString(raw, "text/html");
+  var all = doc.querySelectorAll("*");
+  var counts = {};
+  for (var k=0;k<all.length;k++){ var n=all[k].tagName.toLowerCase(); counts[n]=(counts[n]||0)+1; }
+  out.total_elements = all.length;
+  out.headings = {h1:counts["h1"]||0,h2:counts["h2"]||0,h3:counts["h3"]||0,h4:counts["h4"]||0,h6:counts["h6"]||0};
+  out.tables = counts["table"]||0; out.tr = counts["tr"]||0; out.td = counts["td"]||0;
+  out.math = counts["math"]||0; out.annotation = counts["annotation"]||0;
+  out.figure = counts["figure"]||0; out.section = counts["section"]||0;
+  out.title = doc.title;
+  var ltx=[]; for (var kk in counts){ if (kk.indexOf("ltx")===0) ltx.push(kk+":"+counts[kk]); }
+  out.ltx_tags = ltx.length; out.ltx_top = ltx.slice(0,30).join(",");
+}
+var s = JSON.stringify(out);
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 1800));
+</script></body></html>
