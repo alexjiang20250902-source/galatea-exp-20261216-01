@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2b hf daily</title></head>
+<body><pre id="o">x</pre>
+<script>
+var s = "";
+try {
+  var x = new XMLHttpRequest();
+  x.open("GET", "https://huggingface.co/api/daily_papers?limit=40", false);
+  x.send(null);
+  var t = x.responseText || "";
+  var ids = [], m, re = /"id"\s*:\s*"(\d{4}\.\d{4,5})"/g;
+  while ((m = re.exec(t))) ids.push(m[1]);
+  var seen = {}, uniq = [];
+  for (var i=0;i<ids.length;i++) if (!seen[ids[i]]) { seen[ids[i]] = 1; uniq.push(ids[i]); }
+  s = "S" + x.status + " len" + t.length + " n" + uniq.length + " " + uniq.slice(0,10).join(",");
+} catch(e){ s = "FAIL " + (e.name || "E"); }
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0,112));
+</script></body></html>

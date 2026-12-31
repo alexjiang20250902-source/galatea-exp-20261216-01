@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2b allorigins</title></head>
+<body><pre id="o">x</pre>
+<script>
+var u = "https://api.allorigins.win/raw?url=" + encodeURIComponent("https://arxiv.org/list/cs.CL/recent?show=25");
+var s = "";
+try {
+  var x = new XMLHttpRequest(); x.open("GET", u, false); x.send(null);
+  var t = x.responseText || "";
+  var ids = [], m, re = /arXiv:(\d{4}\.\d{4,5})/g;
+  while ((m = re.exec(t))) ids.push(m[1]);
+  s = "S" + x.status + " len" + t.length + " n" + ids.length + " " + ids.slice(0,6).join(",");
+} catch(e){ s = "FAIL " + (e.name || "E"); }
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0,112));
+</script></body></html>

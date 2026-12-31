@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2b api xhr</title></head>
+<body><pre id="o">x</pre>
+<script>
+var s = "";
+try {
+  var x = new XMLHttpRequest();
+  x.open("GET", "https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=25", false);
+  x.send(null);
+  var t = x.responseText || "";
+  var ids = [], m, re = /<id>https:\/\/arxiv\.org\/abs\/([^<]+)<\/id>/g;
+  while ((m = re.exec(t))) ids.push(m[1]);
+  s = "S" + x.status + " len" + t.length + " n" + ids.length + " " + ids.slice(0,6).join(",");
+} catch(e){ s = "FAIL " + (e.name || "E"); }
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0,112));
+</script></body></html>
