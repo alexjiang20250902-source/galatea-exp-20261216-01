@@ -1,0 +1,54 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>lineA3 textContent vs innerText detail</title></head>
+<body><pre id="o">x</pre><div id="host" style="position:absolute;left:-9999px;top:0;width:800px"></div>
+<script>
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/2411.02959v2", false);
+x.send(null);
+var raw = x.responseText || "";
+var doc = new DOMParser().parseFromString(raw, "text/html");
+var clone = doc.body.cloneNode(true);
+var kill = clone.querySelectorAll("script,style,nav,header,footer");
+for (var i=0;i<kill.length;i++) kill[i].parentNode.removeChild(kill[i]);
+var host = document.getElementById("host");
+host.appendChild(clone);
+var it = (host.innerText||"").replace(/\s+/g," ").trim();
+var tc = (clone.textContent||"").replace(/\s+/g," ").trim();
+
+// A: table glue under rendered text (innerText, cells split by newline/tab)
+var rows = doc.querySelectorAll("tr"), cells=0;
+for (var i=0;i<rows.length;i++){
+  var cs = rows[i].children;
+  for (var j=0;j<cs.length;j++){
+    var t = (cs[j].textContent||"").replace(/\s+/g," ").trim();
+    if (t) cells++;
+  }
+}
+// B: does rendered innerText keep cell boundary? probe a known table row
+var tr0 = doc.querySelector("tbody tr");
+var trIt = "";
+if (tr0){
+  var c2 = tr0.cloneNode(true);
+  host.innerHTML = ""; host.appendChild(c2);
+  trIt = (host.innerText||"").replace(/\n/g, " ⏎ ").replace(/\t/g, " → ").slice(0, 160);
+}
+// C: annotation TeX in innerText: count how many math nodes whose annotation lost all whitespace vs present
+var ms = doc.querySelectorAll("math"), annIt=0, annNoWs=0;
+for (var i=0;i<ms.length;i++){
+  var an = ms[i].querySelector("annotation");
+  if (!an) continue;
+  var t = (an.textContent||"").replace(/\s+/g," ").trim();
+  if (t.length>3 && it.indexOf(t)>=0) annIt++;
+  var t2 = t.replace(/\s+/g,"");
+  if (t2.length>3 && it.replace(/\s+/g,"").indexOf(t2)>=0) annNoWs++;
+}
+// D: heading paths for the 1 miss (recompute with body-level text only)
+var hs = doc.querySelectorAll("h1,h2,h3,h4,h5,h6"), missIn=0, missTc=0;
+for (var i=0;i<hs.length;i++){
+  var t = (hs[i].textContent||"").replace(/\s+/g," ").trim();
+  if (t && it.indexOf(t)<0) missIn++;
+}
+var s = "it="+it.length+" tc="+tc.length+" | trIt:: "+trIt+" | annIt="+annIt+" annNoWs="+annNoWs+" | missIn="+missIn;
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 1200));
+</script></body></html>

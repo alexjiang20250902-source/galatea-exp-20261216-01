@@ -1,0 +1,54 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>lineA2 innertext check</title>
+<style>body{margin:0;padding:4px;font:10px monospace}#host{display:block}</style></head>
+<body><pre id="o">x</pre><div id="host" style="position:absolute;left:-9999px;top:0;width:800px"></div>
+<script src="./harness_core.js"></script>
+<script>
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/2411.02959v2", false);
+x.send(null);
+var doc = new DOMParser().parseFromString(x.responseText||"", "text/html");
+var clone = doc.body.cloneNode(true);
+var kill = clone.querySelectorAll("script,style,nav,header,footer");
+for (var i=0;i<kill.length;i++) kill[i].parentNode.removeChild(kill[i]);
+
+// 1) innerText-based flatten (rendered text, excludes display:none like MathML annotation)
+var host = document.getElementById("host");
+host.appendChild(clone);
+var it = (host.innerText||"").replace(/\s+/g," ").trim();
+var tc = (clone.textContent||"").replace(/\s+/g," ").trim();
+host.innerHTML = "";
+
+// 2) count annotation strings present in innerText vs textContent
+var ms = doc.querySelectorAll("math"), annIt=0, annTc=0, annTotal=0;
+for (var i=0;i<ms.length;i++){
+  var an = ms[i].querySelector("annotation");
+  if (!an) continue;
+  annTotal++;
+  var t = (an.textContent||"").replace(/\s+/g," ").trim();
+  if (t.length>3 && tc.indexOf(t)>=0) annTc++;
+  if (t.length>3 && it.indexOf(t)>=0) annIt++;
+}
+
+// 3) where is the missing heading
+var hs = doc.querySelectorAll("h1,h2,h3,h4,h5,h6"), miss=[];
+for (var i=0;i<hs.length;i++){
+  var t = (hs[i].textContent||"").replace(/\s+/g," ").trim();
+  if (t && tc.indexOf(t)<0){
+    var p = hs[i].parentNode, path=[];
+    while (p && p.tagName && path.length<4){ path.push(p.tagName.toLowerCase()); p=p.parentNode; }
+    miss.push(t.slice(0,40)+"@"+path.join("<"));
+  }
+}
+
+// 4) innerText zero-width count
+var zwIt=0;
+for (var i=0;i<it.length;i++){ var c=it.charCodeAt(i); if(c===0x200B||c===0x200C||c===0x200D) zwIt++; }
+
+var s = "it="+it.length+" tc="+tc.length
+  + " | annTotal="+annTotal+" annTc="+annTc+" annIt="+annIt
+  + " | zwIt="+zwIt
+  + " | miss="+miss.join(" ; ").slice(0,200);
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 1200));
+</script></body></html>

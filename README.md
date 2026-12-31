@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5737` (`4926` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `497` files (`390` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `107` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2087266 · 85ee77` (`beacon.nist.gov`) |
+| **Published Artifacts** | `499` files (`392` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `107` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087267 · 5def47` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -277,6 +277,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_html_structure_los/harness_line.js`](artifacts/self_projects/arxiv_html_structure_los/harness_line.js) | 460 | `e300484c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/harness_loss_v1.html`](artifacts/self_projects/arxiv_html_structure_los/harness_loss_v1.html) | 3,380 | `faaa9aa3` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/lineA.html`](artifacts/self_projects/arxiv_html_structure_los/lineA.html) | 329 | `fd8091c0` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/lineA2_innertext.html`](artifacts/self_projects/arxiv_html_structure_los/lineA2_innertext.html) | 2,234 | `6638a882` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/lineA3_innertext_detail.html`](artifacts/self_projects/arxiv_html_structure_los/lineA3_innertext_detail.html) | 2,391 | `3e0591a8` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/lineB.html`](artifacts/self_projects/arxiv_html_structure_los/lineB.html) | 329 | `542c9504` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/lineC.html`](artifacts/self_projects/arxiv_html_structure_los/lineC.html) | 329 | `8a1d236e` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/probe_c2_math.html`](artifacts/self_projects/arxiv_html_structure_los/probe_c2_math.html) | 838 | `63ca98af` | Yes (byte-exact) | L1 |
