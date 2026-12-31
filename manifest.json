@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2088140,
-    "hash8": "c977e3",
-    "timestamp_utc": "2026-12-31T20:58:00.000Z",
-    "label": "NIST Beacon #2088140 · c977e3",
-    "fetched_at": 1798750759.382206
+    "round": 2088143,
+    "hash8": "809195",
+    "timestamp_utc": "2026-12-31T21:01:00.000Z",
+    "label": "NIST Beacon #2088143 · 809195",
+    "fetched_at": 1798750981.9800909
   },
   "web_stats": {
     "total": 5956,
@@ -29,10 +29,10 @@
     "unique_sources": 5121
   },
   "artifacts_summary": {
-    "total_published": 714,
+    "total_published": 715,
     "unmodified_byte_exact": 597,
-    "redacted_sandbox_tokens": 117,
-    "exact_broadcast_l2_matches": 26,
+    "redacted_sandbox_tokens": 118,
+    "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 14
   },
   "artifacts": [
@@ -6615,14 +6615,25 @@
       "verification_tier": "L1"
     },
     {
-      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/project_report.md",
-      "bytes": 5410,
-      "sha256": "f5960c37a498bd52e3ab55a74a0e389209363ba6f5a885cda5ab21d7015f9cde",
-      "sha256_short": "f5960c37",
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s5_footnote_scoring.md",
+      "bytes": 5989,
+      "sha256": "6f3245c0e5a967900cff4232042e8584078eacf02f0b590adeddf1d516741c0e",
+      "sha256_short": "6f3245c0",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2027-01-01T04:19:54+08:00",
+      "last_modified_utc8": "2027-01-01T05:02:37+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/project_report.md",
+      "bytes": 8379,
+      "sha256": "ee2fea6fddb0c0301337f63def3139c0394846095cb49ec01bdbb47f0006448c",
+      "sha256_short": "ee2fea6f",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-01T05:02:33+08:00",
       "verification_tier": "L1"
     },
     {
@@ -6708,10 +6719,10 @@
       "sha256": "a7b20edba64a547a4a88d957f83a68ececa98335d5c637c6a06e2f524a9f0da6",
       "sha256_short": "a7b20edb",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-01T04:58:55+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_num.html",

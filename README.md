@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5956` (`5121` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `714` files (`597` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `117` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2088140 · c977e3` (`beacon.nist.gov`) |
+| **Published Artifacts** | `715` files (`597` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `118` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2088143 · 809195` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -632,7 +632,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe2.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe2.html) | 346 | `a0201c4c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe3.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe3.html) | 210 | `7bf4e692` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s1_pixelrag_extract.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s1_pixelrag_extract.md) | 5,567 | `6d58edeb` | Redacted IDs | L1 |
-| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/project_report.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/project_report.md) | 5,410 | `f5960c37` | Redacted IDs | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s5_footnote_scoring.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s5_footnote_scoring.md) | 5,989 | `6f3245c0` | Redacted IDs | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/project_report.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/project_report.md) | 8,379 | `ee2fea6f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/px_abs.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/px_abs.html) | 818 | `6898d8d9` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/px_chunk.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/px_chunk.html) | 1,924 | `1553a284` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/px_read2.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/px_read2.html) | 1,672 | `41bc2b98` | Yes (byte-exact) | L1 |
@@ -640,7 +641,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_color.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_color.html) | 1,694 | `7c1b256c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_color.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_color.md) | 592 | `1e575655` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.html) | 1,494 | `720a4c24` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.md) | 887 | `a7b20edb` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.md) | 887 | `a7b20edb` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_num.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_num.html) | 1,864 | `a1261972` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_pilot.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_pilot.html) | 1,670 | `3bc06eff` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_pilot.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_pilot.md) | 697 | `5ee1183d` | Redacted IDs | L2 |
