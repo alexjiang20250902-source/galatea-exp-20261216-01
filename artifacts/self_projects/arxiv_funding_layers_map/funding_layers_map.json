@@ -15,7 +15,14 @@
     "sum_upper_bound_usd": 885050,
     "sum_covered_members": 216,
     "sum_excluded": "All Star 13 + Consortia 8 无公开金额行，公共文档层面无法精确求和",
-    "avg_per_member_lower_usd": 3378
+    "avg_per_member_lower_usd": 3378,
+    "percent_token_check_2026_12_31": {
+      "method": "probe_pct_throw_2026_12_31.html (fetch membership.md -> throw slice)",
+      "http": 200, "len": 5454, "len_ws_folded": 5220, "percent_count": 2,
+      "numeric_percent_tokens": ["50%", "10%"],
+      "ctx_50pct_offset": 1326, "ctx_50pct": "bers make up more than 50% of",
+      "verdict": "membership.md 全文只有 2 个 % token（50%/10%），无 All Star 加价百分比数字 -> 公开文档层面永久无数字"
+    }
   },
   "donate_md_verified": {
     "chars": 1845,
