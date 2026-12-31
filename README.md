@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5974` (`5138` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `737` files (`615` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `122` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2088221 · 770d18` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5978` (`5142` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `738` files (`616` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `122` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2088265 · e96e86` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -546,6 +546,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/doi_metadata_sanity/third_party_evidence_2026-12-16.md`](artifacts/self_projects/doi_metadata_sanity/third_party_evidence_2026-12-16.md) | 4,354 | `9726fcf6` | Redacted IDs | L2 |
 | [`artifacts/self_projects/donation_social_proof_co/pageviews_monthly_table_2026-12-19.md`](artifacts/self_projects/donation_social_proof_co/pageviews_monthly_table_2026-12-19.md) | 11,194 | `5e250137` | Redacted IDs | L1 |
 | [`artifacts/self_projects/donation_social_proof_co/project_report.md`](artifacts/self_projects/donation_social_proof_co/project_report.md) | 46,788 | `7b09cc4c` | Redacted IDs | L2 |
+| [`artifacts/self_projects/entropy_weight_corpus_dr/entropy_weight_drift_sim_2027_01_01.py`](artifacts/self_projects/entropy_weight_corpus_dr/entropy_weight_drift_sim_2027_01_01.py) | 6,843 | `34f4f1b0` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html`](artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html) | 12,190 | `cd9660b0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/evidence_attachment_matr/project_report.md`](artifacts/self_projects/evidence_attachment_matr/project_report.md) | 22,519 | `77713a18` | Redacted IDs | L2 |
 | [`artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py`](artifacts/self_projects/evidence_attachment_matr/recompute_sha256_demo.py) | 1,167 | `6dbb1970` | Yes (byte-exact) | **Exact Match** |

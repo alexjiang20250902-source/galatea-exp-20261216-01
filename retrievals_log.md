@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5974` (searches: `43`, fetches: `5931`, unique queries/URLs: `5138`)
+- **Total Authentic Retrievals & Fetches**: `5978` (searches: `43`, fetches: `5935`, unique queries/URLs: `5142`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T07:03:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=entropy%20method%20weight%20layout%20aesthetics%20evaluation%20multiple%20regression%20automated&per-page=4&select=id,display_name,publication` |
+| `2027-01-01T07:02:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=chart%20layout%20balance%20whitespace%20detection%20automated%20aesthetics&per-page=3&select=id,display_name,publication_year,doi,abstract_inv` |
+| `2027-01-01T06:57:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GitHub%20issue%20text%20metadata%20ABS%20HEADINGS%20format&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,prim` |
+| `2027-01-01T06:53:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=visual%20footnotes%20scholarly%20publishing&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2027-01-01T06:18:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=interactive%20probing%20follow-up%20question%20loop%20design&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
 | `2027-01-01T06:14:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MI-MMSearch%20dataset%20huggingface%20339%20questions%20benchmark&rows=4` |
 | `2027-01-01T06:14:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MI-MMSearch%20multi-image%20benchmark%20dataset%20huggingface&start=0&max_results=3` |
@@ -121,7 +125,3 @@
 | `2026-12-31T20:15:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Immediate%20Access%20to%20Research%22%20HHMI%20policy%20%22Effective%20Date%22%20preprint%20%22January%201%2C%202026%22&rows=4` |
 | `2026-12-31T20:14:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://hhmicdn.blob.core.windows.net/policies/Immediate-Access-to-Research.pdf` |
 | `2026-12-31T20:14:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20%22Immediate%20Access%20to%20Research%22%20policy%20%22effective%22%20%22submitted%20for%20publication%22%20January%201%202026&rows=4` |
-| `2026-12-31T20:14:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.hhmi.org/about/policies/publishing-sharing` |
-| `2026-12-31T19:40:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=search%20engine%20no%20results%20found%20causes&rows=3` |
-| `2026-12-31T19:38:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix%3A%22Fundraising%2FTranslation%2F%22&srlimit=1&srinfo=totalhits&srnamespace=0&format=json` |
-| `2026-12-31T19:36:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apprefix=Fundraising%2FTranslation%2F&apnamespace=0&aplimit=500&format=json` |

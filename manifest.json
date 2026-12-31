@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2088221,
-    "hash8": "770d18",
-    "timestamp_utc": "2026-12-31T22:19:00.000Z",
-    "label": "NIST Beacon #2088221 · 770d18",
-    "fetched_at": 1798755658.761308
+    "round": 2088265,
+    "hash8": "e96e86",
+    "timestamp_utc": "2026-12-31T23:03:00.000Z",
+    "label": "NIST Beacon #2088265 · e96e86",
+    "fetched_at": 1798758262.8313532
   },
   "web_stats": {
-    "total": 5974,
+    "total": 5978,
     "search_count": 43,
-    "fetch_count": 5931,
-    "unique_sources": 5138
+    "fetch_count": 5935,
+    "unique_sources": 5142
   },
   "artifacts_summary": {
-    "total_published": 737,
-    "unmodified_byte_exact": 615,
+    "total_published": 738,
+    "unmodified_byte_exact": 616,
     "redacted_sandbox_tokens": 122,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 14
@@ -5667,6 +5667,17 @@
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-26T18:40:08+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/entropy_weight_corpus_dr/entropy_weight_drift_sim_2027_01_01.py",
+      "bytes": 6843,
+      "sha256": "34f4f1b0dfd6441b84e01b098b9dc6012935e1bd9f668988ef7b47b4a7020a6b",
+      "sha256_short": "34f4f1b0",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T07:03:56+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/evidence_attachment_matr/attachment_matrix_card.html",
