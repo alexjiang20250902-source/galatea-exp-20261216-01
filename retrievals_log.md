@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5771` (searches: `43`, fetches: `5728`, unique queries/URLs: `4957`)
+- **Total Authentic Retrievals & Fetches**: `5776` (searches: `43`, fetches: `5733`, unique queries/URLs: `4960`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T15:58:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2407.21783` |
+| `2026-12-31T15:56:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2411.02959%20arXiv%20v1%20v2%20versions%20ar5iv%20mirror%20figures%20tables&rows=4` |
+| `2026-12-31T15:56:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2411.02959v2` |
 | `2026-12-31T15:55:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E9%99%90%E6%B5%81%20%E5%8F%8C%E6%BA%90%20%E5%9B%BE%E5%9D%97%20%E5%AF%B9%E7%85%A7%20%E4%BC%98%E5%85%88%E7%BA%A7%20%E5%8E%BB%E9%87%8D%20%E9%AA%8` |
 | `2026-12-31T15:55:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E9%99%90%E6%B5%81%20%E5%8F%8C%E6%BA%90%20%E5%9B%BE%E5%9D%97%20%E5%AF%B9%E7%85%A7%20%E4%BC%98%E5%85%88%E7%BA%A7` |
 | `2026-12-31T15:53:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=ti:%22state%20of%20OA%22&max_results=5` |
@@ -122,6 +125,3 @@
 | `2026-12-31T09:22:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Counterintuitively%22%20raw%20citation%20counts%20best%20indicator%20OpenAlex%20REF%202021%20NCS%20NLCS%20Thelwall%20Jiang&st` |
 | `2026-12-31T09:22:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Counterintuitively%22%20raw%20citation%20counts%20best%20indicator%20OpenAlex%20REF%202021%20NCS%20NLCS%20Thelwall%20Jiang&per-page=4&selec` |
 | `2026-12-31T09:21:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/pdf/2502.18427` |
-| `2026-12-31T09:20:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAlex%20citation%20indicator%20best%202502.18427%20Thelwall%20abstract&per-page=4&select=id,display_name,publication_year,doi,abstract_inve` |
-| `2026-12-31T09:20:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Thelwall%20Jiang%202025%20OpenAlex%20research%20quality%20evaluation%20citation%20indicator%20best&rows=4` |
-| `2026-12-31T09:20:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2502.18427` |
