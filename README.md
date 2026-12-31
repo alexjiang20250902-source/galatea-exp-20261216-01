@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5788` (`4970` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `589` files (`479` byte-for-byte unmodified, `24` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `drand #6775783 · 728c5e` (`beacon.nist.gov`) |
+| **Published Artifacts** | `593` files (`483` byte-for-byte unmodified, `24` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087370 · 6cffa0` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -369,6 +369,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_harvest2.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_harvest2.html) | 788 | `6351327a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_harvest3.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_harvest3.html) | 846 | `e725ed88` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_hf.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_hf.html) | 762 | `dbf59ea0` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/s2b_hfids0.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_hfids0.html) | 679 | `c2045225` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/s2b_hfids1.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_hfids1.html) | 680 | `09e6f74f` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/s2b_ids.js`](artifacts/self_projects/arxiv_html_structure_los/s2b_ids.js) | 476 | `e475a36d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_len.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_len.html) | 253 | `01d1f05e` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_list.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_list.html) | 785 | `ee4ef849` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_title_probe.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_title_probe.html) | 273 | `ee246942` | Yes (byte-exact) | L1 |
@@ -377,6 +380,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_html_structure_los/verify_glue_multi.html`](artifacts/self_projects/arxiv_html_structure_los/verify_glue_multi.html) | 2,158 | `9b45afc0` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/verify_math_dup.html`](artifacts/self_projects/arxiv_html_structure_los/verify_math_dup.html) | 2,343 | `f7834dab` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/verify_math_dup2.html`](artifacts/self_projects/arxiv_html_structure_los/verify_math_dup2.html) | 1,652 | `dc0f5839` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/xp2_core.js`](artifacts/self_projects/arxiv_html_structure_los/xp2_core.js) | 2,317 | `94a6a4d4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/xp_batch.html`](artifacts/self_projects/arxiv_html_structure_los/xp_batch.html) | 2,922 | `40c3a494` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/xp_bc.html`](artifacts/self_projects/arxiv_html_structure_los/xp_bc.html) | 611 | `e4a6d85e` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/xp_core.js`](artifacts/self_projects/arxiv_html_structure_los/xp_core.js) | 2,098 | `85915911` | Yes (byte-exact) | L1 |
