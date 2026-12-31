@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>arxiv html dom probe via cors proxy</title></head>
+<body>
+<h3 id="hdr">loading...</h3>
+<pre id="out">pending</pre>
+<script>
+const TARGET = 'https://arxiv.org/html/2411.02959v2';
+const PROXIES = [
+  'https://api.allorigins.win/raw?url=' + encodeURIComponent(TARGET),
+  'https://api.codetabs.com/v1/proxy?quest=' + encodeURIComponent(TARGET),
+  'https://corsproxy.io/?' + encodeURIComponent(TARGET),
+];
+(async () => {
+  const out = document.getElementById('out');
+  const log = [];
+  for (const p of PROXIES) {
+    try {
+      const r = await fetch(p, {cache: 'no-store'});
+      const t = await r.text();
+      log.push('PROXY ' + p.slice(0, 60) + ' status=' + r.status + ' len=' + t.length);
+      if (r.ok && t.length > 2000) {
+        const doc = new DOMParser().parseFromString(t, 'text/html');
+        const all = doc.querySelectorAll('*');
+        const counts = {};
+        for (const el of all) { const k = el.tagName.toLowerCase(); counts[k] = (counts[k] || 0) + 1; }
+        const pick = k => counts[k] || 0;
+        const ltx = {};
+        for (const k in counts) if (k.startsWith('ltx')) ltx[k] = counts[k];
+        const summary = {
+          fetched_len: t.length,
+          total_elements: all.length,
+          headings: {h1: pick('h1'), h2: pick('h2'), h3: pick('h3'), h4: pick('h4'), h6: pick('h6')},
+          tables: pick('table'), tr: pick('tr'), td: pick('td'), th: pick('th'),
+          math: pick('math'), annotation: pick('annotation'), mi: pick('mi'), mo: pick('mo'),
+          figure: pick('figure'), figcaption: pick('figcaption'),
+          section: pick('section'), a: pick('a'), sup: pick('sup'), li: pick('li'),
+          ltx_tag_count: Object.entries(ltx).length,
+          ltx_top: Object.entries(ltx).sort((a,b)=>b[1]-a[1]).slice(0, 25),
+        };
+        out.textContent = log.join('\n') + '\n' + JSON.stringify(summary, null, 1);
+        document.title = 'DONE ' + t.length + ' ' + all.length;
+        return;
+      }
+    } catch (e) { log.push('ERR ' + p.slice(0, 60) + ' ' + e); }
+  }
+  out.textContent = log.join('\n') + '\nALL_PROXIES_FAILED';
+  document.title = 'FAILED';
+})();
+</script>
+</body></html>

@@ -1,10 +1,43 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5698` (searches: `43`, fetches: `5655`, unique queries/URLs: `4889`)
+- **Total Authentic Retrievals & Fetches**: `5731` (searches: `43`, fetches: `5688`, unique queries/URLs: `4921`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T14:16:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:2411.02959%20arXiv%20abstract&start=0&max_results=3` |
+| `2026-12-31T14:16:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv.org%2Fhtml%202025%20paper%20html%20version%20large%20language%20model&start=0&max_results=3` |
+| `2026-12-31T14:14:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2411.02959v2` |
+| `2026-12-31T14:13:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20status%20page%20HTML%20render%20stylesheet%20not%20loaded%20plain%20text&start=0&max_results=3` |
+| `2026-12-31T14:08:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=page%20renders%20blank%20only%20loading%20text%20CSS%20height%20collapse&rows=3` |
+| `2026-12-31T13:56:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CSS%20long%20URL%20list%20wrapping%20multi-column%20balance&rows=3` |
+| `2026-12-31T13:25:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.4324/9780203138144-12` |
+| `2026-12-31T13:25:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CSS%20monospace%20text%20wrapping%20overflow%20ellipsis&rows=3` |
+| `2026-12-31T13:19:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sparse%20list%20page%20layout%20balance%20whitespace&rows=3` |
+| `2026-12-31T13:13:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20REST%20API%20orgs%20repos%20404%20vs%20empty%20array%20pagination&rows=3` |
+| `2026-12-31T13:06:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=eye%20interactive_probe%20HTTP%20404%20%E6%8E%92%E6%9F%A5&rows=3` |
+| `2026-12-31T13:06:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=eye%20interactive_probe%20HTTP%20404%20%E6%8E%92%E6%9F%A5&format=json&utf8=1&srlimit=3` |
+| `2026-12-31T13:03:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sparse%20result%20page%20layout%20whitespace%20balance&rows=3` |
+| `2026-12-31T12:54:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.5300/2016-1-4/78` |
+| `2026-12-31T12:54:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=markdown-it%20html_block%20markdown%3D1%20container%20fallback%20rendering&rows=3` |
+| `2026-12-31T12:25:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PeerJ%20figure%20DOI%20Crossref%20metadata%20created%20deposited&rows=3` |
+| `2026-12-31T12:21:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=process%20count%20difference%20measurement%20reachability%20not%20receipt&rows=3` |
+| `2026-12-31T12:18:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HTTP%20404%20response%20body%20length%20crawling&rows=3` |
+| `2026-12-31T12:15:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.iana.org/domains/root/servers` |
+| `2026-12-31T12:12:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20API%20DOI%20metadata%20journal%20title&rows=3` |
+| `2026-12-31T12:06:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=public%20sandbox%20web%20fetch%20rate%20limit%20global%20window&rows=3` |
+| `2026-12-31T12:03:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Show%20and%20Tell%20Research%20forum%20reproducible%20benchmark%20code%20repository&rows=3` |
+| `2026-12-31T12:03:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Howard%20Hughes%20Medical%20Institute%22%20open%20access%20policy%20revision%20applies%20to%20articles%20published%20on%20or%` |
+| `2026-12-31T12:02:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:ROARMAP%20HHMI%20open%20access%20mandate%20policy%20Howard%20Hughes%20Medical%20Institute&start=0&max_results=3` |
+| `2026-12-31T12:01:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://hhmicdn.blob.core.windows.net/policies/Open-Access-To-Publications-Policy.pdf` |
+| `2026-12-31T12:01:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/web/20220120073827id_/https://www.hhmi.org/about/policies/scientific-publishing` |
+| `2026-12-31T12:01:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.hhmi.org/about/policies/scientific-publishing` |
+| `2026-12-31T12:00:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Howard%20Hughes%20Medical%20Institute%22%20open%20access%20policy%20%22effective%20January%201%2C%202022%22&start=0&max_resul` |
+| `2026-12-31T12:00:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22HHMI%22%20%22Open%20Access%20to%20Publications%20Policy%22%20accepted%20for%20publication&rows=4` |
+| `2026-12-31T11:59:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22HHMI%22%20AND%20%22January%201%2C%202022%22%20AND%20%22open%20access%22&format=json&pageSize=5` |
+| `2026-12-31T11:59:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20open%20access%20policy%20effective%20date%202007%20January%201%20articles%20published%20PubMed%20Central%20six%20months&rows=4` |
+| `2026-12-31T11:59:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://web.archive.org/cdx/search/cdx?url=hhmi.org/about/policies/scientific-publishing&output=json&limit=30&filter=statuscode:200&fl=timestamp,original,statuscode,length` |
+| `2026-12-31T11:54:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=text%20overflow%20container%20flex%20height%20CSS%20layout%20whitespace&rows=3` |
 | `2026-12-31T11:25:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20API%20figure%20DOI%20metadata%20PeerJ&rows=3` |
 | `2026-12-31T11:13:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20membership%20fee%20percentage%20policy&rows=3` |
 | `2026-12-31T11:06:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Forge%20daily%20cap%20reached%20limit%20reset&rows=3` |
@@ -92,36 +125,3 @@
 | `2026-12-31T07:13:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=arXiv%20annual%20report%202024%20pdf%20submissions%20institutions&sort=stars&order=desc&per_page=6` |
 | `2026-12-31T07:13:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arxiv.org%20stat%20submission%20statistics%20by%20institution&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
 | `2026-12-31T07:13:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20annual%20report%20submissions%20by%20institution%20ranking%20top%20100%20submitters%20membership%20tier&rows=4` |
-| `2026-12-31T07:13:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20submission%20statistics%20top%20100%20institutions%20ranking%20annual%20report&start=0&max_results=3` |
-| `2026-12-31T07:05:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:B3340%20JavaScript%20error%20interactive%20page%20probe&start=0&max_results=3` |
-| `2026-12-31T06:36:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20membership%20tiers%20Champion%20All%20Star%20Top%20100%20Submitters%20Frequent%20fee&start=0&max_results=3` |
-| `2026-12-31T06:32:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20paper%20funding%20acknowledgment%20metadata%20arXiv%20API%20bulk%20access&start=0&max_results=3` |
-| `2026-12-31T06:26:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22arxiv-status%22%20OR%20%22arxiv%20status%20page%22%20github%20repository%20site%3Agithub.com&per-page=4&select=id,display_name,publication_` |
-| `2026-12-31T06:26:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.arxiv.org%20github%20pages%20repository%20arxiv%20status%20page&rows=4` |
-| `2026-12-31T06:25:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:site%3Agithub.com%20arxiv%20status%20page%20github.io%20repository&start=0&max_results=3` |
-| `2026-12-31T06:25:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/orgs/arXiv/repos?per_page=10` |
-| `2026-12-31T06:23:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/orgs/arXiv/repos?per_page=100` |
-| `2026-12-31T06:22:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv` |
-| `2026-12-31T06:22:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.arxiv.org%20arxiv%20status%20page%20source%20github%20arxiv-docs%20components%20yaml&start=0&max_results=3` |
-| `2026-12-31T06:22:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=arxiv+status+in:name&per_page=10` |
-| `2026-12-31T06:21:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.github.io/` |
-| `2026-12-31T06:21:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://dns.google/resolve?name=status.arxiv.org&type=CNAME` |
-| `2026-12-31T06:19:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.statuspage.io/api/v2/components.json` |
-| `2026-12-31T06:19:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.arxiv.org%20api%20v2%20components.json%20statuspage&rows=4` |
-| `2026-12-31T06:19:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%20blog%20%22system%20status%22%20page%20launch%20operational%20status%20page%20announcement%202024%202025&start=0&max_resu` |
-| `2026-12-31T06:18:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22status.arxiv.org%22%20arXiv%20status%20page%20components%20incident&start=0&max_results=3` |
-| `2026-12-31T06:17:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20launches%20system%20status%20page%20status.arxiv.org%20instatus%20statuspage%20announcement&rows=4` |
-| `2026-12-31T06:17:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20launches%20system%20status%20page%20status.arxiv.org%20instatus%20statuspage%20announcement&per-page=4&select=id,display_name,publicat` |
-| `2026-12-31T06:17:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.arxiv.org%20status%20page%20source%20%22edit%20this%20status%20page%22%20components%20API&start=0&max_results=3` |
-| `2026-12-31T06:04:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:GitHub%20API%20rate%20limit%20headers%20Retry-After%20429&start=0&max_results=3` |
-| `2026-12-31T05:42:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=CORE%20Recommender%20arXivLabs%20participant%20info.arxiv.org%20labs%20showcase&sort=stars&order=desc&per_page=6` |
-| `2026-12-31T05:42:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=CORE%20Recommender%20arXiv%20Labs%20browser%20extension%20full%20text&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted` |
-| `2026-12-31T05:42:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv-docs%20arXivLabs%20labs.json%20endpoints%20arXiv%20status%20page%20JSON%20API&start=0&max_results=3` |
-| `2026-12-31T05:42:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv-docs%20arXivLabs%20entries%20json%20endpoint%20status%20page%20structured%20API&rows=4` |
-| `2026-12-31T05:39:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E9%A1%B5%E9%9D%A2%E7%A9%BA%E7%99%BD%20JS%20%E6%8A%A5%E9%94%99%20%E5%88%A4%E6%96%AD%20%E5%86%85%E5%AE%B9%E6%9C%AA%E5%8A%A0%E8%BD%BD%20%E8%BF%98` |
-| `2026-12-31T05:39:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E9%A1%B5%E9%9D%A2%E7%A9%BA%E7%99%BD%20JS%20%E6%8A%A5%E9%94%99%20%E5%88%A4%E6%96%AD%20%E5%86%85%E5%AE%B9%E6%9C%` |
-| `2026-12-31T05:30:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Our%20Major%20Funders%20arXiv%20info%20funding&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-31T05:30:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20membership%20tiers%20fees%20contributing%20organizations%202025&rows=4` |
-| `2026-12-31T05:30:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXivLabs%20CORE%20Recommender%20arxiv-docs%20README&start=0&max_results=3` |
-| `2026-12-31T05:21:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20membership%20options%20platinum%20gold%20silver%20bronze%20annual%20fee&start=0&max_results=3` |
-| `2026-12-31T05:16:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md` |
