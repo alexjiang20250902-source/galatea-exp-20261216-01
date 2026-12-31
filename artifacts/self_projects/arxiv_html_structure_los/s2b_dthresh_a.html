@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>d-thresh a</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function dt(id){
+  var doc = gfetch(id); if (!doc) return null;
+  var flat = gflat(doc);
+  var ms = doc.querySelectorAll("math"), m=0, sL=0, d12=0, d16=0, d20=0, ltA=0, annIn=0;
+  for (var i=0;i<ms.length;i++){
+    var an = ms[i].querySelector("annotation"); if (!an) continue;
+    var tex = gnorm(an.textContent); var A = tex.length; if (!A) continue;
+    var L = gnorm(ms[i].textContent).length;
+    m++; sL += L; if (L < A) ltA++;
+    if (L >= 1.2*A) d12++; if (L >= 1.6*A) d16++; if (L >= 2.0*A) d20++;
+    if (tex.length >= 4 && flat.indexOf(tex.slice(0,40)) >= 0) annIn++;
+  }
+  if (!m) return null;
+  var pc = function(a){ return Math.round(100*a/m); };
+  return [pc(d12), pc(d16), pc(d20), Math.round(100*sL/flat.length), pc(annIn), pc(ltA)];
+}
+var ids = ["2612.48898","2612.46857","2612.48821","2612.48799","2612.47164","2612.47616","2612.46912","2612.48731","2612.46283","2612.48994"];
+var t=[0,0,0,0,0,0];
+for (var k=0;k<ids.length;k++){ var r=dt(ids[k]); if(!r) continue; for(var j=0;j<6;j++) t[j]+=r[j]; }
+var s = "A d12/16/20=[" + Math.round(t[0]/10) + "," + Math.round(t[1]/10) + "," + Math.round(t[2]/10)
+  + "] mathShare=" + Math.round(t[3]/10) + "% annIn=" + Math.round(t[4]/10) + "% L<A=" + Math.round(t[5]/10) + "%";
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>

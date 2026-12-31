@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>d-annot a</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function da(id){
+  var doc = gfetch(id); if (!doc) return null;
+  var ms = doc.querySelectorAll("math"), m=0, eq=0, d16=0, d16no=0, noL16=0;
+  for (var i=0;i<ms.length;i++){
+    var an = ms[i].querySelector("annotation"); if (!an) continue;
+    var A = gnorm(an.textContent).length; if (!A) continue;
+    var L = gnorm(ms[i].textContent).length;
+    var cl = ms[i].cloneNode(true);
+    var kn = cl.querySelectorAll("annotation");
+    for (var j=0;j<kn.length;j++) kn[j].parentNode.removeChild(kn[j]);
+    var Lno = gnorm(cl.textContent).length;
+    m++;
+    if (Math.abs((L - Lno) - A) <= 2) eq++;
+    if (L >= 1.6*A) d16++;
+    if (Lno >= 1.6*A) d16no++;
+  }
+  // CSS rule mentioning annotation?
+  var st = doc.querySelectorAll("style"), cssAnn = 0;
+  for (var i=0;i<st.length;i++){ if (/annotation/.test(st[i].textContent||"")) cssAnn++; }
+  return [m, eq, d16, d16no, cssAnn];
+}
+var ids = ["2612.48898","2612.46857","2612.48821","2612.48799","2612.47164","2612.47616","2612.46912","2612.48731","2612.46283","2612.48994"];
+var t=[0,0,0,0,0];
+for (var k=0;k<ids.length;k++){ var r=da(ids[k]); if(!r) continue; for(var j=0;j<5;j++) t[j]+=r[j]; }
+var s = "A m" + t[0] + " L-Lno==A " + t[1] + " d16 " + t[2] + " d16noAnn " + t[3] + " cssAnn " + t[4];
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>
