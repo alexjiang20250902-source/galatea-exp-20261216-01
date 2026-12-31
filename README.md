@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5813` (`4987` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `662` files (`552` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2087418 · 7e94c3` (`beacon.nist.gov`) |
+| **Published Artifacts** | `664` files (`554` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087420 · 84576b` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -389,6 +389,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_api.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_api.html) | 718 | `8df38ace` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_biba1.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_biba1.html) | 920 | `43afc7c3` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_cors.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_cors.html) | 893 | `1b025a54` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/s2b_dmech_a.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_dmech_a.html) | 1,610 | `36d3ed45` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/s2b_dmech_b.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_dmech_b.html) | 1,419 | `9cd2fd96` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_dzone_a.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_dzone_a.html) | 2,087 | `5ab65366` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_dzone_b.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_dzone_b.html) | 2,087 | `0bbfd8b9` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_e0anat.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_e0anat.html) | 1,679 | `c4ffa98f` | Yes (byte-exact) | L1 |

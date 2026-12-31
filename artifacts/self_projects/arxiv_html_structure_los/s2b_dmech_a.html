@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>d-mech a</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function dm(id){
+  var doc = gfetch(id); if (!doc) return null;
+  var ms = doc.querySelectorAll("math"), m=0, dup=0, gpos=0, sG=0, sA=0;
+  for (var i=0;i<ms.length;i++){
+    var an = ms[i].querySelector("annotation"); if (!an) continue;
+    var A = gnorm(an.textContent).length; if (!A) continue;
+    var L = gnorm(ms[i].textContent).length;
+    var G = L - A;
+    m++; sA += A; sG += G; if (G > 0) gpos++;
+    if (L >= 1.6*A) dup++;
+  }
+  if (!m) return null;
+  return [Math.round(100*dup/m), Math.round(100*gpos/m), Math.round(10*sG/sA)/10];
+}
+var ids = ["2612.48898","2612.46857","2612.48821","2612.48799","2612.47164","2612.47616","2612.46912","2612.48731","2612.46283","2612.48994"];
+var ds=[], gs=[], rs=[];
+for (var k=0;k<ids.length;k++){ var r=dm(ids[k]); if(!r) continue; ds.push(r[0]); gs.push(r[1]); rs.push(r[2]); }
+function pear(x,y){ var n=x.length, mx=0,my=0,i; for(i=0;i<n;i++){mx+=x[i];my+=y[i];} mx/=n; my/=n;
+  var sxy=0,sxx=0,syy=0; for(i=0;i<n;i++){var a=x[i]-mx,b=y[i]-my; sxy+=a*b; sxx+=a*a; syy+=b*b;}
+  return sxy/Math.sqrt(sxx*syy); }
+var s = "A d[" + ds.join(",") + "] Gpos%[" + gs.join(",") + "] G/A[" + rs.join(",") + "]"
+  + " pear(d,G/A)=" + pear(ds,rs).toFixed(2) + " pear(d,Gpos%)=" + pear(ds,gs).toFixed(2);
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>
