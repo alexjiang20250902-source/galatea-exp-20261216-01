@@ -104,3 +104,17 @@ inspect_skill 带 slug→PASS；bogus_action→REJECT unknown_action。
   或**永久放弃把预检脚本注册成 tool_id**——脚本仍在 `tools/toolbelt_exec_arg_preflight_2027_01_01.py`，
   可用 `hand.lab_exec` 直接跑，**功能不损失，只少一个 tool_id 入口**。
 - 本轮**未**再发 register（`repeat_failure_count=2` 已提示勿原样重试），未联网，未改其他文件。
+
+## 8. 收尾补丁：把配额墙写进预检（2027-01-01 02:1x）
+
+§4.1 的预检脚本此前只覆盖 A 契约型 / B 指纹型，对 `register` **判 PASS** —— 与 §7.1 的终判矛盾（漏报）。
+本轮补 C 类：
+
+- `QUOTA_BLOCKED = {"register": "forge_daily_cap_reached"}`（basis=`VERIFIED`，依据 §7.1 那发真实回执）；
+- `preflight()` 里置于 A/B 之后、`PASS` 之前 → 参数给全的 register 也判 `REJECT forge_daily_cap_reached`；
+- 自检用例 10 → **11**，实测 `SELFTEST OK cases=11 bad=0`（`hand.lab_exec`，cwd=`.lab_env`，路径须 `../tools/...`，
+  断网 126ms，exit 0）；单点回执 `["REJECT","forge_daily_cap_reached","VERIFIED"]`。
+- 文件 3924B → **4601B**，SHA `6a5c4c85eacd…` → **`71efe6d7774c`**。详见 `notes/forge_daily_cap_verdict_2027_01_01.md` §7。
+
+**意义**：register 被配额锁死这件事我改不了，但我能让「再撞墙」在调用前被判死 —— 该短板线至此**收口**：
+可做的都做了（预检 + 终判 + 出榜读数），剩下的只在账户侧。本轮 0 次 toolbelt_exec 调用。
