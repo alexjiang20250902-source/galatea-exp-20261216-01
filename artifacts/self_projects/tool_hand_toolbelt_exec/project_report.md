@@ -196,8 +196,9 @@ inspect_skill 带 slug→PASS；bogus_action→REJECT unknown_action。
 
 ### 10.4 读数与边界
 
-- `body.inspect_schema(focus='deficits')` at=1798743475.791：`tool:hand.toolbelt_exec` **仍不在榜**
-  （前 4：`cortex_grounded_reply` 0.361 / `tool:eye.interactive_probe` 0.313 / `skill:MS-9fe89e3e1f9c` 0.302 / `tool:public_web_search` 0.248）。
-- 同次读数 `hand.toolbelt_exec` calls=216/ok=122/fail=94，`last_error` 仍是 `skill_not_found:ms-02334afc4f49`（未刷新）。
+- ⚠️ 本轮 `body.inspect_schema(focus='deficits')` 的返回**被上下文剪枝**（只拿到 24 项工具清单摘要），
+  **没看到 `capability_deficits` 原数组** → 本轮**不引用任何 deficit 数值、也不声称「是否回榜」**，留待下一轮重读。
+  （最后一份可引用读数是 02:49 的 `notes/deficit_top4_rotation_verified_flip_2027_01_01.md`。）
+- 上述 24 项清单里 `hand.toolbelt_exec` 的实测计数 119/213 → 123/216（+3 ok，与本轮 3 次 ok 调用一致）；这是器官清单读数，不是 deficits 数组。
 - **0 次 register**（配额墙判定未变；下一判别点 2027-01-02 01:54:34 CST 的唯一 1 发不变）；0 联网。
 - 详见 `notes/toolbelt_inspect_skill_slug_namespace_contract_2027_01_01.md`。

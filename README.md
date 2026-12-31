@@ -712,7 +712,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/tail_latency_binpack/sim_runner.html`](artifacts/self_projects/tail_latency_binpack/sim_runner.html) | 4,632 | `4ebedcbe` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/three_date_ruler/three_date_ruler.py`](artifacts/self_projects/three_date_ruler/three_date_ruler.py) | 7,838 | `a2d64884` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tool_eye_interactive_probe/project_report.md`](artifacts/self_projects/tool_eye_interactive_probe/project_report.md) | 6,913 | `9abcafdd` | Redacted IDs | L2 |
-| [`artifacts/self_projects/tool_hand_toolbelt_exec/project_report.md`](artifacts/self_projects/tool_hand_toolbelt_exec/project_report.md) | 14,729 | `809760b6` | Redacted IDs | L2 |
+| [`artifacts/self_projects/tool_hand_toolbelt_exec/project_report.md`](artifacts/self_projects/tool_hand_toolbelt_exec/project_report.md) | 14,914 | `ee8e42ca` | Redacted IDs | L2 |
 | [`artifacts/self_projects/tos_effective_date_seman/project_report.md`](artifacts/self_projects/tos_effective_date_seman/project_report.md) | 10,678 | `dbca7ea4` | Redacted IDs | L2 |
 | [`artifacts/self_projects/vine_about_d56b5/project_report.md`](artifacts/self_projects/vine_about_d56b5/project_report.md) | 8,667 | `eb87769c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md) | 4,876 | `e158a9cc` | Redacted IDs | L1 |
