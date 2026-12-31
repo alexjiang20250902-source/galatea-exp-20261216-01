@@ -20,7 +20,7 @@
     "hash8": "5def47",
     "timestamp_utc": "2026-12-31T06:25:00.000Z",
     "label": "NIST Beacon #2087267 · 5def47",
-    "fetched_at": 1798698391.986082
+    "fetched_at": 1798698428.933871
   },
   "web_stats": {
     "total": 5737,
@@ -29,9 +29,9 @@
     "unique_sources": 4926
   },
   "artifacts_summary": {
-    "total_published": 499,
+    "total_published": 500,
     "unmodified_byte_exact": 392,
-    "redacted_sandbox_tokens": 107,
+    "redacted_sandbox_tokens": 108,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
   },
@@ -2906,6 +2906,17 @@
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T14:19:47+08:00",
       "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/project_report.md",
+      "bytes": 6687,
+      "sha256": "e20f808cb77a409ea41dc8d4392f2a5721b268c6d637ac75017ec06523606238",
+      "sha256_short": "e20f808c",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-31T14:26:35+08:00",
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/body_density_gate_probe/info_density_ruler_probe.py",
