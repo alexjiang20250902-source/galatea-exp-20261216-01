@@ -463,3 +463,15 @@ PASS short_article_with_script_guard_2026-12-   -> NORMAL_CONTENT fam=None conf=
 
 **收口判定**：核心命题已证成并落盘（抓取层既有健康字段判不出挑战壳；12/31 三份活体回执 + 11 份回归样本 + 323 份 OOD 留出评估 0 误封 + v6 自愈契约 `blocked_by_challenge`/`need_more_text`/`need_full_text`），余下两项均属外部闸门（配额、通道 403）而非产物缺陷。故本轮**结案**，不再开新子阶段。
 - 本轮新增证据：`self_projects/challenge_shell_fingerpr/evidence_2026-12-31_round8_channel_probe.json`（3448B，sha `b2ab1868…`）。
+
+---
+
+## 17. 09:0x 回执层审计（跨线，只读复算，不改本目录任何文件）
+
+把本目录 round8 的 13 条回执喂给 `workspace:receipt-layer-classifier` 的 `classify()`（`hand.lab_exec`，network=denied，rc=0）：
+- **`ok=true bytes=29490..538444` 的 4 条正常页 → layer=1「合法空结果」**（classifier 只认 count/text/body/…，不认 `bytes`/`text_len`；`public_web_fetch` 回执没有 count 没有 text）→ **层号不能单独当信号**。
+- **`proxy_http_error:403`×2 + `host_backoff:http_403:1100s` → None「未登记错误码」**（TRANSPORT_CODES 有 "429" 无 "403"），与「no_results_found 缺 duration」共用一个 None 桶。
+- 自查：中途一版脚本自己给 ok 行补了 count/text 才得到「0 层 4 条」，已作废并标注。
+详见 `notes/receipt_layer_classifier_foot_webfetch_fieldgap_and_403_unregistered_2026-12-31.md`；
+脚本 `problems/round8_receipt_layer_replay_v3_2026-12-31.py`（sha `0efee2b3…`）。
+⇒ 对 §16 的「通道事实」无翻案：只是提醒**别用 layer 号当通道信号的代称**。

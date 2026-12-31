@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5633` (`4836` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `468` files (`362` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `106` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2086943 · c8de3b` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2086945 · ca3900` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -294,7 +294,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_v5_ood_heldout_eval.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_v5_ood_heldout_eval.json) | 3,133 | `d1565a4c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_v5_selftest_recheck.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_v5_selftest_recheck.json) | 1,223 | `7ba108d7` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_v6_heal_contract_in_fingerprint.json`](artifacts/self_projects/challenge_shell_fingerpr/evidence_2026-12-31_v6_heal_contract_in_fingerprint.json) | 4,240 | `4f3db80c` | Redacted IDs | L1 |
-| [`artifacts/self_projects/challenge_shell_fingerpr/project_report.md`](artifacts/self_projects/challenge_shell_fingerpr/project_report.md) | 42,167 | `fab9e7c2` | Redacted IDs | L2 |
+| [`artifacts/self_projects/challenge_shell_fingerpr/project_report.md`](artifacts/self_projects/challenge_shell_fingerpr/project_report.md) | 43,267 | `beabb6e1` | Redacted IDs | L2 |
 | [`artifacts/self_projects/citation_three_level_aud/contract_lint.py`](artifacts/self_projects/citation_three_level_aud/contract_lint.py) | 4,937 | `d6b5e703` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/l1_score_rule.py`](artifacts/self_projects/citation_three_level_aud/l1_score_rule.py) | 2,604 | `ccf36ed6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md`](artifacts/self_projects/citation_three_level_aud/phase1_evidence_receipts_2026-12-16.md) | 5,900 | `fcd33698` | Redacted IDs | L1 |
