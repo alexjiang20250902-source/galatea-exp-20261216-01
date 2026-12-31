@@ -20,7 +20,7 @@
     "hash8": "ca4054",
     "timestamp_utc": "2026-12-31T20:12:00.000Z",
     "label": "NIST Beacon #2088094 · ca4054",
-    "fetched_at": 1798748000.221356
+    "fetched_at": 1798748037.9210649
   },
   "web_stats": {
     "total": 5938,
@@ -29,8 +29,8 @@
     "unique_sources": 5104
   },
   "artifacts_summary": {
-    "total_published": 690,
-    "unmodified_byte_exact": 577,
+    "total_published": 691,
+    "unmodified_byte_exact": 578,
     "redacted_sandbox_tokens": 113,
     "exact_broadcast_l2_matches": 26,
     "excluded_internal_files_count": 14
@@ -6491,6 +6491,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-01T04:12:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/px_chunk.html",
+      "bytes": 1924,
+      "sha256": "1553a28478aa47e20d7f14aef1db72f227717245e4a46e4ab413acdd991243da",
+      "sha256_short": "1553a284",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:13:33+08:00",
       "verification_tier": "L1"
     },
     {

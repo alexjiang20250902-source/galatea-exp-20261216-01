@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:4px;font:8px/1.2 monospace;white-space:pre-wrap;word-break:break-all;max-width:100%}</style></head>
+<body><pre id="o">x</pre>
+<script>
+// CHUNK READER: throw ~90-char slice via error channel (probe truncates error at ~100 chars).
+// patch A / SRC to advance.  SRC: abs | outline | body | count
+var A = 0, N = 95, SRC = "count";
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/2606.28344v1", false); x.send(null);
+var raw = x.responseText || "";
+var doc = new DOMParser().parseFromString(raw, "text/html");
+var norm = function(s){ return (s||"").replace(/\s+/g," ").trim(); };
+var t = "";
+if (SRC === "abs") {
+  var abs = doc.querySelector("div.ltx_abstract") || doc.querySelector("abstract");
+  t = abs ? norm(abs.textContent) : "NOABS";
+} else if (SRC === "outline") {
+  var hs = doc.querySelectorAll("h2,h3,h4"); var arr = [];
+  for (var i=0;i<hs.length;i++) arr.push(i + "^" + norm(hs[i].textContent).slice(0,60));
+  t = arr.join(" | ");
+} else if (SRC === "body") {
+  var cl = doc.body.cloneNode(true);
+  var kill = cl.querySelectorAll("script,style,nav,header,footer");
+  for (var i=0;i<kill.length;i++) kill[i].parentNode.removeChild(kill[i]);
+  t = norm(cl.textContent);
+} else if (SRC === "count") {
+  var cl2 = doc.body.cloneNode(true);
+  var k2 = cl2.querySelectorAll("script,style,nav,header,footer");
+  for (var i=0;i<k2.length;i++) k2[i].parentNode.removeChild(k2[i]);
+  t = "BODY=" + norm(cl2.textContent).length + " RAW=" + raw.length +
+      " TABLES=" + doc.querySelectorAll("table").length +
+      " FIGS=" + doc.querySelectorAll("figure").length +
+      " MATH=" + doc.querySelectorAll("math").length +
+      " H=" + doc.querySelectorAll("h2").length + "/" + doc.querySelectorAll("h3").length;
+}
+document.getElementById("o").textContent = t.slice(0, 1200);
+throw new Error(t.slice(A, A + N));
+</script></body></html>
