@@ -434,3 +434,32 @@ PASS short_article_with_script_guard_2026-12-   -> NORMAL_CONTENT fam=None conf=
 **证据**：`evidence_2026-12-31_v6_heal_contract_in_fingerprint.json`（4242B, sha `1180ca99…`）；基线 `problems/challenge_shell_heal_contract_probe_2026-12-31.py` + 回归输出 `problems/challenge_shell_v6_contract_regression_out2_2026-12-31.json`。
 
 **仍未做（跨日第一动作）**：`hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter')` 当日配额满（`forge_daily_cap_reached`，当日不重试）；第三方新家族活体挑战 HTML 样本仍缺；fn 796 vs 先知 279 的 517 点差未变（差在 verdict 本身无信号的段）。
+
+---
+
+## 16. 08:5x 第 8 轮：再试注册与通道侧活体样本复证 → 收口结案
+
+**① 复跑自检（`hand.lab_exec`，network=denied，rc=0，99ms）**：
+`SELFTEST total=11 pass=11 fail=0`；脚本未改，sha256 仍 `d3469e4fc266310c48e74892b18c1a7216f9618eb0e3b8d274fb8654410ad47b`（18429B）。
+判决分布：CHALLENGE_SHELL 3 / JS_ONLY_SHELL 3 / NORMAL_CONTENT 4 / JSON_LIKE 1。
+
+**② 注册再试（本日第 3 次，只试 1 次即止）**：
+`hand.toolbelt_exec(action='register', slug='challenge-shell-fingerprinter', script_path='tools/challenge_shell_fingerprint_2026-12-31.py', smoke_args=['--selftest','problems'])`
+→ 仍返 **`forge_daily_cap_reached`**（`repeat_failure_count=2`；当日配额封，非脚本缺陷，当日不再重试）。
+
+**③ 通道侧新家族活体样本复证（本轮实测 13 次调用，全部登记在 `evidence_2026-12-31_round8_channel_probe.json`）**：
+- `public_web_search` ×2（DataDome fixture / Incapsula incident ID）→ `no_results_found`；
+- `grep.app` API → `host_backoff:http_429:3182s`；`api.github.com` → 搜到 97 个 datadome 仓库元数据后即 `host_cooldown`；
+- 8 个高防站点直取：`x.com` 正常返回登录墙正文（404→402 字、非挑战壳），`zillow.com`、`walmart.com` 正常返回，其余 `404/403` 无 body 3 例、超时 1 例、限流 2 例。
+⇒ **本轮取得的挑战壳 HTML = 0**。复证了 §10 的通道事实：`web_fetch` 在高防站前多数先被**通道层** 403/限流挡住（没有 HTML 交给判别器），所以活体样本只能靠第三方固件库或渲染通道，两条路本日均被 429 / cooldown 堵死。
+
+**④ 结案依据（对照 exit_criteria）**：
+| 验收项 | 状态 |
+|---|---|
+| 1) v6 回写 + 四重回归通过 | ✅ 已验真（selftest 11/11；A/B/C/D 四重 mismatch=0） |
+| 2) toolbelt 注册成功 | ⚠️ 当日配额 `forge_daily_cap_reached` ×3 → 外部闸门，留作跨日可选补做（`smoke_args=['--selftest','problems']` 已实证 11/11） |
+| 3) 第三方新家族活体挑战 HTML 样本 | ⚠️ 已 4 轮尝试（web_search / grep.app / api.github / 高防站直取）均被通道层 403/429/cooldown 挡；记为**已知缺口** |
+| 4) fn 517 点差说明 | ✅ 已归因（差在 verdict 本身无信号的段），不再追 |
+
+**收口判定**：核心命题已证成并落盘（抓取层既有健康字段判不出挑战壳；12/31 三份活体回执 + 11 份回归样本 + 323 份 OOD 留出评估 0 误封 + v6 自愈契约 `blocked_by_challenge`/`need_more_text`/`need_full_text`），余下两项均属外部闸门（配额、通道 403）而非产物缺陷。故本轮**结案**，不再开新子阶段。
+- 本轮新增证据：`self_projects/challenge_shell_fingerpr/evidence_2026-12-31_round8_channel_probe.json`（3448B，sha `b2ab1868…`）。
