@@ -1,0 +1,77 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>S1 token recoverability (gold = td cells)</title></head>
+<body><pre id="o">x</pre>
+<script>
+// S1: gold standard = the HTML's own <td>/<th> cell strings.
+// Question: after flattening to plain text, can a whitespace-tokenising retriever still
+// recover each cell's content as a standalone token?
+var ID = "2411.02959v2";
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+try {
+  var x = new XMLHttpRequest();
+  x.open("GET", "https://arxiv.org/html/" + ID, false);
+  x.send(null);
+  if (x.status !== 200) throw new Error("st=" + x.status);
+  var raw = x.responseText || "";
+  var doc = new DOMParser().parseFromString(raw, "text/html");
+
+  var clone = doc.body.cloneNode(true);
+  var kill = clone.querySelectorAll("script,style,nav,header,footer");
+  for (var i=0;i<kill.length;i++) kill[i].parentNode.removeChild(kill[i]);
+  var flat = norm(clone.textContent);
+
+  // whitespace token set
+  var toks = flat.split(" ");
+  var seen = {}; for (var i=0;i<toks.length;i++) seen[toks[i]] = 1;
+  var tokN = toks.length;
+
+  // gold: table cells
+  var cells = doc.querySelectorAll("td, th");
+  var cN=0, cHit=0, cSub=0, nN=0, nHit=0, nSub=0, multiN=0, multiHit=0;
+  for (var i=0;i<cells.length;i++){
+    var t = norm(cells[i].textContent);
+    if (t.length < 2) continue;
+    cN++;
+    var exact = !!seen[t];
+    if (exact) cHit++;
+    if (flat.indexOf(t) >= 0) cSub++;
+    if (/\d/.test(t)) { nN++; if (exact) nHit++; if (flat.indexOf(t)>=0) nSub++; }
+    if (t.indexOf(" ") > 0) { multiN++; if (exact) multiHit++; }
+  }
+
+  // fused tokens: a letter and a digit glued inside one whitespace token
+  var fused = 0;
+  for (var i=0;i<toks.length;i++) if (/[A-Za-z]\d|\d[A-Za-z]/.test(toks[i])) fused++;
+
+  // headings: does the whole heading text survive as a contiguous substring
+  var hs = doc.querySelectorAll("h1,h2,h3,h4,h5,h6");
+  var hN=0, hSub=0;
+  for (var i=0;i<hs.length;i++){ var ht=norm(hs[i].textContent); if(!ht) continue; hN++; if (flat.indexOf(ht)>=0) hSub++; }
+
+  // sample 3 glued cell pairs for eyeballing
+  var samples=[];
+  var rows = doc.querySelectorAll("tr");
+  for (var i=0;i<rows.length && samples.length<4;i++){
+    var cs = rows[i].children, prev="";
+    for (var j=0;j<cs.length;j++){
+      var ct = norm(cs[j].textContent); if(!ct) continue;
+      if (prev){ var a=prev.charAt(prev.length-1), b=ct.charAt(0);
+        if (/[A-Za-z0-9]/.test(a) && /[A-Za-z0-9]/.test(b)) {
+          samples.push((prev.slice(-14) + "|" + ct.slice(0, 14)).replace(/\s/g,"_"));
+          if (samples.length>=4) break;
+        } }
+      prev = ct;
+    }
+  }
+
+  var s = "S1 " + ID + " tokN=" + tokN + " fused=" + fused
+    + " | cell n=" + cN + " exact=" + cHit + " (" + (cHit/cN).toFixed(2) + ")"
+    + " sub=" + cSub
+    + " | numcell n=" + nN + " exact=" + nHit + " (" + (nN?(nHit/nN).toFixed(2):"NA") + ")"
+    + " | multicell n=" + multiN + " exact=" + multiHit
+    + " | head n=" + hN + " sub=" + hSub
+    + " || glueSamples: " + samples.join("  ;;  ");
+  document.getElementById("o").textContent = s;
+  throw new Error(s.slice(0, 1150));
+} catch(e){ throw new Error("S1ERR " + (e && e.message ? e.message : e.name)); }
+</script></body></html>

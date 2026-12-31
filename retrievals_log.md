@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5737` (searches: `43`, fetches: `5694`, unique queries/URLs: `4926`)
+- **Total Authentic Retrievals & Fetches**: `5742` (searches: `43`, fetches: `5699`, unique queries/URLs: `4931`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T14:57:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending` |
+| `2026-12-31T14:56:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&start=0&max_results=25&sortBy=submittedDate&sortOrder=descending` |
+| `2026-12-31T14:35:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json` |
+| `2026-12-31T14:34:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&meta=siteinfo&format=json` |
+| `2026-12-31T14:33:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&prop=revisions&pageids=417993&rvprop=content&rvslots=main&format=json` |
 | `2026-12-31T14:20:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:10.1145%2F3696410.3714546%20WWW%202025%20paper&start=0&max_results=3` |
 | `2026-12-31T14:18:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/%E7%94%B2%E9%AA%A8%E6%96%87` |
 | `2026-12-31T14:18:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&format=json&prop=info&pageids=417993` |
@@ -120,8 +125,3 @@
 | `2026-12-31T08:34:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=arXiv%20MAG%20%E5%81%9C%E6%9C%8D%E5%85%AC%E5%91%8A%20%E8%BF%81%E7%A7%BB%20%E5%85%A5%E5%8F%A3%E9%A1%B5&format=js` |
 | `2026-12-31T08:23:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Influence%20Flower%20Influence%20Map%20MAG%20snapshot%20status&rows=3` |
 | `2026-12-31T08:12:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hugging%20Face%20organization%20page%20buckets%20containers%20models%20URL&rows=3` |
-| `2026-12-31T08:05:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HF%20Spaces%20MCP%20server%20ZeroGPU%20Dev%20Mode%20sandbox&rows=3` |
-| `2026-12-31T08:05:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=HF%20Spaces%20MCP%20server%20ZeroGPU%20Dev%20Mode%20sandbox&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pri` |
-| `2026-12-31T07:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20annual%20report%20top%20100%20institutional%20submitters%20ranking%20institutions%20membership%20tier&per-page=4&select=id,display_nam` |
-| `2026-12-31T07:22:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=single%20observation%20cannot%20establish%20reachability%20falsification%20checklist%20cross-line%20resonance&per-page=4&select=id,display_nam` |
-| `2026-12-31T07:18:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20funding%20tiers%20institutions%20arXiv.org%20funding%20page%20Simons%20Sloan%20NSF&per-page=4&select=id,display_name,publication_year,` |

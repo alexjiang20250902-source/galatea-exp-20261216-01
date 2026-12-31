@@ -1,0 +1,9 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s1 A</title></head>
+<body><pre id="o">x</pre>
+<script src="./probe_s1_core.js"></script>
+<script>
+var s = "S1 " + s1line("2411.02959v2");
+document.getElementById("o").textContent = s.slice(0, 100);
+throw new Error(s.slice(0, 100));
+</script></body></html>
