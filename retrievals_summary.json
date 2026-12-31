@@ -2,608 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5819,
+    "total": 5912,
     "search_count": 43,
-    "fetch_count": 5776,
-    "unique_sources": 4993
+    "fetch_count": 5869,
+    "unique_sources": 5078
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T20:26:42Z",
-      "at_utc8": "2026-12-31T04:26:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=status.arxiv.org%20status%20page%20API%20JSON%20components&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T20:37:16Z",
-      "at_utc8": "2026-12-31T04:37:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arxiv%20status%20page%20%22status.arxiv.org%22%20instatus%20OR%20statuspage.io%20provider&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T20:37:19Z",
-      "at_utc8": "2026-12-31T04:37:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22status.arxiv.org%22%20api%20json&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T20:37:54Z",
-      "at_utc8": "2026-12-31T04:37:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=arxiv+status+page&sort=stars&order=desc&per_page=5"
-    },
-    {
-      "at_utc": "2026-12-30T20:38:40Z",
-      "at_utc8": "2026-12-31T04:38:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://status.arxiv.org/"
-    },
-    {
-      "at_utc": "2026-12-30T20:38:46Z",
-      "at_utc8": "2026-12-31T04:38:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=org:arXiv+status&per_page=10"
-    },
-    {
-      "at_utc": "2026-12-30T20:41:29Z",
-      "at_utc8": "2026-12-31T04:41:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:github%20test%20fixture%20html%20%22incapsula%22%20OR%20%22datadome%22%20OR%20%22perimeterx%22%20challenge%20page%20sample%20raw"
-    },
-    {
-      "at_utc": "2026-12-30T20:41:55Z",
-      "at_utc8": "2026-12-31T04:41:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22captcha-delivery.com%22%20datadome%20challenge%20html%20sample%20github%20raw%20fixture&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T20:41:56Z",
-      "at_utc8": "2026-12-31T04:41:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=_Incapsula_Resource%20incapsula%20incident%20id%20html%20test%20fixture%20github&per-page=4&select=id,display_name,publication_year,doi,abstra"
-    },
-    {
-      "at_utc": "2026-12-30T20:41:57Z",
-      "at_utc8": "2026-12-31T04:41:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=_Incapsula_Resource%20incapsula%20incident%20id%20html%20test%20fixture%20github&sort=stars&order=desc&per_page=6"
-    },
-    {
-      "at_utc": "2026-12-30T21:10:42Z",
-      "at_utc8": "2026-12-31T05:10:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%20%22Our%20Major%20Funders%22%20funding%20disclosure&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T21:10:47Z",
-      "at_utc8": "2026-12-31T05:10:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%20major%20funders%20Simons%20Foundation%20Schmidt%20Foundation%20funding&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T21:10:48Z",
-      "at_utc8": "2026-12-31T05:10:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=info.arxiv.org%20about%20funding&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-30T21:11:00Z",
-      "at_utc8": "2026-12-31T05:11:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://info.arxiv.org/about/funding.html"
-    },
-    {
-      "at_utc": "2026-12-30T21:11:47Z",
-      "at_utc8": "2026-12-31T05:11:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://info.arxiv.org/about/major_funders.html"
-    },
-    {
-      "at_utc": "2026-12-30T21:11:51Z",
-      "at_utc8": "2026-12-31T05:11:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/major_funders.md"
-    },
-    {
-      "at_utc": "2026-12-30T21:12:03Z",
-      "at_utc8": "2026-12-31T05:12:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/arXiv/arxiv-docs/blob/develop/source/about/major_funders.md"
-    },
-    {
-      "at_utc": "2026-12-30T21:12:07Z",
-      "at_utc8": "2026-12-31T05:12:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.jsdelivr.net/gh/arXiv/arxiv-docs@develop/source/about/major_funders.md"
-    },
-    {
-      "at_utc": "2026-12-30T21:13:02Z",
-      "at_utc8": "2026-12-31T05:13:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/funding.md"
-    },
-    {
-      "at_utc": "2026-12-30T21:13:12Z",
-      "at_utc8": "2026-12-31T05:13:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/arXiv/arxiv-docs/blob/develop/source/about/funding.md"
-    },
-    {
-      "at_utc": "2026-12-30T21:13:37Z",
-      "at_utc8": "2026-12-31T05:13:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/about"
-    },
-    {
-      "at_utc": "2026-12-30T21:14:28Z",
-      "at_utc8": "2026-12-31T05:14:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%20institutional%20membership%20list%20member%20institutions&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T21:15:20Z",
-      "at_utc8": "2026-12-31T05:15:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22arXiv%22%20%22member%20institutions%22%202025%20list%20libraries%20academic%20institutions%20rate&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T21:15:24Z",
-      "at_utc8": "2026-12-31T05:15:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md"
-    },
-    {
-      "at_utc": "2026-12-30T21:15:30Z",
-      "at_utc8": "2026-12-31T05:15:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=info.arxiv.org%20ourmembers%20members%20list%20arXiv&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T21:16:10Z",
-      "at_utc8": "2026-12-31T05:16:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22arXiv%22%20%22Champions%22%20%22All%20Stars%22%20members%20ourmembers&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T21:16:22Z",
-      "at_utc8": "2026-12-31T05:16:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/ourmembers.md"
-    },
-    {
-      "at_utc": "2026-12-30T21:21:13Z",
-      "at_utc8": "2026-12-31T05:21:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%20membership%20options%20platinum%20gold%20silver%20bronze%20annual%20fee&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T21:30:40Z",
-      "at_utc8": "2026-12-31T05:30:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXivLabs%20CORE%20Recommender%20arxiv-docs%20README&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T21:30:43Z",
-      "at_utc8": "2026-12-31T05:30:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%20membership%20tiers%20fees%20contributing%20organizations%202025&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T21:30:44Z",
-      "at_utc8": "2026-12-31T05:30:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=Our%20Major%20Funders%20arXiv%20info%20funding&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-30T21:39:55Z",
-      "at_utc8": "2026-12-31T05:39:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E9%A1%B5%E9%9D%A2%E7%A9%BA%E7%99%BD%20JS%20%E6%8A%A5%E9%94%99%20%E5%88%A4%E6%96%AD%20%E5%86%85%E5%AE%B9%E6%9C%"
-    },
-    {
-      "at_utc": "2026-12-30T21:39:59Z",
-      "at_utc8": "2026-12-31T05:39:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%E9%A1%B5%E9%9D%A2%E7%A9%BA%E7%99%BD%20JS%20%E6%8A%A5%E9%94%99%20%E5%88%A4%E6%96%AD%20%E5%86%85%E5%AE%B9%E6%9C%AA%E5%8A%A0%E8%BD%BD%20%E8%BF%98"
-    },
-    {
-      "at_utc": "2026-12-30T21:42:31Z",
-      "at_utc8": "2026-12-31T05:42:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arxiv-docs%20arXivLabs%20entries%20json%20endpoint%20status%20page%20structured%20API&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T21:42:34Z",
-      "at_utc8": "2026-12-31T05:42:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arxiv-docs%20arXivLabs%20labs.json%20endpoints%20arXiv%20status%20page%20JSON%20API&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T21:42:44Z",
-      "at_utc8": "2026-12-31T05:42:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=CORE%20Recommender%20arXiv%20Labs%20browser%20extension%20full%20text&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted"
-    },
-    {
-      "at_utc": "2026-12-30T21:42:59Z",
-      "at_utc8": "2026-12-31T05:42:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=CORE%20Recommender%20arXivLabs%20participant%20info.arxiv.org%20labs%20showcase&sort=stars&order=desc&per_page=6"
-    },
-    {
-      "at_utc": "2026-12-30T22:04:27Z",
-      "at_utc8": "2026-12-31T06:04:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:GitHub%20API%20rate%20limit%20headers%20Retry-After%20429&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T22:17:09Z",
-      "at_utc8": "2026-12-31T06:17:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:status.arxiv.org%20status%20page%20source%20%22edit%20this%20status%20page%22%20components%20API&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T22:17:37Z",
-      "at_utc8": "2026-12-31T06:17:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=arXiv%20launches%20system%20status%20page%20status.arxiv.org%20instatus%20statuspage%20announcement&per-page=4&select=id,display_name,publicat"
-    },
-    {
-      "at_utc": "2026-12-30T22:17:40Z",
-      "at_utc8": "2026-12-31T06:17:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%20launches%20system%20status%20page%20status.arxiv.org%20instatus%20statuspage%20announcement&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T22:18:18Z",
-      "at_utc8": "2026-12-31T06:18:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22status.arxiv.org%22%20arXiv%20status%20page%20components%20incident&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T22:19:05Z",
-      "at_utc8": "2026-12-31T06:19:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arxiv%20blog%20%22system%20status%22%20page%20launch%20operational%20status%20page%20announcement%202024%202025&start=0&max_resu"
-    },
-    {
-      "at_utc": "2026-12-30T22:19:30Z",
-      "at_utc8": "2026-12-31T06:19:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=status.arxiv.org%20api%20v2%20components.json%20statuspage&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T22:19:43Z",
-      "at_utc8": "2026-12-31T06:19:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.statuspage.io/api/v2/components.json"
-    },
-    {
-      "at_utc": "2026-12-30T22:21:23Z",
-      "at_utc8": "2026-12-31T06:21:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://dns.google/resolve?name=status.arxiv.org&type=CNAME"
-    },
-    {
-      "at_utc": "2026-12-30T22:21:35Z",
-      "at_utc8": "2026-12-31T06:21:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.github.io/"
-    },
-    {
-      "at_utc": "2026-12-30T22:22:30Z",
-      "at_utc8": "2026-12-31T06:22:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=arxiv+status+in:name&per_page=10"
-    },
-    {
-      "at_utc": "2026-12-30T22:22:35Z",
-      "at_utc8": "2026-12-31T06:22:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:status.arxiv.org%20arxiv%20status%20page%20source%20github%20arxiv-docs%20components%20yaml&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T22:22:39Z",
-      "at_utc8": "2026-12-31T06:22:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/arXiv"
-    },
-    {
-      "at_utc": "2026-12-30T22:23:37Z",
-      "at_utc8": "2026-12-31T06:23:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/orgs/arXiv/repos?per_page=100"
-    },
-    {
-      "at_utc": "2026-12-30T22:25:05Z",
-      "at_utc8": "2026-12-31T06:25:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/orgs/arXiv/repos?per_page=10"
-    },
-    {
-      "at_utc": "2026-12-30T22:25:54Z",
-      "at_utc8": "2026-12-31T06:25:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:site%3Agithub.com%20arxiv%20status%20page%20github.io%20repository&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T22:26:17Z",
-      "at_utc8": "2026-12-31T06:26:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=status.arxiv.org%20github%20pages%20repository%20arxiv%20status%20page&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T22:26:19Z",
-      "at_utc8": "2026-12-31T06:26:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22arxiv-status%22%20OR%20%22arxiv%20status%20page%22%20github%20repository%20site%3Agithub.com&per-page=4&select=id,display_name,publication_"
-    },
-    {
-      "at_utc": "2026-12-30T22:32:44Z",
-      "at_utc8": "2026-12-31T06:32:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%20paper%20funding%20acknowledgment%20metadata%20arXiv%20API%20bulk%20access&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T22:36:20Z",
-      "at_utc8": "2026-12-31T06:36:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%20membership%20tiers%20Champion%20All%20Star%20Top%20100%20Submitters%20Frequent%20fee&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T23:05:12Z",
-      "at_utc8": "2026-12-31T07:05:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:B3340%20JavaScript%20error%20interactive%20page%20probe&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T23:13:19Z",
-      "at_utc8": "2026-12-31T07:13:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%20submission%20statistics%20top%20100%20institutions%20ranking%20annual%20report&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T23:13:29Z",
-      "at_utc8": "2026-12-31T07:13:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%20annual%20report%20submissions%20by%20institution%20ranking%20top%20100%20submitters%20membership%20tier&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T23:13:30Z",
-      "at_utc8": "2026-12-31T07:13:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=arxiv.org%20stat%20submission%20statistics%20by%20institution&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,p"
-    },
-    {
-      "at_utc": "2026-12-30T23:13:37Z",
-      "at_utc8": "2026-12-31T07:13:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=arXiv%20annual%20report%202024%20pdf%20submissions%20institutions&sort=stars&order=desc&per_page=6"
-    },
-    {
-      "at_utc": "2026-12-30T23:14:34Z",
-      "at_utc8": "2026-12-31T07:14:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=info.arxiv.org%20annual%20report&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-30T23:18:11Z",
-      "at_utc8": "2026-12-31T07:18:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=arXiv%20funding%20tiers%20institutions%20arXiv.org%20funding%20page%20Simons%20Sloan%20NSF&per-page=4&select=id,display_name,publication_year,"
-    },
-    {
-      "at_utc": "2026-12-30T23:22:31Z",
-      "at_utc8": "2026-12-31T07:22:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=single%20observation%20cannot%20establish%20reachability%20falsification%20checklist%20cross-line%20resonance&per-page=4&select=id,display_nam"
-    },
-    {
-      "at_utc": "2026-12-30T23:24:10Z",
-      "at_utc8": "2026-12-31T07:24:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=arXiv%20annual%20report%20top%20100%20institutional%20submitters%20ranking%20institutions%20membership%20tier&per-page=4&select=id,display_nam"
-    },
-    {
-      "at_utc": "2026-12-31T00:05:26Z",
-      "at_utc8": "2026-12-31T08:05:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=HF%20Spaces%20MCP%20server%20ZeroGPU%20Dev%20Mode%20sandbox&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pri"
-    },
-    {
-      "at_utc": "2026-12-31T00:05:29Z",
-      "at_utc8": "2026-12-31T08:05:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=HF%20Spaces%20MCP%20server%20ZeroGPU%20Dev%20Mode%20sandbox&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T00:12:09Z",
-      "at_utc8": "2026-12-31T08:12:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Hugging%20Face%20organization%20page%20buckets%20containers%20models%20URL&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T00:23:55Z",
-      "at_utc8": "2026-12-31T08:23:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Influence%20Flower%20Influence%20Map%20MAG%20snapshot%20status&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T00:34:41Z",
-      "at_utc8": "2026-12-31T08:34:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=arXiv%20MAG%20%E5%81%9C%E6%9C%8D%E5%85%AC%E5%91%8A%20%E8%BF%81%E7%A7%BB%20%E5%85%A5%E5%8F%A3%E9%A1%B5&format=js"
-    },
-    {
-      "at_utc": "2026-12-31T00:34:43Z",
-      "at_utc8": "2026-12-31T08:34:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%20MAG%20%E5%81%9C%E6%9C%8D%E5%85%AC%E5%91%8A%20%E8%BF%81%E7%A7%BB%20%E5%85%A5%E5%8F%A3%E9%A1%B5&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T00:38:01Z",
-      "at_utc8": "2026-12-31T08:38:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:OpenAlex%20citation%20count%20indexing%20latency%20comparison&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-31T00:42:48Z",
-      "at_utc8": "2026-12-31T08:42:48+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:github%20fixture%20html%20cloudflare%20%22just%20a%20moment%22%20challenge%20page%20test%20sample&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-31T00:43:09Z",
-      "at_utc8": "2026-12-31T08:43:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22cf_chl_opt%22%20cloudflare%20challenge%20page%20html%20github%20fixture&per-page=4&select=id,display_name,publication_year,doi,abstract_inv"
-    },
-    {
-      "at_utc": "2026-12-31T00:43:13Z",
-      "at_utc8": "2026-12-31T08:43:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22cf_chl_opt%22%20cloudflare%20challenge%20page%20html%20github%20fixture&rows=4"
-    },
-    {
-      "at_utc": "2026-12-31T00:43:27Z",
-      "at_utc8": "2026-12-31T08:43:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22acw_sc__v2%22%20%E9%98%BF%E9%87%8C%E4%BA%91%20WAF%20js%20%E6%8C%91%E6%88%98%20%E9%A1%B5%E9%9D%A2%20html&form"
-    },
-    {
-      "at_utc": "2026-12-31T00:44:35Z",
-      "at_utc8": "2026-12-31T08:44:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:datadome%20captcha%20html%20fixture%20test%20sample%20github&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-31T00:45:26Z",
-      "at_utc8": "2026-12-31T08:45:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:cloudscraper%20fixtures%20challenge%20html%20test%20folder%20repository&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-31T00:47:01Z",
-      "at_utc8": "2026-12-31T08:47:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.weibo.com/"
-    },
-    {
-      "at_utc": "2026-12-31T00:48:16Z",
-      "at_utc8": "2026-12-31T08:48:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.taobao.com/"
-    },
-    {
-      "at_utc": "2026-12-31T00:50:32Z",
-      "at_utc8": "2026-12-31T08:50:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:sandbox%20host%20cooldown%20rate%20limit%20retry%20backoff%20proxy%20rotation&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-31T00:51:44Z",
-      "at_utc8": "2026-12-31T08:51:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://rutracker.org/forum/index.php"
-    },
-    {
-      "at_utc": "2026-12-31T00:51:46Z",
-      "at_utc8": "2026-12-31T08:51:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://flibusta.is/"
-    },
-    {
-      "at_utc": "2026-12-31T00:52:21Z",
-      "at_utc8": "2026-12-31T08:52:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://m.weibo.cn/"
-    },
     {
       "at_utc": "2026-12-31T00:54:20Z",
       "at_utc8": "2026-12-31T08:54:20+08:00",
@@ -1758,6 +1163,601 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=arxiv-docs%20.vscode%20settings.json%20commits%20path%20github&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T09:25:09Z",
+      "at_utc8": "2026-12-31T17:25:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=tool%20cooldown%20rate%20limiting%20agent%20retry&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T09:28:15Z",
+      "at_utc8": "2026-12-31T17:28:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20commits%20API%20last%20commit%20date%20repository%20page%20extraction&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T09:33:20Z",
+      "at_utc8": "2026-12-31T17:33:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=arXiv%20HTML%20PDF%20layout%20structure%20loss%20comparison&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T09:36:26Z",
+      "at_utc8": "2026-12-31T17:36:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Crossref%20DOI%20landscape%20text%2Fhtml%20text%2Fplain%20Content-Type&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T09:38:19Z",
+      "at_utc8": "2026-12-31T17:38:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=GitHub%20REST%20API%20commits%20path%20tree%20entry%20date%20%22commits%3Fpath%3D%22&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T09:38:29Z",
+      "at_utc8": "2026-12-31T17:38:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/arXiv/arxiv-docs/commits/develop/.vscode/settings.json"
+    },
+    {
+      "at_utc": "2026-12-31T09:38:31Z",
+      "at_utc8": "2026-12-31T17:38:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/labs&per_page=1"
+    },
+    {
+      "at_utc": "2026-12-31T09:40:15Z",
+      "at_utc8": "2026-12-31T17:40:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/octocat/Hello-World/commits?path=README&per_page=1"
+    },
+    {
+      "at_utc": "2026-12-31T09:43:09Z",
+      "at_utc8": "2026-12-31T17:43:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?path=.vscode/settings.json&per_page=1"
+    },
+    {
+      "at_utc": "2026-12-31T09:51:49Z",
+      "at_utc8": "2026-12-31T17:51:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=synthetic%20data%20benchmark%20discriminative%20power%20evaluation%20dashboard%20metrics&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T10:02:16Z",
+      "at_utc8": "2026-12-31T18:02:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Sverige%20%22Ge%20en%20g%C3%A5va%22%20donation%20blimedlem&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T10:09:02Z",
+      "at_utc8": "2026-12-31T18:09:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/w/index.php?title=Special:FundraiserLandingPage&country=ID&uselang=en"
+    },
+    {
+      "at_utc": "2026-12-31T10:09:03Z",
+      "at_utc8": "2026-12-31T18:09:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&pageid=417993&prop=tocdata&format=json"
+    },
+    {
+      "at_utc": "2026-12-31T10:09:06Z",
+      "at_utc8": "2026-12-31T18:09:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20Sverige%20insamlingskontroll%2090-konto%20giva%20donation&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T10:09:15Z",
+      "at_utc8": "2026-12-31T18:09:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikimedia%20chapter%20fundraising%20agreement%20chapters%20local%20payment%20processor&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-31T10:22:55Z",
+      "at_utc8": "2026-12-31T18:22:55+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage?country=BR&uselang=en"
+    },
+    {
+      "at_utc": "2026-12-31T10:33:45Z",
+      "at_utc8": "2026-12-31T18:33:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=10.1016%2Fj.compbiomed.2024.108288%20%E6%91%98%E8%A6%81%20%E6%96%B9%E6%B3%95&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T10:35:22Z",
+      "at_utc8": "2026-12-31T18:35:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage?country=JP&uselang=en"
+    },
+    {
+      "at_utc": "2026-12-31T10:36:33Z",
+      "at_utc8": "2026-12-31T18:36:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=SynthGauge%20synthetic%20data%20utility%20assessment&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T10:45:34Z",
+      "at_utc8": "2026-12-31T18:45:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage?country=CL&uselang=en"
+    },
+    {
+      "at_utc": "2026-12-31T10:51:56Z",
+      "at_utc8": "2026-12-31T18:51:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=10.1016%2Fj.ijmedinf.2024.105413%20%E6%91%98%E8%A6%81%20%E7%BB%93%E8%AE%BA&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T11:25:23Z",
+      "at_utc8": "2026-12-31T19:25:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=429%20Too%20Many%20Requests%20Retry-After%20backoff%20best%20practice&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T11:26:41Z",
+      "at_utc8": "2026-12-31T19:26:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/schneiderkamplab/syntheval"
+    },
+    {
+      "at_utc": "2026-12-31T11:30:37Z",
+      "at_utc8": "2026-12-31T19:30:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&titles=Fundraising/Translation&prop=langlinks&lllimit=500&format=json"
+    },
+    {
+      "at_utc": "2026-12-31T11:33:34Z",
+      "at_utc8": "2026-12-31T19:33:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=shared%20web%20fetch%20sandbox%20host%20cooldown%20rate%20limit%20recovery%20headers&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T11:36:51Z",
+      "at_utc8": "2026-12-31T19:36:51+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apprefix=Fundraising%2FTranslation%2F&apnamespace=0&aplimit=500&format=json"
+    },
+    {
+      "at_utc": "2026-12-31T11:38:11Z",
+      "at_utc8": "2026-12-31T19:38:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix%3A%22Fundraising%2FTranslation%2F%22&srlimit=1&srinfo=totalhits&srnamespace=0&format=json"
+    },
+    {
+      "at_utc": "2026-12-31T11:40:44Z",
+      "at_utc8": "2026-12-31T19:40:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=search%20engine%20no%20results%20found%20causes&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T12:14:00Z",
+      "at_utc8": "2026-12-31T20:14:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://www.hhmi.org/about/policies/publishing-sharing"
+    },
+    {
+      "at_utc": "2026-12-31T12:14:41Z",
+      "at_utc8": "2026-12-31T20:14:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=HHMI%20%22Immediate%20Access%20to%20Research%22%20policy%20%22effective%22%20%22submitted%20for%20publication%22%20January%201%202026&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T12:14:56Z",
+      "at_utc8": "2026-12-31T20:14:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://hhmicdn.blob.core.windows.net/policies/Immediate-Access-to-Research.pdf"
+    },
+    {
+      "at_utc": "2026-12-31T12:15:30Z",
+      "at_utc8": "2026-12-31T20:15:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Immediate%20Access%20to%20Research%22%20HHMI%20policy%20%22Effective%20Date%22%20preprint%20%22January%201%2C%202026%22&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T12:25:34Z",
+      "at_utc8": "2026-12-31T20:25:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=HTTP%20404%20anti-scraping%20soft%20404%20detection&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T12:40:33Z",
+      "at_utc8": "2026-12-31T20:40:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://foundation.wikimedia.org/w/api.php?action=query&list=search&srsearch=fundraising%20countries%20list&srlimit=15&format=json"
+    },
+    {
+      "at_utc": "2026-12-31T12:40:59Z",
+      "at_utc8": "2026-12-31T20:40:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22We%20are%20not%20fundraising%20in%20your%20country%20at%20this%20time%22%20Wikimedia%20donate&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T12:41:13Z",
+      "at_utc8": "2026-12-31T20:41:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22not+fundraising+in+your+country%22&srlimit=20&format=json"
+    },
+    {
+      "at_utc": "2026-12-31T12:43:11Z",
+      "at_utc8": "2026-12-31T20:43:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22not+fundraising+in+your+country%22&srlimit=20&format=json"
+    },
+    {
+      "at_utc": "2026-12-31T12:44:12Z",
+      "at_utc8": "2026-12-31T20:44:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Wikimedia_Forum/Archives/2018-07&action=raw"
+    },
+    {
+      "at_utc": "2026-12-31T12:45:13Z",
+      "at_utc8": "2026-12-31T20:45:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22not+fundraising+in+your+country%22&srlimit=5&srprop=sectiontitle%7Csnippet&format=json"
+    },
+    {
+      "at_utc": "2026-12-31T12:46:14Z",
+      "at_utc8": "2026-12-31T20:46:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&pageid=10648049&prop=sections&format=json"
+    },
+    {
+      "at_utc": "2026-12-31T12:46:52Z",
+      "at_utc8": "2026-12-31T20:46:52+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://meta.wikimedia.org/w/index.php?title=Wikimedia_chapters/Existing_chapters&action=raw"
+    },
+    {
+      "at_utc": "2026-12-31T12:49:37Z",
+      "at_utc8": "2026-12-31T20:49:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20%22we%20are%20not%20fundraising%20in%20your%20country%20at%20this%20time%22%20country%20list&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T12:49:38Z",
+      "at_utc8": "2026-12-31T20:49:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20fundraising%20countries%20list%20donate%20wikimedia%20where%20does%20WMF%20raise%20funds&start=0&max_re"
+    },
+    {
+      "at_utc": "2026-12-31T12:51:25Z",
+      "at_utc8": "2026-12-31T20:51:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage?country=CO&uselang=en"
+    },
+    {
+      "at_utc": "2026-12-31T12:51:31Z",
+      "at_utc8": "2026-12-31T20:51:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=JavaScript%20%E8%BF%90%E8%A1%8C%E6%97%B6%E9%94%99%E8%AF%AF%E6%8D%95%E8%8E%B7%20window.onerror%20%E4%B8%8A%E6%8A"
+    },
+    {
+      "at_utc": "2026-12-31T12:51:34Z",
+      "at_utc8": "2026-12-31T20:51:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=JavaScript%20%E8%BF%90%E8%A1%8C%E6%97%B6%E9%94%99%E8%AF%AF%E6%8D%95%E8%8E%B7%20window.onerror%20%E4%B8%8A%E6%8A%A5&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T12:52:56Z",
+      "at_utc8": "2026-12-31T20:52:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage?country=PE&uselang=en"
+    },
+    {
+      "at_utc": "2026-12-31T12:53:47Z",
+      "at_utc8": "2026-12-31T20:53:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://donate.wikimedia.org/wiki/Special:FundraiserLandingPage?country=UY&uselang=en"
+    },
+    {
+      "at_utc": "2026-12-31T13:26:14Z",
+      "at_utc8": "2026-12-31T21:26:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Google%20Books%20API%20volumes%20errors%20response%20JSON%20error%20code%20400%20403%20429&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-31T13:26:16Z",
+      "at_utc8": "2026-12-31T21:26:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://developers.google.com/books/docs/v1/reference/volumes/list"
+    },
+    {
+      "at_utc": "2026-12-31T13:26:16Z",
+      "at_utc8": "2026-12-31T21:26:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Google%20Books%20API%20error%20response%20fields%20error%20code%20message&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T13:36:35Z",
+      "at_utc8": "2026-12-31T21:36:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=robots.txt%20RFC%209309%20crawler%20contract%20legal%20enforceability&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T13:36:40Z",
+      "at_utc8": "2026-12-31T21:36:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.rfc-editor.org/rfc/rfc9309.html"
+    },
+    {
+      "at_utc": "2026-12-31T13:36:41Z",
+      "at_utc8": "2026-12-31T21:36:41+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:robots.txt%20robots%20exclusion%20protocol&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-31T13:36:44Z",
+      "at_utc8": "2026-12-31T21:36:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22robots.txt%22%20crawler%20%22not%20a%20contract%22%20OR%20%22advisory%22%20court%20ruling%20scraping&per-page=4&select=id,display_name,publ"
+    },
+    {
+      "at_utc": "2026-12-31T13:43:09Z",
+      "at_utc8": "2026-12-31T21:43:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.rfc-editor.org/rfc/rfc9309.txt"
+    },
+    {
+      "at_utc": "2026-12-31T13:43:18Z",
+      "at_utc8": "2026-12-31T21:43:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:RFC%209309%20Robots%20Exclusion%20Protocol%20crawlers%20MUST%20follow%20rules%20not%20a%20legal%20standard&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-31T13:43:19Z",
+      "at_utc8": "2026-12-31T21:43:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=robots.txt%20legal%20enforceability%20contract%20breach%20of%20contract%20lawsuit&per-page=4&select=id,display_name,publication_year,doi,abstr"
+    },
+    {
+      "at_utc": "2026-12-31T13:43:22Z",
+      "at_utc8": "2026-12-31T21:43:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22The%20liabilities%20of%20robots.txt%22%20Computer%20Law%20Security%20Review%202025&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T13:45:11Z",
+      "at_utc8": "2026-12-31T21:45:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=robots.txt%20legal%20enforceability%20contract%20court%20ruling&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T13:45:47Z",
+      "at_utc8": "2026-12-31T21:45:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=robots.txt%20crawlers%20must%20follow%20RFC%209309%20rules%20not%20a%20legal%20standard%20crawler%20MUST%20obey%20group&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T13:46:28Z",
+      "at_utc8": "2026-12-31T21:46:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=RFC%209309%20robots%20exclusion%20protocol%20%22MUST%20NOT%22%20crawlers%20section%202.2.3&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T13:46:42Z",
+      "at_utc8": "2026-12-31T21:46:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:robots.txt%20crawler%20MUST%20obey%20RFC%209309%20section%202.2.3%20%22MUST%22&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-31T13:47:05Z",
+      "at_utc8": "2026-12-31T21:47:05+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Robots%20Exclusion%20Protocol%22%20%22not%20a%20form%20of%20access%20authorization%22&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T13:47:37Z",
+      "at_utc8": "2026-12-31T21:47:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/wiki/Robots.txt"
+    },
+    {
+      "at_utc": "2026-12-31T13:48:50Z",
+      "at_utc8": "2026-12-31T21:48:50+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=rfc9309%20robots%20exclusion%20protocol%20crawlers%20MUST%20obey%20rules%20user-agent%20group&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T13:49:34Z",
+      "at_utc8": "2026-12-31T21:49:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=parse&page=Robots.txt&prop=sections&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-31T13:51:21Z",
+      "at_utc8": "2026-12-31T21:51:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22access+authorization%22+robots&format=json&formatversion=2&srprop=snippet"
+    },
+    {
+      "at_utc": "2026-12-31T14:50:58Z",
+      "at_utc8": "2026-12-31T22:50:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=layout%20stability%20screenshot%20timing%20algorithm%20drift%20benchmarks&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T14:54:19Z",
+      "at_utc8": "2026-12-31T22:54:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=tool%20calling%20missing%20tool_id%20error%20handling%20schema%20validation&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T14:57:27Z",
+      "at_utc8": "2026-12-31T22:57:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=tool%20calling%20API%20required%20tool_id%20validation&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T15:51:03Z",
+      "at_utc8": "2026-12-31T23:51:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=progress%20metrics%20rollback%20risk%20execution%20history%20long-running%20tasks&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T15:51:12Z",
+      "at_utc8": "2026-12-31T23:51:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://doi.org/10.1201/b11882-16"
+    },
+    {
+      "at_utc": "2026-12-31T15:54:21Z",
+      "at_utc8": "2026-12-31T23:54:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:OpenAI%20Anthropic%20Google%20terms%20robots.txt%20training%20opt-out&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-31T15:59:04Z",
+      "at_utc8": "2026-12-31T23:59:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20CentralNotice%20banner%20currency%20localization%20template&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T16:02:08Z",
+      "at_utc8": "2027-01-01T00:02:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Google%20Books%20report%20error%20form%20metadata%20correction&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T16:07:38Z",
+      "at_utc8": "2027-01-01T00:07:38+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=SUS%20correlation%20behavioral%20metrics%20task%20completion%20retention&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T16:19:11Z",
+      "at_utc8": "2027-01-01T00:19:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=Google%20Play%20Books%20%E5%90%8C%E4%B9%A6%20%E5%A4%9A%E7%89%88%E6%9C%AC%20%E4%BB%B7%E6%A0%BC%E5%B7%AE%E5%BC%82"
+    },
+    {
+      "at_utc": "2026-12-31T16:19:14Z",
+      "at_utc8": "2027-01-01T00:19:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=Google%20Play%20Books%20%E5%90%8C%E4%B9%A6%20%E5%A4%9A%E7%89%88%E6%9C%AC%20%E4%BB%B7%E6%A0%BC%E5%B7%AE%E5%BC%82%20%E7%89%88%E6%9C%AC%E5%AD%97%E"
+    },
+    {
+      "at_utc": "2026-12-31T16:51:12Z",
+      "at_utc8": "2027-01-01T00:51:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=HTTP%20backoff%20Retry-After%20429%20jitter%20%E9%99%90%E6%B5%81&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T16:51:20Z",
+      "at_utc8": "2027-01-01T00:51:20+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://doi.org/10.1253/jjcsc.5.supplement_39"
+    },
+    {
+      "at_utc": "2026-12-31T16:54:31Z",
+      "at_utc8": "2027-01-01T00:54:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=long%20text%20wrapping%20browser%20CSS%20overflow%20blank%20space&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_ind"
+    },
+    {
+      "at_utc": "2026-12-31T16:59:10Z",
+      "at_utc8": "2027-01-01T00:59:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:ISO%203166-1%20alpha-2%20list%20UK%20GB&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-31T17:08:04Z",
+      "at_utc8": "2027-01-01T01:08:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=headless%20browser%20screenshot%20raw%20HTML%20unstyled%20rendering&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T17:19:24Z",
+      "at_utc8": "2027-01-01T01:19:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=robots.txt%20%E6%9C%8D%E5%8A%A1%E6%9D%A1%E6%AC%BE%20%E5%BC%95%E7%94%A8%20%E8%A7%84%E8%8C%83%E6%95%88%E5%8A%9B&rows=3"
     }
   ]
 }

@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5819` (`4993` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `683` files (`572` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `111` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2087444 · dcf606` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5912` (`5078` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `684` files (`572` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `112` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087937 · 2979c6` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -705,13 +705,14 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/synthetic_dashboard_metr/README_anchor.md`](artifacts/self_projects/synthetic_dashboard_metr/README_anchor.md) | 1,622 | `2f8c9e70` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/synthetic_dashboard_metr/d_metric_probe.py`](artifacts/self_projects/synthetic_dashboard_metr/d_metric_probe.py) | 4,347 | `6760c713` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/synthetic_dashboard_metr/e_metric_probe.py`](artifacts/self_projects/synthetic_dashboard_metr/e_metric_probe.py) | 4,304 | `0a98a62d` | Yes (byte-exact) | **Exact Match** |
-| [`artifacts/self_projects/synthetic_dashboard_metr/project_report.md`](artifacts/self_projects/synthetic_dashboard_metr/project_report.md) | 5,680 | `bfce053a` | Redacted IDs | L1 |
+| [`artifacts/self_projects/synthetic_dashboard_metr/project_report.md`](artifacts/self_projects/synthetic_dashboard_metr/project_report.md) | 5,680 | `bfce053a` | Redacted IDs | L2 |
 | [`artifacts/self_projects/tail_latency_binpack/STATUS.md`](artifacts/self_projects/tail_latency_binpack/STATUS.md) | 6,579 | `f399a8d8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md`](artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md) | 7,199 | `326ea360` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py`](artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py) | 7,900 | `dadc1e23` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_runner.html`](artifacts/self_projects/tail_latency_binpack/sim_runner.html) | 4,632 | `4ebedcbe` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/three_date_ruler/three_date_ruler.py`](artifacts/self_projects/three_date_ruler/three_date_ruler.py) | 7,838 | `a2d64884` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tool_eye_interactive_probe/project_report.md`](artifacts/self_projects/tool_eye_interactive_probe/project_report.md) | 6,913 | `9abcafdd` | Redacted IDs | L2 |
+| [`artifacts/self_projects/tool_hand_toolbelt_exec/project_report.md`](artifacts/self_projects/tool_hand_toolbelt_exec/project_report.md) | 6,073 | `30bcf5ff` | Redacted IDs | L1 |
 | [`artifacts/self_projects/tos_effective_date_seman/project_report.md`](artifacts/self_projects/tos_effective_date_seman/project_report.md) | 10,678 | `dbca7ea4` | Redacted IDs | L2 |
 | [`artifacts/self_projects/vine_about_d56b5/project_report.md`](artifacts/self_projects/vine_about_d56b5/project_report.md) | 8,667 | `eb87769c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md) | 4,876 | `e158a9cc` | Redacted IDs | L1 |
