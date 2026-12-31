@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087376,
-    "hash8": "39f01d",
-    "timestamp_utc": "2026-12-31T08:14:00.000Z",
-    "label": "NIST Beacon #2087376 · 39f01d",
-    "fetched_at": 1798704954.708192
+    "round": 2087377,
+    "hash8": "357d59",
+    "timestamp_utc": "2026-12-31T08:15:00.000Z",
+    "label": "NIST Beacon #2087377 · 357d59",
+    "fetched_at": 1798704983.608219
   },
   "web_stats": {
     "total": 5792,
@@ -29,8 +29,8 @@
     "unique_sources": 4971
   },
   "artifacts_summary": {
-    "total_published": 611,
-    "unmodified_byte_exact": 501,
+    "total_published": 614,
+    "unmodified_byte_exact": 504,
     "redacted_sandbox_tokens": 110,
     "exact_broadcast_l2_matches": 24,
     "excluded_internal_files_count": 14
@@ -3205,6 +3205,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_n1.html",
+      "bytes": 524,
+      "sha256": "ec4a2f0b580a2ce171ad6caaa87b4363b6476550c85d4ca68aabfae4a3bc3394",
+      "sha256_short": "ec4a2f0b",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:15:59+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/arxiv_html_structure_los/fp_n_compact.js",
       "bytes": 868,
       "sha256": "f530e794f2d1bec29902dae024e8deee61d2c6a0be3ab731764e2c9061e666f9",
@@ -3279,6 +3290,28 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T15:55:20+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_t0.html",
+      "bytes": 417,
+      "sha256": "f16635bdde2b7e1c029c69103dae25c03794486d9391a808aaa63efdf465d5b7",
+      "sha256_short": "f16635bd",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:16:20+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_tab.js",
+      "bytes": 1777,
+      "sha256": "10ef89e8f21401f1f782bdb0092b38dbef818a11a2d0fd5db01cb8d3b13b02cb",
+      "sha256_short": "10ef89e8",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:16:20+08:00",
       "verification_tier": "L1"
     },
     {
