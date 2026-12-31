@@ -10,13 +10,6 @@
   "recent_unique_count": 250,
   "entries": [
     {
-      "at_utc": "2026-12-30T18:39:38Z",
-      "at_utc8": "2026-12-31T02:39:38+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html#machine-readable-output"
-    },
-    {
       "at_utc": "2026-12-30T18:40:07Z",
       "at_utc8": "2026-12-31T02:40:07+08:00",
       "kind": "web_fetch",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.github.com/search/repositories?q=Figure%2010.1063%20component%20figure%20DOI&sort=stars&order=desc&per_page=6"
+    },
+    {
+      "at_utc": "2026-12-31T07:50:32Z",
+      "at_utc8": "2026-12-31T15:50:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arxiv.org/html/2402.00001v1"
     }
   ]
 }

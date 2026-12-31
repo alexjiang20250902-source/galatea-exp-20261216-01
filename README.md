@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5764` (`4952` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `555` files (`445` byte-for-byte unmodified, `24` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2087349 · faab70` (`beacon.nist.gov`) |
+| **Published Artifacts** | `562` files (`452` byte-for-byte unmodified, `24` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087351 · e20043` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -290,6 +290,13 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_html_structure_los/fig_probe_core2.js`](artifacts/self_projects/arxiv_html_structure_los/fig_probe_core2.js) | 1,822 | `ba066786` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/fig_probe_core3.js`](artifacts/self_projects/arxiv_html_structure_los/fig_probe_core3.js) | 1,600 | `da2f722b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/fig_probe_d.html`](artifacts/self_projects/arxiv_html_structure_los/fig_probe_d.html) | 301 | `60abae6d` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fig_probe_multi.js`](artifacts/self_projects/arxiv_html_structure_los/fig_probe_multi.js) | 2,242 | `7664adc5` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fp_ids.js`](artifacts/self_projects/arxiv_html_structure_los/fp_ids.js) | 254 | `726dd9e8` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fp_p0.html`](artifacts/self_projects/arxiv_html_structure_los/fp_p0.html) | 447 | `47255864` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fp_p1.html`](artifacts/self_projects/arxiv_html_structure_los/fp_p1.html) | 447 | `367d2beb` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fp_p2.html`](artifacts/self_projects/arxiv_html_structure_los/fp_p2.html) | 447 | `09f3cd3d` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fp_p3.html`](artifacts/self_projects/arxiv_html_structure_los/fp_p3.html) | 447 | `53bd1953` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/fp_p4.html`](artifacts/self_projects/arxiv_html_structure_los/fp_p4.html) | 448 | `be1b4ad0` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/fused_boundary_samples.html`](artifacts/self_projects/arxiv_html_structure_los/fused_boundary_samples.html) | 1,477 | `672388dc` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/harness_A.html`](artifacts/self_projects/arxiv_html_structure_los/harness_A.html) | 462 | `86b7c136` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/harness_B.html`](artifacts/self_projects/arxiv_html_structure_los/harness_B.html) | 430 | `8d7bd4f0` | Yes (byte-exact) | L1 |

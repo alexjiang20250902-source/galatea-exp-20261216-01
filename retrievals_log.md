@@ -5,6 +5,7 @@
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T15:50:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2402.00001v1` |
 | `2026-12-31T15:46:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Figure%2010.1063%20component%20figure%20DOI&sort=stars&order=desc&per_page=6` |
 | `2026-12-31T15:46:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20type%20component%20figure%20DOI%20AIP%2010.1063%20suffix%20.1%20.2&rows=4` |
 | `2026-12-31T15:46:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%2210.1063%2F1.2778451%22%20figure%20DOI%20AIP&start=0&max_results=3` |
@@ -124,4 +125,3 @@
 | `2026-12-31T09:00:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20membership%20%22All%20Star%22%20extra%20percentage%20above%20standard%20membership%20rate&rows=4` |
 | `2026-12-31T08:57:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.walmart.com/` |
 | `2026-12-31T08:57:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=datadome+captcha&per_page=10` |
-| `2026-12-31T08:56:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.x.com/` |

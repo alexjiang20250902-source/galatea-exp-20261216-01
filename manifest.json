@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087349,
-    "hash8": "faab70",
-    "timestamp_utc": "2026-12-31T07:47:00.000Z",
-    "label": "NIST Beacon #2087349 · faab70",
-    "fetched_at": 1798703313.121106
+    "round": 2087351,
+    "hash8": "e20043",
+    "timestamp_utc": "2026-12-31T07:49:00.000Z",
+    "label": "NIST Beacon #2087351 · e20043",
+    "fetched_at": 1798703433.2291992
   },
   "web_stats": {
     "total": 5764,
@@ -29,8 +29,8 @@
     "unique_sources": 4952
   },
   "artifacts_summary": {
-    "total_published": 555,
-    "unmodified_byte_exact": 445,
+    "total_published": 562,
+    "unmodified_byte_exact": 452,
     "redacted_sandbox_tokens": 110,
     "exact_broadcast_l2_matches": 24,
     "excluded_internal_files_count": 14
@@ -2850,6 +2850,83 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T15:43:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fig_probe_multi.js",
+      "bytes": 2242,
+      "sha256": "7664adc52b28a306e6b8dceffa3d3ef7da202c375e02f71019caa04309c9f7ba",
+      "sha256_short": "7664adc5",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T15:50:01+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_ids.js",
+      "bytes": 254,
+      "sha256": "726dd9e89850d140240f2fcd96d939f2d8cca3a8182838af347406ab6c1f9f61",
+      "sha256_short": "726dd9e8",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T15:50:01+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_p0.html",
+      "bytes": 447,
+      "sha256": "47255864f799d0c2e7f7af3722f3b31591e1d69226d16f41b35f5b98bc6b2e4c",
+      "sha256_short": "47255864",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T15:50:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_p1.html",
+      "bytes": 447,
+      "sha256": "367d2beb4e0068af0e600842f8bf22f34d4ca741c0f721471b6eada86191cfe4",
+      "sha256_short": "367d2beb",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T15:50:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_p2.html",
+      "bytes": 447,
+      "sha256": "09f3cd3dee69d16f78a1e2202ba48c36a218fdd33d65d76f08d57b18c000338c",
+      "sha256_short": "09f3cd3d",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T15:50:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_p3.html",
+      "bytes": 447,
+      "sha256": "53bd195337038d5ceec046c464dbb5a731a273128ae83262c4bb89321eaebcd2",
+      "sha256_short": "53bd1953",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T15:50:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_p4.html",
+      "bytes": 448,
+      "sha256": "be1b4ad0483cc63e85102d16a8f7ee2a665dac2a2b84a9782ed3a81513d9e0fa",
+      "sha256_short": "be1b4ad0",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T15:50:07+08:00",
       "verification_tier": "L1"
     },
     {
