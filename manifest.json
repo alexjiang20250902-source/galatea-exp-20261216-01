@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2088104,
-    "hash8": "05ebbd",
-    "timestamp_utc": "2026-12-31T20:22:00.000Z",
-    "label": "NIST Beacon #2088104 · 05ebbd",
-    "fetched_at": 1798748634.110259
+    "round": 2088140,
+    "hash8": "c977e3",
+    "timestamp_utc": "2026-12-31T20:58:00.000Z",
+    "label": "NIST Beacon #2088140 · c977e3",
+    "fetched_at": 1798750759.382206
   },
   "web_stats": {
-    "total": 5950,
+    "total": 5956,
     "search_count": 43,
-    "fetch_count": 5907,
-    "unique_sources": 5116
+    "fetch_count": 5913,
+    "unique_sources": 5121
   },
   "artifacts_summary": {
-    "total_published": 712,
-    "unmodified_byte_exact": 595,
+    "total_published": 714,
+    "unmodified_byte_exact": 597,
     "redacted_sandbox_tokens": 117,
     "exact_broadcast_l2_matches": 26,
     "excluded_internal_files_count": 14
@@ -6689,6 +6689,28 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-01T04:19:30+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.html",
+      "bytes": 1494,
+      "sha256": "720a4c2424300452e4635dcba3a57ede783bb765a960389cf7b27e07fea13373",
+      "sha256_short": "720a4c24",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:58:43+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.md",
+      "bytes": 887,
+      "sha256": "a7b20edba64a547a4a88d957f83a68ececa98335d5c637c6a06e2f524a9f0da6",
+      "sha256_short": "a7b20edb",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:58:55+08:00",
       "verification_tier": "L1"
     },
     {

@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5950` (`5116` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `712` files (`595` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `117` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2088104 · 05ebbd` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5956` (`5121` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `714` files (`597` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `117` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2088140 · c977e3` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -639,6 +639,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/px_reader.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/px_reader.html) | 1,372 | `5fdd8798` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_color.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_color.html) | 1,694 | `7c1b256c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_color.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_color.md) | 592 | `1e575655` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.html) | 1,494 | `720a4c24` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_footnote.md) | 887 | `a7b20edb` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_num.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_num.html) | 1,864 | `a1261972` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_pilot.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_pilot.html) | 1,670 | `3bc06eff` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_pilot.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxr_pilot.md) | 697 | `5ee1183d` | Redacted IDs | L2 |

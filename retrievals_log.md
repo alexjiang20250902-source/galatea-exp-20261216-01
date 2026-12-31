@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5950` (searches: `43`, fetches: `5907`, unique queries/URLs: `5116`)
+- **Total Authentic Retrievals & Fetches**: `5956` (searches: `43`, fetches: `5913`, unique queries/URLs: `5121`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T04:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:public%20sandbox%20rate%20limiting%20global%20window%20cap&start=0&max_results=2` |
+| `2027-01-01T04:55:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=public%20sandbox%20rate%20limiting%20global%20window%20cap&rows=2` |
+| `2027-01-01T04:52:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web_search%20no_results_found%20%E9%99%90%E6%B5%81%20%E9%85%8D%E9%A2%9D%20%E6%8E%92%E6%9F%A5&rows=3` |
+| `2027-01-01T04:52:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web_search%20no_results_found%20%E9%99%90%E6%B5%81%20%E9%85%8D%E9%A2%9D%20%E6%8E%92%E6%9F%A5&per-page=3&select=id,display_name,publication_yea` |
+| `2027-01-01T04:52:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=web_search%20no_results_found%20%E9%99%90%E6%B5%81%20%E9%85%8D%E9%A2%9D%20%E6%8E%92%E6%9F%A5&format=json&utf8=1` |
 | `2027-01-01T04:23:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=MoNaCo%20multimodal%20agentic%20benchmark&sort=stars&order=desc&per_page=5` |
 | `2027-01-01T04:23:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LiveVQA%20multimodal%20benchmark%20news%20corpus&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_locati` |
 | `2027-01-01T04:23:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MMSearch%20benchmarking%20potential%20large%20models%20multi-modal%20search%20engines%20benchmark%20dataset&rows=4` |
@@ -120,8 +125,3 @@
 | `2026-12-31T18:02:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Sverige%20%22Ge%20en%20g%C3%A5va%22%20donation%20blimedlem&rows=4` |
 | `2026-12-31T17:51:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=synthetic%20data%20benchmark%20discriminative%20power%20evaluation%20dashboard%20metrics&rows=3` |
 | `2026-12-31T17:43:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/commits?path=.vscode/settings.json&per_page=1` |
-| `2026-12-31T17:40:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/octocat/Hello-World/commits?path=README&per_page=1` |
-| `2026-12-31T17:38:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/labs&per_page=1` |
-| `2026-12-31T17:38:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs/commits/develop/.vscode/settings.json` |
-| `2026-12-31T17:38:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20REST%20API%20commits%20path%20tree%20entry%20date%20%22commits%3Fpath%3D%22&rows=4` |
-| `2026-12-31T17:36:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20DOI%20landscape%20text%2Fhtml%20text%2Fplain%20Content-Type&rows=3` |
