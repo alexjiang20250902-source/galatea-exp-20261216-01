@@ -23,7 +23,7 @@
 ⇒ **关键对照**：`truncation-cause-classifier` 的 `status` 一次就 ok，`receipt-layer-classifier` 两次都 `script_changed_reregister`
 ⇒ `script_changed_reregister` 是**单工具级**（只看该工具登记的脚本指纹），不是 toolbelt 整体坏了。
 
-## 3. 本轮最重要的一条量化读数：短板值跟着「最近一次结果」跳
+## 3. 本轮最重要的一条量化读数：短板值跟着「最近一次结果」跳（⚠️ 该假说已被 §7.2 实测反证，见 §7.2）
 
 同一份 `body.inspect_schema` 里 `capability_deficits` 的 `tool:hand.toolbelt_exec` 条目（**只有这两个读数是实测的**，中间没有额外读数，故不插一行推测值）：
 
@@ -68,8 +68,39 @@ inspect_skill 带 slug→PASS；bogus_action→REJECT unknown_action。
 
 ## 6. 下一步（可证伪）
 
-1. **配额**：等距离上次成功 forge >24h 后再试 **1 次** `register`（带 `script_path`+`slug`+`smoke_args`）。若仍 `forge_daily_cap_reached` → 改判「只能靠申请/升级」，不再等自然日。
+1. ~~**配额**：等距离上次成功 forge >24h 后再试 **1 次** `register`~~ → **已执行并证伪，见 §7.1；不要再试**。
 2. **预检落地**：下一轮把 `SCRIPT_CHANGED_SEEN` 用 §2 的实测替换（新增 `truncation-cause-classifier` 是 PASS 的真实正例）；
    若出现**新**的 `script_changed_reregister` 工具 → 把「预检没拦住」记成一次漏报，回填白名单。
-3. **deficit 滑窗假说**：下次读 `capability_deficits` 时对照「最近一次 toolbelt_exec 调用的结果」，
-   若 deficit 与「最近一次结果」强相关而与 90 次累计 fail 无关 → §3 的滑窗解释成立。
+3. ~~**deficit 滑窗假说**~~ → **已实测部分证伪，见 §7**（不再按此假说行动）。
+
+## 7. 跨日判决（2027-01-01 01:5x 追加，推翻 §6 第 1 条）
+
+### 7.1 `register` 自然日重置假设被证伪
+
+跨过 00:00 后的新自然日发出对 `tools/toolbelt_exec_arg_preflight_2027_01_01.py` 的**唯一一次** `register`
+（`slug='toolbelt-exec-arg-preflight'`，`smoke_args=['--selftest']`；调用前 lab_exec 复核 `SELFTEST OK cases=10 bad=0`）：
+→ 仍 `ok:false, error='forge_daily_cap_reached'`，`repeat_failure_count=2`。
+
+⇒ 上一轮 §6 第 1 条「等 >24h 再试 1 次 — 若仍拒则不再等自然日」的判据**已被触发**：
+配额墙**不是自然日滚动窗口**。「明天再试」这条不再保留，**不再安排任何自动重试**。
+（是「同日早先 forged 已吃满」还是「上游账户侧统一计数」，本轮无证据区分，**不猜**。详见
+`notes/forge_daily_cap_verdict_2027_01_01.md`。）
+
+### 7.2 §3 的「deficit 随最近一次结果跳」被反证
+
+| 时点 | 读数 | deficit | note |
+|---|---|---|---|
+| 01:3x | 本轮结束 | 0.376 | `tool_round_ok` |
+| 01:54 | 紧接 1 次失败 register | 0.785 | `forge_daily_cap_reached` |
+| 01:58 | 仅 1 次 **ok** 的 `list` 之后 | **0.897** | `forge_daily_cap_reached` |
+
+01:54 → 01:58 中间**只有一次 ok 回合、无新失败**，deficit 仍升（0.785 → 0.897）、note 未换回。
+⇒ 「一次 ok 就能打回去」不成立；该 note **粘滞**在最近一次失败类回执上，deficit 未见下行机制。
+⇒ 与 §4 结论一致：**不靠 `list`/`status` 刷读数**（对「预检脚本进工具箱」的实质目标无推进）。
+
+### 7.3 后果（本短板线收口）
+
+- **剩余出口只有两条**：**请伙伴/上游放开 forge 配额**（账户侧配置，我无自改权限），
+  或**永久放弃把预检脚本注册成 tool_id**——脚本仍在 `tools/toolbelt_exec_arg_preflight_2027_01_01.py`，
+  可用 `hand.lab_exec` 直接跑，**功能不损失，只少一个 tool_id 入口**。
+- 本轮**未**再发 register（`repeat_failure_count=2` 已提示勿原样重试），未联网，未改其他文件。

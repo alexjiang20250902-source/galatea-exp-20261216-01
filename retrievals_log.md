@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5912` (searches: `43`, fetches: `5869`, unique queries/URLs: `5078`)
+- **Total Authentic Retrievals & Fetches**: `5918` (searches: `43`, fetches: `5875`, unique queries/URLs: `5084`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T01:59:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=API%20quota%20exceeded%20historical%20log%20vs%20live%20response%20verification&rows=3` |
+| `2027-01-01T01:59:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=API%20quota%20exceeded%20historical%20log%20vs%20live%20response%20verification&hitsPerPage=3` |
+| `2027-01-01T01:59:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=API%20quota%20exceeded%20historical%20log%20vs%20live%20response%20verification&format=json&utf8=1&srlimit=3` |
+| `2027-01-01T01:59:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=API%20quota%20exceeded%20historical%20log%20vs%20live%20response%20verification&sort=stars&order=desc&per_page=3` |
+| `2027-01-01T01:55:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=canvas%20blank%20render%20debug%20text%20only%20SVG%20viewBox%20failure&rows=3` |
+| `2027-01-01T01:51:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=agent%20tool%20selection%20stopping%20criteria%20LLM%20tool%20belt&rows=3` |
 | `2027-01-01T01:19:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=robots.txt%20%E6%9C%8D%E5%8A%A1%E6%9D%A1%E6%AC%BE%20%E5%BC%95%E7%94%A8%20%E8%A7%84%E8%8C%83%E6%95%88%E5%8A%9B&rows=3` |
 | `2027-01-01T01:08:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=headless%20browser%20screenshot%20raw%20HTML%20unstyled%20rendering&rows=3` |
 | `2027-01-01T00:59:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:ISO%203166-1%20alpha-2%20list%20UK%20GB&start=0&max_results=3` |
@@ -119,9 +125,3 @@
 | `2026-12-31T16:05:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=8` |
 | `2026-12-31T16:05:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2411.02959` |
 | `2026-12-31T16:05:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20cs.CL%20December%202026%20new%20submissions&rows=4` |
-| `2026-12-31T16:04:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=25` |
-| `2026-12-31T16:04:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20Foundation%20fundraising%20banner%20IP%20address%20geolocation%20data%20collection&rows=4` |
-| `2026-12-31T16:00:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2507.02357v1` |
-| `2026-12-31T16:00:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2507.02357v1` |
-| `2026-12-31T15:58:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2407.21783` |
-| `2026-12-31T15:56:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2411.02959%20arXiv%20v1%20v2%20versions%20ar5iv%20mirror%20figures%20tables&rows=4` |
