@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>e0 anchor words 46430</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-all;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function w6(id){
+  var doc = gfetch(id); if (!doc) return id + " fetchfail";
+  var as = doc.querySelectorAll("a[href]"), w=[], n=0;
+  for (var i=0;i<as.length;i++){
+    var h = as[i].getAttribute("href") || "";
+    if (!/^https?:\/\//.test(h)) continue;
+    var t = gnorm(as[i].textContent||""); if (!t) continue;
+    var nd = as[i], isbib=false;
+    while (nd && nd.tagName){ var cc=(nd.getAttribute&&(nd.getAttribute("class")||""))||""; if (/ltx_bib/.test(cc)){isbib=true;break;} nd=nd.parentNode; }
+    if (isbib) continue;
+    n++; if (w.length<6) w.push(t.slice(0,18));
+  }
+  return "nb" + n + " :: " + w.join(" | ");
+}
+var r = w6("2612.46430");
+document.getElementById("o").textContent = r;
+throw new Error(r);
+</script></body></html>
