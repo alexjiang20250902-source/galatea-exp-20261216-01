@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:4px;font:8px/1.2 monospace;white-space:pre-wrap;word-break:break-all;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script>
+// PXREAD2: pull 2606.28344v1 HTML via sync XHR; emit compact slice via error channel.
+// patched params: SRC, A, N
+var SRC = "absnum", A = 0, N = 300;
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/2606.28344v1", false); x.send(null);
+var raw = x.responseText || "";
+var doc = new DOMParser().parseFromString(raw, "text/html");
+var norm = function(s){ return (s||"").replace(/\s+/g," ").trim(); };
+function bodyText(){
+  var c = doc.body.cloneNode(true);
+  var k = c.querySelectorAll("script,style,nav,header,footer");
+  for (var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+  return norm(c.textContent);
+}
+var t = "";
+if (SRC === "abs") { var a=doc.querySelector("div.ltx_abstract")||doc.querySelector("abstract"); t = norm(a.textContent); }
+else if (SRC === "absnum") {
+  var a2=doc.querySelector("div.ltx_abstract")||doc.querySelector("abstract");
+  var s = norm(a2.textContent).split(/(?<=[.)])\s+/);
+  var keep=[]; for (var i=0;i<s.length;i++) if (/[0-9%]/.test(s[i])) keep.push(s[i]);
+  t = "NSENT=" + s.length + " KEEP=" + keep.length + " :: " + keep.join(" || ");
+}
+else if (SRC === "body") { t = bodyText(); }
+else if (SRC === "h") {
+  var hs=doc.querySelectorAll("h1,h2,h3,h4,h5"); var arr=[];
+  for (var i=0;i<hs.length;i++) arr.push(i+":"+norm(hs[i].textContent).slice(0,70));
+  t = arr.join(" | ");
+}
+document.getElementById("o").textContent = t.slice(0, 3000);
+throw new Error(t.slice(A, A + N));
+</script></body></html>
