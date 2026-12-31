@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087443,
-    "hash8": "3aaf5c",
-    "timestamp_utc": "2026-12-31T09:21:00.000Z",
-    "label": "NIST Beacon #2087443 · 3aaf5c",
-    "fetched_at": 1798708975.219885
+    "round": 2087444,
+    "hash8": "dcf606",
+    "timestamp_utc": "2026-12-31T09:22:00.000Z",
+    "label": "NIST Beacon #2087444 · dcf606",
+    "fetched_at": 1798709027.058265
   },
   "web_stats": {
     "total": 5819,
@@ -29,9 +29,9 @@
     "unique_sources": 4993
   },
   "artifacts_summary": {
-    "total_published": 682,
+    "total_published": 683,
     "unmodified_byte_exact": 572,
-    "redacted_sandbox_tokens": 110,
+    "redacted_sandbox_tokens": 111,
     "exact_broadcast_l2_matches": 26,
     "excluded_internal_files_count": 14
   },
@@ -7386,13 +7386,13 @@
     },
     {
       "path": "artifacts/self_projects/synthetic_dashboard_metr/README_anchor.md",
-      "bytes": 1223,
-      "sha256": "42a76e865b7f7ef5bc393ce49c6b6ad586f45f90bd883ede0e791b914189a01e",
-      "sha256_short": "42a76e86",
+      "bytes": 1622,
+      "sha256": "2f8c9e7001e92016ccb9899306d4bdd1a1553c39d6bdbc9c5deaf0e3437bf0fd",
+      "sha256_short": "2f8c9e70",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-31T16:44:02+08:00",
+      "last_modified_utc8": "2026-12-31T17:23:23+08:00",
       "verification_tier": "L1"
     },
     {
@@ -7416,6 +7416,17 @@
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T16:42:00+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/synthetic_dashboard_metr/project_report.md",
+      "bytes": 5680,
+      "sha256": "bfce053ad036452d5b42198e070631db17c91ca74b26d79e2040426f52362f7a",
+      "sha256_short": "bfce053a",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2026-12-31T17:23:12+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/tail_latency_binpack/STATUS.md",

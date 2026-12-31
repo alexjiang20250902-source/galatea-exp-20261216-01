@@ -7,6 +7,10 @@
 - `e_metric_probe.py` —— 4 个合成看板页，对照「旧 e 判据」与「body 区锚文本存活」判据的判别力。
   - 运行：`hand.run_sandbox(rel_path='self_projects/synthetic_dashboard_metr/e_metric_probe.py')`
   - 结论：旧 e 对「真剥（S2）」与「词锚完好（S3/S4）」同为 0 分 → 无判别力；新判据 S1/S3/S4 全 alive、S2 判「无 body 链接」。
+- `d_metric_probe.py` —— 4 个合成公式页（D1 完好 / D2 真双写 / D3 无 annotation / D4 印 TeX 源），
+  旧 d 对 D1 与 D2 同分 → 无判别力；d_new（字形流 G 紧邻重复）分得开 D1/D2。
+  - 运行：`hand.run_sandbox(rel_path='self_projects/synthetic_dashboard_metr/d_metric_probe.py')`
+- `project_report.md` —— 结案报告（含 20 篇复测口径 §2.4）
 
 ## 母项目（arxiv_html_structure_los）本轮新增
 
