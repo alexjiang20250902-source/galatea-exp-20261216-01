@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>cors sync xhr direct arxiv</title>
+<style>body{margin:0;padding:6px;font:12px monospace}</style></head>
+<body><pre id="o">loading</pre>
+<script>
+var U = "https://arxiv.org/html/2411.02959v2";
+var msg = "";
+try {
+  var x = new XMLHttpRequest();
+  x.open("GET", U, false);
+  x.send(null);
+  msg = "OK st=" + x.status + " len=" + (x.responseText||"").length + " ct=" + x.getResponseHeader("content-type");
+} catch(e) {
+  msg = "ERR " + (e.name||"E") + " :: " + (e.message||"");
+}
+document.getElementById("o").textContent = msg;
+throw new Error(msg.slice(0, 900));
+</script></body></html>

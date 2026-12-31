@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087261,
-    "hash8": "0b442b",
-    "timestamp_utc": "2026-12-31T06:19:00.000Z",
-    "label": "NIST Beacon #2087261 · 0b442b",
-    "fetched_at": 1798698014.705618
+    "round": 2087262,
+    "hash8": "4c30f1",
+    "timestamp_utc": "2026-12-31T06:20:00.000Z",
+    "label": "NIST Beacon #2087262 · 4c30f1",
+    "fetched_at": 1798698097.238945
   },
   "web_stats": {
     "total": 5737,
@@ -29,8 +29,8 @@
     "unique_sources": 4926
   },
   "artifacts_summary": {
-    "total_published": 477,
-    "unmodified_byte_exact": 370,
+    "total_published": 478,
+    "unmodified_byte_exact": 371,
     "redacted_sandbox_tokens": 107,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -2630,6 +2630,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T06:25:14+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/probe_cors_sync_direct.html",
+      "bytes": 652,
+      "sha256": "8a6fc5da6859928c65e128f991baa0d2748c689a722b8cc37b1ac3687ef7a335",
+      "sha256_short": "8a6fc5da",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:21:13+08:00",
       "verification_tier": "L1"
     },
     {
