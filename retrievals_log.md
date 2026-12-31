@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5660` (searches: `43`, fetches: `5617`, unique queries/URLs: `4859`)
+- **Total Authentic Retrievals & Fetches**: `5661` (searches: `43`, fetches: `5618`, unique queries/URLs: `4860`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T09:37:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/asi.70020?fields=abstract` |
 | `2026-12-31T09:34:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22raw%20citation%20counts%20are%20at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&sort=stars&order=des` |
 | `2026-12-31T09:34:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22raw%20citation%20counts%20are%20at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&per-page=4&select=id,displa` |
 | `2026-12-31T09:31:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAlex%20REF%202021%20citation%20counts%20raw%20better%20than%20field%20normalised%20Thelwall%20Jiang%20blog%20summary&rows=4` |
@@ -124,4 +125,3 @@
 | `2026-12-31T04:26:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.arxiv.org%20components.json%20API%20statuspage&start=0&max_results=3` |
 | `2026-12-31T04:25:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%20status%20page%20github%20repository%20arxiv-status%20site%20source&start=0&max_results=3` |
 | `2026-12-31T04:25:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.arxiv.org/` |
-| `2026-12-31T04:25:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%20status%20page%20github%20repository%20%22Edit%20this%20status%20page%22%20static&start=0&max_results=3` |
