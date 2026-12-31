@@ -1,10 +1,19 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5941` (searches: `43`, fetches: `5898`, unique queries/URLs: `5107`)
+- **Total Authentic Retrievals & Fetches**: `5950` (searches: `43`, fetches: `5907`, unique queries/URLs: `5116`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T04:23:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=MoNaCo%20multimodal%20agentic%20benchmark&sort=stars&order=desc&per_page=5` |
+| `2027-01-01T04:23:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LiveVQA%20multimodal%20benchmark%20news%20corpus&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_locati` |
+| `2027-01-01T04:23:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MMSearch%20benchmarking%20potential%20large%20models%20multi-modal%20search%20engines%20benchmark%20dataset&rows=4` |
+| `2027-01-01T04:23:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MMSearch%20benchmark%20multimodal%20search&start=0&max_results=3` |
+| `2027-01-01T04:21:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LiveVQA%20benchmark%20arXiv&start=0&max_results=3` |
+| `2027-01-01T04:21:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=LiveVQA%20multimodal%20benchmark%20live%20visual%20question%20answering&sort=stars&order=desc&per_page=5` |
+| `2027-01-01T04:21:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MMSearch%20multimodal%20benchmark%20evaluation%20paper&rows=4` |
+| `2027-01-01T04:21:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=MMSearch%20multimodal%20evaluation%20benchmark%20paper&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_` |
+| `2027-01-01T04:20:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=public%20sandbox%20host%20cooldown%20rate%20limit%20retry%20best%20practices&rows=3` |
 | `2027-01-01T04:14:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/StarTrail-org/PixelRAG/main/README.md` |
 | `2027-01-01T04:14:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=PixelRAG` |
 | `2027-01-01T04:14:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=PixelRAG` |
@@ -116,12 +125,3 @@
 | `2026-12-31T17:38:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs/commits/develop/.vscode/settings.json` |
 | `2026-12-31T17:38:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20REST%20API%20commits%20path%20tree%20entry%20date%20%22commits%3Fpath%3D%22&rows=4` |
 | `2026-12-31T17:36:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Crossref%20DOI%20landscape%20text%2Fhtml%20text%2Fplain%20Content-Type&rows=3` |
-| `2026-12-31T17:33:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20HTML%20PDF%20layout%20structure%20loss%20comparison&rows=3` |
-| `2026-12-31T17:28:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20commits%20API%20last%20commit%20date%20repository%20page%20extraction&rows=3` |
-| `2026-12-31T17:25:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=tool%20cooldown%20rate%20limiting%20agent%20retry&rows=3` |
-| `2026-12-31T17:20:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv-docs%20.vscode%20settings.json%20commits%20path%20github&rows=4` |
-| `2026-12-31T17:20:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/commits?path=README.md&per_page=1` |
-| `2026-12-31T17:13:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/contents/.vscode?ref=develop` |
-| `2026-12-31T17:12:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://github.com/arXiv/arxiv-docs/tree/develop/.vscode` |
-| `2026-12-31T17:12:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/.vscode/settings.json` |
-| `2026-12-31T17:12:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/vscode-icons/vscode-icons/commits/main/` |
