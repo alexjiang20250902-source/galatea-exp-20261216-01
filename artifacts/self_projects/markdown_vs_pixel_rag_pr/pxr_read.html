@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:4px;font:9px/1.25 monospace;white-space:pre-wrap;word-break:break-all;max-width:100%;overflow-x:hidden}pre{white-space:pre-wrap;word-break:break-all;max-width:100%;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script>
+// PXR_README reader: sync XHR raw.githubusercontent README -> emit digest slice via error channel (~100 chars/call)
+var SRC = "stat", A = 0, N = 95;
+var x = new XMLHttpRequest();
+x.open("GET", "https://raw.githubusercontent.com/StarTrail-org/PixelRAG/main/README.md", false); x.send(null);
+var raw = (x.status === 200) ? (x.responseText || "") : "";
+var t = "";
+if (!raw.length) { t = "FETCHFAIL status=" + x.status; }
+else {
+  var lines = raw.split(/\n/);
+  if (SRC === "stat") {
+    var numl = 0, pct = 0;
+    for (var i=0;i<lines.length;i++){ if (/[0-9]/.test(lines[i])) numl++; pct += (lines[i].match(/%/g)||[]).length; }
+    t = "LEN=" + raw.length + " LINES=" + lines.length + " NUML=" + numl + " PCT=" + pct;
+  } else if (SRC === "digest") {
+    var d = [];
+    for (var i=0;i<lines.length;i++){
+      var L = lines[i].replace(/<[^>]+>/g,"").replace(/\s+/g," ").trim();
+      if (/(\d+\.\d+%|\d+%|\bacc|accuracy|token|benchmark|Table|wikipedia|Wiki)/i.test(L)) d.push(i + "|" + L.slice(0,110));
+    }
+    t = "DIG=" + d.length + " >> " + d.join(" \n");
+  } else if (SRC === "raw") {
+    t = raw;
+  }
+}
+document.getElementById("o").textContent = t.slice(0, 1200);
+throw new Error(t.slice(A, A + N));
+</script></body></html>
