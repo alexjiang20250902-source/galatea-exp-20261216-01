@@ -19,7 +19,12 @@ function runPaper(id){
     for (var i=0;i<kill.length;i++) kill[i].parentNode.removeChild(kill[i]);
     var flat = norm(clone.textContent);
 
-    // table cell glue (no-separator textContent): adjacent alnum cells merge
+    // RETRACTED 2026-12-31: this "glue" counter only tested char classes
+    // (alnum end + alnum start) and never verified the two cells are actually
+    // concatenated in the flattened text. Re-check on paper A: 316 candidates,
+    // 0 truly fused; source HTML has 379 `</td>\s+<td` and 0 `</td><td`.
+    // Use xp_core.js (trueFused = prev.slice(-6)+cur.slice(0,6) found in flat).
+    // Kept only as an error trace -- do NOT quote glue/glr as a loss signal.
     var rows = doc.querySelectorAll("tr"), cells=0, glue=0;
     for (var i=0;i<rows.length;i++){
       var cs = rows[i].children, prev=null;
