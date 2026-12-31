@@ -1,10 +1,26 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5661` (searches: `43`, fetches: `5618`, unique queries/URLs: `4860`)
+- **Total Authentic Retrievals & Fetches**: `5679` (searches: `43`, fetches: `5636`, unique queries/URLs: `4876`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T10:10:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://results2021.ref.ac.uk/` |
+| `2026-12-31T10:08:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openaire.eu/search/publications?doi=10.1002/asi.70020` |
+| `2026-12-31T10:08:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/asi.70020?fields=abstract,tldr,openAccessPdf` |
+| `2026-12-31T10:07:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2502.18427` |
+| `2026-12-31T10:07:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?filter=publication_year:2020&per-page=1&select=id,cited_by_count` |
+| `2026-12-31T10:06:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://eprints.whiterose.ac.uk/cgi/search/archive/simple?title=OpenAlex&creators_name=Thelwall` |
+| `2026-12-31T10:06:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://eprints.whiterose.ac.uk/cgi/search?q=OpenAlex+suitable+research+quality+evaluation` |
+| `2026-12-31T10:05:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://papers.cool/arxiv/2502.18427` |
+| `2026-12-31T10:04:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://scholar.archive.org/search?q=%22Is+OpenAlex+suitable+for+research+quality+evaluation%22` |
+| `2026-12-31T10:04:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W4413433525?select=open_access,best_oa_location,locations` |
+| `2026-12-31T10:03:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W4413433525` |
+| `2026-12-31T10:03:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Is%20OpenAlex%20Suitable%20for%20Research%20Quality%20Evaluation%20and%20Which%20Citation%20Indicator%20is%20Best%22%20pdf&rows=4` |
+| `2026-12-31T09:55:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAlex%20normalized%20citation%20score%20raw%20count%20ranking%20comparison&rows=3` |
+| `2026-12-31T09:51:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective_checkpoint%20objective_target_not_found%20%E5%AF%BB%E5%9D%80%E6%A0%BC%E5%BC%8F&rows=3` |
+| `2026-12-31T09:48:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective_target_not_found%20%E7%9B%AE%E6%A0%87%E6%A0%87%E8%AF%86%20%E5%AF%BB%E5%9D%80%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%AF%AF%E8%AF` |
+| `2026-12-31T09:48:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=objective_target_not_found%20%E7%9B%AE%E6%A0%87%E6%A0%87%E8%AF%86%20%E5%AF%BB%E5%9D%80%20%E4%BD%9C%E7%94%A8%E5%` |
 | `2026-12-31T09:37:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/asi.70020?fields=abstract` |
 | `2026-12-31T09:34:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22raw%20citation%20counts%20are%20at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&sort=stars&order=des` |
 | `2026-12-31T09:34:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22raw%20citation%20counts%20are%20at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&per-page=4&select=id,displa` |
@@ -109,19 +125,3 @@
 | `2026-12-31T05:11:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/major_funders.md` |
 | `2026-12-31T05:11:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://info.arxiv.org/about/major_funders.html` |
 | `2026-12-31T05:11:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://info.arxiv.org/about/funding.html` |
-| `2026-12-31T05:10:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=info.arxiv.org%20about%20funding&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2026-12-31T05:10:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20major%20funders%20Simons%20Foundation%20Schmidt%20Foundation%20funding&rows=4` |
-| `2026-12-31T05:10:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20%22Our%20Major%20Funders%22%20funding%20disclosure&start=0&max_results=3` |
-| `2026-12-31T04:41:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=_Incapsula_Resource%20incapsula%20incident%20id%20html%20test%20fixture%20github&sort=stars&order=desc&per_page=6` |
-| `2026-12-31T04:41:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=_Incapsula_Resource%20incapsula%20incident%20id%20html%20test%20fixture%20github&per-page=4&select=id,display_name,publication_year,doi,abstra` |
-| `2026-12-31T04:41:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22captcha-delivery.com%22%20datadome%20challenge%20html%20sample%20github%20raw%20fixture&rows=4` |
-| `2026-12-31T04:41:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20test%20fixture%20html%20%22incapsula%22%20OR%20%22datadome%22%20OR%20%22perimeterx%22%20challenge%20page%20sample%20raw` |
-| `2026-12-31T04:38:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=org:arXiv+status&per_page=10` |
-| `2026-12-31T04:38:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://status.arxiv.org/` |
-| `2026-12-31T04:37:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=arxiv+status+page&sort=stars&order=desc&per_page=5` |
-| `2026-12-31T04:37:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22status.arxiv.org%22%20api%20json&rows=4` |
-| `2026-12-31T04:37:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%20status%20page%20%22status.arxiv.org%22%20instatus%20OR%20statuspage.io%20provider&start=0&max_results=3` |
-| `2026-12-31T04:26:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=status.arxiv.org%20status%20page%20API%20JSON%20components&rows=4` |
-| `2026-12-31T04:26:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:status.arxiv.org%20components.json%20API%20statuspage&start=0&max_results=3` |
-| `2026-12-31T04:25:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arxiv%20status%20page%20github%20repository%20arxiv-status%20site%20source&start=0&max_results=3` |
-| `2026-12-31T04:25:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://status.arxiv.org/` |

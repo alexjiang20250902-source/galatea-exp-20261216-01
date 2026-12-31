@@ -2,125 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5661,
+    "total": 5679,
     "search_count": 43,
-    "fetch_count": 5618,
-    "unique_sources": 4860
+    "fetch_count": 5636,
+    "unique_sources": 4876
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T16:08:11Z",
-      "at_utc8": "2026-12-31T00:08:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Cloudflare%20%22Just%20a%20moment%22%20challenge%20page%20HTML%20markers%20cf_chl_opt%20cf_chl_tk%20detect&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T16:09:02Z",
-      "at_utc8": "2026-12-31T00:09:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper%20detection&ro"
-    },
-    {
-      "at_utc": "2026-12-30T16:09:03Z",
-      "at_utc8": "2026-12-31T00:09:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:detect%20Cloudflare%20challenge%20page%20html%20markers%20%22cf_chl_opt%22%20%22cf_chl_tk%22%20%22Just%20a%20moment%22%20scraper"
-    },
-    {
-      "at_utc": "2026-12-30T16:10:29Z",
-      "at_utc8": "2026-12-31T00:10:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.hanspub.org/journal/paperinformation?paperid=23580"
-    },
-    {
-      "at_utc": "2026-12-30T16:14:05Z",
-      "at_utc8": "2026-12-31T00:14:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%E5%8A%A0%E9%80%9F%E4%B9%90%20%E5%8F%8D%E7%88%AC%20var%20arg1%20%E6%B7%B7%E6%B7%86%20JS%20challenge%20jsl_clearance%20cookie&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T16:24:42Z",
-      "at_utc8": "2026-12-31T00:24:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=attention%20is%20all%20you%20need%20transformer&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T16:24:42Z",
-      "at_utc8": "2026-12-31T00:24:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Super%20Bowl%20LXV%20Wikipedia&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T16:32:56Z",
-      "at_utc8": "2026-12-31T00:32:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=md4c.h%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T16:32:57Z",
-      "at_utc8": "2026-12-31T00:32:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:md4c.h%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T16:32:58Z",
-      "at_utc8": "2026-12-31T00:32:58+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=md4c.h%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB&format=json&utf8=1&srlimit=4"
-    },
-    {
-      "at_utc": "2026-12-30T16:34:21Z",
-      "at_utc8": "2026-12-31T00:34:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=md4c%20md4c.h%20source%20code%20MD_FLAG_ADMONITIONS&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T16:35:42Z",
-      "at_utc8": "2026-12-31T00:35:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=md4r%20flag%20registry%20predicate%20expansion&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T16:35:54Z",
-      "at_utc8": "2026-12-31T00:35:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://sources.debian.org/data/main/m/md4c/0.5.3-1/src/md4c.h"
-    },
-    {
-      "at_utc": "2026-12-30T16:36:08Z",
-      "at_utc8": "2026-12-31T00:36:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://codesearch.debian.net/api/v1/search?q=MD_DIALECT_GITHUB"
-    },
-    {
-      "at_utc": "2026-12-30T16:36:22Z",
-      "at_utc8": "2026-12-31T00:36:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=md4c-sys%20MD_DIALECT_GITHUB%20constant%20value%20docs.rs&rows=4"
-    },
-    {
-      "at_utc": "2026-12-30T16:44:10Z",
-      "at_utc8": "2026-12-31T00:44:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wikipedia%20fundraising%20banner%20localization&rows=3"
-    },
     {
       "at_utc": "2026-12-30T16:49:01Z",
       "at_utc8": "2026-12-31T00:49:01+08:00",
@@ -1758,6 +1646,118 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://r.jina.ai/https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/asi.70020?fields=abstract"
+    },
+    {
+      "at_utc": "2026-12-31T01:48:45Z",
+      "at_utc8": "2026-12-31T09:48:45+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=objective_target_not_found%20%E7%9B%AE%E6%A0%87%E6%A0%87%E8%AF%86%20%E5%AF%BB%E5%9D%80%20%E4%BD%9C%E7%94%A8%E5%"
+    },
+    {
+      "at_utc": "2026-12-31T01:48:48Z",
+      "at_utc8": "2026-12-31T09:48:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=objective_target_not_found%20%E7%9B%AE%E6%A0%87%E6%A0%87%E8%AF%86%20%E5%AF%BB%E5%9D%80%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%AF%AF%E8%AF"
+    },
+    {
+      "at_utc": "2026-12-31T01:51:58Z",
+      "at_utc8": "2026-12-31T09:51:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=objective_checkpoint%20objective_target_not_found%20%E5%AF%BB%E5%9D%80%E6%A0%BC%E5%BC%8F&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T01:55:04Z",
+      "at_utc8": "2026-12-31T09:55:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=OpenAlex%20normalized%20citation%20score%20raw%20count%20ranking%20comparison&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T02:03:25Z",
+      "at_utc8": "2026-12-31T10:03:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22Is%20OpenAlex%20Suitable%20for%20Research%20Quality%20Evaluation%20and%20Which%20Citation%20Indicator%20is%20Best%22%20pdf&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T02:03:26Z",
+      "at_utc8": "2026-12-31T10:03:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works/W4413433525"
+    },
+    {
+      "at_utc": "2026-12-31T02:04:42Z",
+      "at_utc8": "2026-12-31T10:04:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works/W4413433525?select=open_access,best_oa_location,locations"
+    },
+    {
+      "at_utc": "2026-12-31T02:04:53Z",
+      "at_utc8": "2026-12-31T10:04:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://scholar.archive.org/search?q=%22Is+OpenAlex+suitable+for+research+quality+evaluation%22"
+    },
+    {
+      "at_utc": "2026-12-31T02:05:01Z",
+      "at_utc8": "2026-12-31T10:05:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://papers.cool/arxiv/2502.18427"
+    },
+    {
+      "at_utc": "2026-12-31T02:06:17Z",
+      "at_utc8": "2026-12-31T10:06:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://eprints.whiterose.ac.uk/cgi/search?q=OpenAlex+suitable+research+quality+evaluation"
+    },
+    {
+      "at_utc": "2026-12-31T02:06:57Z",
+      "at_utc8": "2026-12-31T10:06:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://eprints.whiterose.ac.uk/cgi/search/archive/simple?title=OpenAlex&creators_name=Thelwall"
+    },
+    {
+      "at_utc": "2026-12-31T02:07:19Z",
+      "at_utc8": "2026-12-31T10:07:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?filter=publication_year:2020&per-page=1&select=id,cited_by_count"
+    },
+    {
+      "at_utc": "2026-12-31T02:07:40Z",
+      "at_utc8": "2026-12-31T10:07:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://ar5iv.labs.arxiv.org/html/2502.18427"
+    },
+    {
+      "at_utc": "2026-12-31T02:08:10Z",
+      "at_utc8": "2026-12-31T10:08:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/asi.70020?fields=abstract,tldr,openAccessPdf"
+    },
+    {
+      "at_utc": "2026-12-31T02:08:33Z",
+      "at_utc8": "2026-12-31T10:08:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openaire.eu/search/publications?doi=10.1002/asi.70020"
+    },
+    {
+      "at_utc": "2026-12-31T02:10:22Z",
+      "at_utc8": "2026-12-31T10:10:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://results2021.ref.ac.uk/"
     }
   ]
 }

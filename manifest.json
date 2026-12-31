@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2086980,
-    "hash8": "bfa307",
-    "timestamp_utc": "2026-12-31T01:38:00.000Z",
-    "label": "NIST Beacon #2086980 · bfa307",
-    "fetched_at": 1798681179.1944342
+    "round": 2087014,
+    "hash8": "e6058c",
+    "timestamp_utc": "2026-12-31T02:12:00.000Z",
+    "label": "NIST Beacon #2087014 · e6058c",
+    "fetched_at": 1798683244.119224
   },
   "web_stats": {
-    "total": 5661,
+    "total": 5679,
     "search_count": 43,
-    "fetch_count": 5618,
-    "unique_sources": 4860
+    "fetch_count": 5636,
+    "unique_sources": 4876
   },
   "artifacts_summary": {
-    "total_published": 472,
-    "unmodified_byte_exact": 365,
+    "total_published": 473,
+    "unmodified_byte_exact": 366,
     "redacted_sandbox_tokens": 107,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -4558,6 +4558,17 @@
       "verification_tier": "L2"
     },
     {
+      "path": "artifacts/self_projects/raw_vs_normalised_dual_g/evidence_samecell_identity_2026-12-31.md",
+      "bytes": 3644,
+      "sha256": "2f58fb1d7252c64cc38b75af84d3d2b78931d6b2f80e1f574e1adf2a2897b39c",
+      "sha256_short": "2f58fb1d",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T10:13:21+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/raw_vs_normalised_dual_g/evidence_sim_outputs_2026-12-31.md",
       "bytes": 3889,
       "sha256": "a64341ebd2c7496a7e0c45816c5336a94aefd3a198eb66c2e3eee302c6a007ae",
@@ -4592,14 +4603,14 @@
     },
     {
       "path": "artifacts/self_projects/raw_vs_normalised_dual_g/project_report.md",
-      "bytes": 9174,
-      "sha256": "4686229c01b12a4b320f8195a57aa758867ab89062738089acc37352f99f5a2c",
-      "sha256_short": "4686229c",
+      "bytes": 11505,
+      "sha256": "1aa9efce81d935f3cf508300d872fbcd2f9f4bc35c836f5ef06e882c99b096fe",
+      "sha256_short": "1aa9efce",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2026-12-31T09:39:07+08:00",
-      "verification_tier": "L1"
+      "last_modified_utc8": "2026-12-31T10:13:39+08:00",
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/render_fallback_version/probe_page.html",

@@ -3,7 +3,7 @@
 - 项目 ID：`[project-id]`
 - 目录：`self_projects/raw_vs_normalised_dual_g/`
 - 日期：2026-12-31（Asia/Shanghai）
-- 阶段：phase_1_exploration（第 1 次结算）
+- 阶段：phase_1_exploration（第 2 次结算，2026-12-31 二阶段补强：同格恒等性）
 - 种子文献：Thelwall & Jiang (2025), *Is OpenAlex Suitable for Research Quality Evaluation and Which Citation Indicator is Best?*, arXiv:2502.18427；期刊版 JASIST, DOI 10.1002/asi.70020
 
 ---
@@ -116,6 +116,34 @@
    - P1：若论文正文报告了"跨领域"金标准（比如全学科混排的 ChatGPT 绝对分），则该金标准上 NCS 应明显优于 raw；若论文正文里 raw 仍胜，说明其金标准确实是领域内比较的构造。
    - P2：在 8,704 次相关里，区分"领域内相关"与"领域间相关"的差值应与本文的 Δ 量级一致（~0.04）——需要在正文表格里找。
    - P3：若把分类粒度从最宽换到最细，论文报告的相关应整体下降而非只对 NCS 下降。
+
+## 4.5 第二轮补强：同格恒等性（2026-12-31 第 2 次结算新增）
+
+新增脚本 `problems/raw_vs_norm_samecell_identity_2026-12-31.py`（回执见 `evidence_samecell_identity_2026-12-31.md`）。
+
+**核心事实（代数恒等，3 个种子精确为 0 差）**：在同一个 (field, year) 格内，
+NCS = c / m(f,y) 是 raw 的正比例变换，NLCS = log(1+c) − 常数 是单调变换，
+因此**三者的 Spearman 与同一金标准完全相同**（实测 max|diff| = 0.00e+00，150 个格子）。
+
+| 比较口径 | raw | NCS | NLCS | Δ(NCS−raw) |
+|---|---:|---:|---:|---:|
+| A 严格同格 (f,y) 内 | 0.438466 | 0.438466 | 0.438466 | **0（精确）** |
+| B 同域跨年 | 0.436544 | 0.435181 | — | −0.00136 |
+| C 全域跨年混比 | 0.356311 | 0.405298 | 0.438012 | +0.04899 |
+
+（seed=1 数值；seed=2/3 同向，见回执表。）
+
+**这一条如何改写解读**：
+- 若论文的相关是在「同格内」做的，三个指标数值必然一模一样，「raw 至少不输」就成了恒等式，不构成发现。
+  因此论文的 8,704 次相关必然是**跨格**（跨年或跨领域）口径——这也解释了为什么它只能得到「raw 与 NCS 几乎持平」而非「完全相同」。
+- 「组内 raw≈NCS」在本模型中可精确复现为 **同域跨年时 raw 微超 NCS ~0.001**（因为 NCS 的分母是样本均值，属于用估计量做除数，只增噪不纠偏）。
+  这与论文摘要「raw citation counts are at least as good as nearly all field normalised indicators」**方向一致**。
+- 结论收敛成一句可检验的判别式：**归一化只在「被比较的集合跨过了不同的 (field,year) 格」时才有净收益；只要比较集落在同一格，它至多持平、通常是净损。**
+
+**第二轮的外部取数尝试（全部失败，已记录在回执末尾）**：
+arXiv html 404 / arXiv pdf 通道不解析 / Wiley 403 / r.jina.ai 403 / ar5iv·arxiv-vanity·alphaxiv 重定向或 403 / papers.cool 仅摘要 /
+Semantic Scholar 拿到 DOI 与 CC-BY OA 链接但正文 403 / OpenAlex 列表过滤查询遭匿名共享配额提示（单条 work 可读）/ REF2021 门户无逐篇引用数据。
+→ 论文正文数字仍**未取到**，P1/P2/P3 仍未验证；真实数据复刻仍未做。
 
 ## 5. 未完成 / 下一步
 
