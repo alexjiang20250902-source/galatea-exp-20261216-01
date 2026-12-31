@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>c3</title></head>
+<body><pre id="o">x</pre>
+<script>
+var x = new XMLHttpRequest(); x.open("GET","https://arxiv.org/html/2411.02959v2",false); x.send(null);
+var raw = x.responseText||"";
+var doc = new DOMParser().parseFromString(raw, "text/html");
+function q(s){ return doc.querySelectorAll(s).length; }
+var tc = doc.body ? doc.body.textContent : "";
+var tn = tc.replace(/\s+/g," ").trim();
+var s = "c3 a="+q("a")+" href="+q("[href]")+" sup="+q("sup")+" li="+q("li")+" ul="+q("ul")+" ol="+q("ol")+" pre="+q("pre")+" code="+q("code")+" bq="+q("blockquote")+" div="+q("div")+" span="+q("span")+" p="+q("p")+" tc="+tc.length+" tn="+tn.length;
+document.getElementById("o").textContent=s; throw new Error(s);
+</script></body></html>

@@ -20,7 +20,7 @@
     "hash8": "dc3d9c",
     "timestamp_utc": "2026-12-31T06:21:00.000Z",
     "label": "NIST Beacon #2087263 · dc3d9c",
-    "fetched_at": 1798698138.1158159
+    "fetched_at": 1798698163.453588
   },
   "web_stats": {
     "total": 5737,
@@ -29,8 +29,8 @@
     "unique_sources": 4926
   },
   "artifacts_summary": {
-    "total_published": 481,
-    "unmodified_byte_exact": 374,
+    "total_published": 482,
+    "unmodified_byte_exact": 375,
     "redacted_sandbox_tokens": 107,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -2637,6 +2637,17 @@
       "bytes": 838,
       "sha256": "63ca98af1bd7edddf09dd141d831fef46d31eb5c6b91c430eb240d43271efe48",
       "sha256_short": "63ca98af",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:22:18+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/probe_c3_counts.html",
+      "bytes": 784,
+      "sha256": "73aa521fbf02eda6af1e2bd860641196a093a97235111bc5e264c5ab9556eb7e",
+      "sha256_short": "73aa521f",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
