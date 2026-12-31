@@ -1,0 +1,61 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>cross-paper corrected metrics</title>
+<style>body{margin:0;padding:2px;font:10px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2_core.js"></script>
+<script>
+// Cross-paper, CORRECTED metrics. One short token per paper:
+//   p<pairs> g<trueFused> s<cellSubstr%> d<mathDup%> e<extLinkRetention%> k<KB>
+// trueFused = prevTail(6)+curHead(6) actually found contiguous in flattened text
+// cellSubstr% = share of cells whose full text survives as contiguous substring
+// mathDup%   = share of <math> whose flattened text is >=1.6x its TeX annotation
+// extLink%   = share of EXTERNAL http(s) hrefs whose URL string survives in text
+function xp(id){
+  try {
+    var x = new XMLHttpRequest();
+    x.open("GET", "https://arxiv.org/html/" + id, false); x.send(null);
+    if (x.status !== 200) return "st" + x.status;
+    var raw = x.responseText || "";
+    if (raw.length < 2000) return "tiny";
+    var doc = new DOMParser().parseFromString(raw, "text/html");
+    function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+    var cl = doc.body.cloneNode(true);
+    var k = cl.querySelectorAll("script,style,nav,header,footer");
+    for (var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+    var flat = norm(cl.textContent);
+
+    var rows = doc.querySelectorAll("tr"), pairs=0, tg=0, cells=0, subok=0;
+    for (var i=0;i<rows.length;i++){
+      var cs = rows[i].children, prev = "";
+      for (var j=0;j<cs.length;j++){
+        var t = norm(cs[j].textContent); if (!t) continue;
+        cells++; if (flat.indexOf(t) >= 0) subok++;
+        if (prev){ pairs++; if (flat.indexOf(prev.slice(-6)+t.slice(0,6)) >= 0) tg++; }
+        prev = t;
+      }
+    }
+    var ms = doc.querySelectorAll("math"), dup = 0;
+    for (var i=0;i<ms.length;i++){
+      var an = ms[i].querySelector("annotation"); if (!an) continue;
+      var tex = norm(an.textContent); if (!tex) continue;
+      if (norm(ms[i].textContent).length >= 1.6 * tex.length) dup++;
+    }
+    var as = doc.querySelectorAll("a[href]"), ext = 0, extIn = 0;
+    for (var i=0;i<as.length;i++){
+      var h = as[i].getAttribute("href") || "";
+      if (/^https?:\/\//.test(h)) { ext++; if (flat.indexOf(h) >= 0) extIn++; }
+    }
+    var pc = function(a,b){ return b ? Math.round(100*a/b) : -1; };
+    return "p" + pairs + " g" + tg + " s" + pc(subok,cells)
+      + " d" + pc(dup,ms.length) + " e" + pc(extIn,ext) + " k" + Math.round(raw.length/1000);
+  } catch(e){ return "E" + (e.name || ""); }
+}
+var IDS = s2ids();
+var LO = 0, HI = 3;
+if (typeof SLICE !== "undefined") { LO = SLICE[0]; HI = SLICE[1]; }
+var out = [];
+for (var i = LO; i < HI && i < IDS.length; i++) out.push(i + "=" + xp(IDS[i]));
+var s = "X " + out.join(" | ");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 112));
+</script></body></html>

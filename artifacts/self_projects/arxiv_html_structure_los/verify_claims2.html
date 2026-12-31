@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>re-verify claims</title>
+<style>body{margin:0;padding:2px;font:11px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script>
+// Re-verify the other two headline claims (link URL loss, TeX annotation retention)
+// and check whether table cells are separated in the SOURCE (explains the 0/316 glue).
+var ID = "2411.02959v2";
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/" + ID, false);
+x.send(null);
+if (x.status !== 200) throw new Error("st=" + x.status);
+var raw = x.responseText || "";
+var doc = new DOMParser().parseFromString(raw, "text/html");
+var clone = doc.body.cloneNode(true);
+var kill = clone.querySelectorAll("script,style,nav,header,footer");
+for (var i=0;i<kill.length;i++) kill[i].parentNode.removeChild(kill[i]);
+var flat = norm(clone.textContent);
+
+var noWs = (raw.match(/<\/t[dh]><t[dh]/g) || []).length;
+var withWs = (raw.match(/<\/t[dh]>\s+<t[dh]/g) || []).length;
+
+var as = doc.querySelectorAll("a[href]"), inF=0, ext=0, extIn=0, anc=0;
+for (var i=0;i<as.length;i++){
+  var h = as[i].getAttribute("href") || "";
+  if (flat.indexOf(h) >= 0) inF++;
+  if (h.indexOf("#") === 0) anc++;
+  if (/^https?:/.test(h)) { ext++; if (flat.indexOf(h) >= 0) extIn++; }
+}
+var ms = doc.querySelectorAll("math"), ann=0, annIn=0;
+for (var i=0;i<ms.length;i++){
+  var an = ms[i].querySelector("annotation"); if (!an) continue;
+  ann++; var t = norm(an.textContent);
+  if (t && flat.indexOf(t) >= 0) annIn++;
+}
+var s = "R1 tdNoWs=" + noWs + " tdWs=" + withWs
+  + " | a=" + as.length + " in=" + inF + " anc=" + anc + " ext=" + ext + " extIn=" + extIn
+  + " | ann=" + ann + " annIn=" + annIn;
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 110));
+</script></body></html>

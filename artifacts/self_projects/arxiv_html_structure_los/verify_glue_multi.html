@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>corrected glue multi-paper</title>
+<style>body{margin:0;padding:2px;font:11px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2_core.js"></script>
+<script>
+// Corrected cell-boundary metric, 4 papers from seed's reference list.
+// trueGlue  = prevTail+curHead actually fused in flat text (no whitespace)
+// subok     = cell text still present as contiguous substring
+// distinct  = number of distinct boundary separators used in raw HTML between cells
+function tok(id){
+  try {
+    var x = new XMLHttpRequest();
+    x.open("GET", "https://arxiv.org/html/" + id, false); x.send(null);
+    if (x.status !== 200) return "st" + x.status;
+    var raw = x.responseText || "";
+    if (raw.length < 2000) return "tiny";
+    var doc = new DOMParser().parseFromString(raw, "text/html");
+    var norm = function(s){ return (s||"").replace(/\s+/g," ").trim(); };
+    var cl = doc.body.cloneNode(true);
+    var k = cl.querySelectorAll("script,style,nav,header,footer");
+    for (var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+    var flat = norm(cl.textContent);
+    var rows = doc.querySelectorAll("tr"), pairs=0, tg=0, subok=0, cells=0;
+    for (var i=0;i<rows.length;i++){
+      var cs = rows[i].children, prev="";
+      for (var j=0;j<cs.length;j++){
+        var t = norm(cs[j].textContent); if(!t) continue;
+        cells++;
+        if (flat.indexOf(t) >= 0) subok++;
+        if (prev){
+          pairs++;
+          if (flat.indexOf(prev.slice(-6) + t.slice(0,6)) >= 0) tg++;
+        }
+        prev = t;
+      }
+    }
+    var noWs = (raw.match(/<\/t[dh]><t[dh]/g)||[]).length;
+    var pc = function(a,b){ return b? Math.round(100*a/b) : -1; };
+    return "p" + pairs + "g" + tg + "s" + pc(subok,cells) + "nw" + noWs;
+  } catch(e){ return "E" + (e.name||""); }
+}
+var ids = s2ids();
+var out = [];
+for (var i=0;i<4 && i<ids.length;i++) out.push(ids[i].slice(0,7) + " " + tok(ids[i]));
+var s = "CG " + out.join(" | ");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 110));
+</script></body></html>

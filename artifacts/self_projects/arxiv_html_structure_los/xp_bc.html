@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>xp B C recheck</title>
+<style>body{margin:0;padding:2px;font:10px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./xp_core.js"></script>
+<script>
+// re-measure the two original samples B and C with the corrected metric
+var IDS = ["2507.02357v1", "2412.16365v1"];
+var out = [];
+for (var i=0;i<IDS.length;i++) out.push(i + "=" + xp(IDS[i]));
+var s = "XBC " + out.join(" | ");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 112));
+</script></body></html>

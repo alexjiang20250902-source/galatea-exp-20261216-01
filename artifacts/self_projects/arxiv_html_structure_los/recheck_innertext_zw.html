@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>recheck innerText + zw</title>
+<style>body{margin:0;padding:2px;font:10px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}
+#host{position:absolute;left:-9999px;top:0;width:800px}</style></head>
+<body><pre id="o">x</pre><div id="host"></div>
+<script>
+var ID = "2411.02959v2";
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/" + ID, false);
+x.send(null);
+if (x.status !== 200) throw new Error("st=" + x.status);
+var raw = x.responseText || "";
+var doc = new DOMParser().parseFromString(raw, "text/html");
+var cl = doc.body.cloneNode(true);
+var k = cl.querySelectorAll("script,style,nav,header,footer");
+for (var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+var tc = norm(cl.textContent);
+var host = document.getElementById("host"); host.appendChild(cl);
+var it = norm(host.innerText || "");
+
+var ms = doc.querySelectorAll("math"), ann = 0, annTc = 0, annIt = 0;
+for (var i=0;i<ms.length;i++){
+  var an = ms[i].querySelector("annotation"); if (!an) continue;
+  var t = norm(an.textContent); if (t.length < 4) continue;
+  ann++;
+  if (tc.indexOf(t) >= 0) annTc++;
+  if (it.indexOf(t) >= 0) annIt++;
+}
+// zero-width / invisible operators inside the flattening
+var zw = 0, inv = 0;
+for (var i=0;i<tc.length;i++){ var c = tc.charCodeAt(i);
+  if (c===0x200B||c===0x200C||c===0x200D) zw++;
+  if (c===0x2061||c===0x2062||c===0x2063||c===0x2064) inv++; }
+var s = "RC tc=" + tc.length + " it=" + it.length
+  + " | ann>=4ch=" + ann + " inTC=" + annTc + " inIT=" + annIt
+  + " | zw=" + zw + " inv=" + inv + " | tabInIT=" + ((host.innerText||"").split("\t").length-1);
+document.getElementById("o").textContent = s.slice(0, 200);
+throw new Error(s.slice(0, 112));
+</script></body></html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>math duplication probe</title>
+<style>body{margin:0;padding:2px;font:10px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script>
+// After textContent flattening, is a formula duplicated (glyph stream + TeX annotation)?
+var ID = "2411.02959v2";
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/" + ID, false);
+x.send(null);
+if (x.status !== 200) throw new Error("st=" + x.status);
+var doc = new DOMParser().parseFromString(x.responseText || "", "text/html");
+var cl = doc.body.cloneNode(true);
+var k = cl.querySelectorAll("script,style,nav,header,footer");
+for (var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+var flat = norm(cl.textContent);
+
+var ms = doc.querySelectorAll("math"), dup=0, annLen=0, glyphLen=0;
+var sample = "";
+for (var i=0;i<ms.length;i++){
+  var an = ms[i].querySelector("annotation");
+  if (!an) continue;
+  var tex = norm(an.textContent); annLen += tex.length;
+  var g = ms[i].cloneNode(true);
+  var a2 = g.querySelectorAll("annotation"); for (var j=0;j<a2.length;j++) a2[j].parentNode.removeChild(a2[j]);
+  glyphLen += norm(g.textContent).length;
+  // is TeX text also preceded by its own glyph stream right inside the flat text?
+  if (i === 0 || i === 30 || i === 60) sample += "||" + norm(ms[i].textContent).slice(0, 90);
+}
+// how many math nodes have the annotation text adjacent (within 2 chars) to the glyph text in flat
+var adj = 0;
+for (var i=0;i<ms.length;i++){
+  var an = ms[i].querySelector("annotation"); if (!an) continue;
+  var tex = norm(an.textContent); if (!tex) continue;
+  var p = flat.indexOf(tex);
+  if (p < 0) continue;
+  var before = flat.slice(Math.max(0,p-40), p);
+  var gtxt = norm(ms[i].textContent);
+  // check whether the glyph characters appear immediately before the TeX
+  var gOnly = gtxt.replace(tex, "");
+  if (gOnly.length > 5 && before.slice(-Math.min(20, gOnly.length)).indexOf(gOnly.replace(/\s/g,"").slice(-6)) >= 0) adj++;
+}
+var s = "MD math=" + ms.length + " annLen=" + annLen + " glyphLen=" + glyphLen + " adj=" + adj + " " + sample.slice(0, 300);
+document.getElementById("o").textContent = s.slice(0, 300);
+throw new Error(s.slice(0, 110));
+</script></body></html>

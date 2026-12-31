@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>fused boundary samples</title>
+<style>body{margin:0;padding:2px;font:10px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script>
+// The only 11 (of 1442) boundaries in 2407.21783 that stay fused after flattening:
+// show what they look like, to check whether "glue" exists at all.
+var ID = "2407.21783";
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/" + ID, false); x.send(null);
+if (x.status !== 200) throw new Error("st=" + x.status);
+var doc = new DOMParser().parseFromString(x.responseText || "", "text/html");
+var cl = doc.body.cloneNode(true);
+var k = cl.querySelectorAll("script,style,nav,header,footer");
+for (var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+var flat = norm(cl.textContent);
+var rows = doc.querySelectorAll("tr"), hits = [];
+for (var i=0;i<rows.length;i++){
+  var cs = rows[i].children, prev = "";
+  for (var j=0;j<cs.length;j++){
+    var t = norm(cs[j].textContent); if (!t) continue;
+    if (prev && flat.indexOf(prev.slice(-6)+t.slice(0,6)) >= 0)
+      hits.push((prev.slice(-10) + "»" + t.slice(0,10)).replace(/\s/g,"_"));
+    prev = t;
+  }
+}
+var s = "FB n=" + hits.length + " :: " + hits.slice(0,6).join(" | ");
+document.getElementById("o").textContent = s.slice(0, 300);
+throw new Error(s.slice(0, 112));
+</script></body></html>
