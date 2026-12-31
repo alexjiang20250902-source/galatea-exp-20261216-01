@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>d-texdup count</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function flat2(doc){
+  var cl = doc.body.cloneNode(true);
+  var k = cl.querySelectorAll("script,style,nav,header,footer,annotation");
+  for (var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+  return gnorm(cl.textContent);
+}
+var ids = ["2612.48898","2612.46857","2612.48821","2612.48799","2612.47164","2612.47616","2612.46912","2612.48731","2612.46283","2612.48994",
+           "2612.48085","2612.48151","2612.47800","2612.45939","2612.47620","2612.47186","2612.46430","2612.43824","2612.31360","2612.45391"];
+var texN=0, tex2=0, ex="";
+for (var k=0;k<ids.length;k++){
+  var doc = gfetch(ids[k]); if (!doc) continue;
+  var f2 = flat2(doc);
+  var ms = doc.querySelectorAll("math");
+  for (var i=0;i<ms.length;i++){
+    var an = ms[i].querySelector("annotation"); if (!an) continue;
+    var A = gnorm(an.textContent);
+    if (A.length < 12) continue;
+    texN++;
+    var cA = f2.split(A).length - 1;
+    if (cA >= 1){ tex2++; if (ex.length < 200) ex += ids[k].slice(-5)+" x"+cA+" " + A.slice(0,20) + " | "; }
+  }
+}
+var s = "TEXVISIBLE=" + tex2 + "/" + texN + " :: " + ex.slice(0,200);
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>
