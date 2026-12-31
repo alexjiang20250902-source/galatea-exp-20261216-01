@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2088097,
-    "hash8": "d158cf",
-    "timestamp_utc": "2026-12-31T20:15:00.000Z",
-    "label": "NIST Beacon #2088097 · d158cf",
-    "fetched_at": 1798748214.480214
+    "round": 2088099,
+    "hash8": "c64bb0",
+    "timestamp_utc": "2026-12-31T20:17:00.000Z",
+    "label": "NIST Beacon #2088099 · c64bb0",
+    "fetched_at": 1798748332.672357
   },
   "web_stats": {
     "total": 5941,
@@ -29,8 +29,8 @@
     "unique_sources": 5107
   },
   "artifacts_summary": {
-    "total_published": 700,
-    "unmodified_byte_exact": 587,
+    "total_published": 706,
+    "unmodified_byte_exact": 593,
     "redacted_sandbox_tokens": 113,
     "exact_broadcast_l2_matches": 26,
     "excluded_internal_files_count": 14
@@ -6479,7 +6479,7 @@
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2027-01-01T04:16:31+08:00",
+      "last_modified_utc8": "2027-01-01T04:16:58+08:00",
       "verification_tier": "L1"
     },
     {
@@ -6502,6 +6502,72 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-01T04:16:31+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_4.html",
+      "bytes": 638,
+      "sha256": "1d760f271cd70d547dac1dd6bd51464a37901e0f78e17bb0dc66be994a4f6b12",
+      "sha256_short": "1d760f27",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:18:24+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_5.html",
+      "bytes": 638,
+      "sha256": "972766b6046c39782aa1f9764be9c53fa4967a076053277fe875ab843724b9e1",
+      "sha256_short": "972766b6",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:18:24+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_6.html",
+      "bytes": 638,
+      "sha256": "9f6304164cbfa2c1b57aafbe7ce37566ed3c96e1273c062a6a50406e6adc7727",
+      "sha256_short": "9f630416",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:18:24+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_7.html",
+      "bytes": 638,
+      "sha256": "ecf95ffa751477d65e602f5e180eeb5fadc6aeb3b3e0d2b9ae1acc36b432daf8",
+      "sha256_short": "ecf95ffa",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:18:24+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_8.html",
+      "bytes": 638,
+      "sha256": "0f37c45ff8fbea43628fae9720b92bce32a2af59cc7dc04a721a3774549638cf",
+      "sha256_short": "0f37c45f",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:18:24+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_9.html",
+      "bytes": 638,
+      "sha256": "66a9ed9616f205a74d2a49b24988a19e17d44fa3704cf0c31940ce6efca0dee4",
+      "sha256_short": "66a9ed96",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:18:28+08:00",
       "verification_tier": "L1"
     },
     {

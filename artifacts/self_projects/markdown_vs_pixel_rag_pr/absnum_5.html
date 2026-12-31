@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><pre id="o">x</pre><script>
+var A=440,N=88;
+var x=new XMLHttpRequest();x.open("GET","https://arxiv.org/html/2606.28344v1",false);x.send(null);
+var doc=new DOMParser().parseFromString(x.responseText||"","text/html");
+var n=function(s){return (s||"").replace(/\s+/g," ").trim();};
+var ab=doc.querySelector("div.ltx_abstract")||doc.querySelector("abstract");
+var s=n(ab.textContent).split(/(?<=[.)])\s+/);
+var k=[];for(var i=0;i<s.length;i++)if(/[0-9%]/.test(s[i]))k.push(s[i]);
+var t=k.join(" // ");
+document.getElementById("o").textContent=t;
+throw new Error("L"+t.length+"|"+t.slice(A,A+N));
+</script>

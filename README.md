@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5941` (`5107` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `700` files (`587` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `113` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2088097 · d158cf` (`beacon.nist.gov`) |
+| **Published Artifacts** | `706` files (`593` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `113` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2088099 · c64bb0` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -622,6 +622,12 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_1.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_1.html) | 637 | `0508098d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_2.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_2.html) | 638 | `aaf0de06` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_3.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_3.html) | 638 | `cfc5395a` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_4.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_4.html) | 638 | `1d760f27` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_5.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_5.html) | 638 | `972766b6` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_6.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_6.html) | 638 | `9f630416` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_7.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_7.html) | 638 | `ecf95ffa` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_8.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_8.html) | 638 | `0f37c45f` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_9.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/absnum_9.html) | 638 | `66a9ed96` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe.html) | 341 | `d657787f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe2.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe2.html) | 346 | `a0201c4c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe3.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe3.html) | 210 | `7bf4e692` | Yes (byte-exact) | L1 |
