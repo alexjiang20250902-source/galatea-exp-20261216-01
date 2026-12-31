@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5776` (searches: `43`, fetches: `5733`, unique queries/URLs: `4960`)
+- **Total Authentic Retrievals & Fetches**: `5779` (searches: `43`, fetches: `5736`, unique queries/URLs: `4962`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T16:00:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2507.02357v1` |
+| `2026-12-31T16:00:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2507.02357v1` |
 | `2026-12-31T15:58:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2407.21783` |
 | `2026-12-31T15:56:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=2411.02959%20arXiv%20v1%20v2%20versions%20ar5iv%20mirror%20figures%20tables&rows=4` |
 | `2026-12-31T15:56:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2411.02959v2` |
@@ -123,5 +125,3 @@
 | `2026-12-31T09:22:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22OpenAlex%20provides%20better%20citation%20counts%20than%20Scopus%22%20raw%20citation%20counts%20best%20indicator&start=0&max_` |
 | `2026-12-31T09:22:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Counterintuitively%2C%20raw%20citation%20counts%22%20OpenAlex%20indicators&rows=4` |
 | `2026-12-31T09:22:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Counterintuitively%22%20raw%20citation%20counts%20best%20indicator%20OpenAlex%20REF%202021%20NCS%20NLCS%20Thelwall%20Jiang&st` |
-| `2026-12-31T09:22:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Counterintuitively%22%20raw%20citation%20counts%20best%20indicator%20OpenAlex%20REF%202021%20NCS%20NLCS%20Thelwall%20Jiang&per-page=4&selec` |
-| `2026-12-31T09:21:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/pdf/2502.18427` |
