@@ -7,7 +7,7 @@ var ID = "2411.02959v2";
 </script>
 <script src="./harness_core.js"></script>
 <script>
-var s = runPaper(ID);
+var s = fmtPaper("A", runPaper(ID));
 document.getElementById("o").textContent = s;
 throw new Error(s.slice(0, 1400));
 </script></body></html>

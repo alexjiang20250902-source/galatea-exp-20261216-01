@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>lineA</title></head>
+<body><pre id="o">x</pre>
+<script src="./harness_core.js"></script>
+<script src="./harness_line.js"></script>
+<script>
+var s = lineOf(runPaper("2411.02959v2"));
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>
