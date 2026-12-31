@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5978` (searches: `43`, fetches: `5935`, unique queries/URLs: `5142`)
+- **Total Authentic Retrievals & Fetches**: `5986` (searches: `43`, fetches: `5943`, unique queries/URLs: `5150`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T07:49:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=UICrit%20human%20annotations%20mobile%20UI%20design%20quality%20dataset&sort=stars&order=desc&per_page=6` |
+| `2027-01-01T07:49:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:dataset%20human%20ratings%20webpage%20aesthetics%20screenshots%20benchmark%20github&start=0&max_results=3` |
+| `2027-01-01T07:49:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=graphic%20design%20layout%20aesthetics%20evaluation%20dataset%20benchmark%202023&rows=4` |
+| `2027-01-01T07:49:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=layout%20aesthetic%20dataset%20human%20preference%20ratings%20webpage%20layout%20quality%20dataset&per-page=4&select=id,display_name,publicati` |
+| `2027-01-01T07:22:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=robots.txt%20%E6%9D%A1%E6%AC%BE%20%E5%BC%95%E7%94%A8%E5%B1%82%E7%BA%A7%20%E8%A7%84%E8%8C%83%E6%95%88%E5%8A%9B&per-page=3&select=id,display_nam` |
+| `2027-01-01T07:18:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E5%AD%A6%E6%9C%AF%E8%AE%BA%E6%96%87%E8%A1%A8%E6%A0%BC%E6%8E%92%E7%89%88%20%E5%88%97%E5%AE%BD%20%E8%A1%8C%E8%B7%9D%20%E8%84%9A%E6%B3%A8%E8%A7%` |
+| `2027-01-01T07:18:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%AD%A6%E6%9C%AF%E8%AE%BA%E6%96%87%E8%A1%A8%E6%A0%BC%E6%8E%92%E7%89%88%20%E5%88%97%E5%AE%BD%20%E8%A1%8C%E8%B7` |
+| `2027-01-01T07:13:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=responsive%20layout%20grid%20content%20bounding%20box%20auto-fit%20canvas%20whitespace%20imbalance&per-page=3&select=id,display_name,publicati` |
 | `2027-01-01T07:03:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=entropy%20method%20weight%20layout%20aesthetics%20evaluation%20multiple%20regression%20automated&per-page=4&select=id,display_name,publication` |
 | `2027-01-01T07:02:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=chart%20layout%20balance%20whitespace%20detection%20automated%20aesthetics&per-page=3&select=id,display_name,publication_year,doi,abstract_inv` |
 | `2027-01-01T06:57:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GitHub%20issue%20text%20metadata%20ABS%20HEADINGS%20format&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,prim` |
@@ -117,11 +125,3 @@
 | `2026-12-31T20:46:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&pageid=10648049&prop=sections&format=json` |
 | `2026-12-31T20:45:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22not+fundraising+in+your+country%22&srlimit=5&srprop=sectiontitle%7Csnippet&format=json` |
 | `2026-12-31T20:44:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/index.php?title=Wikimedia_Forum/Archives/2018-07&action=raw` |
-| `2026-12-31T20:43:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22not+fundraising+in+your+country%22&srlimit=20&format=json` |
-| `2026-12-31T20:41:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://donate.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22not+fundraising+in+your+country%22&srlimit=20&format=json` |
-| `2026-12-31T20:40:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22We%20are%20not%20fundraising%20in%20your%20country%20at%20this%20time%22%20Wikimedia%20donate&rows=4` |
-| `2026-12-31T20:40:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://foundation.wikimedia.org/w/api.php?action=query&list=search&srsearch=fundraising%20countries%20list&srlimit=15&format=json` |
-| `2026-12-31T20:25:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HTTP%20404%20anti-scraping%20soft%20404%20detection&rows=3` |
-| `2026-12-31T20:15:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Immediate%20Access%20to%20Research%22%20HHMI%20policy%20%22Effective%20Date%22%20preprint%20%22January%201%2C%202026%22&rows=4` |
-| `2026-12-31T20:14:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://hhmicdn.blob.core.windows.net/policies/Immediate-Access-to-Research.pdf` |
-| `2026-12-31T20:14:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HHMI%20%22Immediate%20Access%20to%20Research%22%20policy%20%22effective%22%20%22submitted%20for%20publication%22%20January%201%202026&rows=4` |
