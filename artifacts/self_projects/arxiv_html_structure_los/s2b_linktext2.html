@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>linktext probe3 2612.46430</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-all;overflow-x:hidden}pre{width:100%;white-space:pre-wrap;overflow-wrap:anywhere}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function ltx2(id){
+  try {
+    var doc = gfetch(id); if (!doc) return id + " fetchfail";
+    var as = doc.querySelectorAll("a[href]"), ext=0, empty=0, bib=0, nonbib=0, nonbibEx=[], bibEx=[], internalBibRef=0;
+    for (var i=0;i<as.length;i++){
+      var h = as[i].getAttribute("href") || "";
+      var t = gnorm(as[i].textContent || "");
+      if (/^https?:\/\//.test(h)) {
+        ext++;
+        if (!t) empty++;
+        var nd = as[i], isbib = false;
+        while (nd && nd.tagName) { var c = (nd.getAttribute && (nd.getAttribute("class")||"")) || ""; if (/ltx_bib/.test(c)) { isbib = true; break; } nd = nd.parentNode; }
+        if (isbib) { bib++; if (bibEx.length<5) bibEx.push("cls{" + (as[i].className||"") + "} h{" + h.slice(0,60) + "} html{" + (as[i].innerHTML||"").slice(0,70) + "}"); }
+        else { nonbib++; if (nonbibEx.length<8) nonbibEx.push("t{" + t.slice(0,40) + "} cls{" + (as[i].className||"") + "} h{" + h.slice(0,60) + "}"); }
+      } else if (/^#/.test(h)) {
+        if (/^\[?[0-9]+(\.[0-9]+)?\]?$/.test(gnorm(as[i].textContent||""))) internalBibRef++;
+      }
+    }
+    var bis = doc.querySelectorAll("li.ltx_bibitem"), bex=[];
+    for (var j=0;j<bis.length && j<2;j++) bex.push(gnorm(bis[j].textContent).slice(0,120));
+    var out = id + " ext=" + ext + " emptyText=" + empty + " inBib=" + bib + " nonBib=" + nonbib + " numericInternalRefs=" + internalBibRef
+      + " || NONBIB: " + nonbibEx.join(" ;; ")
+      + " || BIB: " + bibEx.join(" ;; ")
+      + " || BIBITEM0: " + bex.join(" || ");
+    return out.replace(/(.{80})/g, "$1\n");
+  } catch(e){ return "E" + (e.name||"") + ":" + (e.message||""); }
+}
+document.getElementById("o").textContent = ltx2("2612.46430");
+throw new Error(ltx2("2612.46430"));
+</script></body></html>

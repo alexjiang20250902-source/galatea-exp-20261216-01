@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>linktext probe5 2612.46430</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-all;overflow-x:hidden}pre{width:100%;white-space:pre-wrap;overflow-wrap:anywhere}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function ltx5(id){
+  var doc = gfetch(id); if (!doc) return id + " fetchfail";
+  var as = doc.querySelectorAll("a[href]"), ext=0, bib=0, nonbib=0, hosts={}, cls={}, ex=[];
+  for (var i=0;i<as.length;i++){
+    var h = as[i].getAttribute("href") || "";
+    if (!/^https?:\/\//.test(h)) continue;
+    ext++;
+    var nd = as[i], isbib = false;
+    while (nd && nd.tagName) { var c = (nd.getAttribute && (nd.getAttribute("class")||"")) || ""; if (/ltx_bib/.test(c)) { isbib = true; break; } nd = nd.parentNode; }
+    if (isbib) { bib++; continue; }
+    nonbib++;
+    var host = h.replace(/^https?:\/\//,"").split("/")[0];
+    hosts[host] = (hosts[host]||0) + 1;
+    var k = (as[i].className||"(none)").split(" ")[0];
+    cls[k] = (cls[k]||0) + 1;
+    if (ex.length<4) ex.push(k + "|" + gnorm(as[i].textContent||"").slice(0,18) + "|" + host);
+  }
+  function fmt(o){ var a=[]; for (var x in o) a.push(x+"="+o[x]); return a.join(","); }
+  return "ext" + ext + " bib" + bib + " nb" + nonbib + " H:" + fmt(hosts) + " C:" + fmt(cls) + " E:" + ex.join(" ; ");
+}
+var r = ltx5("2612.46430");
+document.getElementById("o").textContent = r;
+throw new Error(r);
+</script></body></html>

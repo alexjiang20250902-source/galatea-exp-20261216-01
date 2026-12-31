@@ -1,0 +1,38 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>linktext probe 2612.46430</title>
+<style>body{margin:0;padding:2px;font:9px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function ltx(id){
+  try {
+    var doc = gfetch(id); if (!doc) return id + " fetchfail";
+    var flat = gflat(doc);
+    var as = doc.querySelectorAll("a[href]"), ext=0, num=0, urltext=0, aria=0, title=0, inbib=0, samples=[];
+    for (var i=0;i<as.length;i++){
+      var h = as[i].getAttribute("href") || "";
+      if (!/^https?:\/\//.test(h)) continue;
+      ext++;
+      var t = gnorm(as[i].textContent || "");
+      var al = as[i].getAttribute("aria-label") || "";
+      var ti = as[i].getAttribute("title") || "";
+      if (al) aria++;
+      if (ti) title++;
+      var bare = h.replace(/^https?:\/\//,"").replace(/\/$/,"");
+      if (flat.indexOf(bare) >= 0) urltext++;
+      var numeric = /^\[?[0-9]+(\.[0-9]+)?\]?$/.test(t) || /^\[?[0-9]+(\.[0-9]+)?\]?$/.test(al);
+      if (numeric) num++;
+      // ancestor bib?
+      var nd = as[i], bib = false;
+      while (nd && nd.tagName) { var c = (nd.getAttribute && (nd.getAttribute("class")||"")) || ""; if (/ltx_bib/.test(c)) { bib = true; break; } nd = nd.parentNode; }
+      if (bib) inbib++;
+      if (samples.length < 10) samples.push("t{" + t.slice(0,40) + "} al{" + al.slice(0,40) + "} ti{" + ti.slice(0,30) + "} h{" + bare.slice(0,50) + "} bib=" + (bib?1:0));
+    }
+    return id + " ext=" + ext + " urltext=" + urltext + " numtext=" + num + " aria=" + aria + " title=" + title + " inbib=" + inbib
+      + " || " + samples.join(" ;; ");
+  } catch(e){ return "E" + (e.name||"") + ":" + (e.message||""); }
+}
+var s = ltx("2612.46430");
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>

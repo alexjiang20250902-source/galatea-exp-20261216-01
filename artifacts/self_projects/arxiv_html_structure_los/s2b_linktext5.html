@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>linktext probe6 2612.46430</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-all;overflow-x:hidden}pre{width:100%;white-space:pre-wrap;overflow-wrap:anywhere}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function ltx6(id){
+  var doc = gfetch(id); if (!doc) return id + " fetchfail";
+  var as = doc.querySelectorAll("a[href]");
+  var c = {bib:0, bibEmpty:0, nbEmpty:0, nbNumeric:0, nbUrlLike:0, nbWord:0, nbSrOnly:0};
+  var nbHosts = {}, nbWords = [];
+  for (var i=0;i<as.length;i++){
+    var h = as[i].getAttribute("href") || "";
+    if (!/^https?:\/\//.test(h)) continue;
+    var t = gnorm(as[i].textContent||"");
+    var cls = as[i].className || "";
+    var nd = as[i], isbib = false;
+    while (nd && nd.tagName) { var cc = (nd.getAttribute && (nd.getAttribute("class")||"")) || ""; if (/ltx_bib/.test(cc)) { isbib = true; break; } nd = nd.parentNode; }
+    if (isbib) { c.bib++; if (!t) c.bibEmpty++; continue; }
+    if (!t) c.nbEmpty++;
+    else if (/^\[?[0-9]+(\.[0-9]+)?\]?$/.test(t)) c.nbNumeric++;
+    else if (/[a-z0-9]\.[a-z]{2,}\//.test(t) || /^https?:/.test(t)) c.nbUrlLike++;
+    else c.nbWord++;
+    if (/is-sr-only/.test(cls)) c.nbSrOnly++;
+    var host = h.replace(/^https?:\/\//,"").split("/")[0].replace(/^www\./,"");
+    nbHosts[host] = (nbHosts[host]||0)+1;
+    if (t && nbWords.length<6) nbWords.push(t.slice(0,16));
+  }
+  var hs=[]; for (var k in nbHosts) hs.push(k.slice(0,22)+"="+nbHosts[k]);
+  return "bib" + c.bib + " bibE" + c.bibEmpty + " nbE" + c.nbEmpty + " nbNum" + c.nbNumeric + " nbURL" + c.nbUrlLike + " nbWord" + c.nbWord + " srOnly" + c.nbSrOnly + " H[" + hs.join(";") + "] W[" + nbWords.join("|") + "]";
+}
+var r = ltx6("2612.46430");
+document.getElementById("o").textContent = r;
+throw new Error(r);
+</script></body></html>
