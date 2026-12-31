@@ -1,0 +1,17 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>gc4</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script src="./s2b_gclass.js"></script>
+<script>
+function brief(id){
+  var t = gclass(id);
+  var m = t.match(/ g=(\d+) D=(\d+) W=(\d+)/);
+  return m ? (id.slice(-5) + ":" + m[1] + "/" + m[2] + "/" + m[3]) : (id.slice(-5) + ":??");
+}
+var ids = ["2612.46283","2612.43824","2612.46912","2612.48799","2612.46857","2612.48731","2612.48821"];
+var s = ids.map(brief).join("  ");
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>

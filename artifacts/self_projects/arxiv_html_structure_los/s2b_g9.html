@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>g9</title>
+<style>body{margin:0;padding:2px;font:9px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+var out = [];
+out.push(gsamp("2612.48994", 3));
+out.push(gsamp("2612.47620", 3));
+out.push(gsamp("2612.31360", 3));
+var s = out.join("\n");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 900));
+</script></body></html>

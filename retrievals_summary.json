@@ -2,90 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5794,
+    "total": 5806,
     "search_count": 43,
-    "fetch_count": 5751,
-    "unique_sources": 4973
+    "fetch_count": 5763,
+    "unique_sources": 4984
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T18:52:41Z",
-      "at_utc8": "2026-12-31T02:52:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.bing.com/search?q=%2200BiocCheck.json%22&setlang=en-US&mkt=en-US&cc=US"
-    },
-    {
-      "at_utc": "2026-12-30T18:53:08Z",
-      "at_utc8": "2026-12-31T02:53:08+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cdn.statically.io/gh/Bioconductor/BiocCheck/devel/NAMESPACE"
-    },
-    {
-      "at_utc": "2026-12-30T18:53:27Z",
-      "at_utc8": "2026-12-31T02:53:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=3"
-    },
-    {
-      "at_utc": "2026-12-30T18:54:11Z",
-      "at_utc8": "2026-12-31T02:54:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://search.brave.com/search?q=%2200BiocCheck.json%22"
-    },
-    {
-      "at_utc": "2026-12-30T18:54:45Z",
-      "at_utc8": "2026-12-31T02:54:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/files?per_page=1&page=4"
-    },
-    {
-      "at_utc": "2026-12-30T18:55:29Z",
-      "at_utc8": "2026-12-31T02:55:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://search.brave.com/search?q=%2200BiocCheck.json%22+sessionInfo+OR+R.version+OR+timestamp"
-    },
-    {
-      "at_utc": "2026-12-30T18:55:40Z",
-      "at_utc8": "2026-12-31T02:55:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.qwant.com/?q=%2200BiocCheck.json%22&t=web"
-    },
-    {
-      "at_utc": "2026-12-30T18:59:45Z",
-      "at_utc8": "2026-12-31T02:59:45+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&format=json&formatversion=2"
-    },
-    {
-      "at_utc": "2026-12-30T19:13:04Z",
-      "at_utc8": "2026-12-31T03:13:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:DataDome%20Akamai%20bot%20challenge%20HTML%20fixture%20sample%20github%20captcha%20page&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-30T19:38:15Z",
-      "at_utc8": "2026-12-31T03:38:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=wikitext&section=1&format=json"
-    },
-    {
-      "at_utc": "2026-12-30T19:44:44Z",
-      "at_utc8": "2026-12-31T03:44:44+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&prop=extlinks&ellimit=100&titles=Chapter%20agreements&format=json&formatversion=2"
-    },
     {
       "at_utc": "2026-12-30T19:45:59Z",
       "at_utc8": "2026-12-31T03:45:59+08:00",
@@ -1758,6 +1681,83 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://arxiv.org/html/2301.00001v1"
+    },
+    {
+      "at_utc": "2026-12-31T08:24:57Z",
+      "at_utc8": "2026-12-31T16:24:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=ar5iv%20LaTeXML%20structural%20fidelity%20evaluation%20sections%20equations%20arxiv%20HTML%20conversion%20loss&rows=4"
+    },
+    {
+      "at_utc": "2026-12-31T08:25:02Z",
+      "at_utc8": "2026-12-31T16:25:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Springer%20Nature%20institutional%20ebook%20subscription%20licensing&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2026-12-31T08:29:03Z",
+      "at_utc8": "2026-12-31T16:29:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/arXiv/arxiv-docs"
+    },
+    {
+      "at_utc": "2026-12-31T08:29:04Z",
+      "at_utc8": "2026-12-31T16:29:04+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?per_page=2"
+    },
+    {
+      "at_utc": "2026-12-31T08:29:34Z",
+      "at_utc8": "2026-12-31T16:29:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/arXiv/arxiv-docs/tree/develop/source/about"
+    },
+    {
+      "at_utc": "2026-12-31T08:29:40Z",
+      "at_utc8": "2026-12-31T16:29:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://github.com/arXiv/arxiv-docs"
+    },
+    {
+      "at_utc": "2026-12-31T08:30:08Z",
+      "at_utc8": "2026-12-31T16:30:08+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://github.com/arXiv/arxiv-docs/commits/develop.atom"
+    },
+    {
+      "at_utc": "2026-12-31T08:30:43Z",
+      "at_utc8": "2026-12-31T16:30:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about/membership.md&per_page=1"
+    },
+    {
+      "at_utc": "2026-12-31T08:32:00Z",
+      "at_utc8": "2026-12-31T16:32:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about&per_page=1"
+    },
+    {
+      "at_utc": "2026-12-31T08:32:53Z",
+      "at_utc8": "2026-12-31T16:32:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=objective%20checkpoint%20threshold%20not%20found%20troubleshooting&rows=3"
+    },
+    {
+      "at_utc": "2026-12-31T08:34:23Z",
+      "at_utc8": "2026-12-31T16:34:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about/index.md&per_page=1"
     }
   ]
 }

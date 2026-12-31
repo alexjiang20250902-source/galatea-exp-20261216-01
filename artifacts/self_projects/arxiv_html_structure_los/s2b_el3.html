@@ -1,0 +1,12 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>elo3</title>
+<style>body{margin:0;padding:2px;font:9px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script src="./s2b_ecore.js"></script>
+<script>
+var ids = ["2612.47164","2612.48731","2612.46912"];
+var s = ids.map(eloosen).join(" | ");
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>

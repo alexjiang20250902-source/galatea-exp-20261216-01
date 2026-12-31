@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>gc3</title>
+<style>body{margin:0;padding:2px;font:9px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script src="./s2b_gclass.js"></script>
+<script>
+function brief(id){
+  var t = gclass(id);
+  var m = t.match(/ g=(\d+) D=(\d+) W=(\d+)/);
+  var w = (t.indexOf("|| W: none") > 0) ? "" : (" || WEX " + t.split("|| W: ")[1].split(" || D")[0].slice(0,140));
+  return id + (m ? (" g" + m[1] + " D" + m[2] + " W" + m[3]) : " ??") + w;
+}
+var ids = ["2612.48151","2612.47800","2612.45939","2612.43824","2612.48799","2612.48731"];
+var s = ids.map(brief).join("\n");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 900));
+</script></body></html>

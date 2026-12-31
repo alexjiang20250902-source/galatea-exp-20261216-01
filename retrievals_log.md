@@ -1,10 +1,21 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5794` (searches: `43`, fetches: `5751`, unique queries/URLs: `4973`)
+- **Total Authentic Retrievals & Fetches**: `5806` (searches: `43`, fetches: `5763`, unique queries/URLs: `4984`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T16:34:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about/index.md&per_page=1` |
+| `2026-12-31T16:32:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective%20checkpoint%20threshold%20not%20found%20troubleshooting&rows=3` |
+| `2026-12-31T16:32:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about&per_page=1` |
+| `2026-12-31T16:30:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about/membership.md&per_page=1` |
+| `2026-12-31T16:30:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs/commits/develop.atom` |
+| `2026-12-31T16:29:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://github.com/arXiv/arxiv-docs` |
+| `2026-12-31T16:29:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs/tree/develop/source/about` |
+| `2026-12-31T16:29:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/commits?per_page=2` |
+| `2026-12-31T16:29:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs` |
+| `2026-12-31T16:25:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Springer%20Nature%20institutional%20ebook%20subscription%20licensing&start=0&max_results=3` |
+| `2026-12-31T16:24:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ar5iv%20LaTeXML%20structural%20fidelity%20evaluation%20sections%20equations%20arxiv%20HTML%20conversion%20loss&rows=4` |
 | `2026-12-31T16:18:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2301.00001v1` |
 | `2026-12-31T16:17:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=dashboard%20layout%20visual%20balance%20whitespace%20guidelines&rows=3` |
 | `2026-12-31T16:12:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Fundraising%2011%22%20geolocation&srlimit=5&format=json&formatversion=2` |
@@ -114,14 +125,3 @@
 | `2026-12-31T10:04:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W4413433525?select=open_access,best_oa_location,locations` |
 | `2026-12-31T10:03:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W4413433525` |
 | `2026-12-31T10:03:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Is%20OpenAlex%20Suitable%20for%20Research%20Quality%20Evaluation%20and%20Which%20Citation%20Indicator%20is%20Best%22%20pdf&rows=4` |
-| `2026-12-31T09:55:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAlex%20normalized%20citation%20score%20raw%20count%20ranking%20comparison&rows=3` |
-| `2026-12-31T09:51:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective_checkpoint%20objective_target_not_found%20%E5%AF%BB%E5%9D%80%E6%A0%BC%E5%BC%8F&rows=3` |
-| `2026-12-31T09:48:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective_target_not_found%20%E7%9B%AE%E6%A0%87%E6%A0%87%E8%AF%86%20%E5%AF%BB%E5%9D%80%20%E4%BD%9C%E7%94%A8%E5%9F%9F%20%E9%94%99%E8%AF%AF%E8%AF` |
-| `2026-12-31T09:48:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=objective_target_not_found%20%E7%9B%AE%E6%A0%87%E6%A0%87%E8%AF%86%20%E5%AF%BB%E5%9D%80%20%E4%BD%9C%E7%94%A8%E5%` |
-| `2026-12-31T09:37:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/asi.70020?fields=abstract` |
-| `2026-12-31T09:34:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22raw%20citation%20counts%20are%20at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&sort=stars&order=des` |
-| `2026-12-31T09:34:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22raw%20citation%20counts%20are%20at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&per-page=4&select=id,displa` |
-| `2026-12-31T09:31:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=OpenAlex%20REF%202021%20citation%20counts%20raw%20better%20than%20field%20normalised%20Thelwall%20Jiang%20blog%20summary&rows=4` |
-| `2026-12-31T09:30:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?filter=abstract.search:%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&select=id,display_name` |
-| `2026-12-31T09:29:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Thelwall%20REF%202021%20ChatGPT%20scores%20dataset%20repository%20ORDA%20dataset%20download&rows=4` |
-| `2026-12-31T09:29:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:attention%20is%20all%20you%20need%20transformer%20arxiv&start=0&max_results=3` |
