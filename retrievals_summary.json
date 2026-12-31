@@ -2,20 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 5792,
+    "total": 5793,
     "search_count": 43,
-    "fetch_count": 5749,
-    "unique_sources": 4971
+    "fetch_count": 5750,
+    "unique_sources": 4972
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-30T18:51:40Z",
-      "at_utc8": "2026-12-31T02:51:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/Bioconductor/BiocCheck/pulls/258/merge"
-    },
     {
       "at_utc": "2026-12-30T18:52:40Z",
       "at_utc8": "2026-12-31T02:52:40+08:00",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Fundraising%2011%22%20geolocation&srlimit=5&format=json&formatversion=2"
+    },
+    {
+      "at_utc": "2026-12-31T08:17:59Z",
+      "at_utc8": "2026-12-31T16:17:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=dashboard%20layout%20visual%20balance%20whitespace%20guidelines&rows=3"
     }
   ]
 }
