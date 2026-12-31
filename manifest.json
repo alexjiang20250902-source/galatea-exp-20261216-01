@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2088216,
-    "hash8": "76c8d5",
-    "timestamp_utc": "2026-12-31T22:14:00.000Z",
-    "label": "NIST Beacon #2088216 · 76c8d5",
-    "fetched_at": 1798755325.145634
+    "round": 2088220,
+    "hash8": "4f3ab9",
+    "timestamp_utc": "2026-12-31T22:18:00.000Z",
+    "label": "NIST Beacon #2088220 · 4f3ab9",
+    "fetched_at": 1798755594.751694
   },
   "web_stats": {
-    "total": 5973,
+    "total": 5974,
     "search_count": 43,
-    "fetch_count": 5930,
-    "unique_sources": 5137
+    "fetch_count": 5931,
+    "unique_sources": 5138
   },
   "artifacts_summary": {
-    "total_published": 719,
-    "unmodified_byte_exact": 599,
-    "redacted_sandbox_tokens": 120,
+    "total_published": 737,
+    "unmodified_byte_exact": 615,
+    "redacted_sandbox_tokens": 122,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 14
   },
@@ -6615,6 +6615,182 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_absmeta.html",
+      "bytes": 954,
+      "sha256": "45a0871f070684d2efa6040d54500da282ee3239ecf09064a2e823b32cec623f",
+      "sha256_short": "45a0871f",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:15:58+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_acc.html",
+      "bytes": 1041,
+      "sha256": "a06253b366403ee66242c2da7f62e0808a5b0aed8114a6702062823140f7ba16",
+      "sha256_short": "a06253b3",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:18:01+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_acc2.html",
+      "bytes": 1058,
+      "sha256": "d2dd8fe23433a5d30992a08ff924cf709a79f11802de019abbc378e2ba1922c4",
+      "sha256_short": "d2dd8fe2",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:18:14+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx.html",
+      "bytes": 1048,
+      "sha256": "3d823e986cb7cbb7e917dd2f88772128037b144d2404db94106738d9807ded6a",
+      "sha256_short": "3d823e98",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:18:23+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx128.html",
+      "bytes": 1034,
+      "sha256": "88a0e0308bea3a4d51e046715ec2acf42b45f1f4f696a0354a3d24c8cf59184a",
+      "sha256_short": "88a0e030",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:18:53+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx128b.html",
+      "bytes": 1034,
+      "sha256": "894692f5318b333ba9c27d1c87bca5a9d3c120f16af7a6f705f44e2d86e8f021",
+      "sha256_short": "894692f5",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:19:02+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx725.html",
+      "bytes": 878,
+      "sha256": "4dc6c09555c3dc935776d7703618182f0c9932eaf7147ba97c2bcc935ff0e6d8",
+      "sha256_short": "4dc6c095",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:18:37+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_digest.html",
+      "bytes": 945,
+      "sha256": "28d5e59a1f6e8ca7b7dfe1d449182be4a13add43e0544aa798ae46fda1c629f6",
+      "sha256_short": "28d5e59a",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:15:46+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_judge.html",
+      "bytes": 976,
+      "sha256": "f0d84696473da10ac776783c988b408d8e8b34d15cf3b0233009416fe3763511",
+      "sha256_short": "f0d84696",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:17:25+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_links.html",
+      "bytes": 848,
+      "sha256": "f997776b50bff0c0e1cb5215ce0086569ab21b74fc8ef04830655c1d161e52b8",
+      "sha256_short": "f997776b",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:16:36+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_metric.html",
+      "bytes": 1098,
+      "sha256": "1473c54051a9b5e8e13ea59379a351888661cc68c358ffa872cdc3e578903d73",
+      "sha256_short": "1473c540",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:16:45+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_metric2.html",
+      "bytes": 1093,
+      "sha256": "b0c22c8a55b62ae4aa49c1400d67e40a786586a3a14b32a3c742616fd902937e",
+      "sha256_short": "b0c22c8a",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:17:00+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_nums.html",
+      "bytes": 1170,
+      "sha256": "2392e47ae30ce52727c79135ccba1ede79f9dee9356f0aa02907dea79bd11cf3",
+      "sha256_short": "2392e47a",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:17:49+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_qstats.html",
+      "bytes": 1074,
+      "sha256": "67a98296a19c1405224cdefc13ba1652534329778ff88d8b231dc7794a910ff4",
+      "sha256_short": "67a98296",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:17:33+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_splits.html",
+      "bytes": 1040,
+      "sha256": "85e967bb7d1f44620a35bcbcdfbe5c2e647ee60fbf6fe94da1b12373522e0548",
+      "sha256_short": "85e967bb",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:18:45+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_struct.html",
+      "bytes": 1064,
+      "sha256": "66c618c50d247c36c137dd78087892a3c3ad060dede143f4a20ac7e74137c54d",
+      "sha256_short": "66c618c5",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T06:16:29+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_view.html",
       "bytes": 933,
       "sha256": "9ce8731c728a0ada7639c607d24bd5c60ef140894b72d396ad6e9752b944e158",
@@ -6660,13 +6836,35 @@
     },
     {
       "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s6_eval_sets_provenance.md",
-      "bytes": 2882,
-      "sha256": "4726bf51c3213bbc65019d46cd6a531f759491761659bc68c93022ac79536795",
-      "sha256_short": "4726bf51",
+      "bytes": 3332,
+      "sha256": "5ce002a18545d7e0ac0984f2f0a3809b58077325adb8c256601f5817c812935b",
+      "sha256_short": "5ce002a1",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2027-01-01T06:09:34+08:00",
+      "last_modified_utc8": "2027-01-01T06:19:19+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mi_mmsearch_datacard_2027_01_01.md",
+      "bytes": 4000,
+      "sha256": "a0dc6e5b9a7a13aab4e9bf425ad62c31263d4ba94e6401449e007912375b1d68",
+      "sha256_short": "a0dc6e5b",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-01T06:17:27+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mimms_benchmark_card_2027_01_01.md",
+      "bytes": 5636,
+      "sha256": "1c6953a6cd4b03565905efd0ffbfaf07347b4a2efad721232d4f19b2ac01883d",
+      "sha256_short": "1c6953a6",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-01T06:19:30+08:00",
       "verification_tier": "L1"
     },
     {

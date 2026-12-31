@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5973` (searches: `43`, fetches: `5930`, unique queries/URLs: `5137`)
+- **Total Authentic Retrievals & Fetches**: `5974` (searches: `43`, fetches: `5931`, unique queries/URLs: `5138`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T06:18:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=interactive%20probing%20follow-up%20question%20loop%20design&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
 | `2027-01-01T06:14:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MI-MMSearch%20dataset%20huggingface%20339%20questions%20benchmark&rows=4` |
 | `2027-01-01T06:14:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MI-MMSearch%20multi-image%20benchmark%20dataset%20huggingface&start=0&max_results=3` |
 | `2027-01-01T06:14:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2612.17347` |
@@ -124,4 +125,3 @@
 | `2026-12-31T19:40:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=search%20engine%20no%20results%20found%20causes&rows=3` |
 | `2026-12-31T19:38:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=prefix%3A%22Fundraising%2FTranslation%2F%22&srlimit=1&srinfo=totalhits&srnamespace=0&format=json` |
 | `2026-12-31T19:36:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=allpages&apprefix=Fundraising%2FTranslation%2F&apnamespace=0&aplimit=500&format=json` |
-| `2026-12-31T19:33:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=shared%20web%20fetch%20sandbox%20host%20cooldown%20rate%20limit%20recovery%20headers&rows=3` |

@@ -4,6 +4,9 @@
 通道：`eye__interactive_probe(url=arxiv 页面)` —— 因 `sandbox_tool` / `sandbox_tool` 均 rate-limited（host_cooldown），改走交互眼抓 arXiv 摘要页与检索页。注意：该通道返回正文约截断在 1.2KB，只能拿到题名+作者+摘要前段。
 
 ## 1. MI-MMSearch ✅ 已坐实
+
+> **补记（06:2x）**：本节已被 `notes_s7_mimms_benchmark_card_2027_01_01.md` 升级为数据卡级取证 —— 用本地 HTML + 同步 XHR 分片通道读到了 arXiv HTML 全文：339 题 / 1-2-3-image 三档 / [frozen-model] LLM judge 语义匹配 / 人工 2,135 次工具调用（725 图搜 + 924 文搜 + 486 网页）/ 128 题配对对照 +4.48 点 / 全页无 github·huggingface 数据外链。以下 S6 原文保留作时间戳。
+
 - arXiv:2612.17347（cs.CV / cs.AI / cs.IR），Submitted 10 Dec 2026。
 - 题名 *MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search*
 - 作者：Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel, Lunbo Xu, Xiaohui Tao, Zhe Gan

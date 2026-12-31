@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:6px;font:20px/1.3 sans-serif;word-break:break-word;overflow-x:hidden}
+pre{white-space:pre-wrap;word-break:break-word;font:20px/1.3 sans-serif}
+</style></head><body>
+<pre id="o">…</pre>
+<script>
+var A=0, N=95;
+var x=new XMLHttpRequest();x.open("GET","https://arxiv.org/html/2612.17347v1",false);x.send(null);
+var doc=new DOMParser().parseFromString(x.responseText||"","text/html");
+var n=function(s){return (s||"").replace(/\s+/g," ").trim();};
+var c=doc.body.cloneNode(true);
+var k=c.querySelectorAll("script,style,nav,header,footer");
+for(var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+var t=n(c.textContent);
+var out=[];
+var pats=["725","128 ","0.65","sub-question"];
+for(var p=0;p<pats.length;p++){
+  var idx=t.indexOf(pats[p]);
+  if(idx>=0) out.push("{"+pats[p]+"}…"+t.slice(Math.max(0,idx-120), idx+180));
+}
+var d=out.join(" §§ ");
+document.getElementById("o").textContent=d;
+throw new Error("C"+d.length+"@"+A+"|"+d.slice(A,A+N));
+</script></body></html>

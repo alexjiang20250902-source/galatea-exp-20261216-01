@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5973` (`5137` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `719` files (`599` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `120` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2088216 · 76c8d5` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5974` (`5138` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `737` files (`615` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `122` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2088220 · 4f3ab9` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -632,11 +632,29 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe2.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe2.html) | 346 | `a0201c4c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe3.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/cap_probe3.html) | 210 | `7bf4e692` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_abs_0.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_abs_0.html) | 523 | `972e6389` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_absmeta.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_absmeta.html) | 954 | `45a0871f` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_acc.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_acc.html) | 1,041 | `a06253b3` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_acc2.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_acc2.html) | 1,058 | `d2dd8fe2` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx.html) | 1,048 | `3d823e98` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx128.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx128.html) | 1,034 | `88a0e030` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx128b.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx128b.html) | 1,034 | `894692f5` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx725.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_ctx725.html) | 878 | `4dc6c095` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_digest.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_digest.html) | 945 | `28d5e59a` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_judge.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_judge.html) | 976 | `f0d84696` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_links.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_links.html) | 848 | `f997776b` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_metric.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_metric.html) | 1,098 | `1473c540` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_metric2.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_metric2.html) | 1,093 | `b0c22c8a` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_nums.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_nums.html) | 1,170 | `2392e47a` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_qstats.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_qstats.html) | 1,074 | `67a98296` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_splits.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_splits.html) | 1,040 | `85e967bb` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_struct.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_struct.html) | 1,064 | `66c618c5` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_view.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/mmi_view.html) | 933 | `9ce8731c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s1_pixelrag_extract.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s1_pixelrag_extract.md) | 5,567 | `6d58edeb` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s1c_benchmark_provenance_recheck_2027_01_01.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s1c_benchmark_provenance_recheck_2027_01_01.md) | 3,608 | `d55fadd0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s5_footnote_scoring.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s5_footnote_scoring.md) | 5,989 | `6f3245c0` | Redacted IDs | L1 |
-| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s6_eval_sets_provenance.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s6_eval_sets_provenance.md) | 2,882 | `4726bf51` | Redacted IDs | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s6_eval_sets_provenance.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s6_eval_sets_provenance.md) | 3,332 | `5ce002a1` | Redacted IDs | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mi_mmsearch_datacard_2027_01_01.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mi_mmsearch_datacard_2027_01_01.md) | 4,000 | `a0dc6e5b` | Redacted IDs | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mimms_benchmark_card_2027_01_01.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mimms_benchmark_card_2027_01_01.md) | 5,636 | `1c6953a6` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/project_report.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/project_report.md) | 8,379 | `ee2fea6f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/px_abs.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/px_abs.html) | 818 | `6898d8d9` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/px_chunk.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/px_chunk.html) | 1,924 | `1553a284` | Yes (byte-exact) | L1 |
