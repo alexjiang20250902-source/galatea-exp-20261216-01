@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>c7 samples</title></head>
+<body><pre id="o">x</pre>
+<script>
+var x = new XMLHttpRequest(); x.open("GET","https://arxiv.org/html/2411.02959v2",false); x.send(null);
+var raw = x.responseText||"";
+var doc = new DOMParser().parseFromString(raw, "text/html");
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+
+// img alt
+var imgs = doc.querySelectorAll("img"), altN=0;
+for (var i=0;i<imgs.length;i++) if (imgs[i].getAttribute("alt")) altN++;
+
+// table shape: rows and cols
+var tbls = doc.querySelectorAll("table"), shape=[];
+for (var i=0;i<tbls.length && i<4;i++){
+  var rs = tbls[i].querySelectorAll("tr");
+  var mx = 0;
+  for (var j=0;j<rs.length;j++) mx = Math.max(mx, rs[j].children.length);
+  shape.push(rs.length + "x" + mx);
+}
+
+// one math sample: glyph text vs annotation
+var ms = doc.querySelectorAll("math"), g="", a="";
+for (var i=0;i<ms.length;i++){
+  var an = ms[i].querySelector("annotation");
+  if (an){ g = norm(ms[i].textContent).slice(0,60); a = norm(an.textContent).slice(0,60); if (a.length>10) break; }
+}
+
+// no-sep flatten glue sample: textContent of a data row
+var rows = doc.querySelectorAll("tbody tr"), rowSample="";
+for (var i=0;i<rows.length;i++){
+  var t = norm(rows[i].textContent);
+  if (t.length>50 && t.length<200){ rowSample = t.slice(0,110); break; }
+}
+
+// block-aware flatten (newline per block) vs no-sep cell glue count
+var clone = doc.body.cloneNode(true);
+var bs = clone.querySelectorAll("table,tr,td,th,p,h1,h2,h3,h4,h5,h6,li,figcaption,section,div");
+for (var i=0;i<bs.length;i++){ bs[i].appendChild(document.createTextNode("\n")); }
+var nlflat = norm(clone.textContent);
+var noSep = norm(clone.textContent);
+var out = "c7 imgN="+imgs.length+" imgAlt="+altN
+ + " | shape="+shape.join(" ")
+ + " | rowSample:: "+rowSample
+ + " | glyph:: "+g
+ + " | tex:: "+a;
+document.getElementById("o").textContent = out;
+throw new Error(out.slice(0, 1150));
+</script></body></html>

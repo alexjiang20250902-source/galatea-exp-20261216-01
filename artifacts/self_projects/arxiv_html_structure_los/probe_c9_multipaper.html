@@ -1,0 +1,41 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>c9 multipaper</title></head>
+<body><pre id="o">x</pre>
+<script>
+var URLS = [
+ "https://arxiv.org/html/2507.02357v1",
+ "https://arxiv.org/html/2412.16365v1"
+];
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+function one(u){
+  try {
+    var x = new XMLHttpRequest(); x.open("GET", u, false); x.send(null);
+    if (x.status !== 200) return u.slice(-18) + " st=" + x.status;
+    var doc = new DOMParser().parseFromString(x.responseText||"", "text/html");
+    var clone = doc.body.cloneNode(true);
+    var kill = clone.querySelectorAll("script,style,nav,header,footer");
+    for (var i=0;i<kill.length;i++) kill[i].parentNode.removeChild(kill[i]);
+    var flat = norm(clone.textContent);
+    var rows = doc.querySelectorAll("tr"), cells=0, glue=0;
+    for (var i=0;i<rows.length;i++){
+      var cs = rows[i].children, prev=null;
+      for (var j=0;j<cs.length;j++){
+        var t = norm(cs[j].textContent); if(!t) continue; cells++;
+        if (prev!==null){ var a=prev.charAt(prev.length-1), b=t.charAt(0);
+          if(/[A-Za-z0-9]/.test(a) && /[A-Za-z0-9]/.test(b)) glue++; }
+        prev = t;
+      }
+    }
+    var ms = doc.querySelectorAll("math"), ann=0;
+    for (var i=0;i<ms.length;i++) if (ms[i].querySelector("annotation")) ann++;
+    return u.slice(-16) + " len=" + (x.responseText||"").length + " flat=" + flat.length
+      + " tbl=" + doc.querySelectorAll("table").length + " tr=" + rows.length
+      + " cells=" + cells + " glue=" + glue + " glueRate=" + (cells>1? (glue/(cells-rows.length)).toFixed(2) : "NA")
+      + " math=" + ms.length + " ann=" + ann
+      + " h2=" + doc.querySelectorAll("h2").length + " h3=" + doc.querySelectorAll("h3").length;
+  } catch(e){ return u.slice(-18) + " ERR " + (e.name||"E"); }
+}
+var out = URLS.map(one).join("  ||  ");
+document.getElementById("o").textContent = out;
+throw new Error(out.slice(0, 1100));
+</script></body></html>

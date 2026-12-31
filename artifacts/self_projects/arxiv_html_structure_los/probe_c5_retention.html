@@ -1,0 +1,58 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>c5 retention</title></head>
+<body><pre id="o">x</pre>
+<script>
+var x = new XMLHttpRequest(); x.open("GET","https://arxiv.org/html/2411.02959v2",false); x.send(null);
+var doc = new DOMParser().parseFromString(x.responseText||"", "text/html");
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+var clone = doc.body.cloneNode(true);
+var kill = clone.querySelectorAll("script,style,nav,header,footer");
+for (var i=0;i<kill.length;i++){ kill[i].parentNode.removeChild(kill[i]); }
+var flat = norm(clone.textContent);
+
+// 1. heading level loss
+var hs = doc.querySelectorAll("h2,h3,h4");
+var hIn = 0;
+for (var i=0;i<hs.length;i++){ var t = norm(hs[i].textContent); if (t && flat.indexOf(t)>=0) hIn++; }
+
+// 2. table cell boundary glue: join adjacent cell texts w/o delimiter
+var rows = doc.querySelectorAll("tr");
+var glue = 0, cells = 0, glueEx = "";
+for (var i=0;i<rows.length;i++){
+  var cs = rows[i].children, prev = null;
+  for (var j=0;j<cs.length;j++){
+    var t = norm(cs[j].textContent);
+    if (!t) continue;
+    cells++;
+    if (prev !== null){
+      var a = prev.charAt(prev.length-1), b = t.charAt(0);
+      if (/[A-Za-z0-9]/.test(a) && /[A-Za-z0-9]/.test(b)){
+        glue++;
+        if (glueEx.length < 90) glueEx += "[" + prev.slice(-14) + "|" + t.slice(0,14) + "]";
+      }
+    }
+    prev = t;
+  }
+}
+
+// 3. math alttext presence in flat text
+var ms = doc.querySelectorAll("math"), mAlt=0, mAltIn=0, mAnn=0;
+for (var i=0;i<ms.length;i++){
+  var a = ms[i].getAttribute("alttext");
+  if (a){ mAlt++; if (flat.indexOf(norm(a))>=0) mAltIn++; }
+  if (ms[i].querySelector("annotation")) mAnn++;
+}
+
+// 4. link urls in flat text
+var as = doc.querySelectorAll("a[href]"), urlIn = 0;
+for (var i=0;i<as.length;i++){ var h = as[i].getAttribute("href"); if (h && flat.indexOf(h)>=0) urlIn++; }
+
+var out = "c5 flat="+flat.length
+ + " | hN="+hs.length+" hTextIn="+hIn+" hLevelKept=0"
+ + " | cells="+cells+" glue="+glue
+ + " | mathN="+ms.length+" altN="+mAlt+" altInFlat="+mAltIn+" hasAnn="+mAnn
+ + " | links="+as.length+" urlInFlat="+urlIn
+ + " | glueEx="+glueEx;
+document.getElementById("o").textContent = out;
+throw new Error(out.slice(0, 1050));
+</script></body></html>

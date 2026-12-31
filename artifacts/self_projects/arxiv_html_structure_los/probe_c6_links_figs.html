@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>c6 links figs glueex</title></head>
+<body><pre id="o">x</pre>
+<script>
+var x = new XMLHttpRequest(); x.open("GET","https://arxiv.org/html/2411.02959v2",false); x.send(null);
+var doc = new DOMParser().parseFromString(x.responseText||"", "text/html");
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+var clone = doc.body.cloneNode(true);
+var kill = clone.querySelectorAll("script,style,nav,header,footer");
+for (var i=0;i<kill.length;i++){ kill[i].parentNode.removeChild(kill[i]); }
+var flat = norm(clone.textContent);
+
+var as = doc.querySelectorAll("a[href]"), inFlat=0, ex="";
+for (var i=0;i<as.length;i++){ var h=as[i].getAttribute("href"); if(h && flat.indexOf(h)>=0) inFlat++; }
+var fc = doc.querySelectorAll("figcaption"), fcIn=0;
+for (var i=0;i<fc.length;i++){ var t=norm(fc[i].textContent); if(t && flat.indexOf(t)>=0) fcIn++; }
+var figs = doc.querySelectorAll("figure"), figW=0;
+for (var i=0;i<figs.length;i++){ var c=norm(figs[i].textContent); if(c && flat.indexOf(c)>=0) figW++; }
+
+// glue sample from table rows
+var rows = doc.querySelectorAll("tr"), glued=[];
+for (var i=0;i<rows.length && glued.length<3;i++){
+  var t = norm(rows[i].textContent);
+  if (t.length>40 && t.length<220) glued.push(t.slice(0,120));
+}
+// math annotation sample
+var m = doc.querySelectorAll("math"), annTxt="", altTxt="";
+for (var i=0;i<m.length;i++){ var an=m[i].querySelector("annotation"); if(an && !annTxt) annTxt=norm(an.textContent).slice(0,120); if(!altTxt) altTxt=(m[i].getAttribute("alttext")||"").slice(0,120); }
+var out = "c6 links="+as.length+" urlInFlat="+inFlat
+ + " | figcaptions="+fc.length+" fcIn="+fcIn+" | figures="+figs.length+" figFullIn="+figW
+ + " || glueRow1:: "+glued[0]
+ + " || glueRow2:: "+glued[1]
+ + " || ann:: "+annTxt
+ + " || alt:: "+altTxt;
+document.getElementById("o").textContent = out;
+throw new Error(out.slice(0, 1150));
+</script></body></html>

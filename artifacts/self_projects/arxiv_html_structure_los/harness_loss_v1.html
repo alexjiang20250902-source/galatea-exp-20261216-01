@@ -1,0 +1,63 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>arxiv html structure-loss harness v1</title>
+<style>body{margin:0;padding:4px;font:10px monospace;white-space:pre-wrap;word-break:break-all}</style></head>
+<body><pre id="o">x</pre>
+<script>
+var IDS = ["2411.02959v2", "2507.02357v1", "2412.16365v1"];
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+function run(id){
+  var u = "https://arxiv.org/html/" + id;
+  try {
+    var x = new XMLHttpRequest(); x.open("GET", u, false); x.send(null);
+    if (x.status !== 200) return id + "|st=" + x.status;
+    var raw = x.responseText || "";
+    var doc = new DOMParser().parseFromString(raw, "text/html");
+    var q = function(s){ return doc.querySelectorAll(s).length; };
+    var clone = doc.body.cloneNode(true);
+    var kill = clone.querySelectorAll("script,style,nav,header,footer");
+    for (var i=0;i<kill.length;i++) kill[i].parentNode.removeChild(kill[i]);
+    var flat = norm(clone.textContent);
+    // table glue
+    var rows = doc.querySelectorAll("tr"), cells=0, glue=0;
+    for (var i=0;i<rows.length;i++){
+      var cs = rows[i].children, prev=null;
+      for (var j=0;j<cs.length;j++){
+        var t = norm(cs[j].textContent); if(!t) continue; cells++;
+        if (prev!==null){ var a=prev.charAt(prev.length-1), b=t.charAt(0);
+          if(/[A-Za-z0-9]/.test(a) && /[A-Za-z0-9]/.test(b)) glue++; }
+        prev = t;
+      }
+    }
+    var ms = doc.querySelectorAll("math"), annN=0, altN=0, altIn=0, annIn=0, mTxt=0, annCh=0;
+    for (var i=0;i<ms.length;i++){
+      var an = ms[i].querySelector("annotation");
+      if (an){ annN++; var at = norm(an.textContent); annCh += at.length; if (at && flat.indexOf(at)>=0) annIn++; }
+      var alt = ms[i].getAttribute("alttext");
+      if (alt){ altN++; if (flat.indexOf(norm(alt))>=0) altIn++; }
+      mTxt += norm(ms[i].textContent).length;
+    }
+    var as = doc.querySelectorAll("a[href]"), urlIn=0;
+    for (var i=0;i<as.length;i++){ var h=as[i].getAttribute("href"); if(h && flat.indexOf(h)>=0) urlIn++; }
+    var hs = doc.querySelectorAll("h1,h2,h3,h4,h5,h6"), hmiss=0;
+    for (var i=0;i<hs.length;i++){ var t=norm(hs[i].textContent); if(t && flat.indexOf(t)<0) hmiss++; }
+    var zw=0, inv=0;
+    for (var i=0;i<flat.length;i++){ var c=flat.charCodeAt(i);
+      if(c===0x200B||c===0x200C||c===0x200D) zw++;
+      if(c===0x2061||c===0x2062||c===0x2063||c===0x2064) inv++; }
+    var denom = Math.max(1, cells - rows.length);
+    return id + "|" + (raw.length) + "|" + flat.length + "|" + q("*")
+      + "|h=" + q("h1") + "/" + q("h2") + "/" + q("h3") + "/" + q("h4") + "/" + q("h5") + "/" + q("h6")
+      + "|sec=" + q("section") + "|tbl=" + q("table") + "|tr=" + rows.length + "|cell=" + cells
+      + "|glue=" + glue + "|glr=" + (glue/denom).toFixed(2)
+      + "|fig=" + q("figure") + "|img=" + q("img")
+      + "|math=" + ms.length + "|ann=" + annN + "|alt=" + altN
+      + "|annCh=" + annCh + "|mTxt=" + mTxt + "|annIn=" + annIn + "|altIn=" + altIn
+      + "|a=" + as.length + "|urlIn=" + urlIn
+      + "|li=" + q("li") + "|pre=" + q("pre") + "|code=" + q("code") + "|bq=" + q("blockquote")
+      + "|zw=" + zw + "|inv=" + inv + "|hmiss=" + hmiss;
+  } catch(e){ return id + "|ERR " + (e.name||"E"); }
+}
+var out = IDS.map(run).join("\n");
+document.getElementById("o").textContent = out;
+throw new Error(out.slice(0, 3000));
+</script></body></html>

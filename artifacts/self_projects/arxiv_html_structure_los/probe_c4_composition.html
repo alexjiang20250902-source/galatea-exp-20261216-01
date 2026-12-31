@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>c4 composition</title></head>
+<body><pre id="o">x</pre>
+<script>
+var x = new XMLHttpRequest(); x.open("GET","https://arxiv.org/html/2411.02959v2",false); x.send(null);
+var doc = new DOMParser().parseFromString(x.responseText||"", "text/html");
+function tx(e){ return e ? (e.textContent||"").replace(/\s+/g," ").trim() : ""; }
+function sum(sel, useAlt){ var n=0, es=doc.querySelectorAll(sel); for(var i=0;i<es.length;i++){ if(useAlt){ n += (es[i].getAttribute("alttext")||"").length; } else { n += tx(es[i]).length; } } return [es.length, n]; }
+var bodyLen = tx(doc.body).length;
+var r = {};
+r.body = bodyLen;
+r.tables = sum("table", false);
+r.mathAlt = sum("math", true);
+r.mathTxt = sum("math", false);
+r.figcap = sum("figcaption", false);
+r.secH = sum("h2", false);
+r.secH3 = sum("h3", false);
+r.a = sum("a", false);
+r.li = sum("li", false);
+r.sup = sum("sup", false);
+var s = "c4 body="+bodyLen
+ +" | tblN="+r.tables[0]+" tblCh="+r.tables[1]
+ +" | mathN="+r.mathAlt[0]+" mathAltCh="+r.mathAlt[1]+" mathTxtCh="+r.mathTxt[1]
+ +" | figcapN="+r.figcap[0]+" figcapCh="+r.figcap[1]
+ +" | h2N="+r.secH[0]+" h2Ch="+r.secH[1]
+ +" | aN="+r.a[0]+" aCh="+r.a[1]
+ +" | liN="+r.li[0]+" liCh="+r.li[1]
+ +" | supN="+r.sup[0]+" supCh="+r.sup[1];
+document.getElementById("o").textContent=s; throw new Error(s);
+</script></body></html>

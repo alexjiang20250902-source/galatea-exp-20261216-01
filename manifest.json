@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087263,
-    "hash8": "dc3d9c",
-    "timestamp_utc": "2026-12-31T06:21:00.000Z",
-    "label": "NIST Beacon #2087263 · dc3d9c",
-    "fetched_at": 1798698163.453588
+    "round": 2087265,
+    "hash8": "3d0be9",
+    "timestamp_utc": "2026-12-31T06:23:00.000Z",
+    "label": "NIST Beacon #2087265 · 3d0be9",
+    "fetched_at": 1798698293.655946
   },
   "web_stats": {
     "total": 5737,
@@ -29,8 +29,8 @@
     "unique_sources": 4926
   },
   "artifacts_summary": {
-    "total_published": 482,
-    "unmodified_byte_exact": 375,
+    "total_published": 491,
+    "unmodified_byte_exact": 384,
     "redacted_sandbox_tokens": 107,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -2633,6 +2633,39 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/harness_A.html",
+      "bytes": 447,
+      "sha256": "62fb3dc1030d39c0149ecbe69631ffaed591a10502299654d6c9238db04ddf31",
+      "sha256_short": "62fb3dc1",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:24:31+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/harness_core.js",
+      "bytes": 4667,
+      "sha256": "adbed5bc85c99ffd3d6dda064d8b90e7d7380e15aacd1bf6160c09eaf56f2cbf",
+      "sha256_short": "adbed5bc",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:24:49+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/harness_loss_v1.html",
+      "bytes": 3380,
+      "sha256": "faaa9aa37a6c1d93c584dd02b329ed3a577d5250c3590b8e41c1e1bad8d31115",
+      "sha256_short": "faaa9aa3",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:24:18+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/arxiv_html_structure_los/probe_c2_math.html",
       "bytes": 838,
       "sha256": "63ca98af1bd7edddf09dd141d831fef46d31eb5c6b91c430eb240d43271efe48",
@@ -2652,6 +2685,72 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T14:22:18+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/probe_c4_composition.html",
+      "bytes": 1377,
+      "sha256": "0bddf30ccfad15005686b3c5694ed8ffc6df2a644d22031e31b340e2dd1f9160",
+      "sha256_short": "0bddf30c",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:22:45+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/probe_c5_retention.html",
+      "bytes": 2236,
+      "sha256": "e605f2eb2d3dc95c32b3680351221629f5d70f9c57b18f7eb15bb581f8138422",
+      "sha256_short": "e605f2eb",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:23:04+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/probe_c6_links_figs.html",
+      "bytes": 1942,
+      "sha256": "1489acba74dda011bf802286e55ae23b4480ada8f2491092a19defaa38f135f7",
+      "sha256_short": "1489acba",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:23:17+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/probe_c7_samples.html",
+      "bytes": 1974,
+      "sha256": "28466b35e75213356b62ac24636bba3b5611f3780ddcf368933122ccca743753",
+      "sha256_short": "28466b35",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:23:30+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/probe_c8_annotation.html",
+      "bytes": 1812,
+      "sha256": "3cd64d047afa3fd859f67c5e48d9ce6b0ae9ac04a2ddff57f13870ebe29cd454",
+      "sha256_short": "3cd64d04",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:23:47+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/probe_c9_multipaper.html",
+      "bytes": 1949,
+      "sha256": "97f9b44e233ceac42fba2f343748dd8a8c5f53d4217c92ad4ffa16fe729a41d2",
+      "sha256_short": "97f9b44e",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T14:23:59+08:00",
       "verification_tier": "L1"
     },
     {

@@ -1,0 +1,38 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>c8 annotation vs flat</title></head>
+<body><pre id="o">x</pre>
+<script>
+var x = new XMLHttpRequest(); x.open("GET","https://arxiv.org/html/2411.02959v2",false); x.send(null);
+var doc = new DOMParser().parseFromString(x.responseText||"", "text/html");
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+var clone = doc.body.cloneNode(true);
+var kill = clone.querySelectorAll("script,style,nav,header,footer");
+for (var i=0;i<kill.length;i++){ kill[i].parentNode.removeChild(kill[i]); }
+var flat = norm(clone.textContent);
+
+var ms = doc.querySelectorAll("math"), annN=0, annIn=0, annLen=0;
+for (var i=0;i<ms.length;i++){
+  var an = ms[i].querySelector("annotation");
+  if (an){ annN++; var t = norm(an.textContent); annLen+=t.length; if (t && flat.indexOf(t)>=0) annIn++; }
+}
+// invisible operator chars in flat
+var inv = 0, zw = 0, nbsp = 0;
+for (var i=0;i<flat.length;i++){
+  var c = flat.charCodeAt(i);
+  if (c===0x2061 || c===0x2062 || c===0x2063 || c===0x2064) inv++;
+  if (c===0x200B || c===0x200C || c===0x200D) zw++;
+  if (c===0xA0) nbsp++;
+}
+// heading text presence (lost one)
+var hs = doc.querySelectorAll("h2,h3,h4"), miss=[];
+for (var i=0;i<hs.length;i++){ var t=norm(hs[i].textContent); if (t && flat.indexOf(t)<0) miss.push(t.slice(0,40)); }
+// annotation-bearing math inside table cells
+var tds = doc.querySelectorAll("td,th"), mathInTbl=0;
+for (var i=0;i<tds.length;i++) mathInTbl += tds[i].querySelectorAll("math").length;
+var out = "c8 annN="+annN+" annInFlat="+annIn+" annLen="+annLen
+ + " | invOp="+inv+" zw="+zw+" nbsp="+nbsp
+ + " | missHead="+miss.length+" ["+miss.join(" / ")+"]"
+ + " | mathInCells="+mathInTbl;
+document.getElementById("o").textContent = out;
+throw new Error(out.slice(0, 1100));
+</script></body></html>
