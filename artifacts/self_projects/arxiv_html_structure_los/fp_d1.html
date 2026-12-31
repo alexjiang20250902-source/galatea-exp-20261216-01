@@ -1,0 +1,12 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>fp d1</title>
+<style>body{margin:0;padding:2px;font:10px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./fp_dedup.js"></script>
+<script src="./fp_ids.js"></script>
+<script>
+var s = "";
+for (var i = 2; i < 4; i++) s += i + " " + fpDedup(FIDS[i]) + " | ";
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 108));
+</script></body></html>
