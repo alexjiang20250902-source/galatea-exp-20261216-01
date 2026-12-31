@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>cors probe</title>
+<body>
+<pre id="out">loading</pre>
+<script>
+const SLICE = 900;
+let off = 0;
+try { off = parseInt((location.search.match(/o=(\d+)/)||[])[1]||0); } catch(e){}
+(async () => {
+  const tgt = 'https://api.openalex.org/works/W4413433525?select=title,abstract_inverted_index';
+  try {
+    const r = await fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent(tgt));
+    const t = await r.text();
+    document.getElementById('out').textContent =
+      'STATUS=' + r.status + ' LEN=' + t.length + '\n' + t.slice(off, off + SLICE);
+  } catch (e) {
+    document.getElementById('out').textContent = 'ERR ' + (e && e.message ? e.message : e);
+  }
+})();
+</script>
+</body>
