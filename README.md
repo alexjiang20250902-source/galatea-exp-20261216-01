@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5928` (`5094` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `684` files (`572` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `112` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2088060 · 30b576` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5938` (`5104` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `687` files (`574` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `113` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2088092 · af2419` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -617,6 +617,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md`](artifacts/self_projects/layer_split_sync_rounds/phase7_gate_wait_term.md) | 22,894 | `7ca793e2` | Redacted IDs | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/phase8_loopback_h3_report.md`](artifacts/self_projects/layer_split_sync_rounds/phase8_loopback_h3_report.md) | 6,051 | `258bf9d4` | Redacted IDs | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/phase9_buffer_step_report.md`](artifacts/self_projects/layer_split_sync_rounds/phase9_buffer_step_report.md) | 5,450 | `09b85113` | Redacted IDs | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/README_anchor.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/README_anchor.md) | 2,510 | `4ef4ca56` | Redacted IDs | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/px_abs.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/px_abs.html) | 788 | `8f81d7ea` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/pxrag_outline.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/pxrag_outline.html) | 1,426 | `855e4fcc` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py`](artifacts/self_projects/marketing_page_substance/compare_window_sensitivity.py) | 5,658 | `916c40d3` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/gate_check_b3.py`](artifacts/self_projects/marketing_page_substance/gate_check_b3.py) | 2,843 | `f44f4245` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_p2_b3_stats.py`](artifacts/self_projects/marketing_page_substance/measure_p2_b3_stats.py) | 4,657 | `7dc03176` | Yes (byte-exact) | L1 |

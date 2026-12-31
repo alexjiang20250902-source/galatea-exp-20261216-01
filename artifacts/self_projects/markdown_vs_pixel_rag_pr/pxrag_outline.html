@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>pxrag_outline</title></head>
+<body><pre id="o">x</pre>
+<script>
+// Sync XHR harness proven on 2026-12-31 (see self_projects/arxiv_html_structure_los/project_report.md)
+// Purpose: pull the full PIXELRAG HTML (2606.28344v1) and echo outline + abstract through the error channel.
+var out = [];
+try {
+  var x = new XMLHttpRequest();
+  x.open("GET", "https://arxiv.org/html/2606.28344v1", false);
+  x.send(null);
+  if (x.status !== 200) { throw new Error("STATUS " + x.status); }
+  var raw = x.responseText || "";
+  out.push("RAW " + raw.length);
+  var doc = new DOMParser().parseFromString(raw, "text/html");
+  var norm = function(s){ return (s||"").replace(/\s+/g," ").trim(); };
+  var abs = doc.querySelector("div.ltx_abstract") || doc.querySelector("abstract");
+  out.push("== ABSTRACT ==\n" + (abs ? norm(abs.textContent).slice(0, 3200) : "NONE"));
+  var hs = doc.querySelectorAll("h2, h3");
+  out.push("== OUTLINE == n=" + hs.length);
+  for (var i=0;i<hs.length;i++) out.push(i + " " + norm(hs[i].textContent).slice(0,110));
+  var tabs = doc.querySelectorAll("figure.ltx_table, table.ltx_tabular, table");
+  out.push("== TABLES == n=" + tabs.length + " figures=" + doc.querySelectorAll("figure").length);
+} catch (e) {
+  out.push("ERR " + e.message);
+}
+var s = out.join("\n");
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>

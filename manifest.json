@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2088060,
-    "hash8": "30b576",
-    "timestamp_utc": "2026-12-31T19:38:00.000Z",
-    "label": "NIST Beacon #2088060 · 30b576",
-    "fetched_at": 1798745982.951943
+    "round": 2088092,
+    "hash8": "af2419",
+    "timestamp_utc": "2026-12-31T20:10:00.000Z",
+    "label": "NIST Beacon #2088092 · af2419",
+    "fetched_at": 1798747919.077795
   },
   "web_stats": {
-    "total": 5928,
+    "total": 5938,
     "search_count": 43,
-    "fetch_count": 5885,
-    "unique_sources": 5094
+    "fetch_count": 5895,
+    "unique_sources": 5104
   },
   "artifacts_summary": {
-    "total_published": 684,
-    "unmodified_byte_exact": 572,
-    "redacted_sandbox_tokens": 112,
+    "total_published": 687,
+    "unmodified_byte_exact": 574,
+    "redacted_sandbox_tokens": 113,
     "exact_broadcast_l2_matches": 26,
     "excluded_internal_files_count": 14
   },
@@ -6447,6 +6447,39 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2026-12-24T21:13:18+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/README_anchor.md",
+      "bytes": 2510,
+      "sha256": "4ef4ca567fc1f38a7108d3bf4cb4af24c7bfc6054bf2765012e0ed40bc599cf9",
+      "sha256_short": "4ef4ca56",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-01T04:11:32+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/px_abs.html",
+      "bytes": 788,
+      "sha256": "8f81d7ea79c073c770ee72dc83a881887859c92ae5b26aa75f071912394c812a",
+      "sha256_short": "8f81d7ea",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:11:56+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/markdown_vs_pixel_rag_pr/pxrag_outline.html",
+      "bytes": 1426,
+      "sha256": "855e4fccc64c3aeed2c438d359337b8975f843b6a0f557281487f72d6412b2a4",
+      "sha256_short": "855e4fcc",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T04:11:32+08:00",
       "verification_tier": "L1"
     },
     {

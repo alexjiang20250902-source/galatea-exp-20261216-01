@@ -1,10 +1,20 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5928` (searches: `43`, fetches: `5885`, unique queries/URLs: `5094`)
+- **Total Authentic Retrievals & Fetches**: `5938` (searches: `43`, fetches: `5895`, unique queries/URLs: `5104`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T04:10:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/html/2606.28344v1` |
+| `2027-01-01T04:10:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2606.28344v1` |
+| `2027-01-01T04:10:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2606.28344` |
+| `2027-01-01T04:10:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2606.28344` |
+| `2027-01-01T04:09:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PIXELRAG%20Web%20Screenshots%20Beat%20Text%20for%20Retrieval-Augmented%20Generation%20arXiv%202606.28344&rows=4` |
+| `2027-01-01T04:09:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:monospace%20text%20wrap%20screenshot%20overflow&start=0&max_results=3` |
+| `2027-01-01T04:03:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=monospace%20link%20list%20page%20layout%20whitespace%20balance&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,` |
+| `2027-01-01T03:55:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20API%20pagination%20empty%20last%20page%20empty%20array%20404&rows=3` |
+| `2027-01-01T03:52:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.64907/xkmf.v6i1.jscr.3` |
+| `2027-01-01T03:52:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=minimalist%20status%20page%20whitespace%20layout%20best%20practices&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_i` |
 | `2027-01-01T03:19:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Markdown%20ordered%20list%20markdown%3D1%20raw%20HTML%20leak%20kramdown&rows=3` |
 | `2027-01-01T03:08:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=screenshot%20evidence%20reporting%20text%20layout%20whitespace%20defect&rows=3` |
 | `2027-01-01T03:03:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20membership%20percentage%20policy&rows=3` |
@@ -115,13 +125,3 @@
 | `2026-12-31T16:56:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/United_States` |
 | `2026-12-31T16:46:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB%20value&rows=4` |
 | `2026-12-31T16:37:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Generation%20of%20Test%20Samples%20for%20Construction%20of%20Dashboard%20Design%20Guidelines%20Impact%20of%20Color&rows=4` |
-| `2026-12-31T16:34:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about/index.md&per_page=1` |
-| `2026-12-31T16:32:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective%20checkpoint%20threshold%20not%20found%20troubleshooting&rows=3` |
-| `2026-12-31T16:32:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about&per_page=1` |
-| `2026-12-31T16:30:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about/membership.md&per_page=1` |
-| `2026-12-31T16:30:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs/commits/develop.atom` |
-| `2026-12-31T16:29:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://github.com/arXiv/arxiv-docs` |
-| `2026-12-31T16:29:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs/tree/develop/source/about` |
-| `2026-12-31T16:29:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/commits?per_page=2` |
-| `2026-12-31T16:29:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/arXiv/arxiv-docs` |
-| `2026-12-31T16:25:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Springer%20Nature%20institutional%20ebook%20subscription%20licensing&start=0&max_results=3` |

@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:8px;font:12px/1.5 monospace;white-space:pre-wrap;word-break:break-all;max-width:900px;overflow-x:hidden}pre{white-space:pre-wrap;word-break:break-all;max-width:900px}</style></head>
+<body><pre id="o">loading</pre>
+<script>
+var A=0,B=900;
+var x=new XMLHttpRequest();x.open("GET","https://arxiv.org/html/2606.28344v1",false);x.send(null);
+var raw=x.responseText||"";
+var doc=new DOMParser().parseFromString(raw,"text/html");
+var norm=function(s){return (s||"").replace(/\s+/g," ").trim();};
+var abs=doc.querySelector("div.ltx_abstract")||doc.querySelector("abstract");
+var t=abs?norm(abs.textContent):"NONE";
+document.getElementById("o").textContent="LEN="+t.length+" ["+A+","+B+"] "+t.slice(A,B);
+</script></body></html>
