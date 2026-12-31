@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:4px;font:8px/1.25 monospace;white-space:pre-wrap;word-break:break-all}</style></head>
+<body><pre id="o">x</pre>
+<script>
+// CHUNKED READER: displays slice [A,B) of a chosen target so eye.interactive_probe "text" returns it (cap ~1200B)
+var A = 0, B = 1150, MODE = "abs";
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/2606.28344v1", false); x.send(null);
+var raw = x.responseText || "";
+var doc = new DOMParser().parseFromString(raw, "text/html");
+var norm = function(s){ return (s||"").replace(/\s+/g," ").trim(); };
+var target = "";
+if (MODE === "abs") {
+  var abs = doc.querySelector("div.ltx_abstract") || doc.querySelector("abstract");
+  target = abs ? norm(abs.textContent) : "NOABS";
+} else if (MODE === "outline") {
+  var hs = doc.querySelectorAll("h1,h2,h3,h4");
+  var arr = [];
+  for (var i=0;i<hs.length;i++) arr.push(i + " " + norm(hs[i].textContent).slice(0,90));
+  target = arr.join(" | ");
+} else if (MODE === "body") {
+  var cl = doc.body.cloneNode(true);
+  var kill = cl.querySelectorAll("script,style,nav,header,footer");
+  for (var i=0;i<kill.length;i++) kill[i].parentNode.removeChild(kill[i]);
+  target = norm(cl.textContent);
+}
+document.getElementById("o").textContent = "LEN=" + target.length + " A=" + A + " :: " + target.slice(A, B);
+</script></body></html>
