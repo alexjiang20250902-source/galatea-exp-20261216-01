@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>arxiv html structure stats B compact</title>
+<style>body{margin:0;padding:4px;font:11px monospace;white-space:pre-wrap;word-break:break-all}pre{max-width:100%}</style></head>
+<body><pre id="o">loading</pre>
+<script>
+var U = "https://arxiv.org/html/2411.02959v2";
+var x = new XMLHttpRequest();
+x.open("GET", U, false);
+x.send(null);
+var html = x.responseText || "";
+var doc = new DOMParser().parseFromString(html, "text/html");
+function q(s){ return doc.querySelectorAll(s).length; }
+var cols = {
+ len: html.length,
+ el: q("*"),
+ h: [q("h1"),q("h2"),q("h3"),q("h4"),q("h5"),q("h6")].join(","),
+ sec: q("section"), tbl: q("table"), tr: q("tr"), td: q("td"), th: q("th"),
+ fig: q("figure"), figc: q("figcaption"), img: q("img"),
+ math: q("math"), ann: q("annotation"), mi: q("mi"), mo: q("mo"), mn: q("mn"), mrow: q("mrow"), msup: q("msup"), msub: q("msub"), mfrac: q("mfrac"), msqrt: q("msqrt"),
+ a: q("a"), sup: q("sup"), li: q("li"), ul: q("ul"), ol: q("ol"),
+ pre: q("pre"), code: q("code"), bq: q("blockquote"), div: q("div"), span: q("span"), p: q("p"),
+ ltxcls: (function(){var s={},e=doc.querySelectorAll("[class]");for(var i=0;i<e.length;i++){var p=(e[i].getAttribute("class")||"").split(/\s+/);for(var j=0;j<p.length;j++) if(p[j].indexOf("ltx_")===0) s[p[j]]=1;}return Object.keys(s).length;})(),
+ txtlen: (doc.body? doc.body.textContent.replace(/\s+/g," ").trim().length : -1)
+};
+var s = Object.keys(cols).map(function(k){return k+"="+cols[k];}).join(" ");
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>

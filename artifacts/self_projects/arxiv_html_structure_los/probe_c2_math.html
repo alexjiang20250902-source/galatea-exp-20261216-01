@@ -1,0 +1,12 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>c2</title></head>
+<body><pre id="o">x</pre>
+<script>
+var x = new XMLHttpRequest(); x.open("GET","https://arxiv.org/html/2411.02959v2",false); x.send(null);
+var doc = new DOMParser().parseFromString(x.responseText||"", "text/html");
+function q(s){ return doc.querySelectorAll(s).length; }
+var alt=0, altlen=0, mm=doc.querySelectorAll("math");
+for (var i=0;i<mm.length;i++){ var a=mm[i].getAttribute("alttext"); if(a){alt++; altlen+=a.length;} }
+var s = "c2 ann="+q("annotation")+" mi="+q("mi")+" mo="+q("mo")+" mn="+q("mn")+" mrow="+q("mrow")+" msup="+q("msup")+" msub="+q("msub")+" mfrac="+q("mfrac")+" msqrt="+q("msqrt")+" mtable="+q("mtable")+" mtd="+q("mtd")+" alt="+alt+" altlen="+altlen;
+document.getElementById("o").textContent=s; throw new Error(s);
+</script></body></html>

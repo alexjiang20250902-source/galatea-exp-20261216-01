@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>arxiv html structure stats A</title>
+<style>body{margin:0;padding:6px;font:12px monospace;white-space:pre-wrap}</style></head>
+<body><pre id="o">loading</pre>
+<script>
+var U = "https://arxiv.org/html/2411.02959v2";
+var x = new XMLHttpRequest();
+x.open("GET", U, false);
+x.send(null);
+var html = x.responseText || "";
+var doc = new DOMParser().parseFromString(html, "text/html");
+
+function q(sel){ return doc.querySelectorAll(sel).length; }
+function txt(el){ return (el && el.textContent) ? el.textContent.replace(/\s+/g," ").trim() : ""; }
+
+var all = doc.querySelectorAll("*");
+var total = all.length;
+
+// class-based arXiv/LaTeXML env counts
+var cls = {};
+for (var i=0;i<all.length;i++){
+  var c = all[i].getAttribute && all[i].getAttribute("class");
+  if (!c) continue;
+  var parts = c.split(/\s+/);
+  for (var j=0;j<parts.length;j++){
+    var p = parts[j];
+    if (p.indexOf("ltx_")===0) cls[p] = (cls[p]||0)+1;
+  }
+}
+
+var stats = {
+  html_len: html.length,
+  title: (doc.title||"").slice(0,90),
+  total_el: total,
+  h1: q("h1"), h2: q("h2"), h3: q("h3"), h4: q("h4"), h5: q("h5"), h6: q("h6"),
+  section: q("section"), article: q("article"), nav: q("nav"),
+  table: q("table"), tr: q("tr"), td: q("td"), th: q("th"), caption: q("caption"),
+  thead: q("thead"), tbody: q("tbody"),
+  figure: q("figure"), figcaption: q("figcaption"), img: q("img"),
+  math: q("math"), annotation: q("annotation"), mi: q("mi"), mo: q("mo"), mn: q("mn"), mrow: q("mrow"), msup: q("msup"), msub: q("msub"), mfrac: q("mfrac"), msqrt: q("msqrt"), mtable: q("mtable"), mtd: q("mtd"),
+  alttext: q("[alttext]"),
+  a: q("a"), sup: q("sup"), sub: q("sub"), li: q("li"), ul: q("ul"), ol: q("ol"),
+  code: q("code"), pre: q("pre"), blockquote: q("blockquote"), "sect": q("sect"), div: q("div"), span: q("span"), p: q("p"),
+  ltx_cls_kinds: Object.keys(cls).length,
+  body_text_len: (doc.body ? doc.body.textContent.length : -1),
+  body_text_ws: (doc.body ? doc.body.textContent.trim().replace(/\s+/g," ").split(" ").length : -1)
+};
+document.getElementById("o").textContent = JSON.stringify(stats);
+throw new Error(JSON.stringify(stats).slice(0, 1100));
+</script></body></html>
