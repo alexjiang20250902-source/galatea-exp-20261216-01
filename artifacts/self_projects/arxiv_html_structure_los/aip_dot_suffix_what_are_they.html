@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>AIP .N component records: are they figures or datasets?</title></head>
+<body><pre id="o">x</pre>
+<script>
+// What ARE the AIP dot-suffix records? figure? supplementary dataset?
+try {
+  var out = [];
+  var sufs = [".1", ".2", ".3", ".4"];
+  for (var i = 0; i < sufs.length; i++) {
+    var doi = "10.1063/1.2778451" + sufs[i];
+    try {
+      var x = new XMLHttpRequest();
+      x.open("GET", "https://api.crossref.org/works/" + doi, false);
+      x.send(null);
+      var m = JSON.parse(x.responseText).message || {};
+      var t = (m.title && m.title[0]) ? String(m.title[0]) : "";
+      var d = m.description ? String(m.description) : "";
+      out.push(sufs[i] + " " + (m.type || "?") + " T[" + t.slice(0, 22) + "] D[" + d.slice(0, 26) + "]");
+    } catch (e) { out.push(sufs[i] + " ERR"); }
+  }
+  var s = out.join(" ;; ");
+  document.getElementById("o").textContent = s;
+  throw new Error(s.slice(0, 112));
+} catch (e) {
+  document.getElementById("o").textContent = "X " + (e.message || "");
+  throw new Error(("X " + String(e.message || "")).slice(0, 112));
+}
+</script></body></html>

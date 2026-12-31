@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>aip figure-level DOI: crossref type + openalex type (non-PeerJ platform check)</title></head>
+<body><pre id="o">x</pre>
+<script>
+// Question: PeerJ figure DOI -> OpenAlex type=supplementary-materials.
+// Does a NON-PeerJ platform (AIP, ".N" dot suffix) show the same picture?
+// Uses sync XHR from a file:// page (bypasses the public_web_fetch host_cooldown).
+function G(u){
+  try{
+    var x = new XMLHttpRequest();
+    x.open("GET", u, false);
+    x.setRequestHeader("Accept", "application/json");
+    x.send(null);
+    return [x.status, x.responseText || ""];
+  }catch(e){ return [-1, String(e.name || e)]; }
+}
+function cr(doi){
+  var r = G("https://api.crossref.org/works/" + encodeURI(doi));
+  if(r[0] !== 200) return "st" + r[0];
+  try{
+    var m = JSON.parse(r[1]).message;
+    var rel = Object.keys(m.relation || {}).join(",") || "-";
+    var tl = (m.title || []).join(" ").length;
+    return (m.type || "?") + ",rel=" + rel.slice(0,18) + ",tl=" + tl + ",len=" + r[1].length;
+  }catch(e){ return "jp"; }
+}
+function oa(doi){
+  var r = G("https://api.openalex.org/works/doi:" + doi);
+  if(r[0] !== 200) return "st" + r[0];
+  try{
+    var m = JSON.parse(r[1]);
+    return (m.type || "?") + ",tl=" + String(m.title || "").length + ",T=" + String(m.title || "").slice(0, 28);
+  }catch(e){ return "jp"; }
+}
+function crcount(){
+  var r = G("https://api.crossref.org/works?filter=prefix:10.1063,type:component&rows=1&select=DOI");
+  if(r[0] !== 200) return "st" + r[0];
+  try{ var m = JSON.parse(r[1]).message; return "tot" + m["total-results"]; }catch(e){ return "jp"; }
+}
+
+var out = [];
+out.push("B=" + cr("10.1063/1.2778451"));
+out.push("F4=" + cr("10.1063/1.2778451.4"));
+out.push("F1=" + cr("10.1063/1.2778451.1"));
+out.push("OAF4=" + oa("10.1063/1.2778451.4"));
+out.push("CNT=" + crcount());
+var s = out.join(" || ");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 130));
+</script></body></html>

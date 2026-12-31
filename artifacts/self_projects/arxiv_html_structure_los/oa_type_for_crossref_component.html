@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>OpenAlex type for Crossref-type=component records (cross-publisher)</title></head>
+<body><pre id="o" style="white-space:pre-wrap;word-break:break-all">x</pre>
+<script>
+function G(u){
+  try{ var x = new XMLHttpRequest(); x.open("GET", u, false); x.send(null); return [x.status, x.responseText || ""]; }
+  catch(e){ return [-1, String(e.name || e)]; }
+}
+function oaType(doi){
+  var r = G("https://api.openalex.org/works/doi:" + doi);
+  if(r[0] !== 200) return "st" + r[0];
+  try{ var w = JSON.parse(r[1]); return w.type + "/tl" + String(w.title || "").length; }catch(e){ return "jp"; }
+}
+function crType(doi){
+  var r = G("https://api.crossref.org/works/" + encodeURI(doi));
+  if(r[0] !== 200) return "st" + r[0];
+  try{ var m = JSON.parse(r[1]).message; return m.type + "/tl" + ((m.title || []).join(" ").length); }catch(e){ return "jp"; }
+}
+var out = [];
+out.push("PLOS cr=" + crType("10.1371/journal.pone.0012983.g001") + " oa=" + oaType("10.1371/journal.pone.0012983.g001"));
+// one eLife component DOI from the crossref component list
+var r = G("https://api.crossref.org/works?filter=type:component&query.title=Figure&rows=20&select=DOI,title"); 
+if(r[0] === 200){
+  var items = JSON.parse(r[1]).message.items || [];
+  var picked = 0;
+  for(var i=0;i<items.length && picked<2;i++){
+    var d = items[i].DOI, t = (items[i].title || []).join(" ");
+    if(/^(Figure|Fig\.?|Table|Scheme)\s*\d/i.test(t) && t.length > 40){
+      out.push("EL cr=" + crType(d) + " oa=" + oaType(d)); picked++;
+    }
+  }
+}
+var s = out.join(" || ");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 130));
+</script></body></html>

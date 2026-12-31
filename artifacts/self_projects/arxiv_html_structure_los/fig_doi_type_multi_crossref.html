@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>figure-level DOI type across 3 publishers (Crossref)</title></head>
+<body><pre id="o">x</pre>
+<script>
+// Does the "figure-level DOI" record type generalize beyond PeerJ?
+// PeerJ fig-3 | PLOS g001 | AIP .4  -> Crossref message.type, description?, is-component-of?
+try {
+  var out = [];
+  function cr(doi, tag) {
+    try {
+      var x = new XMLHttpRequest();
+      x.open("GET", "https://api.crossref.org/works/" + doi, false);
+      x.send(null);
+      var m = JSON.parse(x.responseText).message || {};
+      var r = m.relation || {};
+      out.push(tag + "=" + (m.type || "?") + "|d" + (m.description ? 1 : 0) +
+               "|c" + (r["is-component-of"] ? 1 : 0) +
+               "|t" + ((m.title && m.title[0]) ? String(m.title[0]).length : 0));
+    } catch (e) { out.push(tag + "=ERR" + String(e.message || e).slice(0, 10)); }
+  }
+  cr("10.7717/peerj.4375/fig-3", "PJ");
+  cr("10.1371/journal.pone.0012983.g001", "PL");
+  cr("10.1063/1.2778451.4", "AIP");
+  var s = out.join(" ");
+  document.getElementById("o").textContent = s;
+  throw new Error(s.slice(0, 112));
+} catch (e) {
+  document.getElementById("o").textContent = "X " + (e.message || "");
+  throw new Error(("X " + String(e.message || "")).slice(0, 112));
+}
+</script></body></html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>AIP fig-DOI detail: crossref title text + openalex type</title></head>
+<body><pre id="o" style="white-space:pre-wrap;word-break:break-all">x</pre>
+<script>
+function G(u){
+  try{ var x = new XMLHttpRequest(); x.open("GET", u, false); x.send(null); return [x.status, x.responseText || ""]; }
+  catch(e){ return [-1, String(e.name || e)]; }
+}
+var out = [];
+// 1) Crossref record for 10.1063/1.2778451.4 : type + title text + relation target
+var r = G("https://api.crossref.org/works/10.1063/1.2778451.4");
+if(r[0] === 200){
+  var m = JSON.parse(r[1]).message;
+  var t = (m.title || []).join(" ");
+  var rel = m.relation || {};
+  var tgt = "";
+  try { tgt = (rel["is-component-of"] || [{}])[0].id || ""; } catch(e){}
+  out.push("CR4 t=" + m.type + " tt=" + t.slice(0,26) + " rel=" + tgt.slice(-14));
+} else out.push("CR4 st" + r[0]);
+// 2) OpenAlex for the same
+var r2 = G("https://api.openalex.org/works/doi:10.1063/1.2778451.4");
+if(r2[0] === 200){
+  var w = JSON.parse(r2[1]);
+  out.push("OA4 t=" + w.type + " tl=" + String(w.title || "").length + " tt=" + String(w.title || "").slice(0,22));
+} else out.push("OA4 st" + r2[0]);
+var s = out.join(" || ");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 130));
+</script></body></html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>OpenAlex type for 3 figure-level DOIs (PeerJ / PLOS / AIP)</title></head>
+<body><pre id="o">x</pre>
+<script>
+// Same question, other side: what does OpenAlex call these three component DOIs?
+try {
+  var out = [];
+  var dois = ["10.7717/peerj.4375/fig-3", "10.1371/journal.pone.0012983.g001", "10.1063/1.2778451.4"];
+  var tags = ["PJ", "PL", "AIP"];
+  for (var i = 0; i < dois.length; i++) {
+    try {
+      var x = new XMLHttpRequest();
+      x.open("GET", "https://api.openalex.org/works/doi:" + dois[i] +
+             "?select=id,type,is_paratext,title", false);
+      x.send(null);
+      var m = JSON.parse(x.responseText);
+      out.push(tags[i] + " " + (m.type || "?") + " pt=" + (m.is_paratext ? 1 : 0) +
+               " tlen=" + String(m.title || "").length);
+    } catch (e) { out.push(tags[i] + " ERR" + String(e.message || e).slice(0, 14)); }
+  }
+  var s = out.join(" ;; ");
+  document.getElementById("o").textContent = s;
+  throw new Error(s.slice(0, 112));
+} catch (e) {
+  document.getElementById("o").textContent = "X " + (e.message || "");
+  throw new Error(("X " + String(e.message || "")).slice(0, 112));
+}
+</script></body></html>

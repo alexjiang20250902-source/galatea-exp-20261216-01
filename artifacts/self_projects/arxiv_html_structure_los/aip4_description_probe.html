@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>AIP .4 record: full description + openalex title</title></head>
+<body><pre id="o">x</pre>
+<script>
+try {
+  var x = new XMLHttpRequest();
+  x.open("GET", "https://api.crossref.org/works/10.1063/1.2778451.4", false);
+  x.send(null);
+  var m = JSON.parse(x.responseText).message || {};
+  var d = String(m.description || "");
+  var s = "D=" + d.slice(0, 72) + " | rel=" + Object.keys(m.relation || {}).join(",") +
+          " | subj=" + JSON.stringify((m.subject || []).slice(0,1)).slice(0, 18);
+  document.getElementById("o").textContent = s;
+  throw new Error(s.slice(0, 112));
+} catch (e) {
+  document.getElementById("o").textContent = "X " + (e.message || "");
+  throw new Error(("X " + String(e.message || "")).slice(0, 112));
+}
+</script></body></html>

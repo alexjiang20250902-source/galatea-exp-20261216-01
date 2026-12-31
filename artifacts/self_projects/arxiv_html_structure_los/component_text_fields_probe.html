@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>what text do the component records actually carry?</title></head>
+<body><pre id="o">x</pre>
+<script>
+try {
+  var out = [];
+  function get(u, tag, pick) {
+    try {
+      var x = new XMLHttpRequest(); x.open("GET", u, false); x.send(null);
+      out.push(tag + "=" + pick(JSON.parse(x.responseText)));
+    } catch (e) { out.push(tag + " ERR"); }
+  }
+  get("https://api.crossref.org/works/10.1063/1.2778451.4", "AIP4cr",
+      function(j){ var m = j.message||{}; return "type:" + m.type + " T:" + String((m.title&&m.title[0])||"").slice(0,40) +
+        " D:" + String(m.description||"").slice(0,40); });
+  get("https://api.openalex.org/works/doi:10.1371/journal.pone.0012983.g001?select=type,title", "PLoa",
+      function(m){ return "type:" + m.type + " T:" + String(m.title||"").slice(0,70); });
+  get("https://api.openalex.org/works/doi:10.1063/1.2778451.4?select=type,title", "AIP4oa",
+      function(m){ return "type:" + m.type + " T:" + String(m.title||"").slice(0,50); });
+  var s = out.join(" ;; ");
+  document.getElementById("o").textContent = s;
+  throw new Error(s.slice(0, 112));
+} catch (e) {
+  document.getElementById("o").textContent = "X " + (e.message || "");
+  throw new Error(("X " + String(e.message || "")).slice(0, 112));
+}
+</script></body></html>

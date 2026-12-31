@@ -1,0 +1,20 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>same-vocabulary check: Crossref type for PeerJ fig DOI</title></head>
+<body><pre id="o" style="white-space:pre-wrap;word-break:break-all">x</pre>
+<script>
+function G(u){
+  try{ var x = new XMLHttpRequest(); x.open("GET", u, false); x.send(null); return [x.status, x.responseText || ""]; }
+  catch(e){ return [-1, String(e.name || e)]; }
+}
+var out = [];
+// PeerJ figure-like DOI as seen by CROSSREF (same registry as PLOS .g001 and AIP .4)
+var r = G("https://api.crossref.org/works/10.7717/peerj.4375/fig-3");
+if(r[0] === 200){
+  var m = JSON.parse(r[1]).message;
+  var t = (m.title || []).join(" ");
+  out.push("PJ type=" + m.type + " tl=" + t.length + " tt=" + t.slice(0,20));
+} else out.push("PJ st" + r[0]);
+var s = out.join(" || ");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 130));
+</script></body></html>

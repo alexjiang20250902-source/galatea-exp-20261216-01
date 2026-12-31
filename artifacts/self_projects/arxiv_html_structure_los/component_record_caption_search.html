@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>component record: does ANY field carry the caption? + OpenAlex type mapping</title></head>
+<body><pre id="o">x</pre>
+<script>
+// Q1: in Crossref component records, is the caption text present anywhere in the JSON?
+// Q2: does OpenAlex map Crossref "component" -> type=supplementary-materials for PLOS too?
+try {
+  var out = [];
+  function cr(doi, tag) {
+    try {
+      var x = new XMLHttpRequest();
+      x.open("GET", "https://api.crossref.org/works/" + doi, false);
+      x.send(null);
+      var raw = x.responseText;
+      var m = JSON.parse(raw).message || {};
+      var hasFig = raw.indexOf("Figure") >= 0 ? 1 : 0;
+      var keys = Object.keys(m).length;
+      out.push(tag + " comp=" + (m.type || "?") + " hasFigStr=" + hasFig +
+               " nkey=" + keys + " rawlen=" + raw.length);
+    } catch (e) { out.push(tag + " ERR"); }
+  }
+  cr("10.7717/peerj.4375/fig-3", "PJ");
+  cr("10.1371/journal.pone.0012983.g001", "PL");
+  var s = out.join(" ;; ");
+  document.getElementById("o").textContent = s;
+  throw new Error(s.slice(0, 112));
+} catch (e) {
+  document.getElementById("o").textContent = "X " + (e.message || "");
+  throw new Error(("X " + String(e.message || "")).slice(0, 112));
+}
+</script></body></html>

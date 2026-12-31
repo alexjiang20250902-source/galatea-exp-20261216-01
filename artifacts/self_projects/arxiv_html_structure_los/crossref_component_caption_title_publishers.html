@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Crossref component records whose title looks like a figure caption -- which publishers?</title></head>
+<body><pre id="o" style="white-space:pre-wrap;word-break:break-all">x</pre>
+<script>
+function G(u){
+  try{ var x = new XMLHttpRequest(); x.open("GET", u, false); x.send(null); return [x.status, x.responseText || ""]; }
+  catch(e){ return [-1, String(e.name || e)]; }
+}
+var out = [];
+var u = "https://api.crossref.org/works?filter=type:component&query.title=Figure&rows=100&select=DOI,type,title,publisher";
+var r = G(u);
+if(r[0] === 200){
+  var j = JSON.parse(r[1]);
+  var items = (j.message && j.message.items) || [];
+  var cap = {}, pub = {}, n = 0, capn = 0;
+  for(var i=0;i<items.length;i++){
+    var it = items[i], t = (it.title || []).join(" ");
+    n++;
+    var isCap = /^(Figure|Fig\.?|Table|Scheme)\s*\d/i.test(t) && t.length > 40;
+    if(isCap){ capn++; var p = (it.publisher || "?").slice(0, 22); pub[p] = (pub[p] || 0) + 1; }
+  }
+  var ranked = Object.keys(pub).sort(function(a,b){ return pub[b] - pub[a]; }).slice(0, 6)
+    .map(function(k){ return k + ":" + pub[k]; }).join(" / ");
+  out.push("n=" + n + " cap=" + capn + " top=" + ranked.slice(0, 60));
+} else out.push("st" + r[0]);
+var s = out.join(" || ");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 130));
+</script></body></html>
