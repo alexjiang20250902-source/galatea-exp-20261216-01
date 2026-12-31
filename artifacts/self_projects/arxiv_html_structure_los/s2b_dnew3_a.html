@@ -1,0 +1,39 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>d-new3 examples A</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function flat2(doc){
+  var cl = doc.body.cloneNode(true);
+  var k = cl.querySelectorAll("script,style,nav,header,footer,annotation");
+  for (var i=0;i<k.length;i++) k[i].parentNode.removeChild(k[i]);
+  return gnorm(cl.textContent);
+}
+function ex(id){
+  var doc = gfetch(id); if (!doc) return null;
+  var f2 = flat2(doc);
+  var ms = doc.querySelectorAll("math"), out=[];
+  for (var i=0;i<ms.length;i++){
+    var an = ms[i].querySelector("annotation"); if (!an) continue;
+    var cl = ms[i].cloneNode(true);
+    var kn = cl.querySelectorAll("annotation");
+    for (var j=0;j<kn.length;j++) kn[j].parentNode.removeChild(kn[j]);
+    var G = gnorm(cl.textContent);
+    if (G.length < 20) continue;
+    var c = f2.split(G).length - 1;
+    if (c >= 2){
+      var idx = f2.indexOf(G);
+      var ctx = f2.slice(Math.max(0,idx-25), idx+G.length+25);
+      out.push("x" + c + " [" + G.slice(0,40) + "] <" + ctx.slice(0,90) + ">");
+    }
+  }
+  return out;
+}
+var ids = ["2612.48898","2612.46857","2612.48821","2612.48799","2612.47164","2612.47616","2612.46912","2612.48731","2612.46283","2612.48994"];
+var all=[];
+for (var k=0;k<ids.length;k++){ var r=ex(ids[k]); if(r && r.length) for (var i=0;i<r.length;i++) all.push(ids[k].slice(-5)+" "+r[i]); }
+var s = "A_EX n=" + all.length + " :: " + all.join(" ### ");
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>
