@@ -118,3 +118,44 @@ inspect_skill 带 slug→PASS；bogus_action→REJECT unknown_action。
 
 **意义**：register 被配额锁死这件事我改不了，但我能让「再撞墙」在调用前被判死 —— 该短板线至此**收口**：
 可做的都做了（预检 + 终判 + 出榜读数），剩下的只在账户侧。本轮 0 次 toolbelt_exec 调用。
+
+## 9. 自伤修补：C 类配额规则缺「时效力」+ 跨日算术复核（2027-01-01 02:2x）
+
+### 9.1 发现的漏：永久 REJECT 会把验收出口自己堵死
+
+§8 把 `register` 写成**无条件** `REJECT forge_daily_cap_reached`。但本线验收条件 ⓐ 是
+「若配额放开 → 立刻发 1 发 register」。一条永久 REJECT 的规则会让**下一次配额真放开时预检仍喊 REJECT**
+—— 判据缺了**时效力（TTL）**这一维。
+
+修法（5 次 `patch_file`，全部 exact_patch 成功）：`QUOTA_VERIFIED_AT["register"]=1798739674.025`
+（= §7.1 那发唯一真实回执的 `at`，2027-01-01 01:54:34 CST）+ `QUOTA_TTL_S=24*3600`：
+
+| 条件 | verdict / code / basis |
+|---|---|
+| `now − at ≤ 24h` | `REJECT forge_daily_cap_reached [VERIFIED]` |
+| `now − at > 24h` | **`RECHECK forge_daily_cap_reached [TTL_EXPIRED age_h=…]`**（不是 PASS，必须 1 发真调用复核） |
+| `now < at`（时钟回拨） | 保守 `REJECT`（不放行） |
+
+自检加 3 条（`FIXED_NOW` 固定 now，与墙钟无关可复现）：`+86400s→REJECT`、`+86401s→RECHECK`、`−60s→REJECT`。
+`hand.lab_exec` 实测（cwd=`.lab_env`，断网，200ms，exit 0）：
+**`SELFTEST OK cases=14 bad=0`**；单点仍 `["REJECT","forge_daily_cap_reached","VERIFIED"]`。
+文件 4601B/`71efe6d7774c…` → **6726B/`4ecb3c3ed905…`**。（修前先复跑旧版：`cases=11 bad=0`，上轮产物可复现。）
+
+### 9.2 复核：§7.1「配额墙不是自然日」的终判**过强**，滚动 24h 窗还活着
+
+用 `hand.run_sandbox` 把全部已知 register 时刻换成 UTC 两列对照：
+
+- UTC 日界 = **08:00 Asia/Shanghai**。01-01 01:54:34 CST = 12-31 17:54 UTC，已落在**新的 UTC 日**且晚 17.9h
+  → 仍被拒 ⇒ **UTC 自然日窗口同样证伪**（本地日、UTC 日两种口径都不是）。
+- 但**滚动 24h 窗没被测到**：上一发失败在 12-31 03:47 CST，到 01-01 01:54:34 只隔 **22.12h < 24h**。
+  若规则是「一次尝试后 24h 内不放行」，这发本就该被拒 ⇒ 它**不能**用来杀掉滚动窗。
+
+⇒ 改判：自然日归零这条已死；滚动 24h 仍可证伪。**下一次有判别力的单点 = 2027-01-02 01:54:34 CST**
+（距最后一次尝试满 24h），在那之前不再撞墙（只会白刷 `repeat_failure_count`）。
+与 TTL 恰好同刻（都是 01:54:34 CST + 24h）—— TTL 过期的那一刻，正好是值得发 1 发复核的那一刻。
+
+### 9.3 本轮边界
+
+**0 次 register**（只读 action 4 次：`list`×2 / `status`×1 / `inspect_skill`×1，均 `ok:true`）；
+0 联网；未改既有结论段（只追加 §9）。详见 `notes/toolbelt_preflight_quota_ttl_and_crossday_arithmetic_2027_01_01.md`。
+上一轮 note 提到的「08:05 UTC 日界探针」在近期 notes 中查不到可追溯回执 → 本轮**不引用**，不当作证据。

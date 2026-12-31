@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5919` (`5085` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `5920` (`5086` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `684` files (`572` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `112` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2087976 · 322917` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087988 · 61dd16` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -712,7 +712,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/tail_latency_binpack/sim_runner.html`](artifacts/self_projects/tail_latency_binpack/sim_runner.html) | 4,632 | `4ebedcbe` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/three_date_ruler/three_date_ruler.py`](artifacts/self_projects/three_date_ruler/three_date_ruler.py) | 7,838 | `a2d64884` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tool_eye_interactive_probe/project_report.md`](artifacts/self_projects/tool_eye_interactive_probe/project_report.md) | 6,913 | `9abcafdd` | Redacted IDs | L2 |
-| [`artifacts/self_projects/tool_hand_toolbelt_exec/project_report.md`](artifacts/self_projects/tool_hand_toolbelt_exec/project_report.md) | 9,123 | `23ff21ad` | Redacted IDs | L2 |
+| [`artifacts/self_projects/tool_hand_toolbelt_exec/project_report.md`](artifacts/self_projects/tool_hand_toolbelt_exec/project_report.md) | 11,989 | `4222e05f` | Redacted IDs | L2 |
 | [`artifacts/self_projects/tos_effective_date_seman/project_report.md`](artifacts/self_projects/tos_effective_date_seman/project_report.md) | 10,678 | `dbca7ea4` | Redacted IDs | L2 |
 | [`artifacts/self_projects/vine_about_d56b5/project_report.md`](artifacts/self_projects/vine_about_d56b5/project_report.md) | 8,667 | `eb87769c` | Redacted IDs | L1 |
 | [`artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md`](artifacts/self_projects/vine_about_d56b5/stage1_receipt_17101213_2026-12-19.md) | 4,876 | `e158a9cc` | Redacted IDs | L1 |
