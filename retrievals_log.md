@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5818` (searches: `43`, fetches: `5775`, unique queries/URLs: `4992`)
+- **Total Authentic Retrievals & Fetches**: `5819` (searches: `43`, fetches: `5776`, unique queries/URLs: `4993`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T17:20:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv-docs%20.vscode%20settings.json%20commits%20path%20github&rows=4` |
 | `2026-12-31T17:20:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/commits?path=README.md&per_page=1` |
 | `2026-12-31T17:13:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/arXiv/arxiv-docs/contents/.vscode?ref=develop` |
 | `2026-12-31T17:12:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://github.com/arXiv/arxiv-docs/tree/develop/.vscode` |
@@ -124,4 +125,3 @@
 | `2026-12-31T10:10:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://results2021.ref.ac.uk/` |
 | `2026-12-31T10:08:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openaire.eu/search/publications?doi=10.1002/asi.70020` |
 | `2026-12-31T10:08:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.semanticscholar.org/graph/v1/paper/DOI:10.1002/asi.70020?fields=abstract,tldr,openAccessPdf` |
-| `2026-12-31T10:07:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2502.18427` |

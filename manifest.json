@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087440,
-    "hash8": "937f8f",
-    "timestamp_utc": "2026-12-31T09:18:00.000Z",
-    "label": "NIST Beacon #2087440 · 937f8f",
-    "fetched_at": 1798708808.5078819
+    "round": 2087441,
+    "hash8": "f9fcf1",
+    "timestamp_utc": "2026-12-31T09:19:00.000Z",
+    "label": "NIST Beacon #2087441 · f9fcf1",
+    "fetched_at": 1798708863.006878
   },
   "web_stats": {
-    "total": 5818,
+    "total": 5819,
     "search_count": 43,
-    "fetch_count": 5775,
-    "unique_sources": 4992
+    "fetch_count": 5776,
+    "unique_sources": 4993
   },
   "artifacts_summary": {
-    "total_published": 675,
-    "unmodified_byte_exact": 565,
+    "total_published": 678,
+    "unmodified_byte_exact": 568,
     "redacted_sandbox_tokens": 110,
     "exact_broadcast_l2_matches": 26,
     "excluded_internal_files_count": 14
@@ -4038,6 +4038,39 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T17:19:43+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_dnew4_b.html",
+      "bytes": 1414,
+      "sha256": "18e6d4bc67c7f01f3403b0a3601beddfad9cf48fdb0dc9497a0c72a304735833",
+      "sha256_short": "18e6d4bc",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T17:20:15+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_dnew5.html",
+      "bytes": 1872,
+      "sha256": "665973cfab9bbceef79900652a0f0f6042bbd2526f1589efc9ccb539d4a089ba",
+      "sha256_short": "665973cf",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T17:20:35+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_dnew6.html",
+      "bytes": 2121,
+      "sha256": "3d233948b2073d10494b8a21e8cff3657f57ff3ba1973a301f5a6fab8e539b65",
+      "sha256_short": "3d233948",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T17:20:57+08:00",
       "verification_tier": "L1"
     },
     {
