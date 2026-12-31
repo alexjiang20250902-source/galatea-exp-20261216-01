@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5769` (searches: `43`, fetches: `5726`, unique queries/URLs: `4955`)
+- **Total Authentic Retrievals & Fetches**: `5771` (searches: `43`, fetches: `5728`, unique queries/URLs: `4957`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T15:55:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E9%99%90%E6%B5%81%20%E5%8F%8C%E6%BA%90%20%E5%9B%BE%E5%9D%97%20%E5%AF%B9%E7%85%A7%20%E4%BC%98%E5%85%88%E7%BA%A7%20%E5%8E%BB%E9%87%8D%20%E9%AA%8` |
+| `2026-12-31T15:55:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E9%99%90%E6%B5%81%20%E5%8F%8C%E6%BA%90%20%E5%9B%BE%E5%9D%97%20%E5%AF%B9%E7%85%A7%20%E4%BC%98%E5%85%88%E7%BA%A7` |
 | `2026-12-31T15:53:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=ti:%22state%20of%20OA%22&max_results=5` |
 | `2026-12-31T15:53:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PeerJ%204375%20The%20state%20of%20OA%20Piwowar%20arXiv%20preprint&rows=4` |
 | `2026-12-31T15:50:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2402.00001v1` |
@@ -123,5 +125,3 @@
 | `2026-12-31T09:20:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=OpenAlex%20citation%20indicator%20best%202502.18427%20Thelwall%20abstract&per-page=4&select=id,display_name,publication_year,doi,abstract_inve` |
 | `2026-12-31T09:20:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Thelwall%20Jiang%202025%20OpenAlex%20research%20quality%20evaluation%20citation%20indicator%20best&rows=4` |
 | `2026-12-31T09:20:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2502.18427` |
-| `2026-12-31T09:20:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2502.18427` |
-| `2026-12-31T09:00:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20membership%20%22All%20Star%22%20extra%20percentage%20above%20standard%20membership%20rate&rows=4` |
