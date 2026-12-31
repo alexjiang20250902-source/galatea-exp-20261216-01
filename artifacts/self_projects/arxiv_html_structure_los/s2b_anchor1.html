@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>anchor text survival + bib samples</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function at(id){
+  var doc = gfetch(id); if (!doc) return id.slice(-5) + ":FAIL";
+  var flat = gflat(doc);
+  var as = doc.querySelectorAll("a[href]"), ext=0, emptyT=0, inFlat=0, bibT=[];
+  for (var i=0;i<as.length;i++){
+    var h = as[i].getAttribute("href") || "";
+    if (!/^https?:\/\//.test(h)) continue;
+    ext++;
+    var t = gnorm(as[i].textContent||"");
+    if (!t) { emptyT++; continue; }
+    if (flat.indexOf(t.slice(0,60)) >= 0) inFlat++;
+  }
+  var bl = doc.querySelectorAll("li.ltx_bibitem a[href]");
+  for (var j=0;j<bl.length && bibT.length<2;j++){ var bt = gnorm(bl[j].textContent||""); if (bt) bibT.push(bt.slice(0,20)); }
+  return id.slice(-5) + " ext" + ext + " emptyT" + emptyT + " inFlat" + inFlat + " bibLinkT{" + bibT.join("|") + "}";
+}
+var r = at("2612.45939") + " || " + at("2612.48821") + " || " + at("2612.46430") + " || " + at("2612.48898");
+document.getElementById("o").textContent = r;
+throw new Error(r);
+</script></body></html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>e0 anatomy: chrome vs body</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function chrome(el){
+  var nd = el;
+  while (nd && nd.tagName){ if (/^(HEADER|FOOTER|NAV)$/.test(nd.tagName)) return true;
+    var c = (nd.getAttribute && (nd.getAttribute("class")||"")) || "";
+    if (/ltx_page_header|ltx_page_footer|ltx_page_navbar|ltx_page_logo|ltx_TOC/.test(c)) return true;
+    nd = nd.parentNode; }
+  return false;
+}
+function an2(id){
+  var doc = gfetch(id); if (!doc) return id.slice(-5) + ":FAIL";
+  var as = doc.querySelectorAll("a[href]"), ext=0, bibA=0, chA=0, bodyA=0, bodyEmpty=0, bodyT=[];
+  for (var i=0;i<as.length;i++){
+    var h = as[i].getAttribute("href") || "";
+    if (!/^https?:\/\//.test(h)) continue;
+    ext++;
+    var t = gnorm(as[i].textContent||"");
+    var nd = as[i], isbib=false;
+    while (nd && nd.tagName){ var c=(nd.getAttribute&&(nd.getAttribute("class")||""))||""; if (/ltx_bib/.test(c)){isbib=true;break;} nd=nd.parentNode; }
+    if (isbib) { bibA++; continue; }
+    if (chrome(as[i])) { chA++; continue; }
+    bodyA++;
+    if (!t) bodyEmpty++;
+    else if (bodyT.length<4) bodyT.push(t.slice(0,14));
+  }
+  return id.slice(-5) + " ext" + ext + " bib" + bibA + " chrome" + chA + " body" + bodyA + " bodyE" + bodyEmpty + " T{" + bodyT.join(",") + "}";
+}
+var r = an2("2612.45939") + " || " + an2("2612.48821") + " || " + an2("2612.46430");
+document.getElementById("o").textContent = r;
+throw new Error(r);
+</script></body></html>

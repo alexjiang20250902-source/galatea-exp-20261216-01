@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087401,
-    "hash8": "02aa71",
-    "timestamp_utc": "2026-12-31T08:39:00.000Z",
-    "label": "NIST Beacon #2087401 · 02aa71",
-    "fetched_at": 1798706415.6646779
+    "round": 2087402,
+    "hash8": "82883f",
+    "timestamp_utc": "2026-12-31T08:40:00.000Z",
+    "label": "NIST Beacon #2087402 · 82883f",
+    "fetched_at": 1798706508.7069051
   },
   "web_stats": {
     "total": 5808,
@@ -29,8 +29,8 @@
     "unique_sources": 4985
   },
   "artifacts_summary": {
-    "total_published": 649,
-    "unmodified_byte_exact": 539,
+    "total_published": 654,
+    "unmodified_byte_exact": 544,
     "redacted_sandbox_tokens": 110,
     "exact_broadcast_l2_matches": 25,
     "excluded_internal_files_count": 14
@@ -3887,6 +3887,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_anchor1.html",
+      "bytes": 1263,
+      "sha256": "bbee6138174cde2045835c45a3fc84520e19aaea34eaf64a748c6d8ed8b25883",
+      "sha256_short": "bbee6138",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:40:44+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_ao.html",
       "bytes": 695,
       "sha256": "b8c1d17b96f9cccc2385d5b4735fdeba7b9119ebc5422764d2bb30670b1bb8c7",
@@ -3909,6 +3920,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_biba1.html",
+      "bytes": 920,
+      "sha256": "43afc7c36241be6197b7ae774ff7544f5212557b5ecae7b1d22c3cfdf4ab6770",
+      "sha256_short": "43afc7c3",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:41:00+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_cors.html",
       "bytes": 893,
       "sha256": "1b025a54d15fe1fcf67cf206115b443020ccc12f92828acdb20c1a4614013f15",
@@ -3917,6 +3939,28 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T16:06:27+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_e0anat.html",
+      "bytes": 1679,
+      "sha256": "c4ffa98f90ba52a228d7fe5518de7a539cf9a5fe7498e26dbaaeb824b9f72889",
+      "sha256_short": "c4ffa98f",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:41:12+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_e0anat2.html",
+      "bytes": 1702,
+      "sha256": "9677b5c1ad94361ad389e4049b7739865c35ffc4d6682e1d57b0eff31a98ba97",
+      "sha256_short": "9677b5c1",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:41:23+08:00",
       "verification_tier": "L1"
     },
     {
@@ -4181,6 +4225,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T15:41:51+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_linkanat1.html",
+      "bytes": 1293,
+      "sha256": "d1585d759f68444c434d2bd49a8c06cdf94e06750185386f4cbf1953c1e49551",
+      "sha256_short": "d1585d75",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:40:30+08:00",
       "verification_tier": "L1"
     },
     {
