@@ -1,0 +1,11 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2 batch 0-6</title>
+<style>body{margin:0;padding:2px;font:12px/1.25 monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}
+pre{margin:0;max-width:100%}</style></head>
+<body><pre id="o">loading</pre>
+<script src="./s2_core.js"></script>
+<script>
+var s = "B0 " + s2pack(0, 6);
+document.getElementById("o").textContent = s.replace(/ /g, "\n").slice(0, 2000);
+throw new Error(s.slice(0, 110));
+</script></body></html>

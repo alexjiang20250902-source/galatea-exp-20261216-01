@@ -1,0 +1,10 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2 batch 1</title>
+<style>body{margin:0;font:9px monospace}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2_core.js"></script>
+<script>
+var s = "B1 " + s2batch(0, 5);
+document.getElementById("o").textContent = s.slice(0, 200);
+throw new Error(s.slice(0, 1900));
+</script></body></html>

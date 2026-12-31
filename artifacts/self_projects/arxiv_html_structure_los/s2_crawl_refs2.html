@@ -1,0 +1,34 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2 crawl refs v2</title></head>
+<body><pre id="o">x</pre>
+<script>
+// Discovery via bibliography text: arXiv IDs appear as "arXiv:2410.12345" in the
+// reference list even when the <a href> is not an arxiv.org/abs link.
+var SEED = "2411.02959v2";
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/" + SEED, false);
+try { x.send(null); } catch(e){ throw new Error("SEEDERR " + (e.name||"E")); }
+if (x.status !== 200) throw new Error("SEED st=" + x.status);
+var raw = x.responseText || "";
+var doc = new DOMParser().parseFromString(raw, "text/html");
+
+var seen = {}, ids = [];
+var re = /arXiv:\s*(\d{4}\.\d{4,5})/g, m;
+while ((m = re.exec(raw))) { if (!seen[m[1]]) { seen[m[1]] = 1; ids.push(m[1]); } }
+var re2 = /arxiv\.org\/(?:abs|html|pdf)\/(\d{4}\.\d{4,5})/g;
+while ((m = re2.exec(raw))) { if (!seen[m[1]]) { seen[m[1]] = 1; ids.push(m[1]); } }
+
+// also: sample href forms to see what the citation links look like
+var as = doc.querySelectorAll("a[href]"), forms = {};
+for (var i=0;i<as.length;i++){
+  var h = as[i].getAttribute("href") || "";
+  var k = h.replace(/[0-9]/g, "N").slice(0, 42);
+  forms[k] = (forms[k] || 0) + 1;
+}
+var topForms = Object.keys(forms).sort(function(a,b){ return forms[b]-forms[a]; }).slice(0, 6)
+  .map(function(k){ return k + "x" + forms[k]; });
+
+var s = "REF2 n=" + ids.length + " :: " + ids.join(" ") + " || forms: " + topForms.join(" ; ");
+document.getElementById("o").textContent = s.slice(0, 400);
+throw new Error(s.slice(0, 1150));
+</script></body></html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2 crawl refs from A</title></head>
+<body><pre id="o">x</pre>
+<script>
+// Discovery route: arxiv.org/html/* is CORS-open, so crawl OUT of a paper's
+// bibliography (a[href] -> arxiv.org/abs/<id>) to find sibling papers.
+var SEED = "2411.02959v2";
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/" + SEED, false);
+try { x.send(null); } catch(e){ throw new Error("SEEDERR " + (e.name||"E")); }
+if (x.status !== 200) throw new Error("SEED st=" + x.status);
+var doc = new DOMParser().parseFromString(x.responseText || "", "text/html");
+var as = doc.querySelectorAll("a[href]");
+var seen = {}, ids = [];
+var re = /arxiv\.org\/abs\/(\d{4}\.\d{4,5})/;
+for (var i=0;i<as.length;i++){
+  var h = as[i].getAttribute("href") || "";
+  var m = re.exec(h);
+  if (m && !seen[m[1]]) { seen[m[1]] = 1; ids.push(m[1]); }
+}
+var s = "REF n=" + as.length + " uniq=" + ids.length + " :: " + ids.join(" ");
+document.getElementById("o").textContent = s.slice(0, 400);
+throw new Error(s.slice(0, 1150));
+</script></body></html>

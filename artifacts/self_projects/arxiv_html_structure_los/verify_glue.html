@@ -1,0 +1,44 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>verify glue claim</title>
+<style>body{margin:0;padding:2px;font:11px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script>
+// FALSIFICATION TEST for the "68-85% cell glue" headline.
+// The glue counter assumed adjacent cells concatenate with no separator.
+// Test: for every glue-condition pair, does (prevTail + curHead) actually occur
+// in the real flattened text? If not, whitespace existed -> glue metric is an artifact.
+var ID = "2411.02959v2";
+function norm(s){ return (s||"").replace(/\s+/g," ").trim(); }
+var x = new XMLHttpRequest();
+x.open("GET", "https://arxiv.org/html/" + ID, false);
+x.send(null);
+if (x.status !== 200) throw new Error("st=" + x.status);
+var doc = new DOMParser().parseFromString(x.responseText || "", "text/html");
+var clone = doc.body.cloneNode(true);
+var kill = clone.querySelectorAll("script,style,nav,header,footer");
+for (var i=0;i<kill.length;i++) kill[i].parentNode.removeChild(kill[i]);
+var flat = norm(clone.textContent);
+
+var rows = doc.querySelectorAll("tr"), pairs = 0, cond = 0, trueGlue = 0, falseGlue = 0, ex = [];
+for (var i=0;i<rows.length;i++){
+  var cs = rows[i].children, prev = "";
+  for (var j=0;j<cs.length;j++){
+    var ct = norm(cs[j].textContent); if (!ct) continue;
+    if (prev){
+      pairs++;
+      var a = prev.charAt(prev.length-1), b = ct.charAt(0);
+      if (/[A-Za-z0-9]/.test(a) && /[A-Za-z0-9]/.test(b)){
+        cond++;
+        var probe = prev.slice(-6) + ct.slice(0, 6);
+        if (flat.indexOf(probe) >= 0) { trueGlue++; if (ex.length < 3) ex.push(probe.replace(/\s/g,"_")); }
+        else falseGlue++;
+      }
+    }
+    prev = ct;
+  }
+}
+var s = "GLUE pairs=" + pairs + " cond=" + cond + " true=" + trueGlue + " false=" + falseGlue
+  + " ex=" + ex.join(",");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 110));
+</script></body></html>
