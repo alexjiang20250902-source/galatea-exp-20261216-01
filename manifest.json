@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2087405,
-    "hash8": "8d1603",
-    "timestamp_utc": "2026-12-31T08:43:00.000Z",
-    "label": "NIST Beacon #2087405 · 8d1603",
-    "fetched_at": 1798706666.8115351
+    "round": 2087418,
+    "hash8": "7e94c3",
+    "timestamp_utc": "2026-12-31T08:56:00.000Z",
+    "label": "NIST Beacon #2087418 · 7e94c3",
+    "fetched_at": 1798707487.740076
   },
   "web_stats": {
-    "total": 5808,
+    "total": 5813,
     "search_count": 43,
-    "fetch_count": 5765,
-    "unique_sources": 4985
+    "fetch_count": 5770,
+    "unique_sources": 4987
   },
   "artifacts_summary": {
-    "total_published": 660,
-    "unmodified_byte_exact": 550,
+    "total_published": 662,
+    "unmodified_byte_exact": 552,
     "redacted_sandbox_tokens": 110,
-    "exact_broadcast_l2_matches": 25,
+    "exact_broadcast_l2_matches": 26,
     "excluded_internal_files_count": 14
   },
   "artifacts": [
@@ -3942,6 +3942,28 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_dzone_a.html",
+      "bytes": 2087,
+      "sha256": "5ab65366b0c3533ff21b8a7d3a447f4a799c1eff99655be0a598c4fd9876e75b",
+      "sha256_short": "5ab65366",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:57:39+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_dzone_b.html",
+      "bytes": 2087,
+      "sha256": "0bbfd8b99c7363596bffe1772e168d8b3a9eb604945a1504a39e157eb610d177",
+      "sha256_short": "0bbfd8b9",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:57:44+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/arxiv_html_structure_los/s2b_e0anat.html",
       "bytes": 1679,
       "sha256": "c4ffa98f90ba52a228d7fe5518de7a539cf9a5fe7498e26dbaaeb824b9f72889",
@@ -7170,10 +7192,10 @@
       "sha256": "0a98a62d00bda973fcec77acc940dadab7d3511fc56836922544f175e3412801",
       "sha256_short": "0a98a62d",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T16:42:00+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/tail_latency_binpack/STATUS.md",

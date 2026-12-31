@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>d-zone a</title>
+<style>body{margin:0;padding:2px;font:8px monospace;white-space:pre-wrap;overflow-wrap:anywhere;overflow-x:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./s2b_gcore.js"></script>
+<script>
+function zoneOf(el){
+  var nd = el;
+  while (nd && nd.tagName){
+    if (/^(HEADER|FOOTER|NAV)$/.test(nd.tagName)) return "chrome";
+    var c = (nd.getAttribute && (nd.getAttribute("class")||"")) || "";
+    if (/ltx_page_header|ltx_page_footer|ltx_page_navbar|ltx_page_logo|ltx_TOC/.test(c)) return "chrome";
+    if (/ltx_bib/.test(c)) return "bib";
+    nd = nd.parentNode;
+  }
+  return "body";
+}
+function dz(id){
+  var doc = gfetch(id); if (!doc) return null;
+  var ms = doc.querySelectorAll("math");
+  var m=0,dup=0,noann=0,gz=0,bm=0,bd=0,km=0,kd=0,om=0,od=0,rs=[];
+  for (var i=0;i<ms.length;i++){
+    var an = ms[i].querySelector("annotation");
+    var tex = an ? gnorm(an.textContent) : "";
+    var L = gnorm(ms[i].textContent).length;
+    m++;
+    var z = zoneOf(ms[i]);
+    if (z==="body") bm++; else if (z==="bib") km++; else om++;
+    if (!tex){ noann++; continue; }
+    var A = tex.length, g = L - A;
+    if (g <= 0.05*L) gz++;
+    rs.push(L/A);
+    if (L >= 1.6*A){ dup++; if (z==="body") bd++; else if (z==="bib") kd++; else od++; }
+  }
+  rs.sort(function(a,b){return a-b;});
+  var med = rs.length ? rs[Math.floor(rs.length/2)] : 0;
+  var p90 = rs.length ? rs[Math.floor(rs.length*0.9)] : 0;
+  return [m,dup,noann,gz,bm,bd,km,kd,om,od,med,p90];
+}
+var ids = ["2612.48898","2612.46857","2612.48821","2612.48799","2612.47164","2612.47616","2612.46912","2612.48731","2612.46283","2612.48994"];
+var t=[0,0,0,0,0,0,0,0,0,0], meds=[];
+for (var k=0;k<ids.length;k++){ var r=dz(ids[k]); if(!r) continue; for(var j=0;j<10;j++) t[j]+=r[j]; meds.push(r[10]); }
+var s = "A m"+t[0]+" dup"+t[1]+" noann"+t[2]+" gz"+t[3]
+  + " | body "+t[4]+"/"+t[5]+" bib "+t[6]+"/"+t[7]+" oth "+t[8]+"/"+t[9]
+  + " | med "+meds.join(",");
+document.getElementById("o").textContent = s;
+throw new Error(s);
+</script></body></html>

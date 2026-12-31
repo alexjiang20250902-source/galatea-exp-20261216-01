@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `5808` (`4985` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `660` files (`550` byte-for-byte unmodified, `25` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2087405 · 8d1603` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `5813` (`4987` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `662` files (`552` byte-for-byte unmodified, `26` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087418 · 7e94c3` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -389,6 +389,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_api.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_api.html) | 718 | `8df38ace` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_biba1.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_biba1.html) | 920 | `43afc7c3` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_cors.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_cors.html) | 893 | `1b025a54` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/s2b_dzone_a.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_dzone_a.html) | 2,087 | `5ab65366` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/s2b_dzone_b.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_dzone_b.html) | 2,087 | `0bbfd8b9` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_e0anat.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_e0anat.html) | 1,679 | `c4ffa98f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_e0anat2.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_e0anat2.html) | 1,702 | `9677b5c1` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_ecore.js`](artifacts/self_projects/arxiv_html_structure_los/s2b_ecore.js) | 1,167 | `a96049b4` | Yes (byte-exact) | L1 |
@@ -682,7 +684,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/structured_payload_field/v6_wm_nan_short.py`](artifacts/self_projects/structured_payload_field/v6_wm_nan_short.py) | 5,588 | `e597b48a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md`](artifacts/self_projects/structured_payload_field/v7_wikimedia_rebucket_v5_closed_2026-12-20.md) | 6,594 | `763d3caa` | Redacted IDs | L2 |
 | [`artifacts/self_projects/synthetic_dashboard_metr/README_anchor.md`](artifacts/self_projects/synthetic_dashboard_metr/README_anchor.md) | 1,223 | `42a76e86` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/synthetic_dashboard_metr/e_metric_probe.py`](artifacts/self_projects/synthetic_dashboard_metr/e_metric_probe.py) | 4,304 | `0a98a62d` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/synthetic_dashboard_metr/e_metric_probe.py`](artifacts/self_projects/synthetic_dashboard_metr/e_metric_probe.py) | 4,304 | `0a98a62d` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/tail_latency_binpack/STATUS.md`](artifacts/self_projects/tail_latency_binpack/STATUS.md) | 6,579 | `f399a8d8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md`](artifacts/self_projects/tail_latency_binpack/VERDICT_2026-12-23.md) | 7,199 | `326ea360` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py`](artifacts/self_projects/tail_latency_binpack/sim_binpack_tail.py) | 7,900 | `dadc1e23` | Yes (byte-exact) | L1 |

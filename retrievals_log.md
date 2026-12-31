@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5808` (searches: `43`, fetches: `5765`, unique queries/URLs: `4985`)
+- **Total Authentic Retrievals & Fetches**: `5813` (searches: `43`, fetches: `5770`, unique queries/URLs: `4987`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T16:56:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/United_States` |
+| `2026-12-31T16:46:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=md4c%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB%20value&rows=4` |
 | `2026-12-31T16:37:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Generation%20of%20Test%20Samples%20for%20Construction%20of%20Dashboard%20Design%20Guidelines%20Impact%20of%20Color&rows=4` |
 | `2026-12-31T16:34:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about/index.md&per_page=1` |
 | `2026-12-31T16:32:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective%20checkpoint%20threshold%20not%20found%20troubleshooting&rows=3` |
@@ -123,5 +125,3 @@
 | `2026-12-31T10:06:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://eprints.whiterose.ac.uk/cgi/search?q=OpenAlex+suitable+research+quality+evaluation` |
 | `2026-12-31T10:05:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://papers.cool/arxiv/2502.18427` |
 | `2026-12-31T10:04:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://scholar.archive.org/search?q=%22Is+OpenAlex+suitable+for+research+quality+evaluation%22` |
-| `2026-12-31T10:04:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W4413433525?select=open_access,best_oa_location,locations` |
-| `2026-12-31T10:03:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W4413433525` |
