@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5974` (`5138` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `737` files (`615` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `122` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2088220 · 4f3ab9` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2088221 · 770d18` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -654,7 +654,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s5_footnote_scoring.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s5_footnote_scoring.md) | 5,989 | `6f3245c0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s6_eval_sets_provenance.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s6_eval_sets_provenance.md) | 3,332 | `5ce002a1` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mi_mmsearch_datacard_2027_01_01.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mi_mmsearch_datacard_2027_01_01.md) | 4,000 | `a0dc6e5b` | Redacted IDs | L1 |
-| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mimms_benchmark_card_2027_01_01.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mimms_benchmark_card_2027_01_01.md) | 5,636 | `1c6953a6` | Redacted IDs | L1 |
+| [`artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mimms_benchmark_card_2027_01_01.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/notes_s7_mimms_benchmark_card_2027_01_01.md) | 6,520 | `bc5370a7` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/project_report.md`](artifacts/self_projects/markdown_vs_pixel_rag_pr/project_report.md) | 8,379 | `ee2fea6f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/px_abs.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/px_abs.html) | 818 | `6898d8d9` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/markdown_vs_pixel_rag_pr/px_chunk.html`](artifacts/self_projects/markdown_vs_pixel_rag_pr/px_chunk.html) | 1,924 | `1553a284` | Yes (byte-exact) | L1 |

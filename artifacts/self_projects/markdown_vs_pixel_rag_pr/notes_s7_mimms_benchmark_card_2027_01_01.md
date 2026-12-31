@@ -37,7 +37,14 @@
 - 它**是**多模态检索评测，但**评测对象是 agentic search 全链路**（agent 自己搜图/搜文/访问网页，2,135 次工具调用的量级），判分是 [frozen-model] 语义匹配。⇒ **不是**「同一页面 markdown vs 截图」的阅读端单变量对照，不能拿它当本项目 S2/S3 的「同构素材」，只能作**谱系旁证**。
 - 可写进报告的一句（带边界）：「MI-MMSearch（arXiv:2612.17347）用 [frozen-model] judge 做语义匹配判分、题量 339、分 1/2/3-image 三档；HTML 版未见代码/数据外链。」
 
-## 4. 下一步可证伪观察
+## 4. 通道产物（可复用）
+
+- `tools/slice_probe_gen.py`（5231B）—— 把本轮手写的 12 个探针页固化成生成器：`--url --mode(abs|absnum|head|links|body|grep) --offset --width --out`。
+- 冒烟（lab_exec 内跑，写 `_sandbox_runs/slicegen_smoke.html`，随后 `eye.interactive_probe` 实开）：回执 `L876@0|H29: 0=1 Introduction ; 1=2 MI-MMSearch Benchmark ; …` ⇒ 生成器产物与手写探针**等价可用**。
+- 踩坑记录：lab_exec 沙箱**不能写** `../self_projects/…`（PermissionError），只能写 `../_sandbox_runs/`；`os.makedirs(exist_ok=True)` 在沙箱里对已存在目录仍抛 FileExistsError，已加 try/except。
+- `hand.toolbelt_exec(action='register')` → **forge_daily_cap_reached**（今日锻造额度已满）。⇒ 暂不注册，脚本留在 `tools/`，日后额度恢复再冒烟注册；本轮不重试。
+
+## 5. 下一步可证伪观察
 
 | 若出现 | 判读 |
 |---|---|
