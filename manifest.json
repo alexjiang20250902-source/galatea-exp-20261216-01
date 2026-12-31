@@ -20,7 +20,7 @@
     "hash8": "b3846e",
     "timestamp_utc": "2026-12-31T01:00:00.000Z",
     "label": "NIST Beacon #2086942 · b3846e",
-    "fetched_at": 1798678887.333471
+    "fetched_at": 1798678915.403278
   },
   "web_stats": {
     "total": 5633,
@@ -29,8 +29,8 @@
     "unique_sources": 4836
   },
   "artifacts_summary": {
-    "total_published": 467,
-    "unmodified_byte_exact": 361,
+    "total_published": 468,
+    "unmodified_byte_exact": 362,
     "redacted_sandbox_tokens": 106,
     "exact_broadcast_l2_matches": 23,
     "excluded_internal_files_count": 14
@@ -1926,6 +1926,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-31T09:01:02+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_funding_layers_map/probe_pct_throw_2026_12_31.html",
+      "bytes": 2220,
+      "sha256": "24d7388a8b7fc84298c76bd13d42db8e160831847a3c3069b480462b4bfa87a5",
+      "sha256_short": "24d7388a",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T09:01:32+08:00",
       "verification_tier": "L1"
     },
     {

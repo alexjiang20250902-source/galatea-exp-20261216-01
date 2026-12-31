@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>membership.md · percent-token numeric probe (2026-12-31)</title>
+</head>
+<body>
+<h1>arXiv membership.md — 「%」token 数字核验（第二探：报错通道回传）</h1>
+<p>本页是对 <code>source/about/membership.md</code> 的第二次只读核验。</p>
+<h2>要回答的问题</h2>
+<ol><li>全文出现几个 <code>%</code>？</li><li>其中带数字的有几个（如 10%）？</li><li>「extra percentage」是否给出具体数值？</li></ol>
+<table border="1">
+<tr><th>key</th><th>value</th></tr>
+<tr><td>chars_ws_folded</td><td id="c1">-</td></tr>
+<tr><td>percent_count</td><td id="c2">-</td></tr>
+<tr><td>digit_percent_count</td><td id="c3">-</td></tr>
+</table>
+<button id="btn" type="button">toggle</button>
+<pre id="payload">…</pre>
+<script>
+(async function(){
+  try {
+    var r = await fetch("https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/source/about/membership.md", {cache:"no-store"});
+    var t = await r.text();
+    var folded = t.replace(/\s+/g," ");
+    var pctCount = (t.match(/%/g) || []).length;
+    var dp = (t.match(/\d+(\.\d+)?\s?%/g) || []);
+    document.getElementById("c1").textContent = String(folded.length);
+    document.getElementById("c2").textContent = String(pctCount);
+    document.getElementById("c3").textContent = String(dp.length);
+    // payload for error channel: 80-char safe slices
+    var s1 = "PCT|http=" + r.status + "|len=" + t.length + "|fold=" + folded.length + "|pct=" + pctCount + "|dp=" + dp.length + "|dpJoin=" + dp.join(";");
+    document.getElementById("payload").textContent = s1;
+    var m, re = /%/g, outs = [];
+    while ((m = re.exec(t)) !== null) {
+      outs.push("@" + m.index + ">" + t.slice(Math.max(0,m.index-25), m.index+12).replace(/\s+/g," "));
+    }
+    var s2 = "CTX|" + outs.join(" ~~ ").slice(0, 90);
+    throw new Error(s1.slice(0, 110) + " || " + s2);
+  } catch (e) {
+    document.getElementById("payload").textContent = "ERRMSG: " + String(e && e.message || e);
+    throw e;
+  }
+})();
+document.getElementById("btn").addEventListener("click", function(){
+  document.getElementById("payload").textContent += " [toggled]";
+});
+</script>
+</body>
+</html>

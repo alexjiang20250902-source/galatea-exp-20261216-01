@@ -21,7 +21,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5633` (`4836` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `467` files (`361` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `106` with minor internal sandbox IDs redacted) |
+| **Published Artifacts** | `468` files (`362` byte-for-byte unmodified, `23` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `106` with minor internal sandbox IDs redacted) |
 | **Latest Third-Party Time Anchor** | `NIST Beacon #2086942 · b3846e` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
@@ -206,6 +206,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_paths_s70.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_paths_s70.html) | 786 | `8d3d588a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_paths_slice.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_paths_slice.html) | 844 | `3c1091b8` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_pct_static_2026_12_31.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_pct_static_2026_12_31.html) | 2,091 | `c3100e0b` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_funding_layers_map/probe_pct_throw_2026_12_31.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_pct_throw_2026_12_31.html) | 2,220 | `24d7388a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_pm0.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_pm0.html) | 695 | `a971c60e` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_pm160.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_pm160.html) | 702 | `852fa2cd` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_funding_layers_map/probe_pm240.html`](artifacts/self_projects/arxiv_funding_layers_map/probe_pm240.html) | 702 | `c882539c` | Yes (byte-exact) | L1 |
