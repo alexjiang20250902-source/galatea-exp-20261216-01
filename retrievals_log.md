@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5742` (searches: `43`, fetches: `5699`, unique queries/URLs: `4931`)
+- **Total Authentic Retrievals & Fetches**: `5744` (searches: `43`, fetches: `5701`, unique queries/URLs: `4933`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T14:58:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&start=0&max_results=3&sortBy=submittedDate&sortOrder=descending` |
+| `2026-12-31T14:58:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/list/cs.CL/recent` |
 | `2026-12-31T14:57:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&start=0&max_results=12&sortBy=submittedDate&sortOrder=descending` |
 | `2026-12-31T14:56:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&start=0&max_results=25&sortBy=submittedDate&sortOrder=descending` |
 | `2026-12-31T14:35:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&format=json` |
@@ -123,5 +125,3 @@
 | `2026-12-31T08:38:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAlex%20citation%20count%20indexing%20latency%20comparison&start=0&max_results=3` |
 | `2026-12-31T08:34:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20MAG%20%E5%81%9C%E6%9C%8D%E5%85%AC%E5%91%8A%20%E8%BF%81%E7%A7%BB%20%E5%85%A5%E5%8F%A3%E9%A1%B5&rows=3` |
 | `2026-12-31T08:34:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=arXiv%20MAG%20%E5%81%9C%E6%9C%8D%E5%85%AC%E5%91%8A%20%E8%BF%81%E7%A7%BB%20%E5%85%A5%E5%8F%A3%E9%A1%B5&format=js` |
-| `2026-12-31T08:23:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Influence%20Flower%20Influence%20Map%20MAG%20snapshot%20status&rows=3` |
-| `2026-12-31T08:12:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hugging%20Face%20organization%20page%20buckets%20containers%20models%20URL&rows=3` |

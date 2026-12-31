@@ -1,0 +1,16 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>s2 discover</title></head>
+<body><pre id="o">x</pre>
+<script>
+// find recent cs.CL papers that HAVE an HTML version (try /html/<id> with sync XHR)
+var x = new XMLHttpRequest();
+x.open("GET", "https://export.arxiv.org/api/query?search_query=cat:cs.CL&start=0&max_results=30&sortBy=submittedDate&sortOrder=descending", false);
+try { x.send(null); } catch(e){ throw new Error("XHRERR " + (e.name||"E")); }
+var raw = x.responseText || "";
+if (!raw || x.status !== 200) throw new Error("API st=" + x.status + " len=" + raw.length);
+var ids = [], re = /<id>http:\/\/arxiv\.org\/abs\/([^<]+)<\/id>/g, m;
+while ((m = re.exec(raw))) ids.push(m[1]);
+var s = "APIok n=" + ids.length + " :: " + ids.join(" ");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 900));
+</script></body></html>
