@@ -1,6 +1,8 @@
 # 《抓 arXiv HTML 版做结构丢失对照》阶段报告 v2 —— 含对 v1 核心指标的自证伪（2026-12-31）
 
 > 本文件替代 2026-12-31 14:26 那份 `project_report.md` 的结论部分。**v1 的"表格单元格粘连 68%–85%"与"链接 URL 只剩 7%"两条头条数字已撤回**，原因见 §1。原报告文件保留作错误留痕，顶部已加撤回标注。
+>
+> **[2026-12-31 17:0x 追加] v2 §0 的 ②「公式双写」也已撤回**：d 的 1180/2973（A）、2384/7620（B）逐条等于 `<math>` 里 `<annotation>` 的 TeX 源长度（删 annotation 后 d16 → 1/2973、0/7620）；innerText 口径下 annotation 命中 0/33。详见 `notes/arxiv_html_formula_double_write_refuted_annotation_artifact_2026-12-31.md`。① 链接 e 已由 `notes/arxiv_html_e_metric_zone_breakdown_2026-12-31.md` 撤回。⇒ v2 的「真丢失」两条均为量尺问题。
 
 ## 0. 一句话结论（v2）
 
