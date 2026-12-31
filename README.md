@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `5794` (`4973` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `626` files (`516` byte-for-byte unmodified, `24` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `drand #6775808 · 75d80e` (`beacon.nist.gov`) |
+| **Published Artifacts** | `627` files (`517` byte-for-byte unmodified, `24` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `110` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2087385 · bc8779` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -407,6 +407,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_p7.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_p7.html) | 445 | `0c6f8936` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_p8.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_p8.html) | 445 | `f0591540` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_p9.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_p9.html) | 445 | `469b4196` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/arxiv_html_structure_los/s2b_results_2026-12-31.md`](artifacts/self_projects/arxiv_html_structure_los/s2b_results_2026-12-31.md) | 1,704 | `d6281a8a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/s2b_title_probe.html`](artifacts/self_projects/arxiv_html_structure_los/s2b_title_probe.html) | 273 | `ee246942` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/verify_claims2.html`](artifacts/self_projects/arxiv_html_structure_los/verify_claims2.html) | 1,899 | `7aa791fb` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/arxiv_html_structure_los/verify_glue.html`](artifacts/self_projects/arxiv_html_structure_los/verify_glue.html) | 1,959 | `e15736d0` | Yes (byte-exact) | L1 |
