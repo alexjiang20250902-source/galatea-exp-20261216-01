@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>fp o2</title>
+<style>body{margin:0;padding:2px;font:10px monospace;white-space:pre-wrap;word-break:break-all;overflow:hidden}</style></head>
+<body><pre id="o">x</pre>
+<script src="./fp_o_figtab_union.js"></script>
+<script>
+var IDS = ["2407.21783","2310.06825","2405.13576","2507.02357v1","2412.16365v1"];
+var out = [];
+for (var i=0;i<IDS.length;i++) out.push((i+5) + ":" + fpO(IDS[i]));
+var s = out.join(" ");
+document.getElementById("o").textContent = s;
+throw new Error(s.slice(0, 108));
+</script></body></html>

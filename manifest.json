@@ -15,22 +15,21 @@
     "live_chat_input": false
   },
   "snapshot_anchor": {
-    "source": "nist",
-    "round": 2087379,
-    "hash8": "f6d2f3",
-    "timestamp_utc": "2026-12-31T08:17:00.000Z",
-    "label": "NIST Beacon #2087379 · f6d2f3",
-    "fetched_at": 1798705118.608026
+    "source": "drand",
+    "round": 6775808,
+    "hash8": "75d80e",
+    "label": "drand #6775808 · 75d80e",
+    "fetched_at": 1798705285.444155
   },
   "web_stats": {
-    "total": 5793,
+    "total": 5794,
     "search_count": 43,
-    "fetch_count": 5750,
-    "unique_sources": 4972
+    "fetch_count": 5751,
+    "unique_sources": 4973
   },
   "artifacts_summary": {
-    "total_published": 624,
-    "unmodified_byte_exact": 514,
+    "total_published": 626,
+    "unmodified_byte_exact": 516,
     "redacted_sandbox_tokens": 110,
     "exact_broadcast_l2_matches": 24,
     "excluded_internal_files_count": 14
@@ -3228,13 +3227,35 @@
     },
     {
       "path": "artifacts/self_projects/arxiv_html_structure_los/fp_o1.html",
-      "bytes": 436,
-      "sha256": "285c17c58d65b1f6bd808c2739b6e935e1b54b91f591c957a72ab603ec7d082f",
-      "sha256_short": "285c17c5",
+      "bytes": 565,
+      "sha256": "94525760ba9cf1b2dfb2aecfa7770e16d3a8bd7239907654e1b3c9914bc128b0",
+      "sha256_short": "94525760",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2026-12-31T16:16:30+08:00",
+      "last_modified_utc8": "2026-12-31T16:20:54+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_o2.html",
+      "bytes": 571,
+      "sha256": "288fb267c489db84057ef601fac936c9fa04ad3b2bccb3e5efc2fc5d8502f29f",
+      "sha256_short": "288fb267",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:20:54+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/arxiv_html_structure_los/fp_o_figtab_union.js",
+      "bytes": 1686,
+      "sha256": "db796d73848cdb029ad30d16f68379f20af70352cc7526eb39aae088d4b3904f",
+      "sha256_short": "db796d73",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2026-12-31T16:20:54+08:00",
       "verification_tier": "L1"
     },
     {

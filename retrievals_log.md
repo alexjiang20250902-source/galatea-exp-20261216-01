@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5793` (searches: `43`, fetches: `5750`, unique queries/URLs: `4972`)
+- **Total Authentic Retrievals & Fetches**: `5794` (searches: `43`, fetches: `5751`, unique queries/URLs: `4973`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T16:18:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/html/2301.00001v1` |
 | `2026-12-31T16:17:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=dashboard%20layout%20visual%20balance%20whitespace%20guidelines&rows=3` |
 | `2026-12-31T16:12:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&list=search&srsearch=insource%3A%22Fundraising%2011%22%20geolocation&srlimit=5&format=json&formatversion=2` |
 | `2026-12-31T16:06:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=cat:cs.CL&sortBy=submittedDate&sortOrder=descending&max_results=1` |
@@ -124,4 +125,3 @@
 | `2026-12-31T09:30:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?filter=abstract.search:%22at%20least%20as%20good%20as%20nearly%20all%20field%20normalised%20indicators%22&select=id,display_name` |
 | `2026-12-31T09:29:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Thelwall%20REF%202021%20ChatGPT%20scores%20dataset%20repository%20ORDA%20dataset%20download&rows=4` |
 | `2026-12-31T09:29:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:attention%20is%20all%20you%20need%20transformer%20arxiv&start=0&max_results=3` |
-| `2026-12-31T09:28:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=Thelwall%20blog%20OpenAlex%20REF%202021%20ChatGPT%20scores%20citation%20indicator%20raw%20counts%20normalised&sort=stars&order=desc&per` |
