@@ -1,10 +1,25 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `5603` (searches: `43`, fetches: `5560`, unique queries/URLs: `4809`)
+- **Total Authentic Retrievals & Fetches**: `5620` (searches: `43`, fetches: `5577`, unique queries/URLs: `4824`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2026-12-31T08:48:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.taobao.com/` |
+| `2026-12-31T08:47:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.weibo.com/` |
+| `2026-12-31T08:45:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cloudscraper%20fixtures%20challenge%20html%20test%20folder%20repository&start=0&max_results=3` |
+| `2026-12-31T08:44:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:datadome%20captcha%20html%20fixture%20test%20sample%20github&start=0&max_results=3` |
+| `2026-12-31T08:43:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%22acw_sc__v2%22%20%E9%98%BF%E9%87%8C%E4%BA%91%20WAF%20js%20%E6%8C%91%E6%88%98%20%E9%A1%B5%E9%9D%A2%20html&form` |
+| `2026-12-31T08:43:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22cf_chl_opt%22%20cloudflare%20challenge%20page%20html%20github%20fixture&rows=4` |
+| `2026-12-31T08:43:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22cf_chl_opt%22%20cloudflare%20challenge%20page%20html%20github%20fixture&per-page=4&select=id,display_name,publication_year,doi,abstract_inv` |
+| `2026-12-31T08:42:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20fixture%20html%20cloudflare%20%22just%20a%20moment%22%20challenge%20page%20test%20sample&start=0&max_results=3` |
+| `2026-12-31T08:38:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAlex%20citation%20count%20indexing%20latency%20comparison&start=0&max_results=3` |
+| `2026-12-31T08:34:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20MAG%20%E5%81%9C%E6%9C%8D%E5%85%AC%E5%91%8A%20%E8%BF%81%E7%A7%BB%20%E5%85%A5%E5%8F%A3%E9%A1%B5&rows=3` |
+| `2026-12-31T08:34:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=arXiv%20MAG%20%E5%81%9C%E6%9C%8D%E5%85%AC%E5%91%8A%20%E8%BF%81%E7%A7%BB%20%E5%85%A5%E5%8F%A3%E9%A1%B5&format=js` |
+| `2026-12-31T08:23:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Influence%20Flower%20Influence%20Map%20MAG%20snapshot%20status&rows=3` |
+| `2026-12-31T08:12:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Hugging%20Face%20organization%20page%20buckets%20containers%20models%20URL&rows=3` |
+| `2026-12-31T08:05:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HF%20Spaces%20MCP%20server%20ZeroGPU%20Dev%20Mode%20sandbox&rows=3` |
+| `2026-12-31T08:05:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=HF%20Spaces%20MCP%20server%20ZeroGPU%20Dev%20Mode%20sandbox&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pri` |
 | `2026-12-31T07:24:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20annual%20report%20top%20100%20institutional%20submitters%20ranking%20institutions%20membership%20tier&per-page=4&select=id,display_nam` |
 | `2026-12-31T07:22:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=single%20observation%20cannot%20establish%20reachability%20falsification%20checklist%20cross-line%20resonance&per-page=4&select=id,display_nam` |
 | `2026-12-31T07:18:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=arXiv%20funding%20tiers%20institutions%20arXiv.org%20funding%20page%20Simons%20Sloan%20NSF&per-page=4&select=id,display_name,publication_year,` |
@@ -110,18 +125,3 @@
 | `2026-12-31T02:43:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.statically.io/gh/Bioconductor/BiocCheck/devel/R/BiocCheck-class.R` |
 | `2026-12-31T02:43:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/issues?q=repo:Bioconductor/BiocCheck+%22machine-readable%22&per_page=10` |
 | `2026-12-31T02:41:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html?x-target-selector=%23machine-readable-output` |
-| `2026-12-31T02:40:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Machine-readable%20output%22%20BiocCheck%20vignette%20Bioconductor&start=0&max_results=3` |
-| `2026-12-31T02:39:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html#machine-readable-output` |
-| `2026-12-31T02:38:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://bioconductor.org/packages/release/bioc/vignettes/BiocCheck/inst/doc/BiocCheck.html` |
-| `2026-12-31T02:38:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://cdn.jsdelivr.net/gh/Bioconductor/BiocCheck@devel/R/` |
-| `2026-12-31T02:37:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/NEWS` |
-| `2026-12-31T02:37:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/Bioconductor/BiocCheck/contents/R` |
-| `2026-12-31T02:37:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/Bioconductor/BiocCheck/devel/DESCRIPTION` |
-| `2026-12-31T02:36:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:BiocCheck%20%22machine-readable%22%20output%20vignette%20JSON&start=0&max_results=3` |
-| `2026-12-31T02:31:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=tocdata&format=json&formatversion=2` |
-| `2026-12-31T02:29:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=parse&page=Chapter_agreements&prop=sections&format=json&formatversion=2` |
-| `2026-12-31T02:29:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.wikimedia.org/core/v1/meta/page/Chapter_agreements` |
-| `2026-12-31T02:18:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://data.jsdelivr.com/v1/packages/gh/VeNoMouS/cloudscraper@master` |
-| `2026-12-31T02:17:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:github%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20OR%20%22PerimeterX%22%20challenge%20page%20raw&start=0&max_re` |
-| `2026-12-31T02:15:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cloudscraper%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20challenge%20page%20sample&start=0&max_results=3` |
-| `2026-12-31T02:15:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cloudscraper%20test%20fixture%20html%20%22Incapsula%20incident%20ID%22%20challenge%20page%20sample&rows=4` |

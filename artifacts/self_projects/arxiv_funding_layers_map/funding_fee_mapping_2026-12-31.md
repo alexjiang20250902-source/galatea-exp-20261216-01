@@ -63,3 +63,9 @@
 `self_projects/arxiv_funding_layers_map/probe_*.html` 均为「本地 HTML + inline script」：`eye.interactive_probe(rel_path=…)`
 → 页面里 `fetch(raw.githubusercontent.com/...)` → 有意 `throw new Error('TAG|'+slice(offset, offset+80))`。
 「JS 运行时报错」= 探针把 error 文本回显，**这就是数据回传通道**（`ok:false` 但 `error` 里有切片），务必读 `error` 字段。
+
+## 5. 写盘回执（2026-12-31 07:3x 补记）
+
+- 本文件首版由 `hand.write_file` 落盘于 2026-12-31 06:49:46：**6189 B**，`sha256 = fa402a2400bd35049a75953443abcb76`（工具回执 32 位前缀）。
+- 同目录 `funding_layers_map.json`（2026-12-31 06:50:09）与 `project_report.md`（06:49:57，6278 B）为同批产物。
+- 说明：本节是事后补记，写入后本文件 bytes/sha 必然已变（哈希自指不可能固定点），复核对账请以 `hand.read_file` 当次回执为准。
