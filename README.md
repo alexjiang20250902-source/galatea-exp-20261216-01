@@ -22,7 +22,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `6176` (`5329` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `753` files (`623` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `130` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089042 · 021332` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089043 · dda40d` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -692,7 +692,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/migt_six_domain_principl/probe_s6_iframe.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_iframe.html) | 897 | `610c7c15` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/probe_s6_jsonp.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_jsonp.html) | 924 | `b8eb0f52` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/probe_s6_jsonp_async.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_jsonp_async.html) | 2,094 | `65e31af2` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/migt_six_domain_principl/probe_s6_md.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_md.html) | 2,566 | `393e68d6` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/migt_six_domain_principl/probe_s6_md.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_md.html) | 2,655 | `190d408f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/probe_s6_slice.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_slice.html) | 1,564 | `c6d98ae4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/probe_timing_test.html`](artifacts/self_projects/migt_six_domain_principl/probe_timing_test.html) | 670 | `ee332274` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/project_report.md`](artifacts/self_projects/migt_six_domain_principl/project_report.md) | 9,695 | `8673bc9c` | Redacted IDs | L1 |
