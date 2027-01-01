@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>MIGT S6 slice v7 (no slow image)</title>
+<style>body{margin:4px;font:15px/1.3 monospace;white-space:pre-wrap}#out{white-space:pre-wrap}</style></head>
+<body>
+<pre id="out">loading…</pre>
+<script>
+var TARGET = 'https://arxiv.org/html/2604.06148v1';
+var out = document.getElementById('out');
+var log = [];
+
+function report(t){ log.push(t); out.textContent = log.join('\n').slice(0, 1100); }
+
+function slice(html){
+  var doc = new DOMParser().parseFromString(html, 'text/html');
+  var heads = doc.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]');
+  var lines = ['HEADS=' + heads.length];
+  for (var i=0;i<heads.length;i++){
+    var h = heads[i], id = h.id || '-';
+    if (/^S?6(\.|$)/.test(id)) {
+      lines.push(id + ' :: ' + (h.textContent||'').replace(/\s+/g,' ').trim().slice(0,60));
+      if (lines.length > 14) break;
+    }
+  }
+  return lines.join(' | ').slice(0, 1000);
+}
+
+function run(name, url){
+  fetch(url).then(function(r){ return r.text(); }).then(function(t){
+    if (t.length > 5000) report('WIN ' + name + ' ' + t.length + ' :: ' + slice(t));
+    else report(name + ' short ' + t.length);
+  }).catch(function(e){ report(name + ' ERR'); });
+}
+
+run('jina', 'https://r.jina.ai/' + TARGET);
+run('allorigins', 'https://api.allorigins.win/raw?url=' + encodeURIComponent(TARGET));
+run('codetabs', 'https://api.codetabs.com/v1/proxy?quest=' + encodeURIComponent(TARGET));
+</script>
+</body></html>
