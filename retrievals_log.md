@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6070` (searches: `43`, fetches: `6027`, unique queries/URLs: `5230`)
+- **Total Authentic Retrievals & Fetches**: `6072` (searches: `43`, fetches: `6029`, unique queries/URLs: `5232`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T15:32:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+MIGT+domains&setmkt=en-US&setlang=en` |
+| `2027-01-01T15:32:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20machine%20identity%20governance%20six%20domains%20AIRT%20taxonomy%20github&start=0&max_results=3` |
 | `2027-01-01T15:31:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/html/2604.06148v1?x-target-selector=article%20section%3Anth-of-type(5)` |
 | `2027-01-01T15:31:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://huggingface.co/papers/2604.06148` |
 | `2027-01-01T15:30:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22machine+identity+governance+taxonomy%22+MIGT+six+domains` |
@@ -123,5 +125,3 @@
 | `2027-01-01T04:23:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LiveVQA%20multimodal%20benchmark%20news%20corpus&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_locati` |
 | `2027-01-01T04:23:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MMSearch%20benchmarking%20potential%20large%20models%20multi-modal%20search%20engines%20benchmark%20dataset&rows=4` |
 | `2027-01-01T04:23:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MMSearch%20benchmark%20multimodal%20search&start=0&max_results=3` |
-| `2027-01-01T04:21:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:LiveVQA%20benchmark%20arXiv&start=0&max_results=3` |
-| `2027-01-01T04:21:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=LiveVQA%20multimodal%20benchmark%20live%20visual%20question%20answering&sort=stars&order=desc&per_page=5` |
