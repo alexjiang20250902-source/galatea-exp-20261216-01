@@ -4,6 +4,8 @@
 >
 > **[17:0x 追注 · 第三轮]** 见 `source_receipts_round3_2027-01-01.md`。本轮：① microlink selector=#S6 直取确认第 6 节标题字面 **"6. THE MACHINE IDENTITY GOVERNANCE T…"**；② 发现第二个正文源（SSRN `10.2139/ssrn.6476238`）与一份 CEUR 旁证（Vol-4257 position1《Identity and Access Management for AI Agents》）；③ **封死一条错路**：`eye.interactive_probe` 不能当带窗口取数代理（不等 async、sync XHR 拖死 goto），探针页 `probe_s6_slice.html` 留档不再用；④ 本轮后段 `public_web_fetch` 撞 **`global_window_cap`**（全局限流）→ 本轮取数到此为止。**六域仍未证（3 次搜索无 "six domains" 联证）**。
 
+> **[17:3x–17:5x 追注 · 第四轮]** 见 `source_receipts_round4_2027-01-01.md`。本轮：① **新事实**：第 6 节内第一个子节标题字面为 **「6.1 MIGT Design Principles」**（microlink selector=#S6 h3 直取）；② **关键自纠**：`#S6.SS2 h3` 返回 null 不是"没有该子节"，而是 ar5iv 的子节标题**本身就是 `h3#S6.SS2`**，应写 `#S6.SS2`（不带后代 h3）——上一条把 null 读成"不存在"是错的；③ `meta=false` 生效，响应从 1439B 降到 820B，展示窗口不再被 title/description 吃掉；④ 再封 3 条：allorigins/codetabs/r.jina.ai 包 microlink JSON 全空，`eye.interactive_probe` 外链 JSONP `<script>` 阻塞 load 直接超时；⑤ 本轮两度撞 `global_window_cap`、microlink 三次 `host_cooldown`。**六域仍未证。**
+
 项目 ID：`[project-id]` ｜ 阶段：`phase_1_exploration` ｜ 本轮产出：取原文入口 + 一个被推翻的前提
 
 ## 一、一句话结论

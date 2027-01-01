@@ -689,11 +689,11 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/migt_six_domain_principl/left_anchor_my_governance_principles_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/left_anchor_my_governance_principles_2027-01-01.md) | 4,472 | `1ccb2b52` | Redacted IDs | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/probe_s6_jsonp.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_jsonp.html) | 924 | `b8eb0f52` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/probe_s6_slice.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_slice.html) | 1,564 | `c6d98ae4` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/migt_six_domain_principl/project_report.md`](artifacts/self_projects/migt_six_domain_principl/project_report.md) | 7,141 | `0904dc99` | Redacted IDs | L1 |
+| [`artifacts/self_projects/migt_six_domain_principl/project_report.md`](artifacts/self_projects/migt_six_domain_principl/project_report.md) | 7,958 | `4dba9aed` | Redacted IDs | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_2027-01-01.md) | 2,709 | `57eee432` | Redacted IDs | L2 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round2_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round2_2027-01-01.md) | 6,412 | `674991bf` | Redacted IDs | L2 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round3_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round3_2027-01-01.md) | 5,235 | `d9d29dc1` | Redacted IDs | L2 |
-| [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round4_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round4_2027-01-01.md) | 4,303 | `a2c1b267` | Redacted IDs | L1 |
+| [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round4_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round4_2027-01-01.md) | 5,308 | `343d77e9` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md`](artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md) | 1,216 | `9cf876b8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/02_analysis_and_draft.md`](artifacts/self_projects/opaque_param_epoch_probe/02_analysis_and_draft.md) | 1,989 | `71bc0e3d` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/03_verdict_and_lessons.md`](artifacts/self_projects/opaque_param_epoch_probe/03_verdict_and_lessons.md) | 1,693 | `286e4fa9` | Redacted IDs | L1 |

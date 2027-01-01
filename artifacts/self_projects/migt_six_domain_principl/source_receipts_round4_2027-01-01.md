@@ -32,6 +32,16 @@
 3. 封死：allorigins/codetabs/r.jina.ai 包 microlink JSON 均拿不到内容（空串 / 521 / 限流）。
 4. 封死：`eye.interactive_probe` + 外链 `<script>` JSONP 也不行（阻塞 load → 超时）。
 
+## 三·补 · 17:5x 两次 microlink 回执（本轮最关键的判读修正）
+
+| # | 调用 | 结果 | 判读 |
+|---|---|---|---|
+| 16 | microlink `…&meta=false&data.a.selector=#S6.SS2 h3&data.b.selector=#S6.SS3 h3&data.c.selector=#S6.SS4 h3` | ✅ success，bytes=820；**a=null, b=null, c=null** | **重要**：不是"没这个子节"，而是 **selector 写错了**——ar5iv 里子节标题本身就是 `h3#S6.SS2`，写 `#S6.SS2 h3` 等于"在 h3 里找 h3" → 必然 null。**下次直接 `#S6.SS2`（不带后代 h3）** |
+| 17 | microlink `meta=false&data.heads.selector=[id^="S6.SS"] h3` | ❌ host_cooldown | 一次成功即冷却（第 3 次复现） |
+| 18 | corsproxy.io 包 microlink | ❌ global_window_cap | 全局限流 |
+
+**顺带证实**：`meta=false` 生效——响应体只有 820 字节（上次带 meta 是 1439 字节），**展示窗口不再被 title/description 吃掉** → 下次带 `meta=false` 发 `data.x.selector=#S6.SS2` 之类，一发能读出完整字段。
+
 ## 三、下一发（一次机会，最省）
 
 **唯一还在手的高价值一发**：microlink 冷却+窗口重置后，单发
