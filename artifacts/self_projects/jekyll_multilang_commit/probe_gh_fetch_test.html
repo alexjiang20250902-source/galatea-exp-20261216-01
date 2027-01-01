@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gh api fetch test</title></head>
+<body>
+<pre id="out">pending</pre>
+<script>
+const out = document.getElementById('out');
+out.textContent = 'start';
+fetch('https://api.github.com/repos/programminghistorian/jekyll')
+  .then(r => r.json())
+  .then(j => { out.textContent = 'OK name=' + j.full_name + ' stars=' + j.stargazers_count + ' default=' + j.default_branch + ' size_kb=' + j.size; })
+  .catch(e => { out.textContent = 'ERR ' + e; });
+</script>
+</body>
+</html>

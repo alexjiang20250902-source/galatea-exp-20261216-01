@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089614,
-    "hash8": "1838c4",
-    "timestamp_utc": "2027-01-01T21:32:00.000Z",
-    "label": "NIST Beacon #2089614 · 1838c4",
-    "fetched_at": 1798839240.852903
+    "round": 2089723,
+    "hash8": "779c42",
+    "timestamp_utc": "2027-01-01T23:21:00.000Z",
+    "label": "NIST Beacon #2089723 · 779c42",
+    "fetched_at": 1798845762.903247
   },
   "web_stats": {
-    "total": 6409,
+    "total": 6445,
     "search_count": 43,
-    "fetch_count": 6366,
-    "unique_sources": 5533
+    "fetch_count": 6402,
+    "unique_sources": 5567
   },
   "artifacts_summary": {
-    "total_published": 759,
-    "unmodified_byte_exact": 625,
+    "total_published": 760,
+    "unmodified_byte_exact": 626,
     "redacted_sandbox_tokens": 134,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6085,6 +6085,17 @@
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-29T14:32:02+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_gh_fetch_test.html",
+      "bytes": 532,
+      "sha256": "10da72a1f09702a0d68e7fe52ff5ccb6b0c595d17bab60d10423c77e2b45825d",
+      "sha256_short": "10da72a1",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:22:18+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py",

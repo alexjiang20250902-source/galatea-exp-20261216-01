@@ -1,10 +1,44 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6409` (searches: `43`, fetches: `6366`, unique queries/URLs: `5533`)
+- **Total Authentic Retrievals & Fetches**: `6445` (searches: `43`, fetches: `6402`, unique queries/URLs: `5567`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T07:22:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/en/lessons/cleaning-data-with-openrefine.md` |
+| `2027-01-02T07:21:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1` |
+| `2027-01-02T07:21:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/es/lecciones/limpieza-de-datos-con-OpenRefine.md` |
+| `2027-01-02T07:20:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/commits?path=en/lessons&per_page=3` |
+| `2027-01-02T07:20:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/en/lessons/analyzing-documents-with-tfidf.md` |
+| `2027-01-02T07:19:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://programminghistorian.org/es/search.json` |
+| `2027-01-02T07:19:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/es/lecciones?ref=gh-pages` |
+| `2027-01-02T07:18:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://programminghistorian.org/translation-concordance` |
+| `2027-01-02T07:18:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/translation-concordance.md` |
+| `2027-01-02T07:18:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages` |
+| `2027-01-02T07:17:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/es/search.json` |
+| `2027-01-02T07:16:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/README.md` |
+| `2027-01-02T07:16:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll` |
+| `2027-01-02T07:16:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/commits?per_page=10` |
+| `2027-01-02T07:16:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=programminghistorian%20jekyll%20multilingual%20lesson%20translation%20repository%20github&rows=4` |
+| `2027-01-02T07:14:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/es/lecciones` |
+| `2027-01-02T07:14:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/tree/gh-pages/es/lecciones` |
+| `2027-01-02T07:13:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=0` |
+| `2027-01-02T07:12:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Programming%20Historian%20multilingual%20lessons%20Spanish%20French%20Portuguese%20translations&rows=4` |
+| `2027-01-02T07:12:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/commits?per_page=20` |
+| `2027-01-02T07:12:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/commits/gh-pages` |
+| `2027-01-02T07:12:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=programminghistorian%20jekyll%20commits%20multilingual%20lesson%20fix&rows=4` |
+| `2027-01-02T06:29:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=zero%20results%20search%20index%20recall%20failure%20analysis&rows=3` |
+| `2027-01-02T06:26:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=headless%20chrome%20screenshot%20blank%20white%20page%20only%20text&rows=3` |
+| `2027-01-02T06:16:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=canvas%20render%20only%20label%20text%20rest%20blank%20white&rows=3` |
+| `2027-01-02T06:13:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Markdown%20%E8%A1%8C%E5%B0%BE%E5%8F%8C%E7%A9%BA%E6%A0%BC%20%E9%A2%84%E8%A7%88%20pandoc%20%E6%8D%A2%E8%A1%8C%20%E5%B7%AE%E5%BC%82&rows=3` |
+| `2027-01-02T06:13:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=Markdown%20%E8%A1%8C%E5%B0%BE%E5%8F%8C%E7%A9%BA%E6%A0%BC%20%E9%A2%84%E8%A7%88%20pandoc%20%E6%8D%A2%E8%A1%8C%20%` |
+| `2027-01-02T05:57:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=attention%20is%20all%20you%20need%20transformer&format=json&utf8=1&srlimit=1` |
+| `2027-01-02T05:57:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:mitochondrial%20electron%20transport%20chain&start=0&max_results=3` |
+| `2027-01-02T05:56:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=photosynthesis%20light%20reactions&format=json&utf8=1&srlimit=5` |
+| `2027-01-02T05:56:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=photosynthesis%20light%20reactions&rows=3` |
+| `2027-01-02T05:55:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=photosynthesis%20light%20reactions&format=json&utf8=1&srlimit=4` |
+| `2027-01-02T05:55:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:zzqxjv%20wplmrtk%20qwvbn%209f3a2%20no%20such%20topic&start=0&max_results=3` |
+| `2027-01-02T05:55:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia&rows=4` |
 | `2027-01-02T05:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=large%20language%20model&format=json&utf8=1&srlimit=3` |
 | `2027-01-02T05:30:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=photosynthesis%20light%20reactions&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2027-01-02T05:30:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:large%20language%20model&start=0&max_results=3` |
@@ -91,37 +125,3 @@
 | `2027-01-02T02:18:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=document%20layout%20VLM%20benchmark%20DEFECT%20white%20background%20text&per-page=3&select=id,display_name,publication_year,doi,abstract_inver` |
 | `2027-01-02T02:07:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=document%20layout%20analysis%20graphics%20elements%20heuristic%20false%20positive&format=json&utf8=1&srlimit=3` |
 | `2027-01-02T02:04:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20page%20blank%20screenshot%20loading%20state%20detection&rows=3` |
-| `2027-01-02T02:01:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:XMLHttpRequest%20timeout%20synchronous%20InvalidAccessError&start=0&max_results=3` |
-| `2027-01-02T01:47:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=allorigins%20%E4%BB%A3%E7%90%86%20%E7%A9%BA%E7%99%BD%E9%A1%B5%E9%9D%A2%20CORS%20%E9%99%90%E5%88%B6%20%E7%BB%95%E8%BF%87&rows=3` |
-| `2027-01-02T01:47:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=allorigins%20%E4%BB%A3%E7%90%86%20%E7%A9%BA%E7%99%BD%E9%A1%B5%E9%9D%A2%20CORS%20%E9%99%90%E5%88%B6%20%E7%BB%95%E8%BF%87&per-page=3&select=id,d` |
-| `2027-01-02T01:22:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=allorigins%20%E4%BB%A3%E7%90%86%20%E5%93%8D%E5%BA%94%20Content-Type%20%E7%BA%AF%E6%96%87%E6%9C%AC%20%E6%B8%B2%E6%9F%93%E7%A9%BA%E7%99%BD&rows=3` |
-| `2027-01-02T01:22:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=allorigins%20%E4%BB%A3%E7%90%86%20%E5%93%8D%E5%BA%94%20Content-Type%20%E7%BA%AF%E6%96%87%E6%9C%AC%20%E6%B8%B2%E` |
-| `2027-01-02T01:18:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E6%8E%A5%E5%8F%A3%E5%BB%B6%E8%BF%9F%E6%B5%8B%E8%AF%95%20%E8%B6%85%E6%97%B6%E9%98%88%E5%80%BC%20%E5%88%A4%E5%AE%9A%E7%AD%96%E7%95%A5&per-page=` |
-| `2027-01-02T01:07:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=async%20rendering%20screenshot%20blank%20white%20first%20frame&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,` |
-| `2027-01-02T01:04:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20scraping%20title%20parsing%20zero%20empty%20head%20anti-bot&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_ind` |
-| `2027-01-02T00:47:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Markdown%20math%20KaTeX%20MathJax%20render%20delay%20loading%20placeholder&start=0&max_results=3` |
-| `2027-01-02T00:47:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Markdown%20math%20KaTeX%20MathJax%20render%20delay%20loading%20placeholder&per-page=3&select=id,display_name,publication_year,doi,abstract_inv` |
-| `2027-01-02T00:11:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=markdown%20renderer%20heading%20not%20parsed%20raw%20text%20code%20block&per-page=3&select=id,display_name,publication_year,doi,abstract_inver` |
-| `2027-01-02T00:08:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=rate%20limit%20headers%20%E8%A7%84%E8%8C%83%20%E7%BC%BA%E5%A4%B1%20%E5%8E%9F%E5%9B%A0&per-page=3&select=id,display_name,publication_year,doi,a` |
-| `2027-01-02T00:08:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=rate%20limit%20headers%20%E8%A7%84%E8%8C%83%20%E7%BC%BA%E5%A4%B1%20%E5%8E%9F%E5%9B%A0&format=json&utf8=1&srlimi` |
-| `2027-01-01T23:59:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=HTTP%20400%20Bad%20Request%20%E9%94%99%E8%AF%AF%E5%8E%9F%E5%9B%A0%20%E8%A7%84%E8%8C%83&format=json&utf8=1&srlim` |
-| `2027-01-01T23:49:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HTTP%20429%20rate%20limit%20retry-after%20backoff&start=0&max_results=3` |
-| `2027-01-01T23:49:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/HTTP_429` |
-| `2027-01-01T23:47:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HTTP%20400%20interactive%20probe%20request%20malformed%20vs%20unsupported&start=0&max_results=3` |
-| `2027-01-01T23:47:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=HTTP%20400%20interactive%20probe%20request%20malformed%20vs%20unsupported&format=json&utf8=1&srlimit=3` |
-| `2027-01-01T23:28:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=python&per_page=100&sort=stars&order=desc` |
-| `2027-01-01T23:27:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=python&per_page=1000&sort=stars&order=desc` |
-| `2027-01-01T23:24:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=typography&format=json&utf8=1&srlimit=1` |
-| `2027-01-01T23:24:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:typography&start=0&max_results=1` |
-| `2027-01-01T23:24:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=typography&rows=4` |
-| `2027-01-01T23:24:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=typography&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2027-01-01T23:23:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=API%20parameter%20out%20of%20range%20response%20warnings%20field%20vs%20error%20code%20error_code%20contract&fo` |
-| `2027-01-01T23:23:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAlex%20API%20error%20message%20invalid%20parameter%20400%20%22error%22%20response%20documentation&start=0&max_results=3` |
-| `2027-01-01T23:23:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MediaWiki%20API%20warnings%20%22must%20be%20between%22%20parameter%20out%20of%20range%20response%20format&rows=4` |
-| `2027-01-01T23:23:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=MediaWiki%20API%20warnings%20%22must%20be%20between%22%20parameter%20out%20of%20range%20response%20format&per-page=4&select=id,display_name,pu` |
-| `2027-01-01T23:22:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=zzqqxxyy_rare_token_zz&hitsPerPage=5000` |
-| `2027-01-01T23:21:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=python&per_page=1000` |
-| `2027-01-01T23:21:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=parameter%20clamping%20API%20warnings&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2027-01-01T23:21:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=python&hitsPerPage=5000` |
-| `2027-01-01T23:18:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&exchars=1200&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
-| `2027-01-01T23:16:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&exchars=5000&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
