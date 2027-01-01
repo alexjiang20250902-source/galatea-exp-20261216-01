@@ -21,7 +21,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `6456` (`5576` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `823` files (`688` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
+| **Published Artifacts** | `824` files (`689` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
 | **Latest Third-Party Time Anchor** | `drand #6780529 · c050fa` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
@@ -594,6 +594,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_data_dir.html`](artifacts/self_projects/jekyll_multilang_commit/probe_data_dir.html) | 803 | `12d88ad5` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_dom_echo_test.html`](artifacts/self_projects/jekyll_multilang_commit/probe_dom_echo_test.html) | 267 | `ad113789` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_en_dir_count.html`](artifacts/self_projects/jekyll_multilang_commit/probe_en_dir_count.html) | 988 | `d54d8571` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_count_check.html`](artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_count_check.html) | 976 | `3e21ea63` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_batch0.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_batch0.html) | 1,367 | `b55828c2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_batch1.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_batch1.html) | 1,340 | `94f1659c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_batch2.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_batch2.html) | 1,340 | `f68e1669` | Yes (byte-exact) | L1 |

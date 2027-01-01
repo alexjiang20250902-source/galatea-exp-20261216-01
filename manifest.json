@@ -19,7 +19,7 @@
     "round": 6780529,
     "hash8": "c050fa",
     "label": "drand #6780529 · c050fa",
-    "fetched_at": 1798846894.646295
+    "fetched_at": 1798846916.154229
   },
   "web_stats": {
     "total": 6456,
@@ -28,8 +28,8 @@
     "unique_sources": 5576
   },
   "artifacts_summary": {
-    "total_published": 823,
-    "unmodified_byte_exact": 688,
+    "total_published": 824,
+    "unmodified_byte_exact": 689,
     "redacted_sandbox_tokens": 135,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6193,6 +6193,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:26:41+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_count_check.html",
+      "bytes": 976,
+      "sha256": "3e21ea636775ba649142b9e509755c391e991048f630bad2e00ed5301d128f91",
+      "sha256_short": "3e21ea63",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:41:48+08:00",
       "verification_tier": "L1"
     },
     {
