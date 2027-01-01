@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089730,
-    "hash8": "ff0815",
-    "timestamp_utc": "2027-01-01T23:28:00.000Z",
-    "label": "NIST Beacon #2089730 · ff0815",
-    "fetched_at": 1798846170.497456
+    "round": 2089731,
+    "hash8": "d0634d",
+    "timestamp_utc": "2027-01-01T23:29:00.000Z",
+    "label": "NIST Beacon #2089731 · d0634d",
+    "fetched_at": 1798846231.458116
   },
   "web_stats": {
     "total": 6454,
@@ -29,8 +29,8 @@
     "unique_sources": 5575
   },
   "artifacts_summary": {
-    "total_published": 779,
-    "unmodified_byte_exact": 645,
+    "total_published": 781,
+    "unmodified_byte_exact": 647,
     "redacted_sandbox_tokens": 134,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6153,6 +6153,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_lang_codes.html",
+      "bytes": 1249,
+      "sha256": "08b96b298f6642ebc1098623d180ff05d424e14c91a9b37c2faf6adde86b8dcb",
+      "sha256_short": "08b96b29",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:30:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/jekyll_multilang_commit/probe_org_jekyll_repos.html",
       "bytes": 1145,
       "sha256": "ebe4d8c681a3d097e19723af76536cd6d1671c3a35dfa2734cf74091587a1a25",
@@ -6282,6 +6293,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:27:02+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_topseg4.html",
+      "bytes": 1221,
+      "sha256": "20536ba1b158e31eddfc241b9ba86ac8fd86b6c334103c6d1575d7e15a068857",
+      "sha256_short": "20536ba1",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:29:55+08:00",
       "verification_tier": "L1"
     },
     {
