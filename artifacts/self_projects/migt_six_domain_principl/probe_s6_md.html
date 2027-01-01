@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>MIGT S6 markdown slice probe</title>
+<style>body{margin:4px;font:15px/1.25 monospace;white-space:pre-wrap}</style></head>
+<body>
+<pre id="out">loading…</pre>
+<!-- 慢图把 load 事件拖到 ~12s（probe_timing_test 实测 load@6.3s for delay/5），给 fetch 留 12s -->
+<img src="https://httpbin.org/delay/12" width="1" height="1" alt="">
+<script>
+var TARGET = 'https://arxiv.org/html/2604.06148v1';
+var out = document.getElementById('out');
+
+function slice(md){
+  var L = md.split('\n');
+  var heads = [];
+  for (var i=0;i<L.length;i++){
+    if (/^\s{0,3}#{1,6}\s/.test(L[i])) heads.push(L[i].replace(/\s+/g,' ').trim().slice(0,70));
+  }
+  // 只留 6/7 节附近的标题
+  var h6 = [];
+  for (var j=0;j<heads.length;j++){ if (/^#+\s*6[\.\s]/.test(heads[j]) || /^#+\s*7[\.\s]/.test(heads[j])) h6.push(heads[j]); }
+  var outl = ['WIN len=' + md.length + ' heads=' + heads.length + ' h6=' + h6.length];
+  for (var k=0;k<h6.length && k<14;k++) outl.push(h6[k]);
+
+  // 找 6 节正文：从 "6 " 一级标题到 "7 " 一级标题
+  var s = -1, e = L.length;
+  for (var a=0;a<L.length;a++){ if (/^\s{0,3}#{1,2}\s*6[\.\s]/.test(L[a])) { s = a; break; } }
+  if (s >= 0){ for (var b=s+1;b<L.length;b++){ if (/^\s{0,3}#{1,2}\s*7[\.\s]/.test(L[b])) { e = b; break; } } }
+  var sec = (s>=0) ? L.slice(s, e).join('\n') : '';
+  outl.push('sec6 chars=' + sec.length);
+  var c = ['lifecycle','cryptograph','access','accountab','provenance','regulat'];
+  var cnt = [];
+  for (var m=0;m<c.length;m++) cnt.push(c[m] + '=' + (sec.toLowerCase().split(c[m]).length - 1));
+  outl.push(cnt.join(' '));
+  outl.push('--- sec6 head ---');
+  outl.push(sec.replace(/\n+/g,' ').slice(0, 300));
+  return outl.join('\n').slice(0, 1300);
+}
+
+fetch('https://r.jina.ai/' + TARGET)
+  .then(function(r){ return r.text(); })
+  .then(function(t){ if (t.length > 5000) out.textContent = slice(t); else out.textContent = 'short ' + t.length; })
+  .catch(function(e){ out.textContent = 'ERR ' + e; });
+</script>
+</body>
+</html>

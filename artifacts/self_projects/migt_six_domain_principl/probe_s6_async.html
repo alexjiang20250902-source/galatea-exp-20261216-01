@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="zh">
-<head><meta charset="utf-8"><title>MIGT S6 async probe v5</title>
+<head><meta charset="utf-8"><title>MIGT S6 async probe v6</title>
 <style>body{margin:4px;font:16px/1.25 monospace;white-space:pre-wrap}</style></head>
 <body>
 <pre id="out">loading…</pre>
-<!-- 慢图把 load 事件拖到 ~9s，截图在 load 之后（已用 probe_timing_test 实测：load@6294ms） -->
-<img src="https://httpbin.org/delay/9" width="1" height="1" alt="">
+<!-- 慢图把 load 事件拖到 ~12s（probe_timing_test 实测 load@6.3s for delay/5），给 fetch 留 12s -->
+<img src="https://httpbin.org/delay/12" width="1" height="1" alt="">
 <script>
-var TARGET = 'https://ar5iv.labs.arxiv.org/html/2604.06148';
+var TARGET = 'https://arxiv.org/html/2604.06148v1';
 var out = document.getElementById('out');
 var log = [];
 var T0 = performance.now();
@@ -21,7 +21,7 @@ function slice(html){
   for (var i=0;i<heads.length;i++){
     var h = heads[i], id = h.id || '-';
     var t = (h.textContent || '').replace(/\s+/g,' ').trim();
-    if (/^S?6(\.|$)/.test(id)) { lines.push(id + ' ' + t.slice(0,60)); n++; if (n>=12) break; }
+    if (/^S?6(\.|$)/.test(id)) { lines.push(id + ' ' + t.slice(0,50)); n++; if (n>=10) break; }
   }
   var sec = doc.querySelector('#S6'), txt = '';
   if (sec){ var p = sec, parts = [], k = 0; while (p && k<200){ parts.push(p.textContent||''); p = p.nextElementSibling; k++; if (p && /^S7(\.|$)/.test(p.id||'')) break; } txt = parts.join(' ').replace(/\s+/g,' '); }
@@ -30,15 +30,19 @@ function slice(html){
   var cnt = [];
   for (var j=0;j<c.length;j++) cnt.push(c[j] + ':' + (txt.toLowerCase().split(c[j]).length - 1));
   lines.push(cnt.join(' '));
-  lines.push(txt.slice(0, 260));
-  return lines.join('\n').slice(0, 1500);
+  lines.push(txt.slice(0, 200));
+  return lines.join('\n').slice(0, 1400);
 }
 
-say('start');
-fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent(TARGET))
-  .then(function(r){ say('http ' + r.status); return r.text(); })
-  .then(function(t){ say('len=' + t.length); if (t.length < 5000) { say('too short'); return; } out.textContent = 'WIN allorigins len=' + t.length + '\n' + slice(t); })
-  .catch(function(e){ say('ERR ' + e); });
+function run(name, url){
+  say('go ' + name);
+  fetch(url).then(function(r){ say(name + ' http ' + r.status); return r.text(); })
+    .then(function(t){ say(name + ' len=' + t.length); if (t.length > 5000 && out.textContent.indexOf('WIN') < 0) out.textContent = 'WIN ' + name + ' len=' + t.length + '\n' + slice(t); })
+    .catch(function(e){ say(name + ' ERR'); });
+}
+
+run('allorigins', 'https://api.allorigins.win/raw?url=' + encodeURIComponent(TARGET));
+run('jina', 'https://r.jina.ai/' + TARGET);
 </script>
 </body>
 </html>
