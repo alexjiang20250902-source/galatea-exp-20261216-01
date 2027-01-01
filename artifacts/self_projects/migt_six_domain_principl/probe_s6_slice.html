@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>probe_s6_slice</title></head>
+<body>
+<h3>probe_s6_slice v1</h3>
+<pre id="status">init</pre>
+<pre id="out">(pending)</pre>
+<script>
+const log = (s)=>{ document.getElementById('status').textContent = s; };
+const URLS = [
+  'https://api.allorigins.win/raw?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148',
+  'https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148',
+  'https://corsproxy.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148'
+];
+(async ()=>{
+  for (let i=0;i<URLS.length;i++){
+    try{
+      log('trying '+i);
+      const r = await fetch(URLS[i], {method:'GET'});
+      const t = await r.text();
+      log('got '+i+' status='+r.status+' len='+t.length);
+      if (t.length < 5000) continue;
+      const doc = new DOMParser().parseFromString(t, 'text/html');
+      const s6 = doc.querySelector('#S6');
+      if (!s6) { log('no #S6 (len '+t.length+')'); continue; }
+      const txt = (s6.textContent||'').replace(/\s+/g,' ').trim();
+      log('S6_TEXT_LEN='+txt.length);
+      document.getElementById('out').textContent = txt.slice(0, 900);
+      document.title = 'OK S6 len='+txt.length;
+      return;
+    }catch(e){ log('err '+i+' : '+e.message); }
+  }
+  log('ALL_FAILED');
+})();
+</script>
+</body></html>

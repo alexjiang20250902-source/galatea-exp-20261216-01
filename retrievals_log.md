@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6096` (searches: `43`, fetches: `6053`, unique queries/URLs: `5254`)
+- **Total Authentic Retrievals & Fetches**: `6102` (searches: `43`, fetches: `6059`, unique queries/URLs: `5260`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T16:52:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%222604.06148%22%20Machine%20Identity%20Governance%20Taxonomy&start=0&max_results=3` |
+| `2027-01-01T16:52:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Machine%20Identity%20Governance%20Taxonomy%20MIGT%20six%20domains%20AIRT&rows=4` |
+| `2027-01-01T16:51:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&data.text.selector=%23S6` |
+| `2027-01-01T16:36:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=font%20weight%20balance%20density%20symmetry%20typography%20metrics&rows=3` |
+| `2027-01-01T16:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CSS%20text-wrap%20balance%20overflow-wrap%20%E9%95%BF%E6%A0%87%E9%A2%98%E6%8A%98%E8%A1%8C%20%E7%AD%89%E5%AE%BD%E6%95%B0%E5%AD%97%20%E5%AF%B9%E9` |
+| `2027-01-01T16:30:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:UI%20screenshot%20alignment%20defect%20detection%20layout%20metrics&start=0&max_results=3` |
 | `2027-01-01T16:24:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BD%91%E9%A1%B5%E5%9B%BE%E7%89%87%20404%20%E6%9B%BF%E4%BB%A3%E8%8E%B7%E5%8F%96%20%E9%95%9C%E5%83%8F%20%E6%9D%A5%E6%BA%90&rows=3` |
 | `2027-01-01T16:24:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BD%91%E9%A1%B5%E5%9B%BE%E7%89%87%20404%20%E6%9B%BF%E4%BB%A3%E8%8E%B7%E5%8F%96%20%E9%95%9C%E5%83%8F%20%E6%9D` |
 | `2027-01-01T16:22:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148?x-target-selector=%23S5` |
@@ -119,9 +125,3 @@
 | `2027-01-01T07:13:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=responsive%20layout%20grid%20content%20bounding%20box%20auto-fit%20canvas%20whitespace%20imbalance&per-page=3&select=id,display_name,publicati` |
 | `2027-01-01T07:03:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=entropy%20method%20weight%20layout%20aesthetics%20evaluation%20multiple%20regression%20automated&per-page=4&select=id,display_name,publication` |
 | `2027-01-01T07:02:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=chart%20layout%20balance%20whitespace%20detection%20automated%20aesthetics&per-page=3&select=id,display_name,publication_year,doi,abstract_inv` |
-| `2027-01-01T06:57:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=GitHub%20issue%20text%20metadata%20ABS%20HEADINGS%20format&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,prim` |
-| `2027-01-01T06:53:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=visual%20footnotes%20scholarly%20publishing&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2027-01-01T06:18:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=interactive%20probing%20follow-up%20question%20loop%20design&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pr` |
-| `2027-01-01T06:14:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MI-MMSearch%20dataset%20huggingface%20339%20questions%20benchmark&rows=4` |
-| `2027-01-01T06:14:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MI-MMSearch%20multi-image%20benchmark%20dataset%20huggingface&start=0&max_results=3` |
-| `2027-01-01T06:14:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2612.17347` |
