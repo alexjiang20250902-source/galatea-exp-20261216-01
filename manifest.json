@@ -16,10 +16,10 @@
   },
   "snapshot_anchor": {
     "source": "drand",
-    "round": 6780522,
-    "hash8": "56affd",
-    "label": "drand #6780522 · 56affd",
-    "fetched_at": 1798846706.912873
+    "round": 6780523,
+    "hash8": "47e2bd",
+    "label": "drand #6780523 · 47e2bd",
+    "fetched_at": 1798846740.766318
   },
   "web_stats": {
     "total": 6456,
@@ -28,8 +28,8 @@
     "unique_sources": 5576
   },
   "artifacts_summary": {
-    "total_published": 815,
-    "unmodified_byte_exact": 681,
+    "total_published": 817,
+    "unmodified_byte_exact": 683,
     "redacted_sandbox_tokens": 134,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6251,6 +6251,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_es_noorig_translator_a.html",
+      "bytes": 1126,
+      "sha256": "455975a5beb75f2c7f89bab125f10bd66a5df461b4b1a47262ecdfd943594c45",
+      "sha256_short": "455975a5",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:38:30+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/jekyll_multilang_commit/probe_es_original_value.html",
       "bytes": 793,
       "sha256": "d8744c548d23f28ab78f3678c24405ed4551c3598dedd8dedd904b9d44376bad",
@@ -6336,6 +6347,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:35:05+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_frpt_noorig_translator.html",
+      "bytes": 1241,
+      "sha256": "644741c29eac68f07389f4f0074bd178746aff1bdc1e4f4ef74975106d9968b2",
+      "sha256_short": "644741c2",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:38:51+08:00",
       "verification_tier": "L1"
     },
     {

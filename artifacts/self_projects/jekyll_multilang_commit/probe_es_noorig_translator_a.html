@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>es no-original: translator field?</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const es = blobs.filter(p => p.indexOf('es/lecciones/') === 0 && p.endsWith('.md')).sort().slice(0, 36);
+  let noOrig = 0, hasTrans = 0, hasTDate = 0;
+  es.forEach(p => {
+    const t = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/' + p);
+    if (/^original\s*:/m.test(t)) return;
+    noOrig++;
+    if (/^translator\s*:/m.test(t)) hasTrans++;
+    if (/^translation_date\s*:/m.test(t)) hasTDate++;
+  });
+  throw new Error('TA n=' + noOrig + ' translator=' + hasTrans + ' tdate=' + hasTDate);
+} catch (e) {
+  if (String(e).indexOf('TA ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,120));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>fr+pt no-original: translator field?</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  let noOrig = 0, hasTrans = 0, hasTDate = 0, names = [];
+  ['fr/lecons/','pt/licoes/'].forEach(d => {
+    blobs.filter(p => p.indexOf(d) === 0 && p.endsWith('.md')).forEach(p => {
+      const t = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/' + p);
+      if (/^original\s*:/m.test(t)) return;
+      noOrig++;
+      if (/^translator\s*:/m.test(t)) hasTrans++;
+      if (/^translation_date\s*:/m.test(t)) hasTDate++;
+      names.push(p.split('/').pop().replace(/\.md$/, ''));
+    });
+  });
+  throw new Error('TF n=' + noOrig + ' tr=' + hasTrans + ' td=' + hasTDate + ' :: ' + names.slice(0,4).join(','));
+} catch (e) {
+  if (String(e).indexOf('TF ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,120));
+}
+</script>
+</body>
+</html>
