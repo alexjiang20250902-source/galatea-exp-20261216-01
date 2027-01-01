@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6452` (searches: `43`, fetches: `6409`, unique queries/URLs: `5574`)
+- **Total Authentic Retrievals & Fetches**: `6454` (searches: `43`, fetches: `6411`, unique queries/URLs: `5575`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T07:27:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SPA%20blank%20DOM%20first%20paint%20probe%20Playwright&rows=3` |
 | `2027-01-02T07:25:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/` |
 | `2027-01-02T07:24:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Programming%20Historian%20jekyll%20multilingual%20translations%20repository%20structure&rows=4` |
 | `2027-01-02T07:24:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Programming%20Historian%20jekyll%20multilingual%20translations%20repository%20structure&format=json&utf8=1&srli` |
@@ -124,4 +125,3 @@
 | `2027-01-02T03:10:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=informatiko%20API%20rate%20limiting%20mechanism&rows=3` |
 | `2027-01-02T03:10:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=informatiko%20API%20rate%20limiting%20mechanism&hitsPerPage=3` |
 | `2027-01-02T03:06:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:font%20rendering%20layout%20mismatch%20glyph%20metrics%20fallback&start=0&max_results=3` |
-| `2027-01-02T03:06:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=font%20rendering%20layout%20mismatch%20glyph%20metrics%20fallback&sort=stars&order=desc&per_page=3` |

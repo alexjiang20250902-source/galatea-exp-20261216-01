@@ -20,17 +20,17 @@
     "hash8": "299e9d",
     "timestamp_utc": "2027-01-01T23:25:00.000Z",
     "label": "NIST Beacon #2089727 · 299e9d",
-    "fetched_at": 1798845997.522253
+    "fetched_at": 1798846025.694159
   },
   "web_stats": {
-    "total": 6452,
+    "total": 6454,
     "search_count": 43,
-    "fetch_count": 6409,
-    "unique_sources": 5574
+    "fetch_count": 6411,
+    "unique_sources": 5575
   },
   "artifacts_summary": {
-    "total_published": 768,
-    "unmodified_byte_exact": 634,
+    "total_published": 770,
+    "unmodified_byte_exact": 636,
     "redacted_sandbox_tokens": 134,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6098,6 +6098,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_en_dir_count.html",
+      "bytes": 988,
+      "sha256": "d54d8571459ee7cabddd2cada1d7f7d253aba6976029474ac2f9cbc198dcaff9",
+      "sha256_short": "d54d8571",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:26:41+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/jekyll_multilang_commit/probe_gh_fetch_test.html",
       "bytes": 532,
       "sha256": "10da72a1f09702a0d68e7fe52ff5ccb6b0c595d17bab60d10423c77e2b45825d",
@@ -6183,6 +6194,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:25:57+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_sync_xhr_tree.html",
+      "bytes": 1205,
+      "sha256": "8e8b72fcc0f38aed9bf75a61879d474ede6a6d1bd8263507f7b64e8c6695ecfd",
+      "sha256_short": "8e8b72fc",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:27:02+08:00",
       "verification_tier": "L1"
     },
     {

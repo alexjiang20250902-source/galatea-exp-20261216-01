@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>en dir count</title>
+<style>
+  body{margin:0;padding:16px;background:#fff;color:#000;font-family:monospace;}
+  #big{font-size:44px;font-weight:bold;color:#000;line-height:1.2;}
+  #sub{font-size:26px;color:#0044aa;margin-top:10px;line-height:1.3;}
+</style>
+</head>
+<body>
+<div id="big">loading...</div>
+<div id="sub"></div>
+<script>
+const big = document.getElementById('big');
+const sub = document.getElementById('sub');
+fetch('https://api.github.com/repos/programminghistorian/jekyll/contents/en')
+ .then(r => r.json())
+ .then(j => {
+   if (!Array.isArray(j)) { big.textContent = 'ERR ' + JSON.stringify(j).slice(0,80); return; }
+   const names = j.map(x => x.name);
+   const md = names.filter(n => n.endsWith('.md')).length;
+   big.textContent = 'en TOTAL=' + j.length + ' MD=' + md;
+   sub.textContent = 'first=' + names.slice(0,3).join(' | ');
+ }).catch(e => { big.textContent = 'FAIL'; });
+</script>
+</body>
+</html>
