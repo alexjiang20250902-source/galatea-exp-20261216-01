@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>slug overlap</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return JSON.parse(x.responseText); }
+try {
+  const j = sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1');
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const dirs = {en:'en/lessons/', es:'es/lecciones/', fr:'fr/lecons/', pt:'pt/licoes/'};
+  function slugs(L){ return new Set(blobs.filter(p => p.indexOf(dirs[L]) === 0 && p.endsWith('.md')).map(p => p.split('/').pop().replace(/\.md$/,''))); }
+  const en = slugs('en');
+  const out = [];
+  ['es','fr','pt'].forEach(L => {
+    const s = slugs(L);
+    let inter = 0; s.forEach(x => { if (en.has(x)) inter++; });
+    out.push(L + ' n=' + s.size + ' inter=' + inter);
+  });
+  throw new Error('OV ' + out.join(' | '));
+} catch (e) {
+  if (String(e).indexOf('OV ') === 0) throw e;
+  throw new Error('ERR ' + e);
+}
+</script>
+</body>
+</html>

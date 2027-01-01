@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>pt level2</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return JSON.parse(x.responseText); }
+try {
+  const j = sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1');
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const h = {};
+  blobs.filter(p => p.split('/')[0] === 'pt').forEach(p => { const s = p.split('/')[1] || '(r)'; h[s] = (h[s]||0)+1; });
+  const top = Object.entries(h).sort((a,b)=>b[1]-a[1]).map(([k,v])=>k+':'+v).join(',');
+  throw new Error('PT ' + top);
+} catch (e) {
+  if (String(e).indexOf('PT ') === 0) throw e;
+  throw new Error('ERR ' + e);
+}
+</script>
+</body>
+</html>

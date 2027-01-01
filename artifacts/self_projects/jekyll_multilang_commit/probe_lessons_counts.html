@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>lessons counts</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return JSON.parse(x.responseText); }
+try {
+  const j = sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1');
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const out = [];
+  ['en','es','fr','pt'].forEach(L => {
+    const n = blobs.filter(p => p.indexOf(L + '/lessons/') === 0 && p.endsWith('.md')).length;
+    out.push(L + '=' + n);
+  });
+  throw new Error('C ' + out.join(' '));
+} catch (e) {
+  if (String(e).indexOf('C ') === 0) throw e;
+  throw new Error('ERR ' + e);
+}
+</script>
+</body>
+</html>

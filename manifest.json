@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089731,
-    "hash8": "d0634d",
-    "timestamp_utc": "2027-01-01T23:29:00.000Z",
-    "label": "NIST Beacon #2089731 · d0634d",
-    "fetched_at": 1798846264.233888
+    "round": 2089734,
+    "hash8": "b44e8b",
+    "timestamp_utc": "2027-01-01T23:32:00.000Z",
+    "label": "NIST Beacon #2089734 · b44e8b",
+    "fetched_at": 1798846410.445389
   },
   "web_stats": {
     "total": 6455,
@@ -29,8 +29,8 @@
     "unique_sources": 5575
   },
   "artifacts_summary": {
-    "total_published": 783,
-    "unmodified_byte_exact": 649,
+    "total_published": 796,
+    "unmodified_byte_exact": 662,
     "redacted_sandbox_tokens": 134,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6109,6 +6109,83 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_es_batch0.html",
+      "bytes": 1367,
+      "sha256": "b55828c250acdac6ac730ed867102e526fa31372d79e4f7ce9b40f69f517cc4b",
+      "sha256_short": "b55828c2",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:32:45+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_es_batch1.html",
+      "bytes": 1340,
+      "sha256": "94f1659c16a726fac009b09d4b5262a2786a27b8432fcf004e1c45447608e17b",
+      "sha256_short": "94f1659c",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:33:27+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_es_fm_tail.html",
+      "bytes": 751,
+      "sha256": "34ed89e848b0b2ba4f68d43ea09d97cbd86cd2cc15e2d75c299bc47367b1af75",
+      "sha256_short": "34ed89e8",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:32:25+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_es_frontmatter.html",
+      "bytes": 837,
+      "sha256": "19a40a9f100428b0912b4c9ecc92e5f7067f4493ca73298815fc98c4be0b9fc0",
+      "sha256_short": "19a40a9f",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:32:18+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_es_full_audit.html",
+      "bytes": 1242,
+      "sha256": "69cf7bc0278cfd9b35d6385e6e5e5a2e3f0ef664b22e8ee1f8eb76be1f80bd45",
+      "sha256_short": "69cf7bc0",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:33:06+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_es_original_value.html",
+      "bytes": 793,
+      "sha256": "d8744c548d23f28ab78f3678c24405ed4551c3598dedd8dedd904b9d44376bad",
+      "sha256_short": "d8744c54",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:32:33+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_es_sample_names.html",
+      "bytes": 702,
+      "sha256": "a08130ca859b7cfa27e3ef341bf7704f54d47a7858ad3760a012a20478d7568f",
+      "sha256_short": "a08130ca",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:32:10+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/jekyll_multilang_commit/probe_gh_fetch_test.html",
       "bytes": 532,
       "sha256": "10da72a1f09702a0d68e7fe52ff5ccb6b0c595d17bab60d10423c77e2b45825d",
@@ -6153,6 +6230,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_lang_blob_stats.html",
+      "bytes": 950,
+      "sha256": "704af331d364b5be9b20ef2a759f6d0d271f2d762eaf48442757c7ca04737bef",
+      "sha256_short": "704af331",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:31:21+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/jekyll_multilang_commit/probe_lang_codes.html",
       "bytes": 1249,
       "sha256": "08b96b298f6642ebc1098623d180ff05d424e14c91a9b37c2faf6adde86b8dcb",
@@ -6161,6 +6249,39 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:30:07+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_lang_level2.html",
+      "bytes": 906,
+      "sha256": "54557fe9edbaaeb3b746eef7ca711a06dbcfd99b7b3f1c3b3baf10ac5882f3c9",
+      "sha256_short": "54557fe9",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:31:33+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_lessons_counts.html",
+      "bytes": 789,
+      "sha256": "57d43a89a82739d42f540115a7ad2a4fe98c9dc129efb84fc46d0ddff19f2ee0",
+      "sha256_short": "57d43a89",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:31:41+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_nonenglish_level2.html",
+      "bytes": 944,
+      "sha256": "d57575879cc1cea1db2b28c785c05c56942d00001a5308642778ac6070f379ba",
+      "sha256_short": "d5757587",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:31:48+08:00",
       "verification_tier": "L1"
     },
     {
@@ -6205,6 +6326,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:25:35+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_pt_level2.html",
+      "bytes": 816,
+      "sha256": "069bca01ea861a486e848b11ffd420b469c4d112173986e089830ec6339b63a2",
+      "sha256_short": "069bca01",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:31:55+08:00",
       "verification_tier": "L1"
     },
     {
@@ -6282,6 +6414,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:25:57+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_slug_overlap.html",
+      "bytes": 1075,
+      "sha256": "04f2bbc05fba6ee447a1a2d1bdbe439a66fe89f80014b0bee647eea2b5a868c5",
+      "sha256_short": "04f2bbc0",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:32:03+08:00",
       "verification_tier": "L1"
     },
     {

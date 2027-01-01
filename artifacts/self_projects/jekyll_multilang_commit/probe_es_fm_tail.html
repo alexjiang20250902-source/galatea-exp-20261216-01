@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>es fm tail keys</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const U = 'https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/es/lecciones/administracion-de-datos-en-r.md';
+  const t = sx(U);
+  const m = t.match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---/);
+  const ks = m[1].split(/\r?\n/).filter(l => /^[A-Za-z_-]+:/.test(l)).map(l => l.split(':')[0]);
+  throw new Error('K n=' + ks.length + ' :: ' + ks.slice(8).join(','));
+} catch (e) {
+  if (String(e).indexOf('K ') === 0) throw e;
+  throw new Error('ERR ' + e);
+}
+</script>
+</body>
+</html>

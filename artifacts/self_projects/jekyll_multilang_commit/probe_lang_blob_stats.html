@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>lang blob stats</title></head>
+<body>
+<pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return JSON.parse(x.responseText); }
+let rl = '?';
+try { rl = sx('https://api.github.com/rate_limit').resources.core.remaining; } catch(e) {}
+try {
+  const j = sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1');
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const out = [];
+  ['en','es','fr','pt'].forEach(L => {
+    const sub = blobs.filter(p => p.split('/')[0] === L);
+    const md = sub.filter(p => p.endsWith('.md')).length;
+    out.push(L + ':' + sub.length + '/' + md);
+  });
+  throw new Error('S|' + out.join(' ') + '|RL' + rl);
+} catch (e) {
+  if (String(e).indexOf('S|') === 0) throw e;
+  throw new Error('ERR ' + e);
+}
+</script>
+</body>
+</html>
