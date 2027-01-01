@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>snippets + config langs</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const a = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/_data/snippets.yml');
+  const b = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/_config.yml');
+  let out = 'snip_len=' + a.length + ' ';
+  const m = a.match(/(?:\b(en|es|fr|pt)\b)/g);
+  if (m) out += 'langkeys=' + [...new Set(m)].join('/') + ' ';
+  const lm = b.match(/languages?[\s\S]{0,300}/i);
+  out += 'CFG ' + (lm ? lm[0].replace(/\s+/g,' ').slice(0,200) : 'no-match');
+  throw new Error('Y ' + out);
+} catch (e) {
+  if (String(e).indexOf('Y ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,120));
+}
+</script>
+</body>
+</html>
