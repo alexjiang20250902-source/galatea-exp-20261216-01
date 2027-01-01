@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `6456` (`5576` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `799` files (`665` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `134` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089735 · b23a98` (`beacon.nist.gov`) |
+| **Published Artifacts** | `811` files (`677` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `134` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `drand #6780520 · 109924` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -584,6 +584,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py`](artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py) | 3,773 | `c3e8f454` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor.py`](artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor.py) | 4,728 | `f9ed1440` | Yes (byte-exact) | L2 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor_v02_cdx_fixed.py`](artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor_v02_cdx_fixed.py) | 4,360 | `837069ef` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_data_dir.html`](artifacts/self_projects/jekyll_multilang_commit/probe_data_dir.html) | 803 | `12d88ad5` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_dom_echo_test.html`](artifacts/self_projects/jekyll_multilang_commit/probe_dom_echo_test.html) | 267 | `ad113789` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_en_dir_count.html`](artifacts/self_projects/jekyll_multilang_commit/probe_en_dir_count.html) | 988 | `d54d8571` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_batch0.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_batch0.html) | 1,367 | `b55828c2` | Yes (byte-exact) | L1 |
@@ -592,10 +593,17 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_fm_tail.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_fm_tail.html) | 751 | `34ed89e8` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_frontmatter.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_frontmatter.html) | 837 | `19a40a9f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_full_audit.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_full_audit.html) | 1,242 | `69cf7bc0` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_es_noorig_a.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_noorig_a.html) | 1,006 | `f2cb2e6f` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_es_noorig_b.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_noorig_b.html) | 1,003 | `98cbb659` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_es_noorig_list.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_noorig_list.html) | 993 | `c0e2337a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_original_value.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_original_value.html) | 793 | `d8744c54` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_sample_names.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_sample_names.html) | 702 | `a08130ca` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_fr_a.html`](artifacts/self_projects/jekyll_multilang_commit/probe_fr_a.html) | 1,287 | `f0b7b450` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_fr_b.html`](artifacts/self_projects/jekyll_multilang_commit/probe_fr_b.html) | 1,289 | `42fd8f40` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_fr_batch0.html`](artifacts/self_projects/jekyll_multilang_commit/probe_fr_batch0.html) | 1,335 | `99e2f74c` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_fr_c.html`](artifacts/self_projects/jekyll_multilang_commit/probe_fr_c.html) | 1,285 | `297a32f5` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_fr_mism_detail.html`](artifacts/self_projects/jekyll_multilang_commit/probe_fr_mism_detail.html) | 1,191 | `954e052d` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_fr_original_lang.html`](artifacts/self_projects/jekyll_multilang_commit/probe_fr_original_lang.html) | 1,496 | `9a06537c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_gh_fetch_test.html`](artifacts/self_projects/jekyll_multilang_commit/probe_gh_fetch_test.html) | 532 | `10da72a1` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_gh_root_contents.html`](artifacts/self_projects/jekyll_multilang_commit/probe_gh_root_contents.html) | 1,100 | `4bd72e12` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_gh_root_dirs.html`](artifacts/self_projects/jekyll_multilang_commit/probe_gh_root_dirs.html) | 1,068 | `affcfae2` | Yes (byte-exact) | L1 |
@@ -609,6 +617,10 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_org_repo_names_line.html`](artifacts/self_projects/jekyll_multilang_commit/probe_org_repo_names_line.html) | 791 | `9dd86b8a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_org_repos.html`](artifacts/self_projects/jekyll_multilang_commit/probe_org_repos.html) | 1,359 | `16feef0b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_org_repos_v2.html`](artifacts/self_projects/jekyll_multilang_commit/probe_org_repos_v2.html) | 1,039 | `c35f09a1` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_pt_a.html`](artifacts/self_projects/jekyll_multilang_commit/probe_pt_a.html) | 1,533 | `45ccb5dc` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_pt_b.html`](artifacts/self_projects/jekyll_multilang_commit/probe_pt_b.html) | 1,535 | `6ad0c005` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_pt_c.html`](artifacts/self_projects/jekyll_multilang_commit/probe_pt_c.html) | 1,535 | `c5db03ef` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_pt_d.html`](artifacts/self_projects/jekyll_multilang_commit/probe_pt_d.html) | 1,531 | `633df80f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_pt_level2.html`](artifacts/self_projects/jekyll_multilang_commit/probe_pt_level2.html) | 816 | `069bca01` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1.html`](artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1.html) | 964 | `58de409b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1a.html`](artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1a.html) | 948 | `a46786ff` | Yes (byte-exact) | L1 |

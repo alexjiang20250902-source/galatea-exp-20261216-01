@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>pt batch 0-13</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const set = {};
+  [['en','en/lessons/'],['es','es/lecciones/'],['fr','fr/lecons/'],['pt','pt/licoes/']].forEach(([L,d]) => {
+    set[L] = new Set(blobs.filter(p => p.indexOf(d) === 0 && p.endsWith('.md')).map(p => p.split('/').pop().replace(/\.md$/, '')));
+  });
+  const pt = blobs.filter(p => p.indexOf('pt/licoes/') === 0 && p.endsWith('.md')).sort();
+  const batch = pt.slice(0, 14);
+  let toEn = 0, toEs = 0, toFr = 0, none = 0, noOrig = 0;
+  batch.forEach(p => {
+    const t = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/' + p);
+    const m = t.match(/^original\s*:\s*(.+)$/m);
+    if (!m) { noOrig++; return; }
+    const o = m[1].trim().replace(/^["']|["']$/g,'');
+    if (set.en.has(o)) toEn++; else if (set.es.has(o)) toEs++; else if (set.fr.has(o)) toFr++; else none++;
+  });
+  throw new Error('P0 n=' + batch.length + ' en=' + toEn + ' es=' + toEs + ' fr=' + toFr + ' none=' + none + ' noOrig=' + noOrig);
+} catch (e) {
+  if (String(e).indexOf('P0 ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,120));
+}
+</script>
+</body>
+</html>

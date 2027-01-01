@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>es no-original part B</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const es = blobs.filter(p => p.indexOf('es/lecciones/') === 0 && p.endsWith('.md')).sort().slice(36);
+  const list = [];
+  es.forEach(p => {
+    const t = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/' + p);
+    if (!/^original\s*:/m.test(t)) list.push(p.split('/').pop().replace(/\.md$/, ''));
+  });
+  throw new Error('NB ' + list.length + ' :: ' + list.slice(0, 5).join(','));
+} catch (e) {
+  if (String(e).indexOf('NB ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,120));
+}
+</script>
+</body>
+</html>

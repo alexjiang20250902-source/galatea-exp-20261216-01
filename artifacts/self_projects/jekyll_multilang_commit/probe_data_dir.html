@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>data dir listing</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const rl = JSON.parse(sx('https://api.github.com/rate_limit')).resources.core.remaining;
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const paths = j.tree.map(x => x.path);
+  const d = paths.filter(p => p.indexOf('_data/') === 0).map(p => p.slice(6));
+  throw new Error('D rl=' + rl + ' n=' + d.length + ' :: ' + d.join(','));
+} catch (e) {
+  if (String(e).indexOf('D rl=') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,120));
+}
+</script>
+</body>
+</html>

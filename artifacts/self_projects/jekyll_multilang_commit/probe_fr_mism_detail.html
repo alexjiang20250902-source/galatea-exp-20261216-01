@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>fr mismatches detail</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const enSet = new Set(blobs.filter(p => p.indexOf('en/lessons/') === 0 && p.endsWith('.md')).map(p => p.split('/').pop().replace(/\.md$/, '')));
+  const fr = blobs.filter(p => p.indexOf('fr/lecons/') === 0 && p.endsWith('.md')).sort();
+  const out = [];
+  fr.forEach(p => {
+    const t = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/' + p);
+    const m = t.match(/^original\s*:\s*(.+)$/m);
+    if (m) { const o = m[1].trim().replace(/^["']|["']$/g,''); if (!enSet.has(o)) out.push(p.split('/').pop() + '=>' + o); }
+  });
+  throw new Error('MIS ' + out.join(' ;; '));
+} catch (e) {
+  if (String(e).indexOf('MIS ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,120));
+}
+</script>
+</body>
+</html>
