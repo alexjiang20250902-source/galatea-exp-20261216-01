@@ -1,60 +1,31 @@
 <!doctype html>
 <html lang="zh">
-<head><meta charset="utf-8"><title>MIGT S6 markdown slice probe v2</title>
-<style>body{margin:4px;font:15px/1.25 monospace}#out{white-space:pre-wrap;word-break:break-all;max-width:100%;overflow-wrap:anywhere;font:15px/1.25 monospace}</style></head>
+<head><meta charset="utf-8"><title>MIGT S6 short slice probe</title>
+<style>
+  html,body{margin:0;padding:4px;background:#fff}
+  #out{font:26px/1.3 monospace;white-space:pre-wrap;word-break:break-all;max-width:100%;color:#000}
+</style></head>
 <body>
 <pre id="out">loading…</pre>
-<img src="https://httpbin.org/delay/14" width="1" height="1" alt="">
+<img src="https://httpbin.org/delay/9" width="1" height="1" alt="">
 <script>
 var TARGET = 'https://arxiv.org/html/2604.06148v1';
 var out = document.getElementById('out');
 
 function sliceMd(md){
   var L = md.split('\n');
-  var heads = [];
-  for (var i=0;i<L.length;i++){
-    if (/^\s{0,3}#{1,6}\s/.test(L[i])) heads.push(L[i].replace(/\s+/g,' ').trim().slice(0,70));
-  }
   var h6 = [];
-  for (var j=0;j<heads.length;j++){ if (/^#+\s*6[\.\s]/.test(heads[j])) h6.push(heads[j]); }
-  var outl = ['WINMD len=' + md.length + ' heads=' + heads.length + ' h6=' + h6.length];
-  for (var k=0;k<h6.length && k<14;k++) outl.push(h6[k]);
-
-  var s = -1, e = L.length;
-  for (var a=0;a<L.length;a++){ if (/^\s{0,3}#{1,2}\s*6[\.\s]/.test(L[a])) { s = a; break; } }
-  if (s >= 0){ for (var b=s+1;b<L.length;b++){ if (/^\s{0,3}#{1,2}\s*7[\.\s]/.test(L[b])) { e = b; break; } } }
-  var sec = (s>=0) ? L.slice(s, e).join('\n') : '';
-  outl.push('sec6 chars=' + sec.length);
-  var c = ['lifecycle','cryptograph','access','accountab','provenance','regulat'];
-  var cnt = [];
-  for (var m=0;m<c.length;m++) cnt.push(c[m] + '=' + (sec.toLowerCase().split(c[m]).length - 1));
-  outl.push(cnt.join(' '));
-  outl.push('--- sec6 head ---');
-  outl.push(sec.replace(/\n+/g,' ').slice(0, 260));
-  return outl.join('\n').slice(0, 1300);
-}
-
-function sliceHtml(html){
-  var doc = new DOMParser().parseFromString(html, 'text/html');
-  var heads = doc.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]');
-  var lines = ['WINHTML len=' + html.length + ' HEADS=' + heads.length];
-  var n = 0;
-  for (var i=0;i<heads.length;i++){
-    var h = heads[i], id = h.id || '-';
-    var t = (h.textContent || '').replace(/\s+/g,' ').trim();
-    if (/^S?6(\.|$)/.test(id)) { lines.push(id + ' ' + t.slice(0,50)); n++; if (n>=10) break; }
+  for (var i=0;i<L.length;i++){
+    if (/^\s{0,3}#{1,6}\s/.test(L[i]) && /^#{1,6}\s*6[\.\s]/.test(L[i].trim())) h6.push(L[i].replace(/\s+/g,' ').trim().slice(0,44));
   }
-  return lines.join('\n').slice(0, 800);
+  var lines = ['LEN ' + md.length, 'H6 ' + h6.length];
+  for (var k=0;k<h6.length && k<12;k++) lines.push(h6[k]);
+  return lines.join('\n').slice(0, 900);
 }
 
-var done = false;
 fetch('https://r.jina.ai/' + TARGET).then(function(r){ return r.text(); })
-  .then(function(t){ if (t.length > 5000 && !done){ done = true; out.textContent = sliceMd(t); } })
-  .catch(function(e){ });
-
-fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent(TARGET)).then(function(r){ return r.text(); })
-  .then(function(t){ if (t.length > 5000 && !done){ done = true; out.textContent = sliceHtml(t); } })
-  .catch(function(e){ });
+  .then(function(t){ if (t.length > 5000) out.textContent = sliceMd(t); else out.textContent = 'short ' + t.length; })
+  .catch(function(e){ out.textContent = 'ERR ' + e; });
 </script>
 </body>
 </html>

@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6176` (searches: `43`, fetches: `6133`, unique queries/URLs: `5329`)
+- **Total Authentic Retrievals & Fetches**: `6177` (searches: `43`, fetches: `6134`, unique queries/URLs: `5330`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T20:03:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MIGT%20%E5%85%AD%E5%9F%9F%20%E6%B2%BB%E7%90%86%20%E6%A1%86%E6%9E%B6%20%E5%9F%9F%E5%88%92%E5%88%86&rows=4` |
 | `2027-01-01T19:59:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=MIGT+machine+identity+governance+taxonomy` |
 | `2027-01-01T19:58:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22machine%20identity%20governance%22%20taxonomy%20%22six%20domains%22%20lifecycle%20cryptography&rows=4` |
 | `2027-01-01T19:58:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%222604.06148%22+%22lifecycle%22&format=rss&setlang=en-US&cc=US` |
@@ -124,4 +125,3 @@
 | `2027-01-01T15:15:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=changelog%20breaking%20change%20default%20concurrent%20bug%20%E6%A1%88%E4%BE%8B&rows=3` |
 | `2027-01-01T15:12:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:pixel%20footnote%20vision%20grounding%20citations&start=0&max_results=3` |
 | `2027-01-01T14:34:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=robots.txt%20%E6%9D%A1%E6%AC%BE%20%E6%95%88%E5%8A%9B%20%E5%B1%82%E7%BA%A7%20%E5%BC%95%E7%94%A8&rows=3` |
-| `2027-01-01T14:31:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=forge_daily_cap_reached%20%E6%97%A5%E9%85%8D%E9%A2%9D%20%E7%9F%AD%E8%B7%AF%20%E5%8F%AA%E8%AF%BB%E6%8E%A2%E9%92%88&rows=3` |
