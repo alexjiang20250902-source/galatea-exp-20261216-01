@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `6454` (`5575` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `771` files (`637` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `134` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089728 · d12e9e` (`beacon.nist.gov`) |
+| **Published Artifacts** | `777` files (`643` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `134` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089729 · 15d9bb` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -591,8 +591,14 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_gh_root_dirs.html`](artifacts/self_projects/jekyll_multilang_commit/probe_gh_root_dirs.html) | 1,068 | `affcfae2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_gh_tree_toplevel.html`](artifacts/self_projects/jekyll_multilang_commit/probe_gh_tree_toplevel.html) | 1,299 | `5124799e` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_org_jekyll_repos.html`](artifacts/self_projects/jekyll_multilang_commit/probe_org_jekyll_repos.html) | 1,145 | `ebe4d8c6` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_org_repo_names_line.html`](artifacts/self_projects/jekyll_multilang_commit/probe_org_repo_names_line.html) | 791 | `9dd86b8a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_org_repos.html`](artifacts/self_projects/jekyll_multilang_commit/probe_org_repos.html) | 1,359 | `16feef0b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_org_repos_v2.html`](artifacts/self_projects/jekyll_multilang_commit/probe_org_repos_v2.html) | 1,039 | `c35f09a1` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1.html`](artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1.html) | 964 | `58de409b` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1a.html`](artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1a.html) | 948 | `a46786ff` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1b.html`](artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1b.html) | 948 | `78cb3c81` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p2.html`](artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p2.html) | 963 | `2271a09c` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p3.html`](artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p3.html) | 953 | `70b6c1a1` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_root_dir_names.html`](artifacts/self_projects/jekyll_multilang_commit/probe_root_dir_names.html) | 964 | `46187c01` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_root_dirs_all.html`](artifacts/self_projects/jekyll_multilang_commit/probe_root_dirs_all.html) | 1,176 | `a8d7d119` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_sync_xhr_tree.html`](artifacts/self_projects/jekyll_multilang_commit/probe_sync_xhr_tree.html) | 1,205 | `8e8b72fc` | Yes (byte-exact) | L1 |

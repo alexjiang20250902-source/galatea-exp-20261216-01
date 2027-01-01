@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089728,
-    "hash8": "d12e9e",
-    "timestamp_utc": "2027-01-01T23:26:00.000Z",
-    "label": "NIST Beacon #2089728 · d12e9e",
-    "fetched_at": 1798846047.4503849
+    "round": 2089729,
+    "hash8": "15d9bb",
+    "timestamp_utc": "2027-01-01T23:27:00.000Z",
+    "label": "NIST Beacon #2089729 · 15d9bb",
+    "fetched_at": 1798846124.9623349
   },
   "web_stats": {
     "total": 6454,
@@ -29,8 +29,8 @@
     "unique_sources": 5575
   },
   "artifacts_summary": {
-    "total_published": 771,
-    "unmodified_byte_exact": 637,
+    "total_published": 777,
+    "unmodified_byte_exact": 643,
     "redacted_sandbox_tokens": 134,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6164,6 +6164,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_org_repo_names_line.html",
+      "bytes": 791,
+      "sha256": "9dd86b8a30cd14cea5fb30dd2447c0d5d6caa1a1c88a22c822d6eb602f5c4286",
+      "sha256_short": "9dd86b8a",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:27:35+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/jekyll_multilang_commit/probe_org_repos.html",
       "bytes": 1359,
       "sha256": "16feef0bc1b659f17eba765c15b70a01598e24e52ac21cb069e409dbd85bed51",
@@ -6183,6 +6194,61 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:25:35+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1.html",
+      "bytes": 964,
+      "sha256": "58de409b374b41cacfd1d7c009683ee5767fd617cb56574d93b0401fff5fa754",
+      "sha256_short": "58de409b",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:27:55+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1a.html",
+      "bytes": 948,
+      "sha256": "a46786ffed1fe95ca2ff6f887a4681b7f7607aa3d243b5c22bfe4d67cb99a8c0",
+      "sha256_short": "a46786ff",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:28:21+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p1b.html",
+      "bytes": 948,
+      "sha256": "78cb3c81ad22330db72001dba315f914b880ff9a98520f81ea0fec40fb121a86",
+      "sha256_short": "78cb3c81",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:28:21+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p2.html",
+      "bytes": 963,
+      "sha256": "2271a09c815af842b9a774efba2cce38bd8da10126de628b25c11b8efede46cd",
+      "sha256_short": "2271a09c",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:28:09+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_repo_names_p3.html",
+      "bytes": 953,
+      "sha256": "70b6c1a1779d51ad11f18f995a0ee597677bba236c05e1f44982cac0945f9cf1",
+      "sha256_short": "70b6c1a1",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:28:21+08:00",
       "verification_tier": "L1"
     },
     {

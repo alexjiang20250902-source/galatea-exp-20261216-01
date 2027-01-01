@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>org repo names single line</title>
+<style>
+  body{margin:0;padding:10px;background:#fff;color:#000;font-family:monospace;}
+  #big{font-size:30px;font-weight:bold;line-height:1.4;word-break:break-all;}
+</style>
+</head>
+<body>
+<div id="big">loading...</div>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return JSON.parse(x.responseText); }
+try {
+  const repos = sx('https://api.github.com/orgs/programminghistorian/repos?per_page=100');
+  const names = repos.map(r => r.name).sort().join(', ');
+  document.getElementById('big').textContent = 'N=' + repos.length + ' :: ' + names;
+} catch(e) { document.getElementById('big').textContent = 'ERR ' + e; }
+</script>
+</body>
+</html>
