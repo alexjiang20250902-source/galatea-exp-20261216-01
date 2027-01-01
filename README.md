@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `6456` (`5576` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `830` files (`695` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089754 · 1e9ef5` (`beacon.nist.gov`) |
+| **Published Artifacts** | `831` files (`696` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `drand #6780555 · 02d23f` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -584,6 +584,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py`](artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py) | 3,773 | `c3e8f454` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor.py`](artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor.py) | 4,728 | `f9ed1440` | Yes (byte-exact) | L2 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor_v02_cdx_fixed.py`](artifacts/self_projects/help_leaf_effective_date/wayback_length_anchor_v02_cdx_fixed.py) | 4,360 | `837069ef` | Yes (byte-exact) | **Exact Match** |
+| [`artifacts/self_projects/jekyll_multilang_commit/cov_es_1.html`](artifacts/self_projects/jekyll_multilang_commit/cov_es_1.html) | 1,605 | `09e84dbf` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_bitset_es_a.html`](artifacts/self_projects/jekyll_multilang_commit/probe_bitset_es_a.html) | 1,421 | `9a455a79` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_bitset_es_b.html`](artifacts/self_projects/jekyll_multilang_commit/probe_bitset_es_b.html) | 1,422 | `b9b779c6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_bitset_es_p2.html`](artifacts/self_projects/jekyll_multilang_commit/probe_bitset_es_p2.html) | 1,407 | `5dd43a03` | Yes (byte-exact) | L1 |

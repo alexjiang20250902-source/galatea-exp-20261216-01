@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>cov es 0-24</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const en = blobs.filter(p => p.indexOf('en/lessons/') === 0 && p.endsWith('.md')).map(p => p.split('/').pop().replace(/\.md$/, '')).sort();
+  const idx = {}; en.forEach((s,i) => idx[s] = i);
+  const fs = blobs.filter(p => p.indexOf('es/lecciones/') === 0 && p.endsWith('.md')).sort().slice(0, 24);
+  const bits = new Array(en.length).fill(0);
+  let other = [];
+  let ok = 0;
+  fs.forEach(p => {
+    try {
+      const t = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/' + encodeURI(p));
+      ok++;
+      const m = t.match(/^original\s*:\s*(.+)$/m);
+      if (!m) return;
+      const o = m[1].trim().replace(/^["']|["']$/g, '');
+      if (o in idx) bits[idx[o]] = 1; else other.push(o);
+    } catch (e) { other.push('!FETCH'); }
+  });
+  let hex = '';
+  for (let i = 0; i < bits.length; i += 4) hex += (bits[i]||0) + 2*(bits[i+1]||0) + 4*(bits[i+2]||0) + 8*(bits[i+3]||0);
+  throw new Error('ES1 len=' + en.length + ' n=' + fs.length + ' ok=' + ok + ' other=' + other.length + ' hex=' + hex);
+} catch (e) {
+  if (String(e).indexOf('ES1 ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,100));
+}
+</script>
+</body>
+</html>
