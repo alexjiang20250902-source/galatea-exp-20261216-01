@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>tree top segments</title>
+<style>
+  body{margin:0;padding:10px;background:#fff;color:#000;font-family:monospace;}
+  .hdr{font-size:20px;color:#0044aa;}
+  .row{font-size:21px;line-height:1.28;white-space:pre;}
+</style>
+</head>
+<body>
+<div class="hdr">loading...</div>
+<div id="list"></div>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return JSON.parse(x.responseText); }
+try {
+  const j = sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1');
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const top = {};
+  blobs.forEach(p => { const s = p.split('/')[0]; top[s] = (top[s]||0)+1; });
+  const rows = Object.entries(top).sort((a,b)=>b[1]-a[1]);
+  document.querySelector('.hdr').textContent = 'TOPSEG n=' + rows.length + ' blobs=' + blobs.length;
+  rows.forEach(([k,v]) => { const d=document.createElement('div'); d.className='row'; d.textContent = k + ' ' + v; document.getElementById('list').appendChild(d); });
+} catch(e) { document.querySelector('.hdr').textContent = 'ERR ' + e; }
+</script>
+</body>
+</html>
