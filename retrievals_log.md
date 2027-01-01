@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6206` (searches: `43`, fetches: `6163`, unique queries/URLs: `5354`)
+- **Total Authentic Retrievals & Fetches**: `6211` (searches: `43`, fetches: `6168`, unique queries/URLs: `5358`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T20:28:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2604.06148` |
+| `2027-01-01T20:28:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.duckduckgo.com/?q=Machine+Identity+Governance+Taxonomy+six+domains&format=json&no_html=1` |
+| `2027-01-01T20:27:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.arxiv-vanity.com/papers/2604.06148/` |
+| `2027-01-01T20:27:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?format=rss&q=%222604.06148%22+cryptography+accountability+provenance&mkt=en-US&count=3` |
 | `2027-01-01T20:26:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7152064359?select=abstract_inverted_index` |
 | `2027-01-01T20:25:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?format=rss&q=%222604.06148%22+six+domains` |
 | `2027-01-01T20:25:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://papers.cool/arxiv/kimi?paper=2604.06148&question=2` |
@@ -121,7 +125,3 @@
 | `2027-01-01T16:13:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.allorigins.win/raw?url=https%3A%2F%2Fapi.microlink.io%2F%3Furl%3Dhttps%253A%252F%252Far5iv.labs.arxiv.org%252Fhtml%252F2604.06148%26data.text.selector%3Dnav.ltx_TOC` |
 | `2027-01-01T16:12:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+%22glossary%22+domains&format=rss` |
 | `2027-01-01T16:12:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20fetch%20application%2Fjson%20Accept%20header%20parsing&start=0&max_results=3` |
-| `2027-01-01T16:11:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Machine+Identity+Governance+Taxonomy%22+MIGT+domains+glossary` |
-| `2027-01-01T16:11:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&meta=false&data.text.selector=%23S3&data.text.type=text` |
-| `2027-01-01T16:11:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://ar5iv.labs.arxiv.org/html/2604.06148?x-target-selector=%23S3` |
-| `2027-01-01T16:10:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Machine%20Identity%20Governance%20Taxonomy%22%20MIGT%20domains&start=0&max_results=3` |

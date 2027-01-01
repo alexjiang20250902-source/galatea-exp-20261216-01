@@ -2,41 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6206,
+    "total": 6211,
     "search_count": 43,
-    "fetch_count": 6163,
-    "unique_sources": 5354
+    "fetch_count": 6168,
+    "unique_sources": 5358
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-31T20:14:46Z",
-      "at_utc8": "2027-01-01T04:14:46+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=PixelRAG"
-    },
-    {
-      "at_utc": "2026-12-31T20:14:49Z",
-      "at_utc8": "2027-01-01T04:14:49+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/StarTrail-org/PixelRAG/main/README.md"
-    },
-    {
-      "at_utc": "2026-12-31T20:20:07Z",
-      "at_utc8": "2027-01-01T04:20:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=public%20sandbox%20host%20cooldown%20rate%20limit%20retry%20best%20practices&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T20:21:57Z",
-      "at_utc8": "2027-01-01T04:21:57+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=MMSearch%20multimodal%20evaluation%20benchmark%20paper&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_"
-    },
     {
       "at_utc": "2026-12-31T20:21:57Z",
       "at_utc8": "2027-01-01T04:21:57+08:00",
@@ -1758,6 +1730,34 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.openalex.org/works/W7152064359?select=abstract_inverted_index"
+    },
+    {
+      "at_utc": "2027-01-01T12:27:29Z",
+      "at_utc8": "2027-01-01T20:27:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.bing.com/search?format=rss&q=%222604.06148%22+cryptography+accountability+provenance&mkt=en-US&count=3"
+    },
+    {
+      "at_utc": "2027-01-01T12:27:53Z",
+      "at_utc8": "2027-01-01T20:27:53+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.arxiv-vanity.com/papers/2604.06148/"
+    },
+    {
+      "at_utc": "2027-01-01T12:28:25Z",
+      "at_utc8": "2027-01-01T20:28:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.duckduckgo.com/?q=Machine+Identity+Governance+Taxonomy+six+domains&format=json&no_html=1"
+    },
+    {
+      "at_utc": "2027-01-01T12:28:26Z",
+      "at_utc8": "2027-01-01T20:28:26+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?id_list=2604.06148"
     }
   ]
 }

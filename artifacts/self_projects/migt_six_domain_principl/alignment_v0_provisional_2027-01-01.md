@@ -8,6 +8,10 @@
 
 ## 0. 右半边（域名）证据状态
 
+> **[20:3x 追注 · 证据口径]** **论文正文 HTML 本体（6.x 小节）至今未被 `public_web_fetch` 取到。**
+> 阻断实测：本轮 `public_web_fetch` 撞 **`public_sandbox_rate_limited` 共 6 次**（`host_cooldown` ×3 + `global_window_cap` ×3，两类错误码分列，不合并计数），另有 `process_or_host_sleep_orphaned` ×2。
+> 因此下表凡「六域名」相关陈述，**只能读作「第三方自动摘要这么说」**，不得读作「论文 6.x 小节标题如此」。
+
 | 项 | 值 | 等级 |
 |---|---|---|
 | MIGT 是几域 | **6**（论文摘要原文："organized across six domains"） | **primary**（摘要原文，视觉通道逐字读出，两个截图服务互证） |
