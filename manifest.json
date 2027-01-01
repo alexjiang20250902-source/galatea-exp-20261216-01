@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089032,
-    "hash8": "ebc2d6",
-    "timestamp_utc": "2027-01-01T11:50:00.000Z",
-    "label": "NIST Beacon #2089032 · ebc2d6",
-    "fetched_at": 1798804283.0804732
+    "round": 2089040,
+    "hash8": "e6f8db",
+    "timestamp_utc": "2027-01-01T11:58:00.000Z",
+    "label": "NIST Beacon #2089040 · e6f8db",
+    "fetched_at": 1798804798.2661178
   },
   "web_stats": {
-    "total": 6160,
+    "total": 6176,
     "search_count": 43,
-    "fetch_count": 6117,
-    "unique_sources": 5315
+    "fetch_count": 6133,
+    "unique_sources": 5329
   },
   "artifacts_summary": {
-    "total_published": 751,
-    "unmodified_byte_exact": 621,
+    "total_published": 752,
+    "unmodified_byte_exact": 622,
     "redacted_sandbox_tokens": 130,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 16
@@ -7232,13 +7232,13 @@
     },
     {
       "path": "artifacts/self_projects/migt_six_domain_principl/probe_s6_async.html",
-      "bytes": 2673,
-      "sha256": "5c60cae7b0ebf7c44ad25838dbc3f53f45ce05eee9393293f6c2a9e6d8add0d8",
-      "sha256_short": "5c60cae7",
+      "bytes": 2133,
+      "sha256": "1d3344f301a7ca1c104251a7e861a447fedb390171ff1f14d8d8fd64da365e75",
+      "sha256_short": "1d3344f3",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2027-01-01T19:49:56+08:00",
+      "last_modified_utc8": "2027-01-01T19:59:58+08:00",
       "verification_tier": "L1"
     },
     {
@@ -7283,6 +7283,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-01T16:54:18+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/migt_six_domain_principl/probe_timing_test.html",
+      "bytes": 670,
+      "sha256": "ee332274d296000aed5ec6621ac6d73d0a7e99332e1b54f4236cb75aa424028d",
+      "sha256_short": "ee332274",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T19:59:34+08:00",
       "verification_tier": "L1"
     },
     {
