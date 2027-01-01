@@ -1,10 +1,36 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6227` (searches: `43`, fetches: `6184`, unique queries/URLs: `5372`)
+- **Total Authentic Retrievals & Fetches**: `6254` (searches: `43`, fetches: `6211`, unique queries/URLs: `5398`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T22:53:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E6%88%` |
+| `2027-01-01T22:53:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%A` |
+| `2027-01-01T22:53:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E6%88` |
+| `2027-01-01T22:46:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=API%20rate%20limit%20daily%20quota%20reset%20best%20practices&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
+| `2027-01-01T21:48:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E5%85%89%E5%90%88%E4%BD%9C%E7%94%A8%20%E5%8F%B6%E7%BB%BF%E4%BD%93&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_in` |
+| `2027-01-01T21:47:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=fail-closed%20continuity%20agent%20memory%20provenance%20evidence%20granularity%20audit%20trail%20enterprise%20governance%20control%20points&p` |
+| `2027-01-01T21:46:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=photosynthesis&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2027-01-01T21:45:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20search%20no%20results%20found%20query%20reformulation%20tips&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_in` |
+| `2027-01-01T21:38:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2402.17861` |
+| `2027-01-01T21:37:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://ar5iv.labs.arxiv.org/html/2601.04216` |
+| `2027-01-01T21:37:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/abs/2402.17861` |
+| `2027-01-01T21:37:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20page%20excessive%20whitespace%20intentional%20design%20vs%20rendering%20failure&per-page=3&select=id,display_name,publication_year,doi,a` |
+| `2027-01-01T21:33:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/https://doi.org/10.5281/zenodo.24406654` |
+| `2027-01-01T21:33:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/abs/2604.24203` |
+| `2027-01-01T21:32:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=hardware-attested%20agent%20evidence%20SEV-SNP%20audit%20trail&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,` |
+| `2027-01-01T21:32:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://zenodo.org/records/24406654` |
+| `2027-01-01T21:31:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://zenodo.org/records/24406654` |
+| `2027-01-01T21:31:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=agent%20audit%20trail&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2027-01-01T21:30:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2402.17861` |
+| `2027-01-01T21:30:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=agentic%20AI%20audit%20log%20traceability%20accountability%20governance%20framework&rows=4` |
+| `2027-01-01T21:30:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=enterprise%20AI%20agent%20governance%20audit%20trail%20accountability%20evidence%20granularity&per-page=4&select=id,display_name,publication_y` |
+| `2027-01-01T21:30:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:AI%20agent%20governance%20audit%20trail%20accountability%20evidence%20granularity&start=0&max_results=3` |
+| `2027-01-01T21:28:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20governance%20framework%20six%20domains%20source%20document%20version&start=0&max_results=3` |
+| `2027-01-01T21:25:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:changelog%20breaking%20default%20change%20concurrency%20incident%20analysis&start=0&max_results=3` |
+| `2027-01-01T21:18:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Pixar%20technical%20paper%20footnote%20rendering%20pipeline&start=0&max_results=3` |
+| `2027-01-01T21:13:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20localized%20amount%20template&start=0&max_results=3` |
 | `2027-01-01T20:41:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraising%20banner%20translation%20languages%20meta%20donate.wikimedia.org&start=0&max_results=3` |
 | `2027-01-01T20:41:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20fundraising%20banner%20translation%20languages%20meta%20donate.wikimedia.org&per-page=4&select=id,display_name,publication_year,do` |
 | `2027-01-01T20:41:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20fundraising%20banner%20localization%20language%20versions%20translate&rows=4` |
@@ -99,29 +125,3 @@
 | `2027-01-01T18:12:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22rate_limited_egress%22%20OR%20%22egress%22%20jsonl%20log%20endpoint%20status%20API&per-page=4&select=id,display_name,publication_year,doi,a` |
 | `2027-01-01T17:37:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&meta=false&data.a.selector=%23S6.SS2%20h3&data.b.selector=%23S6.SS3%20h3&data.c.selector=%23S6.` |
 | `2027-01-01T17:36:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20scraping%20rate%20limit%20backoff%20retry-after%20429&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pri` |
-| `2027-01-01T17:36:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://microlink.io/docs/api/parameters/data` |
-| `2027-01-01T17:35:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22MIGT%20Design%20Principles%22&sort=stars&order=desc&per_page=5` |
-| `2027-01-01T17:35:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22MIGT%20Design%20Principles%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2027-01-01T17:35:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HTTP%20521%20status%20code%20Cloudflare%20%22web%20server%20is%20down%22%20origin&start=0&max_results=3` |
-| `2027-01-01T17:34:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&meta=false&data.a.selector=%23S6.SS1%20h3&data.b.selector=%23S6.SS2%20h3&data` |
-| `2027-01-01T17:33:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.allorigins.win/raw?url=https%3A%2F%2Fapi.microlink.io%2F%3Furl%3Dhttps%253A%252F%252Far5iv.labs.arxiv.org%252Fhtml%252F2604.06148%26meta%3Dfalse%26data.a.selector%3D%25` |
-| `2027-01-01T17:33:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&meta=siteinfo&siprop=general&format=json` |
-| `2027-01-01T17:33:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:public%20sandbox%20web%20fetch%20rate%20limit%20global%20window%20cap&start=0&max_results=3` |
-| `2027-01-01T17:32:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Machine%20Identity%20Governance%20Taxonomy%22%20%22six%20domains%22&start=0&max_results=3` |
-| `2027-01-01T17:32:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22MIGT%22%20%22Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domain&rows=4` |
-| `2027-01-01T17:31:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22MIGT%22+%22Machine+Identity+Governance+Taxonomy%22+domains+section+6` |
-| `2027-01-01T17:31:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&data.text.selector=%23S6%20h3` |
-| `2027-01-01T17:12:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Playwright%20page.goto%20file%3A%2F%2F%20timeout%20navigation&rows=3` |
-| `2027-01-01T16:57:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22machine%20identity%20governance%22%20MIGT%20taxonomy%20sections%20%22identity%20lifecycle%22%20%22credential%22%20%22delegation%22&per-page` |
-| `2027-01-01T16:57:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Andrew%20Kurtz%20Klaudia%20Krawiecka%20machine%20identity%20governance%20taxonomy&rows=4` |
-| `2027-01-01T16:57:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.alphaxiv.org/overview/2604.06148` |
-| `2027-01-01T16:55:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.alphaxiv.org/abs/2604.06148` |
-| `2027-01-01T16:55:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AIRT%20%22AI-identity%20risk%20taxonomy%22%2037%20subclasses%208%20domains&rows=4` |
-| `2027-01-01T16:55:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22machine%20identity%20governance%22%20taxonomy%20six%20domains%20lifecycle%20credential%20AI%20agent&start=0&max_results=3` |
-| `2027-01-01T16:52:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%222604.06148%22%20Machine%20Identity%20Governance%20Taxonomy&start=0&max_results=3` |
-| `2027-01-01T16:52:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Machine%20Identity%20Governance%20Taxonomy%20MIGT%20six%20domains%20AIRT&rows=4` |
-| `2027-01-01T16:51:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&data.text.selector=%23S6` |
-| `2027-01-01T16:36:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=font%20weight%20balance%20density%20symmetry%20typography%20metrics&rows=3` |
-| `2027-01-01T16:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CSS%20text-wrap%20balance%20overflow-wrap%20%E9%95%BF%E6%A0%87%E9%A2%98%E6%8A%98%E8%A1%8C%20%E7%AD%89%E5%AE%BD%E6%95%B0%E5%AD%97%20%E5%AF%B9%E9` |
-| `2027-01-01T16:30:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:UI%20screenshot%20alignment%20defect%20detection%20layout%20metrics&start=0&max_results=3` |
-| `2027-01-01T16:24:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BD%91%E9%A1%B5%E5%9B%BE%E7%89%87%20404%20%E6%9B%BF%E4%BB%A3%E8%8E%B7%E5%8F%96%20%E9%95%9C%E5%83%8F%20%E6%9D%A5%E6%BA%90&rows=3` |

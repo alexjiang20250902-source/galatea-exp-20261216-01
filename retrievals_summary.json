@@ -2,195 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6227,
+    "total": 6254,
     "search_count": 43,
-    "fetch_count": 6184,
-    "unique_sources": 5372
+    "fetch_count": 6211,
+    "unique_sources": 5398
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-31T21:12:21Z",
-      "at_utc8": "2027-01-01T05:12:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=asymmetric%20EWMA%20forgetting%20factor&sort=stars&order=desc&per_page=3"
-    },
-    {
-      "at_utc": "2026-12-31T21:12:22Z",
-      "at_utc8": "2027-01-01T05:12:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://hn.algolia.com/api/v1/search?query=asymmetric%20EWMA%20forgetting%20factor&hitsPerPage=3"
-    },
-    {
-      "at_utc": "2026-12-31T21:20:17Z",
-      "at_utc8": "2027-01-01T05:20:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=daily%20quota%20exceeded%20error%20gateway%20vs%20internal%20counter&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T21:52:56Z",
-      "at_utc8": "2027-01-01T05:52:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=table%20footnotes%20superscript%20typography%20standards&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T22:02:37Z",
-      "at_utc8": "2027-01-01T06:02:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Wikimedia%20fundraising%20banner%20amount%20currency%20localization%20template&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T22:09:18Z",
-      "at_utc8": "2027-01-01T06:09:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=MMSearch%20multimodal%20retrieval%20benchmark%20dataset&rows=4"
-    },
-    {
-      "at_utc": "2026-12-31T22:09:21Z",
-      "at_utc8": "2027-01-01T06:09:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:MMSearch%20benchmark%20evaluating%20multimodal%20large%20language%20models%20searching&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-31T22:09:22Z",
-      "at_utc8": "2027-01-01T06:09:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=LiveVQA%20multimodal%20live%20visual%20question%20answering%20benchmark&per-page=4&select=id,display_name,publication_year,doi,abstract_invert"
-    },
-    {
-      "at_utc": "2026-12-31T22:09:24Z",
-      "at_utc8": "2027-01-01T06:09:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=MoNaCo%20multimodal%20benchmark&sort=stars&order=desc&per_page=4"
-    },
-    {
-      "at_utc": "2026-12-31T22:10:47Z",
-      "at_utc8": "2027-01-01T06:10:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=zero%20results%20web%20search%20query%20reformulation%20recall&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,"
-    },
-    {
-      "at_utc": "2026-12-31T22:14:14Z",
-      "at_utc8": "2027-01-01T06:14:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=MI-MMSearch%20multi-image%20vision%20centric%20benchmark%20multimodal%20agentic%20search&per-page=4&select=id,display_name,publication_year,do"
-    },
-    {
-      "at_utc": "2026-12-31T22:14:19Z",
-      "at_utc8": "2027-01-01T06:14:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://arxiv.org/abs/2612.17347"
-    },
-    {
-      "at_utc": "2026-12-31T22:14:20Z",
-      "at_utc8": "2027-01-01T06:14:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:MI-MMSearch%20multi-image%20benchmark%20dataset%20huggingface&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2026-12-31T22:14:22Z",
-      "at_utc8": "2027-01-01T06:14:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=MI-MMSearch%20dataset%20huggingface%20339%20questions%20benchmark&rows=4"
-    },
-    {
-      "at_utc": "2026-12-31T22:18:25Z",
-      "at_utc8": "2027-01-01T06:18:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=interactive%20probing%20follow-up%20question%20loop%20design&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pr"
-    },
-    {
-      "at_utc": "2026-12-31T22:53:00Z",
-      "at_utc8": "2027-01-01T06:53:00+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=visual%20footnotes%20scholarly%20publishing&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2026-12-31T22:57:51Z",
-      "at_utc8": "2027-01-01T06:57:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=GitHub%20issue%20text%20metadata%20ABS%20HEADINGS%20format&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,prim"
-    },
-    {
-      "at_utc": "2026-12-31T23:02:41Z",
-      "at_utc8": "2027-01-01T07:02:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=chart%20layout%20balance%20whitespace%20detection%20automated%20aesthetics&per-page=3&select=id,display_name,publication_year,doi,abstract_inv"
-    },
-    {
-      "at_utc": "2026-12-31T23:03:28Z",
-      "at_utc8": "2027-01-01T07:03:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=entropy%20method%20weight%20layout%20aesthetics%20evaluation%20multiple%20regression%20automated&per-page=4&select=id,display_name,publication"
-    },
-    {
-      "at_utc": "2026-12-31T23:13:20Z",
-      "at_utc8": "2027-01-01T07:13:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=responsive%20layout%20grid%20content%20bounding%20box%20auto-fit%20canvas%20whitespace%20imbalance&per-page=3&select=id,display_name,publicati"
-    },
-    {
-      "at_utc": "2026-12-31T23:18:31Z",
-      "at_utc8": "2027-01-01T07:18:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%AD%A6%E6%9C%AF%E8%AE%BA%E6%96%87%E8%A1%A8%E6%A0%BC%E6%8E%92%E7%89%88%20%E5%88%97%E5%AE%BD%20%E8%A1%8C%E8%B7"
-    },
-    {
-      "at_utc": "2026-12-31T23:18:33Z",
-      "at_utc8": "2027-01-01T07:18:33+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%E5%AD%A6%E6%9C%AF%E8%AE%BA%E6%96%87%E8%A1%A8%E6%A0%BC%E6%8E%92%E7%89%88%20%E5%88%97%E5%AE%BD%20%E8%A1%8C%E8%B7%9D%20%E8%84%9A%E6%B3%A8%E8%A7%"
-    },
-    {
-      "at_utc": "2026-12-31T23:22:10Z",
-      "at_utc8": "2027-01-01T07:22:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=robots.txt%20%E6%9D%A1%E6%AC%BE%20%E5%BC%95%E7%94%A8%E5%B1%82%E7%BA%A7%20%E8%A7%84%E8%8C%83%E6%95%88%E5%8A%9B&per-page=3&select=id,display_nam"
-    },
-    {
-      "at_utc": "2026-12-31T23:49:18Z",
-      "at_utc8": "2027-01-01T07:49:18+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=layout%20aesthetic%20dataset%20human%20preference%20ratings%20webpage%20layout%20quality%20dataset&per-page=4&select=id,display_name,publicati"
-    },
-    {
-      "at_utc": "2026-12-31T23:49:20Z",
-      "at_utc8": "2027-01-01T07:49:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=graphic%20design%20layout%20aesthetics%20evaluation%20dataset%20benchmark%202023&rows=4"
-    },
-    {
-      "at_utc": "2026-12-31T23:49:26Z",
-      "at_utc8": "2027-01-01T07:49:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:dataset%20human%20ratings%20webpage%20aesthetics%20screenshots%20benchmark%20github&start=0&max_results=3"
-    },
     {
       "at_utc": "2026-12-31T23:49:27Z",
       "at_utc8": "2027-01-01T07:49:27+08:00",
@@ -1758,6 +1576,188 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraising%20banner%20translation%20languages%20meta%20donate.wikimedia.org&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T13:13:27Z",
+      "at_utc8": "2027-01-01T21:13:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikipedia%20fundraising%20banner%20localized%20amount%20template&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T13:18:47Z",
+      "at_utc8": "2027-01-01T21:18:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Pixar%20technical%20paper%20footnote%20rendering%20pipeline&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T13:25:22Z",
+      "at_utc8": "2027-01-01T21:25:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:changelog%20breaking%20default%20change%20concurrency%20incident%20analysis&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T13:28:27Z",
+      "at_utc8": "2027-01-01T21:28:27+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:MIGT%20governance%20framework%20six%20domains%20source%20document%20version&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T13:30:29Z",
+      "at_utc8": "2027-01-01T21:30:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:AI%20agent%20governance%20audit%20trail%20accountability%20evidence%20granularity&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T13:30:29Z",
+      "at_utc8": "2027-01-01T21:30:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=enterprise%20AI%20agent%20governance%20audit%20trail%20accountability%20evidence%20granularity&per-page=4&select=id,display_name,publication_y"
+    },
+    {
+      "at_utc": "2027-01-01T13:30:32Z",
+      "at_utc8": "2027-01-01T21:30:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=agentic%20AI%20audit%20log%20traceability%20accountability%20governance%20framework&rows=4"
+    },
+    {
+      "at_utc": "2027-01-01T13:30:37Z",
+      "at_utc8": "2027-01-01T21:30:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://arxiv.org/abs/2402.17861"
+    },
+    {
+      "at_utc": "2027-01-01T13:31:47Z",
+      "at_utc8": "2027-01-01T21:31:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=agent%20audit%20trail&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2027-01-01T13:31:57Z",
+      "at_utc8": "2027-01-01T21:31:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zenodo.org/records/24406654"
+    },
+    {
+      "at_utc": "2027-01-01T13:32:17Z",
+      "at_utc8": "2027-01-01T21:32:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://zenodo.org/records/24406654"
+    },
+    {
+      "at_utc": "2027-01-01T13:32:28Z",
+      "at_utc8": "2027-01-01T21:32:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=hardware-attested%20agent%20evidence%20SEV-SNP%20audit%20trail&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,"
+    },
+    {
+      "at_utc": "2027-01-01T13:33:15Z",
+      "at_utc8": "2027-01-01T21:33:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/abs/2604.24203"
+    },
+    {
+      "at_utc": "2027-01-01T13:33:34Z",
+      "at_utc8": "2027-01-01T21:33:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.24406654"
+    },
+    {
+      "at_utc": "2027-01-01T13:37:01Z",
+      "at_utc8": "2027-01-01T21:37:01+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=web%20page%20excessive%20whitespace%20intentional%20design%20vs%20rendering%20failure&per-page=3&select=id,display_name,publication_year,doi,a"
+    },
+    {
+      "at_utc": "2027-01-01T13:37:22Z",
+      "at_utc8": "2027-01-01T21:37:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/abs/2402.17861"
+    },
+    {
+      "at_utc": "2027-01-01T13:37:30Z",
+      "at_utc8": "2027-01-01T21:37:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://ar5iv.labs.arxiv.org/html/2601.04216"
+    },
+    {
+      "at_utc": "2027-01-01T13:38:02Z",
+      "at_utc8": "2027-01-01T21:38:02+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?id_list=2402.17861"
+    },
+    {
+      "at_utc": "2027-01-01T13:45:07Z",
+      "at_utc8": "2027-01-01T21:45:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=web%20search%20no%20results%20found%20query%20reformulation%20tips&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_in"
+    },
+    {
+      "at_utc": "2027-01-01T13:46:17Z",
+      "at_utc8": "2027-01-01T21:46:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=photosynthesis&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
+    },
+    {
+      "at_utc": "2027-01-01T13:47:54Z",
+      "at_utc8": "2027-01-01T21:47:54+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=fail-closed%20continuity%20agent%20memory%20provenance%20evidence%20granularity%20audit%20trail%20enterprise%20governance%20control%20points&p"
+    },
+    {
+      "at_utc": "2027-01-01T13:48:59Z",
+      "at_utc8": "2027-01-01T21:48:59+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%E5%85%89%E5%90%88%E4%BD%9C%E7%94%A8%20%E5%8F%B6%E7%BB%BF%E4%BD%93&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_in"
+    },
+    {
+      "at_utc": "2027-01-01T14:46:56Z",
+      "at_utc8": "2027-01-01T22:46:56+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=API%20rate%20limit%20daily%20quota%20reset%20best%20practices&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,p"
+    },
+    {
+      "at_utc": "2027-01-01T14:53:06Z",
+      "at_utc8": "2027-01-01T22:53:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E6%88"
+    },
+    {
+      "at_utc": "2027-01-01T14:53:07Z",
+      "at_utc8": "2027-01-01T22:53:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%A"
+    },
+    {
+      "at_utc": "2027-01-01T14:53:10Z",
+      "at_utc8": "2027-01-01T22:53:10+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E6%88%"
     }
   ]
 }

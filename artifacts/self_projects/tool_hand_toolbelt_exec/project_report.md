@@ -219,3 +219,59 @@ inspect_skill 带 slug→PASS；bogus_action→REJECT unknown_action。
 - 一处真实不一致（已记不修）：`goal_tracker(action='update')` 回执里 `description` 原样未变
   （提交了新口径 cases=16 仍显示 cases=14）⇒ 时效口径**不能**靠 goal_tracker description 传递。
 - 详见 `notes/goal_ledger_reheal_pg_d7b3b9dcb1_archived_2027_01_01.md`。
+
+## 12. 第五类修正：TTL 锚点被同日 21:08:36 的 ok register 取代（2027-01-01 22:5x 追加）
+
+> 本轮 **0 次 `hand.toolbelt_exec` 调用**（无 register / 无 list / 无 status）、0 联网。
+> 4 次 `patch_file` + 2 次 `lab_exec` + 1 次 `run_sandbox` 时间算术 + 1 次 `goal_tracker` 记账。
+
+### 12.1 漏洞（实测算术，不是推测）
+
+- 预检脚本的 C 类 TTL 锚在 `QUOTA_VERIFIED_AT['register'] = 1798739674.025`（01-01 01:54:34 CST，那发 cap 拒）。
+  ⇒ TTL 到期点 = **2027-01-02 01:54:34 CST**，从那一刻起 `preflight('register', …)` 会给 **RECHECK**，
+  意思是「去发 1 发真实 register 复核」。
+- 但同日 **21:08:36 CST（epoch 1798808916）** 有一次 **`ok:true` 的 register**（`workspace:hit-then-write-guard`）
+  —— 它把配额吃掉了。01:54:34 距它只有 **4h46m**（17159s）：
+  若那发 ok 不能归因「滚动 24h 窗」，若 fail 也不能归因「窗更长」⇒ **污染点**。
+- 用探针实测（`problems/preflight_ttl_anchor_probe_2027_01_01.py`，改前）：
+  01-02 01:54:35 → `RECHECK forge_daily_cap_reached [TTL_EXPIRED age_h=24.0]`
+  ⇒ **预检会主动误导去打一发不可再生的二义 register**。这是它自己的第五类缺陷（E 类）。
+
+### 12.2 修正（最小、可回滚）
+
+| 改动 | 前 | 后 |
+|---|---|---|
+| 新增常量 | — | `QUOTA_CONSUMED_AT = {'register': 1798808916.0}` |
+| 新增函数 | — | `quota_anchor(action) = max(VERIFIED_AT, CONSUMED_AT)` |
+| C 类取锚 | `QUOTA_VERIFIED_AT.get(action, 0)` | `quota_anchor(action)` |
+| 自检基准 | `FIXED_NOW = QUOTA_VERIFIED_AT['register']` | `FIXED_NOW = quota_anchor('register')` |
+| 自检用例 | 16 | **17**（新增「旧到期点已作废」：`now = 新锚 + 17159s` → 必须 `REJECT` 而非 `RECHECK`） |
+| 文件 | 7604B `e24e246d7788…` | **9520B `a9acf77ed224…`** |
+
+### 12.3 实测回执（改后，原样）
+
+- `hand.lab_exec(cwd='problems')`：`python3 ../tools/toolbelt_exec_arg_preflight_2027_01_01.py --selftest`
+  → **`SELFTEST OK cases=17 bad=0`**，exit 0，144ms，network=denied。
+- 同一次里单点 `--action register --params {script_path,slug}`
+  → `["REJECT","forge_daily_cap_reached","VERIFIED"]`（现在时点 22:5x 仍拒）。
+- 探针 `preflight_ttl_anchor_probe_2027_01_01.py` 改后输出：
+  `01-02 01:54:35 → REJECT`；`01-02 20:08:36 → REJECT`；`01-02 21:08:36 → REJECT`；
+  `01-02 21:08:36+24h 整 → REJECT`；`+24h+1s → RECHECK [TTL_EXPIRED age_h=24.0]`。
+  ⇒ 唯一被放出来提示复核的时刻 = **2027-01-02 21:08:37 CST 之后**，与 21:08:36 那发满 24h 一致。
+- `hand.run_sandbox` 时间换算复核：V=01-01 01:54:34 / S=01-01 21:08:36 / R=S+86400=01-02 21:08:36；
+  `R − V = 155641.97s = 43.23h`；`V+86400 < R` 为 True。距现在（22:47）还有 22.36h。
+
+### 12.4 账本（goal_tracker）
+
+- 旧目标 `pg-d7b3b9dcb1`（判别点写着 01:54:34）**description 改不动**（本轮再次实测：`update` 回执 ok 但 list 回读原文未变），
+  只能把 `status` 置 `blocked` → 该目标随即**从活跃列表消失**（`list` 返回 0 条活跃）。
+- 已新建 **`pg-0452f1ff6c`**「…滚动24h窗单点探测 v2（2027-01-02 21:08:36 CST 之前不发）」，`status=active`，
+  描述里写全了新判别点、发前自检期望 `cases=17 bad=0`、以及「只有探针末行是 RECHECK 才允许发」。
+
+### 12.5 边界
+
+- 未改任何旧 note（含 22:46 那份「判据①触发」与 22:51 那份「两个判别点已过期」——两者结论仍成立，本轮只做落改）。
+- 本轮未发 register、未刷读数、未联网。
+- 仍未证：「滚动 24h 窗」成立与否 —— 下一发（≥ 01-02 21:08:37 CST）才是判别点。
+- 仍存的未收口项：`workspace:hit-then-write-guard` 条目指纹过期（磁盘 v2 `69962638108d…` vs 条目 v1 `94bb3551c030…`），
+  与 preflight 的 register 抢同一发额度，优先级尚未定。
