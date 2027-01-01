@@ -5,6 +5,8 @@
 - 右半边：**六个域名来自第三方自动摘要（emergentmind，经 r.jina.ai 读出）→ `secondary_single_source`**，
   **未与论文正文 6.x 小节标题逐字互证**（见 `source_receipts_round5_2027-01-01.md` 第三节 事实 B）。
 - 因此本表**表头即带警告**：**v0 = 待互证草表**，任何一格都不得当作已验真的对齐结论引用。
+- **[20:5x 结案] 本表即最终产物（v0 · secondary）。** 第六轮 microlink 整轮 429 未通（见 `source_receipts_round6_2027-01-01.md`），
+  触发第五轮写定的退出条件「连续两轮取不到 → 以 v0 草表带 secondary 标注结案」→ **不升 v1**，六域名候选仍为 `secondary_single_source`。
 
 ## 0. 右半边（域名）证据状态
 

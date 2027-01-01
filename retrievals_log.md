@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6212` (searches: `43`, fetches: `6169`, unique queries/URLs: `5359`)
+- **Total Authentic Retrievals & Fetches**: `6221` (searches: `43`, fetches: `6178`, unique queries/URLs: `5367`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T20:37:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.5089/9781451938524.023.a003` |
+| `2027-01-01T20:36:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=forge_daily_cap_reached%20daily%20quota%20gate%20toolbelt_exec&rows=3` |
+| `2027-01-01T20:36:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=forge_daily_cap_reached%20daily%20quota%20gate%20toolbelt_exec&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,` |
+| `2027-01-01T20:35:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://papers.cool/arxiv/kimi?paper=2604.06148&question=six+domains` |
+| `2027-01-01T20:34:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?filter=ids.openalex:W7152064359,fulltext.search:MIGT&select=id,title` |
+| `2027-01-01T20:34:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22MIGT%22+%22lifecycle%22+%22cryptography%22+%22provenance%22+%22accountability%22` |
+| `2027-01-01T20:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Machine%20Identity%20Governance%20Taxonomy%22%20domains%20cryptography%20provenance%20regulation&per-page=4&select=id,display_name,publicat` |
+| `2027-01-01T20:32:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.bing.com/search?q=%222604.06148%22+%22cryptography%22+%22accountability%22+%22provenance%22` |
 | `2027-01-01T20:31:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/https://doi.org/10.2139/ssrn.6476238?select=title,abstract_inverted_index,publication_date` |
 | `2027-01-01T20:28:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?id_list=2604.06148` |
 | `2027-01-01T20:28:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.duckduckgo.com/?q=Machine+Identity+Governance+Taxonomy+six+domains&format=json&no_html=1` |
@@ -117,11 +125,3 @@
 | `2027-01-01T16:22:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+glossary+domain` |
 | `2027-01-01T16:22:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Machine%20Identity%20Governance%20Taxonomy%20MIGT&format=json&srlimit=3` |
 | `2027-01-01T16:22:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.duckduckgo.com/?q=%22Machine+Identity+Governance+Taxonomy%22+domains&format=json&no_html=1&skip_disambig=1` |
-| `2027-01-01T16:20:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=MIGT+Kurtz&format=rss&count=1` |
-| `2027-01-01T16:17:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:AI-Identity%20Risk%20Taxonomy%20AIRT%2037%20risk%20subclasses%20eight%20domains%20machine%20identity&start=0&max_results=3` |
-| `2027-01-01T16:15:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://old-search.marginalia.nu/search?query=%22Machine+Identity+Governance+Taxonomy%22+glossary` |
-| `2027-01-01T16:14:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22MIGT%22+%22machine+identity%22+glossary+%22domain%22+arxiv+2604.06148&format=rss&count=1` |
-| `2027-01-01T16:14:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://ar5iv.labs.arxiv.org/html/2604.06148?x-target-selector=S5` |
-| `2027-01-01T16:13:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=machine%20identity%20governance%20taxonomy%20MIGT&per-page=3` |
-| `2027-01-01T16:13:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.allorigins.win/raw?url=https%3A%2F%2Fapi.microlink.io%2F%3Furl%3Dhttps%253A%252F%252Far5iv.labs.arxiv.org%252Fhtml%252F2604.06148%26data.text.selector%3Dnav.ltx_TOC` |
-| `2027-01-01T16:12:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+%22glossary%22+domains&format=rss` |

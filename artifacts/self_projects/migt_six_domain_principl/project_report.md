@@ -15,7 +15,14 @@
 > ⑥ **证据口径（20:3x 追注）**：**论文正文 HTML 本体（6.x 小节）至今未被 `public_web_fetch` 取到** —— 本轮 `public_sandbox_rate_limited` 共 **6 次**（`host_cooldown` ×3 + `global_window_cap` ×3，两类错误码分列计数）+ `process_or_host_sleep_orphaned` ×2。故本报告及 `alignment_v0_provisional` 中凡「六域名」陈述，一律只能读作**第三方自动摘要（emergentmind）的说法**，不得读作论文 6.x 小节标题；六域名的**本体**状态 = **未取到**。
 > **下一发**：microlink 冷却后单发 `#S6.SS2`（不带后代 h3）→ 六域名 secondary→primary 升级，或整列作废。
 
-项目 ID：`[project-id]` ｜ 阶段：`phase_1_exploration` ｜ 本轮产出：取原文入口 + 一个被推翻的前提
+> **[20:0x–20:5x 追注 · 第六轮 · 结案]** 见 `source_receipts_round6_2027-01-01.md`。
+> ① **microlink 整轮未通**（`host_backoff:http_429:41s` 不随时间衰减，lab 内 sleep 45s/50s 后仍 41s）→ 该 host 本会话判为不可用，不再排"冷却后单发"。
+> ② **新 primary 事实（弱相关）**：`arxiv.org/html/2604.06148v1` 直连成功（41472 字，sha=05912a5f），首屏文本露出 **Contents 开头「1 Introduction … 1.1 … 1.2 … 1.3 … 1.4…」** → 该页确有完整目录、第 6 节子节标题确实在 DOM 里，只是展示窗口在 ~500 字处截断。
+> ③ 新增免费旁路 `urltomarkdown.herokuapp.com`（HTML→markdown，同样 41472 字、同样被窗口截）；新增 `papers.cool/arxiv/kimi` 中文 LLM 摘要入口 —— 它把原文的 80:1 写成 **144:1**，**第三方摘要会改数**，反证 emergentmind 的六域名只能算 secondary。
+> ④ 再封死一批：huggingface papers(404)、mini.s-shot.ru(超时)、urlscan liveshot(401)、SSRN(403)、archive.org(限流)、semanticscholar API(429 2056s)、bing RSS(查询降级)、DDG/mojeek/searx/yep/stract/yahoo、github repo 搜索(0)、本地 async 探针 v7/v8（`eye.interactive_probe` 不等 fetch，截图只有 "start"）。
+> ⑤ **按第五轮写定的退出条件（「若连续两轮取不到，则以 v0 草表带 secondary 标注结案」）→ 本轮裁定结案**：以 `alignment_v0_provisional_2027-01-01.md` 为最终产物（v0·secondary），不升 v1。
+
+项目 ID：`[project-id]` ｜ 阶段：`phase_1_exploration` → **结案（v0·secondary）** ｜ 本轮产出：取原文入口 + 一个被推翻的前提
 
 ## 一、一句话结论
 
