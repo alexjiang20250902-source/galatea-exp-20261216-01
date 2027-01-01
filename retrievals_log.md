@@ -1,10 +1,22 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6108` (searches: `43`, fetches: `6065`, unique queries/URLs: `5266`)
+- **Total Authentic Retrievals & Fetches**: `6121` (searches: `43`, fetches: `6078`, unique queries/URLs: `5277`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T17:35:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22MIGT%20Design%20Principles%22&sort=stars&order=desc&per_page=5` |
+| `2027-01-01T17:35:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22MIGT%20Design%20Principles%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2027-01-01T17:35:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HTTP%20521%20status%20code%20Cloudflare%20%22web%20server%20is%20down%22%20origin&start=0&max_results=3` |
+| `2027-01-01T17:34:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&meta=false&data.a.selector=%23S6.SS1%20h3&data.b.selector=%23S6.SS2%20h3&data` |
+| `2027-01-01T17:33:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.allorigins.win/raw?url=https%3A%2F%2Fapi.microlink.io%2F%3Furl%3Dhttps%253A%252F%252Far5iv.labs.arxiv.org%252Fhtml%252F2604.06148%26meta%3Dfalse%26data.a.selector%3D%25` |
+| `2027-01-01T17:33:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/w/api.php?action=query&meta=siteinfo&siprop=general&format=json` |
+| `2027-01-01T17:33:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:public%20sandbox%20web%20fetch%20rate%20limit%20global%20window%20cap&start=0&max_results=3` |
+| `2027-01-01T17:32:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Machine%20Identity%20Governance%20Taxonomy%22%20%22six%20domains%22&start=0&max_results=3` |
+| `2027-01-01T17:32:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22MIGT%22%20%22Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domain&rows=4` |
+| `2027-01-01T17:31:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22MIGT%22+%22Machine+Identity+Governance+Taxonomy%22+domains+section+6` |
+| `2027-01-01T17:31:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&data.text.selector=%23S6%20h3` |
+| `2027-01-01T17:12:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Playwright%20page.goto%20file%3A%2F%2F%20timeout%20navigation&rows=3` |
 | `2027-01-01T16:57:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22machine%20identity%20governance%22%20MIGT%20taxonomy%20sections%20%22identity%20lifecycle%22%20%22credential%22%20%22delegation%22&per-page` |
 | `2027-01-01T16:57:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Andrew%20Kurtz%20Klaudia%20Krawiecka%20machine%20identity%20governance%20taxonomy&rows=4` |
 | `2027-01-01T16:57:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.alphaxiv.org/overview/2604.06148` |
@@ -113,15 +125,3 @@
 | `2027-01-01T08:31:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/rows?dataset=nielsr/funsd&config=default&split=train&offset=0&length=1` |
 | `2027-01-01T08:30:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=nielsr%20funsd%20huggingface%20dataset%20tokens%20bboxes&rows=4` |
 | `2027-01-01T08:29:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/api/datasets/ds4sd/DocLayNet` |
-| `2027-01-01T08:29:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=DocLayNet%20huggingface%20dataset%20layout%20bounding%20boxes%20categories%20financial_reports%20laws%20patents&rows=4` |
-| `2027-01-01T08:29:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:PubLayNet%20document%20layout%20dataset%20bounding%20box%20annotations%20json%20github&start=0&max_results=3` |
-| `2027-01-01T08:27:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:ORCID%200000-0002-7268-4785%20publications%20affiliation&start=0&max_results=3` |
-| `2027-01-01T08:20:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PDF%20text%20matrix%20Tm%20CTM%20text%20rendering%20matrix%20coordinate%20space%20specification&rows=4` |
-| `2027-01-01T08:20:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:PDF%20text%20matrix%20Tm%20CTM%20text%20rendering%20matrix%20coordinate%20space%20specification&start=0&max_results=3` |
-| `2027-01-01T08:18:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:ORCID%200000-0001-6907-5826&start=0&max_results=3` |
-| `2027-01-01T08:04:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:op.europa.eu%20EU%20forum%20public%20participation&start=0&max_results=3` |
-| `2027-01-01T07:53:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:document%20layout%20whitespace%20defect%20detection%20automated%20visual%20inspection&start=0&max_results=3` |
-| `2027-01-01T07:49:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=UICrit%20human%20annotations%20mobile%20UI%20design%20quality%20dataset&sort=stars&order=desc&per_page=6` |
-| `2027-01-01T07:49:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:dataset%20human%20ratings%20webpage%20aesthetics%20screenshots%20benchmark%20github&start=0&max_results=3` |
-| `2027-01-01T07:49:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=graphic%20design%20layout%20aesthetics%20evaluation%20dataset%20benchmark%202023&rows=4` |
-| `2027-01-01T07:49:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=layout%20aesthetic%20dataset%20human%20preference%20ratings%20webpage%20layout%20quality%20dataset&per-page=4&select=id,display_name,publicati` |

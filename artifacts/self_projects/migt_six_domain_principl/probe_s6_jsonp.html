@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>MIGT S6 JSONP probe</title></head>
+<body>
+<pre id="out">loading…</pre>
+<script>
+window.__cb = function(d){
+  try{
+    var html = (d && d.contents) ? d.contents : '';
+    document.getElementById('out').textContent = 'got_len=' + html.length;
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var hs = doc.querySelectorAll('#S6 h2, #S6 h3, #S6 h4, #S6 .ltx_title');
+    var lines = ['N=' + hs.length];
+    for (var i=0;i<hs.length;i++){
+      lines.push((hs[i].id||'-') + ' :: ' + hs[i].textContent.replace(/\s+/g,' ').trim());
+    }
+    document.getElementById('out').textContent = lines.join('\n');
+  }catch(e){
+    document.getElementById('out').textContent = 'ERR ' + e;
+  }
+};
+</script>
+<script src="https://api.allorigins.win/get?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&callback=__cb"></script>
+</body>
+</html>
