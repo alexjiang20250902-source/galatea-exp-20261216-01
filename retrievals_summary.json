@@ -2,153 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6072,
+    "total": 6094,
     "search_count": 43,
-    "fetch_count": 6029,
-    "unique_sources": 5232
+    "fetch_count": 6051,
+    "unique_sources": 5252
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-31T08:32:53Z",
-      "at_utc8": "2026-12-31T16:32:53+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=objective%20checkpoint%20threshold%20not%20found%20troubleshooting&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T08:34:23Z",
-      "at_utc8": "2026-12-31T16:34:23+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/about/index.md&per_page=1"
-    },
-    {
-      "at_utc": "2026-12-31T08:37:16Z",
-      "at_utc8": "2026-12-31T16:37:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Generation%20of%20Test%20Samples%20for%20Construction%20of%20Dashboard%20Design%20Guidelines%20Impact%20of%20Color&rows=4"
-    },
-    {
-      "at_utc": "2026-12-31T08:46:11Z",
-      "at_utc8": "2026-12-31T16:46:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=md4c%20MD_FLAG_FOOTNOTES%20MD_FLAG_ADMONITIONS%20MD_DIALECT_GITHUB%20value&rows=4"
-    },
-    {
-      "at_utc": "2026-12-31T08:56:20Z",
-      "at_utc8": "2026-12-31T16:56:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://en.wikipedia.org/wiki/United_States"
-    },
-    {
-      "at_utc": "2026-12-31T09:12:47Z",
-      "at_utc8": "2026-12-31T17:12:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/vscode-icons/vscode-icons/commits/main/"
-    },
-    {
-      "at_utc": "2026-12-31T09:12:50Z",
-      "at_utc8": "2026-12-31T17:12:50+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://raw.githubusercontent.com/arXiv/arxiv-docs/develop/.vscode/settings.json"
-    },
-    {
-      "at_utc": "2026-12-31T09:12:55Z",
-      "at_utc8": "2026-12-31T17:12:55+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://github.com/arXiv/arxiv-docs/tree/develop/.vscode"
-    },
-    {
-      "at_utc": "2026-12-31T09:13:03Z",
-      "at_utc8": "2026-12-31T17:13:03+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/arXiv/arxiv-docs/contents/.vscode?ref=develop"
-    },
-    {
-      "at_utc": "2026-12-31T09:20:04Z",
-      "at_utc8": "2026-12-31T17:20:04+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?path=README.md&per_page=1"
-    },
-    {
-      "at_utc": "2026-12-31T09:20:14Z",
-      "at_utc8": "2026-12-31T17:20:14+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arxiv-docs%20.vscode%20settings.json%20commits%20path%20github&rows=4"
-    },
-    {
-      "at_utc": "2026-12-31T09:25:09Z",
-      "at_utc8": "2026-12-31T17:25:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=tool%20cooldown%20rate%20limiting%20agent%20retry&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T09:28:15Z",
-      "at_utc8": "2026-12-31T17:28:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20commits%20API%20last%20commit%20date%20repository%20page%20extraction&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T09:33:20Z",
-      "at_utc8": "2026-12-31T17:33:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=arXiv%20HTML%20PDF%20layout%20structure%20loss%20comparison&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T09:36:26Z",
-      "at_utc8": "2026-12-31T17:36:26+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=Crossref%20DOI%20landscape%20text%2Fhtml%20text%2Fplain%20Content-Type&rows=3"
-    },
-    {
-      "at_utc": "2026-12-31T09:38:19Z",
-      "at_utc8": "2026-12-31T17:38:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=GitHub%20REST%20API%20commits%20path%20tree%20entry%20date%20%22commits%3Fpath%3D%22&rows=4"
-    },
-    {
-      "at_utc": "2026-12-31T09:38:29Z",
-      "at_utc8": "2026-12-31T17:38:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/arXiv/arxiv-docs/commits/develop/.vscode/settings.json"
-    },
-    {
-      "at_utc": "2026-12-31T09:38:31Z",
-      "at_utc8": "2026-12-31T17:38:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?path=source/labs&per_page=1"
-    },
-    {
-      "at_utc": "2026-12-31T09:40:15Z",
-      "at_utc8": "2026-12-31T17:40:15+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/octocat/Hello-World/commits?path=README&per_page=1"
-    },
-    {
-      "at_utc": "2026-12-31T09:43:09Z",
-      "at_utc8": "2026-12-31T17:43:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/arXiv/arxiv-docs/commits?path=.vscode/settings.json&per_page=1"
-    },
     {
       "at_utc": "2026-12-31T09:51:49Z",
       "at_utc8": "2026-12-31T17:51:49+08:00",
@@ -1758,6 +1618,146 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://www.bing.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+MIGT+domains&setmkt=en-US&setlang=en"
+    },
+    {
+      "at_utc": "2027-01-01T07:34:17Z",
+      "at_utc8": "2027-01-01T15:34:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E8%A1%A8%E6%A0%BC%E6%8E%92%E7%89%88%20%E8%AE%BE%E8%AE%A1%E5%87%86%E5%88"
+    },
+    {
+      "at_utc": "2027-01-01T08:08:09Z",
+      "at_utc8": "2027-01-01T16:08:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:MIGT%20machine%20identity%20governance%20taxonomy%20domains%20AIRT%20risk%20taxonomy%2037%20subcategories&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T08:08:11Z",
+      "at_utc8": "2027-01-01T16:08:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22machine%20identity%20governance%22%20taxonomy%20%22domains%22%20AI%20agents%20enterprise%20geopolitical%20boundaries%20Kurtz%20Krawiecka&row"
+    },
+    {
+      "at_utc": "2027-01-01T08:10:33Z",
+      "at_utc8": "2027-01-01T16:10:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:%22Machine%20Identity%20Governance%20Taxonomy%22%20MIGT%20domains&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T08:11:15Z",
+      "at_utc8": "2027-01-01T16:11:15+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://ar5iv.labs.arxiv.org/html/2604.06148?x-target-selector=%23S3"
+    },
+    {
+      "at_utc": "2027-01-01T08:11:17Z",
+      "at_utc8": "2027-01-01T16:11:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&meta=false&data.text.selector=%23S3&data.text.type=text"
+    },
+    {
+      "at_utc": "2027-01-01T08:11:57Z",
+      "at_utc8": "2027-01-01T16:11:57+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://lite.duckduckgo.com/lite/?q=%22Machine+Identity+Governance+Taxonomy%22+MIGT+domains+glossary"
+    },
+    {
+      "at_utc": "2027-01-01T08:12:16Z",
+      "at_utc8": "2027-01-01T16:12:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:web%20fetch%20application%2Fjson%20Accept%20header%20parsing&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T08:12:31Z",
+      "at_utc8": "2027-01-01T16:12:31+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.bing.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+%22glossary%22+domains&format=rss"
+    },
+    {
+      "at_utc": "2027-01-01T08:13:17Z",
+      "at_utc8": "2027-01-01T16:13:17+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.allorigins.win/raw?url=https%3A%2F%2Fapi.microlink.io%2F%3Furl%3Dhttps%253A%252F%252Far5iv.labs.arxiv.org%252Fhtml%252F2604.06148%26data.text.selector%3Dnav.ltx_TOC"
+    },
+    {
+      "at_utc": "2027-01-01T08:13:58Z",
+      "at_utc8": "2027-01-01T16:13:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=machine%20identity%20governance%20taxonomy%20MIGT&per-page=3"
+    },
+    {
+      "at_utc": "2027-01-01T08:14:47Z",
+      "at_utc8": "2027-01-01T16:14:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https://ar5iv.labs.arxiv.org/html/2604.06148?x-target-selector=S5"
+    },
+    {
+      "at_utc": "2027-01-01T08:14:48Z",
+      "at_utc8": "2027-01-01T16:14:48+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.bing.com/search?q=%22MIGT%22+%22machine+identity%22+glossary+%22domain%22+arxiv+2604.06148&format=rss&count=1"
+    },
+    {
+      "at_utc": "2027-01-01T08:15:19Z",
+      "at_utc8": "2027-01-01T16:15:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://old-search.marginalia.nu/search?query=%22Machine+Identity+Governance+Taxonomy%22+glossary"
+    },
+    {
+      "at_utc": "2027-01-01T08:17:03Z",
+      "at_utc8": "2027-01-01T16:17:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:AI-Identity%20Risk%20Taxonomy%20AIRT%2037%20risk%20subclasses%20eight%20domains%20machine%20identity&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T08:20:28Z",
+      "at_utc8": "2027-01-01T16:20:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://www.bing.com/search?q=MIGT+Kurtz&format=rss&count=1"
+    },
+    {
+      "at_utc": "2027-01-01T08:22:22Z",
+      "at_utc8": "2027-01-01T16:22:22+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.duckduckgo.com/?q=%22Machine+Identity+Governance+Taxonomy%22+domains&format=json&no_html=1&skip_disambig=1"
+    },
+    {
+      "at_utc": "2027-01-01T08:22:24Z",
+      "at_utc8": "2027-01-01T16:22:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Machine%20Identity%20Governance%20Taxonomy%20MIGT&format=json&srlimit=3"
+    },
+    {
+      "at_utc": "2027-01-01T08:22:40Z",
+      "at_utc8": "2027-01-01T16:22:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://search.brave.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+glossary+domain"
+    },
+    {
+      "at_utc": "2027-01-01T08:22:43Z",
+      "at_utc8": "2027-01-01T16:22:43+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://r.jina.ai/https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148?x-target-selector=%23S5"
     }
   ]
 }

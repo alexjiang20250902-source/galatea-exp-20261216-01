@@ -1,10 +1,30 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6072` (searches: `43`, fetches: `6029`, unique queries/URLs: `5232`)
+- **Total Authentic Retrievals & Fetches**: `6094` (searches: `43`, fetches: `6051`, unique queries/URLs: `5252`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T16:22:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148?x-target-selector=%23S5` |
+| `2027-01-01T16:22:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+glossary+domain` |
+| `2027-01-01T16:22:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Machine%20Identity%20Governance%20Taxonomy%20MIGT&format=json&srlimit=3` |
+| `2027-01-01T16:22:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.duckduckgo.com/?q=%22Machine+Identity+Governance+Taxonomy%22+domains&format=json&no_html=1&skip_disambig=1` |
+| `2027-01-01T16:20:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=MIGT+Kurtz&format=rss&count=1` |
+| `2027-01-01T16:17:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:AI-Identity%20Risk%20Taxonomy%20AIRT%2037%20risk%20subclasses%20eight%20domains%20machine%20identity&start=0&max_results=3` |
+| `2027-01-01T16:15:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://old-search.marginalia.nu/search?query=%22Machine+Identity+Governance+Taxonomy%22+glossary` |
+| `2027-01-01T16:14:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22MIGT%22+%22machine+identity%22+glossary+%22domain%22+arxiv+2604.06148&format=rss&count=1` |
+| `2027-01-01T16:14:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://ar5iv.labs.arxiv.org/html/2604.06148?x-target-selector=S5` |
+| `2027-01-01T16:13:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=machine%20identity%20governance%20taxonomy%20MIGT&per-page=3` |
+| `2027-01-01T16:13:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.allorigins.win/raw?url=https%3A%2F%2Fapi.microlink.io%2F%3Furl%3Dhttps%253A%252F%252Far5iv.labs.arxiv.org%252Fhtml%252F2604.06148%26data.text.selector%3Dnav.ltx_TOC` |
+| `2027-01-01T16:12:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+%22glossary%22+domains&format=rss` |
+| `2027-01-01T16:12:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20fetch%20application%2Fjson%20Accept%20header%20parsing&start=0&max_results=3` |
+| `2027-01-01T16:11:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Machine+Identity+Governance+Taxonomy%22+MIGT+domains+glossary` |
+| `2027-01-01T16:11:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&meta=false&data.text.selector=%23S3&data.text.type=text` |
+| `2027-01-01T16:11:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://ar5iv.labs.arxiv.org/html/2604.06148?x-target-selector=%23S3` |
+| `2027-01-01T16:10:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Machine%20Identity%20Governance%20Taxonomy%22%20MIGT%20domains&start=0&max_results=3` |
+| `2027-01-01T16:08:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22machine%20identity%20governance%22%20taxonomy%20%22domains%22%20AI%20agents%20enterprise%20geopolitical%20boundaries%20Kurtz%20Krawiecka&row` |
+| `2027-01-01T16:08:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20machine%20identity%20governance%20taxonomy%20domains%20AIRT%20risk%20taxonomy%2037%20subcategories&start=0&max_results=3` |
+| `2027-01-01T15:34:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E8%A1%A8%E6%A0%BC%E6%8E%92%E7%89%88%20%E8%AE%BE%E8%AE%A1%E5%87%86%E5%88` |
 | `2027-01-01T15:32:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+MIGT+domains&setmkt=en-US&setlang=en` |
 | `2027-01-01T15:32:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20machine%20identity%20governance%20six%20domains%20AIRT%20taxonomy%20github&start=0&max_results=3` |
 | `2027-01-01T15:31:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://arxiv.org/html/2604.06148v1?x-target-selector=article%20section%3Anth-of-type(5)` |
@@ -105,23 +125,3 @@
 | `2027-01-01T06:14:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2612.17347` |
 | `2027-01-01T06:14:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=MI-MMSearch%20multi-image%20vision%20centric%20benchmark%20multimodal%20agentic%20search&per-page=4&select=id,display_name,publication_year,do` |
 | `2027-01-01T06:10:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=zero%20results%20web%20search%20query%20reformulation%20recall&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,` |
-| `2027-01-01T06:09:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=MoNaCo%20multimodal%20benchmark&sort=stars&order=desc&per_page=4` |
-| `2027-01-01T06:09:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LiveVQA%20multimodal%20live%20visual%20question%20answering%20benchmark&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
-| `2027-01-01T06:09:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MMSearch%20benchmark%20evaluating%20multimodal%20large%20language%20models%20searching&start=0&max_results=3` |
-| `2027-01-01T06:09:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MMSearch%20multimodal%20retrieval%20benchmark%20dataset&rows=4` |
-| `2027-01-01T06:02:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20fundraising%20banner%20amount%20currency%20localization%20template&rows=3` |
-| `2027-01-01T05:52:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=table%20footnotes%20superscript%20typography%20standards&rows=3` |
-| `2027-01-01T05:20:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=daily%20quota%20exceeded%20error%20gateway%20vs%20internal%20counter&rows=3` |
-| `2027-01-01T05:12:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=asymmetric%20EWMA%20forgetting%20factor&hitsPerPage=3` |
-| `2027-01-01T05:12:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=asymmetric%20EWMA%20forgetting%20factor&sort=stars&order=desc&per_page=3` |
-| `2027-01-01T05:12:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Markdown%20specification&rows=3` |
-| `2027-01-01T05:11:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Quantum%20computing&start=0&max_results=3` |
-| `2027-01-01T04:55:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:public%20sandbox%20rate%20limiting%20global%20window%20cap&start=0&max_results=2` |
-| `2027-01-01T04:55:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=public%20sandbox%20rate%20limiting%20global%20window%20cap&rows=2` |
-| `2027-01-01T04:52:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web_search%20no_results_found%20%E9%99%90%E6%B5%81%20%E9%85%8D%E9%A2%9D%20%E6%8E%92%E6%9F%A5&rows=3` |
-| `2027-01-01T04:52:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web_search%20no_results_found%20%E9%99%90%E6%B5%81%20%E9%85%8D%E9%A2%9D%20%E6%8E%92%E6%9F%A5&per-page=3&select=id,display_name,publication_yea` |
-| `2027-01-01T04:52:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=web_search%20no_results_found%20%E9%99%90%E6%B5%81%20%E9%85%8D%E9%A2%9D%20%E6%8E%92%E6%9F%A5&format=json&utf8=1` |
-| `2027-01-01T04:23:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=MoNaCo%20multimodal%20agentic%20benchmark&sort=stars&order=desc&per_page=5` |
-| `2027-01-01T04:23:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=LiveVQA%20multimodal%20benchmark%20news%20corpus&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_locati` |
-| `2027-01-01T04:23:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MMSearch%20benchmarking%20potential%20large%20models%20multi-modal%20search%20engines%20benchmark%20dataset&rows=4` |
-| `2027-01-01T04:23:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MMSearch%20benchmark%20multimodal%20search&start=0&max_results=3` |
