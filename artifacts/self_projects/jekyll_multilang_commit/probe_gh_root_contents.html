@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gh api: repo root contents</title>
+<style>
+  body{margin:0;padding:18px;background:#fff;color:#000;font-family:monospace;}
+  h1{font-size:26px;margin:0 0 10px 0;}
+  ol{margin:0;padding-left:44px;font-size:30px;line-height:1.5;}
+  li{white-space:pre;}
+  #status{font-size:24px;margin-bottom:8px;color:#0044aa;}
+</style>
+</head>
+<body>
+<h1>github api repo root contents</h1>
+<div id="status">loading...</div>
+<ol id="list"></ol>
+<script>
+const st = document.getElementById('status');
+const list = document.getElementById('list');
+const URL = 'https://api.github.com/repos/programminghistorian/jekyll/contents/';
+fetch(URL).then(r => r.json()).then(j => {
+  if (!Array.isArray(j)) { st.textContent = 'ERR ' + JSON.stringify(j).slice(0, 300); return; }
+  st.textContent = 'count=' + j.length;
+  j.slice(0, 14).forEach(it => {
+    const li = document.createElement('li');
+    li.textContent = it.type.slice(0,4) + ' ' + it.name;
+    list.appendChild(li);
+  });
+}).catch(e => { st.textContent = 'FAIL ' + e; });
+</script>
+</body>
+</html>

@@ -1,10 +1,17 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6445` (searches: `43`, fetches: `6402`, unique queries/URLs: `5567`)
+- **Total Authentic Retrievals & Fetches**: `6452` (searches: `43`, fetches: `6409`, unique queries/URLs: `5574`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T07:25:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/` |
+| `2027-01-02T07:24:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Programming%20Historian%20jekyll%20multilingual%20translations%20repository%20structure&rows=4` |
+| `2027-01-02T07:24:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Programming%20Historian%20jekyll%20multilingual%20translations%20repository%20structure&format=json&utf8=1&srli` |
+| `2027-01-02T07:24:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:multilingual%20course%20localization%20coverage%20checklist%20site%3Agithub.com%20OR%20site%3Adocs&start=0&max_results=3` |
+| `2027-01-02T07:23:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=exit%20code%20vs%20test%20conclusion%20false%20green%20CI&rows=3` |
+| `2027-01-02T07:23:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/_data/snippets.yml` |
+| `2027-01-02T07:23:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/commits?path=es/lecciones/limpieza-de-datos-con-OpenRefine.md&per_page=5` |
 | `2027-01-02T07:22:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/en/lessons/cleaning-data-with-openrefine.md` |
 | `2027-01-02T07:21:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1` |
 | `2027-01-02T07:21:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/es/lecciones/limpieza-de-datos-con-OpenRefine.md` |
@@ -118,10 +125,3 @@
 | `2027-01-02T03:10:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=informatiko%20API%20rate%20limiting%20mechanism&hitsPerPage=3` |
 | `2027-01-02T03:06:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:font%20rendering%20layout%20mismatch%20glyph%20metrics%20fallback&start=0&max_results=3` |
 | `2027-01-02T03:06:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=font%20rendering%20layout%20mismatch%20glyph%20metrics%20fallback&sort=stars&order=desc&per_page=3` |
-| `2027-01-02T03:03:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=document%20layout%20analysis%20symmetry%20alignment%20density%20metrics&per-page=3&select=id,display_name,publication_year,doi,abstract_invert` |
-| `2027-01-02T02:47:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SVG%20%E6%96%87%E6%9C%AC%E6%BA%A2%E5%87%BA%20%E6%B8%B2%E6%9F%93%20%E7%A9%BA%E7%99%BD%20%E8%A3%81%E5%89%AA%20%E5%AD%97%E4%BD%93%E5%BA%A6%E9%87%8` |
-| `2027-01-02T02:47:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=SVG%20%E6%96%87%E6%9C%AC%E6%BA%A2%E5%87%BA%20%E6%B8%B2%E6%9F%93%20%E7%A9%BA%E7%99%BD%20%E8%A3%81%E5%89%AA%20%E5` |
-| `2027-01-02T02:22:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=FUNSD%20dataset%20split%20page%20parity%20train%20test&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_` |
-| `2027-01-02T02:18:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=document%20layout%20VLM%20benchmark%20DEFECT%20white%20background%20text&per-page=3&select=id,display_name,publication_year,doi,abstract_inver` |
-| `2027-01-02T02:07:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=document%20layout%20analysis%20graphics%20elements%20heuristic%20false%20positive&format=json&utf8=1&srlimit=3` |
-| `2027-01-02T02:04:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20page%20blank%20screenshot%20loading%20state%20detection&rows=3` |

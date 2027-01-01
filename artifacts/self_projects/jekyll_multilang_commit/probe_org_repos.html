@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>ph org repos</title>
+<style>
+  body{margin:0;padding:24px;background:#fff;color:#000;font-family:monospace;}
+  #status{font-size:30px;margin-bottom:14px;color:#0044aa;}
+  .row{font-size:34px;line-height:1.4;white-space:pre;}
+</style>
+</head>
+<body>
+<div id="status">loading...</div>
+<div id="list"></div>
+<script>
+const st = document.getElementById('status');
+const list = document.getElementById('list');
+function row(t){ const d=document.createElement('div'); d.className='row'; d.textContent=t; list.appendChild(d); }
+Promise.all([
+  fetch('https://api.github.com/rate_limit').then(r=>r.json()).catch(e=>({err:String(e)})),
+  fetch('https://api.github.com/orgs/programminghistorian/repos?per_page=100&type=public').then(r=>r.json()).catch(e=>({err:String(e)}))
+]).then(([rl, repos]) => {
+  let rlTxt = 'RL n/a';
+  try { rlTxt = 'RL core_remaining=' + rl.resources.core.remaining + '/' + rl.resources.core.limit; } catch(e) { rlTxt = 'RL parse err'; }
+  if (!Array.isArray(repos)) { st.textContent = rlTxt + ' | ERR ' + JSON.stringify(repos).slice(0,200); return; }
+  const names = repos.map(r=>r.name).sort();
+  st.textContent = rlTxt + ' | org_repos=' + names.length;
+  names.slice(0, 10).forEach(n => row(n));
+}).catch(e => { st.textContent = 'FAIL ' + e; });
+</script>
+</body>
+</html>
