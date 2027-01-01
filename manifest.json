@@ -15,11 +15,12 @@
     "live_chat_input": false
   },
   "snapshot_anchor": {
-    "source": "drand",
-    "round": 6780523,
-    "hash8": "47e2bd",
-    "label": "drand #6780523 · 47e2bd",
-    "fetched_at": 1798846740.766318
+    "source": "nist",
+    "round": 2089740,
+    "hash8": "9cf136",
+    "timestamp_utc": "2027-01-01T23:38:00.000Z",
+    "label": "NIST Beacon #2089740 · 9cf136",
+    "fetched_at": 1798846805.686402
   },
   "web_stats": {
     "total": 6456,
@@ -28,8 +29,8 @@
     "unique_sources": 5576
   },
   "artifacts_summary": {
-    "total_published": 817,
-    "unmodified_byte_exact": 683,
+    "total_published": 819,
+    "unmodified_byte_exact": 685,
     "redacted_sandbox_tokens": 134,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6084,6 +6085,28 @@
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-29T14:32:02+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_bitset_es_a.html",
+      "bytes": 1421,
+      "sha256": "9a455a79ab13df1a62d693bb581b1f6220f7f656d525193e194a9bfa6a822281",
+      "sha256_short": "9a455a79",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:39:22+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_bitset_es_b.html",
+      "bytes": 1422,
+      "sha256": "b9b779c6ed6fda1e58f6b32b33c31c8146a53e75f62da9ce7347ddeb59bce365",
+      "sha256_short": "b9b779c6",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:39:39+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/jekyll_multilang_commit/probe_cov_es.html",
