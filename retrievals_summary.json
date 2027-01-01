@@ -2,97 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6294,
+    "total": 6306,
     "search_count": 43,
-    "fetch_count": 6251,
-    "unique_sources": 5434
+    "fetch_count": 6263,
+    "unique_sources": 5446
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2027-01-01T01:33:06Z",
-      "at_utc8": "2027-01-01T09:33:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/repos/guillaumejaume/FUNSD/git/trees/master?recursive=1"
-    },
-    {
-      "at_utc": "2027-01-01T01:38:13Z",
-      "at_utc8": "2027-01-01T09:38:13+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://datasets-server.huggingface.co/first-rows?dataset=docling-project%2FDocLayNet-v1.1&config=default&split=train"
-    },
-    {
-      "at_utc": "2027-01-01T02:05:16Z",
-      "at_utc8": "2027-01-01T10:05:16+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.jsju.org/"
-    },
-    {
-      "at_utc": "2027-01-01T02:05:19Z",
-      "at_utc8": "2027-01-01T10:05:19+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=jsju.org%20journal%20OJS&rows=4"
-    },
-    {
-      "at_utc": "2027-01-01T02:05:37Z",
-      "at_utc8": "2027-01-01T10:05:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Journal%20of%20Southwest%20Jiaotong%20University%20ISSN%2002582724%20jsju.org&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2027-01-01T02:14:12Z",
-      "at_utc8": "2027-01-01T10:14:12+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://pymupdf.readthedocs.io/en/latest/changes.html"
-    },
-    {
-      "at_utc": "2027-01-01T02:14:24Z",
-      "at_utc8": "2027-01-01T10:14:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:PyMuPDF%20changelog%20breaking%20changes%20default%20value%20multiprocessing&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2027-01-01T02:14:32Z",
-      "at_utc8": "2027-01-01T10:14:32+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=PyMuPDF%20changelog%20%22multiprocessing%22%20thread%20safety%20change%20version&rows=4"
-    },
-    {
-      "at_utc": "2027-01-01T02:14:39Z",
-      "at_utc8": "2027-01-01T10:14:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://github.com/pymupdf/PyMuPDF/releases"
-    },
-    {
-      "at_utc": "2027-01-01T02:23:47Z",
-      "at_utc8": "2027-01-01T10:23:47+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=web%20fetch%20rate%20limit%20backoff%20quota%20strategy&rows=3"
-    },
-    {
-      "at_utc": "2027-01-01T03:07:42Z",
-      "at_utc8": "2027-01-01T11:07:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=web%20scraping%20global%20rate%20limit%20backoff%20best%20practices&rows=3"
-    },
-    {
-      "at_utc": "2027-01-01T03:07:51Z",
-      "at_utc8": "2027-01-01T11:07:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://doi.org/10.4135/9781544376899.n7"
-    },
     {
       "at_utc": "2027-01-01T03:08:03Z",
       "at_utc8": "2027-01-01T11:08:03+08:00",
@@ -1758,6 +1674,90 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=HTTP%20400%20Bad%20Request%20%E9%94%99%E8%AF%AF%E5%8E%9F%E5%9B%A0%20%E8%A7%84%E8%8C%83&format=json&utf8=1&srlim"
+    },
+    {
+      "at_utc": "2027-01-01T16:08:36Z",
+      "at_utc8": "2027-01-02T00:08:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=rate%20limit%20headers%20%E8%A7%84%E8%8C%83%20%E7%BC%BA%E5%A4%B1%20%E5%8E%9F%E5%9B%A0&format=json&utf8=1&srlimi"
+    },
+    {
+      "at_utc": "2027-01-01T16:08:37Z",
+      "at_utc8": "2027-01-02T00:08:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=rate%20limit%20headers%20%E8%A7%84%E8%8C%83%20%E7%BC%BA%E5%A4%B1%20%E5%8E%9F%E5%9B%A0&per-page=3&select=id,display_name,publication_year,doi,a"
+    },
+    {
+      "at_utc": "2027-01-01T16:11:40Z",
+      "at_utc8": "2027-01-02T00:11:40+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=markdown%20renderer%20heading%20not%20parsed%20raw%20text%20code%20block&per-page=3&select=id,display_name,publication_year,doi,abstract_inver"
+    },
+    {
+      "at_utc": "2027-01-01T16:47:16Z",
+      "at_utc8": "2027-01-02T00:47:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=Markdown%20math%20KaTeX%20MathJax%20render%20delay%20loading%20placeholder&per-page=3&select=id,display_name,publication_year,doi,abstract_inv"
+    },
+    {
+      "at_utc": "2027-01-01T16:47:18Z",
+      "at_utc8": "2027-01-02T00:47:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Markdown%20math%20KaTeX%20MathJax%20render%20delay%20loading%20placeholder&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-01T17:04:18Z",
+      "at_utc8": "2027-01-02T01:04:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=web%20scraping%20title%20parsing%20zero%20empty%20head%20anti-bot&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_ind"
+    },
+    {
+      "at_utc": "2027-01-01T17:07:25Z",
+      "at_utc8": "2027-01-02T01:07:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=async%20rendering%20screenshot%20blank%20white%20first%20frame&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,"
+    },
+    {
+      "at_utc": "2027-01-01T17:18:16Z",
+      "at_utc8": "2027-01-02T01:18:16+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%E6%8E%A5%E5%8F%A3%E5%BB%B6%E8%BF%9F%E6%B5%8B%E8%AF%95%20%E8%B6%85%E6%97%B6%E9%98%88%E5%80%BC%20%E5%88%A4%E5%AE%9A%E7%AD%96%E7%95%A5&per-page="
+    },
+    {
+      "at_utc": "2027-01-01T17:22:06Z",
+      "at_utc8": "2027-01-02T01:22:06+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=allorigins%20%E4%BB%A3%E7%90%86%20%E5%93%8D%E5%BA%94%20Content-Type%20%E7%BA%AF%E6%96%87%E6%9C%AC%20%E6%B8%B2%E"
+    },
+    {
+      "at_utc": "2027-01-01T17:22:07Z",
+      "at_utc8": "2027-01-02T01:22:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=allorigins%20%E4%BB%A3%E7%90%86%20%E5%93%8D%E5%BA%94%20Content-Type%20%E7%BA%AF%E6%96%87%E6%9C%AC%20%E6%B8%B2%E6%9F%93%E7%A9%BA%E7%99%BD&rows=3"
+    },
+    {
+      "at_utc": "2027-01-01T17:47:21Z",
+      "at_utc8": "2027-01-02T01:47:21+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=allorigins%20%E4%BB%A3%E7%90%86%20%E7%A9%BA%E7%99%BD%E9%A1%B5%E9%9D%A2%20CORS%20%E9%99%90%E5%88%B6%20%E7%BB%95%E8%BF%87&per-page=3&select=id,d"
+    },
+    {
+      "at_utc": "2027-01-01T17:47:23Z",
+      "at_utc8": "2027-01-02T01:47:23+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=allorigins%20%E4%BB%A3%E7%90%86%20%E7%A9%BA%E7%99%BD%E9%A1%B5%E9%9D%A2%20CORS%20%E9%99%90%E5%88%B6%20%E7%BB%95%E8%BF%87&rows=3"
     }
   ]
 }
