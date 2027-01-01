@@ -2,55 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6254,
+    "total": 6261,
     "search_count": 43,
-    "fetch_count": 6211,
-    "unique_sources": 5398
+    "fetch_count": 6218,
+    "unique_sources": 5404
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2026-12-31T23:49:27Z",
-      "at_utc8": "2027-01-01T07:49:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.github.com/search/repositories?q=UICrit%20human%20annotations%20mobile%20UI%20design%20quality%20dataset&sort=stars&order=desc&per_page=6"
-    },
-    {
-      "at_utc": "2026-12-31T23:53:06Z",
-      "at_utc8": "2027-01-01T07:53:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:document%20layout%20whitespace%20defect%20detection%20automated%20visual%20inspection&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2027-01-01T00:04:42Z",
-      "at_utc8": "2027-01-01T08:04:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:op.europa.eu%20EU%20forum%20public%20participation&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2027-01-01T00:18:40Z",
-      "at_utc8": "2027-01-01T08:18:40+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:ORCID%200000-0001-6907-5826&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2027-01-01T00:20:27Z",
-      "at_utc8": "2027-01-01T08:20:27+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:PDF%20text%20matrix%20Tm%20CTM%20text%20rendering%20matrix%20coordinate%20space%20specification&start=0&max_results=3"
-    },
-    {
-      "at_utc": "2027-01-01T00:20:30Z",
-      "at_utc8": "2027-01-01T08:20:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=PDF%20text%20matrix%20Tm%20CTM%20text%20rendering%20matrix%20coordinate%20space%20specification&rows=4"
-    },
     {
       "at_utc": "2027-01-01T00:27:00Z",
       "at_utc8": "2027-01-01T08:27:00+08:00",
@@ -1758,6 +1716,48 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E6%88%"
+    },
+    {
+      "at_utc": "2027-01-01T14:56:11Z",
+      "at_utc8": "2027-01-01T22:56:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=markdown%20to%20image%20render%20blank%20white%20text%20top-left&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_inde"
+    },
+    {
+      "at_utc": "2027-01-01T14:59:25Z",
+      "at_utc8": "2027-01-01T22:59:25+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=TSM%20arXiv%202611.06544%20label%20rendering%20bounding%20box&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,p"
+    },
+    {
+      "at_utc": "2027-01-01T14:59:28Z",
+      "at_utc8": "2027-01-01T22:59:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=TSM%20arXiv%202611.06544%20label%20rendering%20bounding%20box&rows=3"
+    },
+    {
+      "at_utc": "2027-01-01T15:04:34Z",
+      "at_utc8": "2027-01-01T23:04:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=%22MIGT%20Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domains&per-page=4&select=id,display_name,publication_year,doi"
+    },
+    {
+      "at_utc": "2027-01-01T15:04:37Z",
+      "at_utc8": "2027-01-01T23:04:37+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22MIGT%20Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domains&rows=4"
+    },
+    {
+      "at_utc": "2027-01-01T15:05:35Z",
+      "at_utc8": "2027-01-01T23:05:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=long%20text%20layout%20line%20truncation%20whitespace%20balance&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index"
     }
   ]
 }

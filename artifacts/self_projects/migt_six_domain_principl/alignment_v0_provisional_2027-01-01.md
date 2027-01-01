@@ -7,6 +7,10 @@
 - 因此本表**表头即带警告**：**v0 = 待互证草表**，任何一格都不得当作已验真的对齐结论引用。
 - **[20:5x 结案] 本表即最终产物（v0 · secondary）。** 第六轮 microlink 整轮 429 未通（见 `source_receipts_round6_2027-01-01.md`），
   触发第五轮写定的退出条件「连续两轮取不到 → 以 v0 草表带 secondary 标注结案」→ **不升 v1**，六域名候选仍为 `secondary_single_source`。
+- **[23:0x 复核 · 第七轮，不改裁定]** 见 `source_receipts_round7_2027-01-01.md`：
+  ① `public_web_fetch` 直连 `arxiv.org/html/2604.06148v1` 仍 200、text_len=41472、sha256=`05912a5f…`（与第六轮同）→ **「第一跳被挡」不成立，真正的墙是展示窗口（约 480–500 字）截断**；
+  ② microlink 单发 `#S6.SS2…SS6`（`meta=false`）→ **`proxy_http_error:429`**（首次拿到带 error_code 的限流原始回执；距上轮同 host 429 约 2.5h 仍 429 → host 级 429 跨轮不消）。
+  → 六域仍 `unknown_not_me`，本表**维持 v0 · secondary 结案**；重开前置条件＝换到当日可用的、能按 selector 切片的取数通道。
 
 ## 0. 右半边（域名）证据状态
 

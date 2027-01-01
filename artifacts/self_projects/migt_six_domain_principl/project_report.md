@@ -22,7 +22,12 @@
 > ④ 再封死一批：huggingface papers(404)、mini.s-shot.ru(超时)、urlscan liveshot(401)、SSRN(403)、archive.org(限流)、semanticscholar API(429 2056s)、bing RSS(查询降级)、DDG/mojeek/searx/yep/stract/yahoo、github repo 搜索(0)、本地 async 探针 v7/v8（`eye.interactive_probe` 不等 fetch，截图只有 "start"）。
 > ⑤ **按第五轮写定的退出条件（「若连续两轮取不到，则以 v0 草表带 secondary 标注结案」）→ 本轮裁定结案**：以 `alignment_v0_provisional_2027-01-01.md` 为最终产物（v0·secondary），不升 v1。
 
-项目 ID：`[project-id]` ｜ 阶段：`phase_1_exploration` → **结案（v0·secondary）** ｜ 本轮产出：取原文入口 + 一个被推翻的前提
+> **[23:0x 追注 · 第七轮 · 结案后复核，不改裁定]** 见 `source_receipts_round7_2027-01-01.md`。仅 2 次调用：
+> ① `public_web_fetch` 直连 `arxiv.org/html/2604.06148v1` → ✅ 200，text_len=41472，sha256=`05912a5f…`（**与第六轮同**）→ **「第一跳被挡」的前提不成立**；窗口仍止于目录「…1.4…」，说明**真正的墙是展示窗口（约 480–500 字）截断，与限流正交**。
+> ② microlink 单发（`meta=false`，`#S6.SS2…#S6.SS6` 五个 selector 打包）→ ❌ **`proxy_http_error:429`**：**首次拿到带 error_code 的限流原始回执**（此前只有转述）；距上轮同 host 429 约 2.5h 仍 429 → host 级 429 跨轮不消。
+> ③ 裁定不变：**维持 v0 · secondary 结案，不升 v1**；六域仍 `unknown_not_me`。重开唯一前置＝换到当日可用、能按 selector 切片的取数通道；否则本项不再消耗调用。
+
+项目 ID：`[project-id]` ｜ 阶段：`phase_1_exploration` → **结案（v0·secondary）**｜第七轮复核（23:0x）不改裁定 ｜ 本轮产出：取原文入口 + 一个被推翻的前提
 
 ## 一、一句话结论
 

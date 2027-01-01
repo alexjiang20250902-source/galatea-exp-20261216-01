@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6254` (searches: `43`, fetches: `6211`, unique queries/URLs: `5398`)
+- **Total Authentic Retrievals & Fetches**: `6261` (searches: `43`, fetches: `6218`, unique queries/URLs: `5404`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T23:05:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=long%20text%20layout%20line%20truncation%20whitespace%20balance&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index` |
+| `2027-01-01T23:04:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22MIGT%20Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domains&rows=4` |
+| `2027-01-01T23:04:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22MIGT%20Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domains&per-page=4&select=id,display_name,publication_year,doi` |
+| `2027-01-01T22:59:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=TSM%20arXiv%202611.06544%20label%20rendering%20bounding%20box&rows=3` |
+| `2027-01-01T22:59:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=TSM%20arXiv%202611.06544%20label%20rendering%20bounding%20box&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
+| `2027-01-01T22:56:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=markdown%20to%20image%20render%20blank%20white%20text%20top-left&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_inde` |
 | `2027-01-01T22:53:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E6%88%` |
 | `2027-01-01T22:53:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%A` |
 | `2027-01-01T22:53:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E6%88` |
@@ -119,9 +125,3 @@
 | `2027-01-01T18:29:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=2604.06148%20Machine%20Identity%20Governance%20Taxonomy%20MIGT%20review%20domains&per-page=4&select=id,display_name,publication_year,doi,abstr` |
 | `2027-01-01T18:19:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=central%20processing%20unit%20utilization&format=json&utf8=1&srlimit=5` |
 | `2027-01-01T18:19:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=psutil&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2027-01-01T18:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:psutil&start=0&max_results=3` |
-| `2027-01-01T18:18:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:psutil%20cpu_percent%20percpu%20per-core%20utilization%20measurement&start=0&max_results=3` |
-| `2027-01-01T18:12:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:jsju.org%20journal%20article&start=0&max_results=3` |
-| `2027-01-01T18:12:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22rate_limited_egress%22%20OR%20%22egress%22%20jsonl%20log%20endpoint%20status%20API&per-page=4&select=id,display_name,publication_year,doi,a` |
-| `2027-01-01T17:37:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&meta=false&data.a.selector=%23S6.SS2%20h3&data.b.selector=%23S6.SS3%20h3&data.c.selector=%23S6.` |
-| `2027-01-01T17:36:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20scraping%20rate%20limit%20backoff%20retry-after%20429&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pri` |
