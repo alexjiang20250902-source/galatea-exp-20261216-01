@@ -20,7 +20,7 @@
     "hash8": "021332",
     "timestamp_utc": "2027-01-01T12:00:00.000Z",
     "label": "NIST Beacon #2089042 · 021332",
-    "fetched_at": 1798804875.2172642
+    "fetched_at": 1798804897.06865
   },
   "web_stats": {
     "total": 6176,
@@ -7276,13 +7276,13 @@
     },
     {
       "path": "artifacts/self_projects/migt_six_domain_principl/probe_s6_md.html",
-      "bytes": 2060,
-      "sha256": "85f67c54cd8be7ab920d335750b83c23406876a8858e2f2537ee2eb4335b3630",
-      "sha256_short": "85f67c54",
+      "bytes": 2566,
+      "sha256": "393e68d6110f10966de45528341c169982d7f481e29afa621ff0005bf829990f",
+      "sha256_short": "393e68d6",
       "unmodified_exact_match": true,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2027-01-01T20:01:13+08:00",
+      "last_modified_utc8": "2027-01-01T20:01:34+08:00",
       "verification_tier": "L1"
     },
     {

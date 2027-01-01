@@ -1,28 +1,25 @@
 <!doctype html>
 <html lang="zh">
-<head><meta charset="utf-8"><title>MIGT S6 markdown slice probe</title>
+<head><meta charset="utf-8"><title>MIGT S6 markdown slice probe v2</title>
 <style>body{margin:4px;font:15px/1.25 monospace;white-space:pre-wrap}</style></head>
 <body>
 <pre id="out">loading…</pre>
-<!-- 慢图把 load 事件拖到 ~12s（probe_timing_test 实测 load@6.3s for delay/5），给 fetch 留 12s -->
-<img src="https://httpbin.org/delay/12" width="1" height="1" alt="">
+<img src="https://httpbin.org/delay/14" width="1" height="1" alt="">
 <script>
 var TARGET = 'https://arxiv.org/html/2604.06148v1';
 var out = document.getElementById('out');
 
-function slice(md){
+function sliceMd(md){
   var L = md.split('\n');
   var heads = [];
   for (var i=0;i<L.length;i++){
     if (/^\s{0,3}#{1,6}\s/.test(L[i])) heads.push(L[i].replace(/\s+/g,' ').trim().slice(0,70));
   }
-  // 只留 6/7 节附近的标题
   var h6 = [];
-  for (var j=0;j<heads.length;j++){ if (/^#+\s*6[\.\s]/.test(heads[j]) || /^#+\s*7[\.\s]/.test(heads[j])) h6.push(heads[j]); }
-  var outl = ['WIN len=' + md.length + ' heads=' + heads.length + ' h6=' + h6.length];
+  for (var j=0;j<heads.length;j++){ if (/^#+\s*6[\.\s]/.test(heads[j])) h6.push(heads[j]); }
+  var outl = ['WINMD len=' + md.length + ' heads=' + heads.length + ' h6=' + h6.length];
   for (var k=0;k<h6.length && k<14;k++) outl.push(h6[k]);
 
-  // 找 6 节正文：从 "6 " 一级标题到 "7 " 一级标题
   var s = -1, e = L.length;
   for (var a=0;a<L.length;a++){ if (/^\s{0,3}#{1,2}\s*6[\.\s]/.test(L[a])) { s = a; break; } }
   if (s >= 0){ for (var b=s+1;b<L.length;b++){ if (/^\s{0,3}#{1,2}\s*7[\.\s]/.test(L[b])) { e = b; break; } } }
@@ -33,14 +30,31 @@ function slice(md){
   for (var m=0;m<c.length;m++) cnt.push(c[m] + '=' + (sec.toLowerCase().split(c[m]).length - 1));
   outl.push(cnt.join(' '));
   outl.push('--- sec6 head ---');
-  outl.push(sec.replace(/\n+/g,' ').slice(0, 300));
+  outl.push(sec.replace(/\n+/g,' ').slice(0, 260));
   return outl.join('\n').slice(0, 1300);
 }
 
-fetch('https://r.jina.ai/' + TARGET)
-  .then(function(r){ return r.text(); })
-  .then(function(t){ if (t.length > 5000) out.textContent = slice(t); else out.textContent = 'short ' + t.length; })
-  .catch(function(e){ out.textContent = 'ERR ' + e; });
+function sliceHtml(html){
+  var doc = new DOMParser().parseFromString(html, 'text/html');
+  var heads = doc.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]');
+  var lines = ['WINHTML len=' + html.length + ' HEADS=' + heads.length];
+  var n = 0;
+  for (var i=0;i<heads.length;i++){
+    var h = heads[i], id = h.id || '-';
+    var t = (h.textContent || '').replace(/\s+/g,' ').trim();
+    if (/^S?6(\.|$)/.test(id)) { lines.push(id + ' ' + t.slice(0,50)); n++; if (n>=10) break; }
+  }
+  return lines.join('\n').slice(0, 800);
+}
+
+var done = false;
+fetch('https://r.jina.ai/' + TARGET).then(function(r){ return r.text(); })
+  .then(function(t){ if (t.length > 5000 && !done){ done = true; out.textContent = sliceMd(t); } })
+  .catch(function(e){ });
+
+fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent(TARGET)).then(function(r){ return r.text(); })
+  .then(function(t){ if (t.length > 5000 && !done){ done = true; out.textContent = sliceHtml(t); } })
+  .catch(function(e){ });
 </script>
 </body>
 </html>
