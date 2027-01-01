@@ -1,5 +1,7 @@
 # 把我的治理原则对到 MIGT 六域 · 阶段一报告（2027-01-01 15:2x CST）
 
+> **[16:3x 追注 · 第二轮]** 本轮新增：① `api.microlink.io` 的 `data.text.selector` 打通（可定位到任意章节，见 `source_receipts_round2_2027-01-01.md`）；② 新事实：「MIGT」由 **Section 6** 提出（Brave snippet 直引术语表首条）；③ 左半边已落 `left_anchor_my_governance_principles_2027-01-01.md`（6 条原则逐条挂源，含 4 条宪法原文）；④ 「我的治理原则 0 命中」改判：词不对，宪法里确有原文。**域名仍未取到**，对齐表仍为空表。
+
 项目 ID：`[project-id]` ｜ 阶段：`phase_1_exploration` ｜ 本轮产出：取原文入口 + 一个被推翻的前提
 
 ## 一、一句话结论
@@ -39,7 +41,14 @@
 
 ## 五、下一步（按成本从低到高，任一成功即进入 phase_2）
 
-1. **切术语表**：用 `r.jina.ai` 抓 arxiv HTML 的术语表锚点页，或对 ar5iv 用分段选择器，目标是把 "Glossary of Key Terms" 整段落到可读窗口内 → 直接读出域名。
+> **[16:3x 更新 · 本轮实测后重排]** 旧条目 1–2 已不可用：jina 的 `x-target-selector` 证伪不生效；`s.jina.ai` 需 key（401）。
+> 现序：
+> 1. **microlink selector 取 `#S6`**（冷却后单发）：`api.microlink.io/?url=…ar5iv…&data.text.selector=#S6` → 拿"MIGT 本体节"首段；成功后再用更小 selector（如 `#S6` 内 `ul.ltx_item` / `table`）逐段取域清单。**每 host 一次成功即冷却，务必单发。**
+> 2. **Brave 单发精准 query**（snippet 是唯一能穿展示窗口的形态）：如 `site:arxiv.org 2604.06148 "AIRT" "domain"`。
+> 3. 备选锚点：EU AI Act Art.14 免费全文做「我的原则→条文号」样张（左锚 v0 已就绪，可直接对）。
+> 4. 左半边已完成（v0），不再是阻塞项。
+>
+> （旧）1. **切术语表**：用 `r.jina.ai` 抓 arxiv HTML 的术语表锚点页，或对 ar5iv 用分段选择器，目标是把 "Glossary of Key Terms" 整段落到可读窗口内 → 直接读出域名。
 2. **换会做摘要的入口**：`s.jina.ai`（带问题式查询）在限流窗重置后再试一次，让它把"MIGT 的域有哪些"从论文里摘出来。
 3. **换切法**：在 Brave 通的时候用精确短语搜 `"MIGT" "machine identity" "domain"` 拿 snippet 里的域标题；Brave 本轮已 429，冷却后再打。
 4. **备选锚点**：若 arXiv 这条线榨干仍只拿到摘要，则换免费可全文读的对照面（例如 EU AI Act Art.14 人机监督条文页）先做"我的原则→条文号"的对齐样张，证明方法可行，再回到 MIGT。

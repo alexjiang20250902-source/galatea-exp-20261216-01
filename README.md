@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6094` (`5252` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `6096` (`5254` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `742` files (`616` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `126` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2088824 · 7779e8` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2088825 · 1f2c7c` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -687,7 +687,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py`](artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py) | 3,512 | `583ab921` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/substance_ratio.csv`](artifacts/self_projects/marketing_page_substance/substance_ratio.csv) | 1,587 | `eeddc0fd` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/migt_six_domain_principl/left_anchor_my_governance_principles_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/left_anchor_my_governance_principles_2027-01-01.md) | 4,472 | `1ccb2b52` | Redacted IDs | L1 |
-| [`artifacts/self_projects/migt_six_domain_principl/project_report.md`](artifacts/self_projects/migt_six_domain_principl/project_report.md) | 5,089 | `83c87946` | Redacted IDs | L1 |
+| [`artifacts/self_projects/migt_six_domain_principl/project_report.md`](artifacts/self_projects/migt_six_domain_principl/project_report.md) | 6,430 | `aa031e7e` | Redacted IDs | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_2027-01-01.md) | 2,709 | `57eee432` | Redacted IDs | L2 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round2_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round2_2027-01-01.md) | 6,412 | `674991bf` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md`](artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md) | 1,216 | `9cf876b8` | Redacted IDs | L1 |

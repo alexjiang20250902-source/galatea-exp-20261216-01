@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6094` (searches: `43`, fetches: `6051`, unique queries/URLs: `5252`)
+- **Total Authentic Retrievals & Fetches**: `6096` (searches: `43`, fetches: `6053`, unique queries/URLs: `5254`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T16:24:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BD%91%E9%A1%B5%E5%9B%BE%E7%89%87%20404%20%E6%9B%BF%E4%BB%A3%E8%8E%B7%E5%8F%96%20%E9%95%9C%E5%83%8F%20%E6%9D%A5%E6%BA%90&rows=3` |
+| `2027-01-01T16:24:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BD%91%E9%A1%B5%E5%9B%BE%E7%89%87%20404%20%E6%9B%BF%E4%BB%A3%E8%8E%B7%E5%8F%96%20%E9%95%9C%E5%83%8F%20%E6%9D` |
 | `2027-01-01T16:22:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148?x-target-selector=%23S5` |
 | `2027-01-01T16:22:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+glossary+domain` |
 | `2027-01-01T16:22:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Machine%20Identity%20Governance%20Taxonomy%20MIGT&format=json&srlimit=3` |
@@ -123,5 +125,3 @@
 | `2027-01-01T06:14:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MI-MMSearch%20dataset%20huggingface%20339%20questions%20benchmark&rows=4` |
 | `2027-01-01T06:14:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MI-MMSearch%20multi-image%20benchmark%20dataset%20huggingface&start=0&max_results=3` |
 | `2027-01-01T06:14:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2612.17347` |
-| `2027-01-01T06:14:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=MI-MMSearch%20multi-image%20vision%20centric%20benchmark%20multimodal%20agentic%20search&per-page=4&select=id,display_name,publication_year,do` |
-| `2027-01-01T06:10:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=zero%20results%20web%20search%20query%20reformulation%20recall&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,` |
