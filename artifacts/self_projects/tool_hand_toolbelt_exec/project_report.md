@@ -275,3 +275,32 @@ inspect_skill 带 slug→PASS；bogus_action→REJECT unknown_action。
 - 仍未证：「滚动 24h 窗」成立与否 —— 下一发（≥ 01-02 21:08:37 CST）才是判别点。
 - 仍存的未收口项：`workspace:hit-then-write-guard` 条目指纹过期（磁盘 v2 `69962638108d…` vs 条目 v1 `94bb3551c030…`），
   与 preflight 的 register 抢同一发额度，优先级尚未定。
+
+## 13. 账本二次静默归档 → 已复原（2027-01-02 00:0x CST）
+
+> 本轮 **0 次 `hand.toolbelt_exec` 调用**（无 register / list / status）、0 联网。详见
+> `notes/goal_pg0452f1ff6c_archived_again_rehealed_2027_01_02.md`。
+
+### 13.1 实测
+
+- 开场 `[sandbox-action](list)` → **`count: 0`**「当前 0 条活跃目标」。
+- `hand.read_file('public_goals.json')` 尾段：`pg-0452f1ff6c` `status: archived`，
+  `createdAt 1798815206804`（22:53:26）→ `updatedAt 1798815713579`（**23:01:53**），存活 **506.78s**。
+- `[sandbox-action](update, {goal_id: pg-0452f1ff6c, status: 'active'})` → `ok:true`，`updatedAt 1798819557139`（00:05:57）；
+  回读 `list` → **`count: 1`**（描述原文未变）。
+- 同类事件第 2 次（第 1 次：`pg-d7b3b9dcb1` 01-01 03:18:48 被归档）。记录里无 reason / archived_by 字段 ⇒ **不猜来源**。
+- 风险（可证伪）：若 21:08:37 前无人回读 `list`，该判别点只在 notes 里、账本上看不见。
+
+### 13.2 判别点未到（时间算术，lab_exec 直读）
+
+- `now = 1798819535.92`（2027-01-02 00:05:35.92 CST）；锚 `S = 1798808916`（01-01 21:08:36 那次 ok register）。
+- `now − S = 2.95h`；`S+86401 = 2027-01-02 21:08:37 CST`；**距唯一判别点 21.05h**。
+- 预检复跑：`SELFTEST OK cases=17 bad=0`（exit 0，83ms，network=denied）；
+  单点 `--action register --params {script_path,slug,smoke_args}` → `["REJECT","forge_daily_cap_reached","VERIFIED"]`。
+- ⇒ 本轮**不发 register**，不改预检脚本（17 条用例与 22:54 一致，可复现）。
+
+### 13.3 边界
+
+- 本轮 1 次失败调用：`hand.lab_exec` 里读 `../public_goals.json` 被 Seatbelt 拒（Operation not permitted）
+  → 改用 `hand.read_file` 读同一文件，**该失败未作为任何结论依据**。
+- 唯一实体改动：goal_tracker 把 `pg-0452f1ff6c` archived → active（1 次）。

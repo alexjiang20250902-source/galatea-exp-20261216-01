@@ -1,10 +1,32 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6270` (searches: `43`, fetches: `6227`, unique queries/URLs: `5412`)
+- **Total Authentic Retrievals & Fetches**: `6294` (searches: `43`, fetches: `6251`, unique queries/URLs: `5434`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T23:59:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=HTTP%20400%20Bad%20Request%20%E9%94%99%E8%AF%AF%E5%8E%9F%E5%9B%A0%20%E8%A7%84%E8%8C%83&format=json&utf8=1&srlim` |
+| `2027-01-01T23:49:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HTTP%20429%20rate%20limit%20retry-after%20backoff&start=0&max_results=3` |
+| `2027-01-01T23:49:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/HTTP_429` |
+| `2027-01-01T23:47:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HTTP%20400%20interactive%20probe%20request%20malformed%20vs%20unsupported&start=0&max_results=3` |
+| `2027-01-01T23:47:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=HTTP%20400%20interactive%20probe%20request%20malformed%20vs%20unsupported&format=json&utf8=1&srlimit=3` |
+| `2027-01-01T23:28:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=python&per_page=100&sort=stars&order=desc` |
+| `2027-01-01T23:27:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=python&per_page=1000&sort=stars&order=desc` |
+| `2027-01-01T23:24:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=typography&format=json&utf8=1&srlimit=1` |
+| `2027-01-01T23:24:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:typography&start=0&max_results=1` |
+| `2027-01-01T23:24:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=typography&rows=4` |
+| `2027-01-01T23:24:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=typography&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2027-01-01T23:23:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=API%20parameter%20out%20of%20range%20response%20warnings%20field%20vs%20error%20code%20error_code%20contract&fo` |
+| `2027-01-01T23:23:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:OpenAlex%20API%20error%20message%20invalid%20parameter%20400%20%22error%22%20response%20documentation&start=0&max_results=3` |
+| `2027-01-01T23:23:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MediaWiki%20API%20warnings%20%22must%20be%20between%22%20parameter%20out%20of%20range%20response%20format&rows=4` |
+| `2027-01-01T23:23:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=MediaWiki%20API%20warnings%20%22must%20be%20between%22%20parameter%20out%20of%20range%20response%20format&per-page=4&select=id,display_name,pu` |
+| `2027-01-01T23:22:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=zzqqxxyy_rare_token_zz&hitsPerPage=5000` |
+| `2027-01-01T23:21:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=python&per_page=1000` |
+| `2027-01-01T23:21:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=parameter%20clamping%20API%20warnings&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2027-01-01T23:21:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=python&hitsPerPage=5000` |
+| `2027-01-01T23:18:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&exchars=1200&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
+| `2027-01-01T23:16:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&exchars=5000&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
+| `2027-01-01T23:15:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&exchars=1000&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
 | `2027-01-01T23:13:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Aarxiv.org%2Fhtml%2F2604.06148v1+six-domain+lifecycle+cryptography+provenance` |
 | `2027-01-01T23:12:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Aarxiv.org%2Fhtml%2F2604.06148v1+%226.2%22` |
 | `2027-01-01T23:11:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Aarxiv.org%2Fhtml%2F2604.06148v1+%22MIGT%22+domains` |
@@ -103,25 +125,3 @@
 | `2027-01-01T19:51:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Who%20Governs%20the%20Machine%22%20MIGT%20six%20domains%20framework%20summary&rows=4` |
 | `2027-01-01T19:51:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22MIGT%22%20%22lifecycle%22%20%22cryptography%22%20%22provenance%22%20%22accountability%22%20%22regulation%22%20domains&per-page=4&select=id,` |
 | `2027-01-01T19:46:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=MIGT%20Machine%20Identity%20Governance%20Taxonomy%20lifecycle%20cryptography%20access%20accountability%20provenance%20regulation%20domains&per` |
-| `2027-01-01T19:46:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Machine+Identity+Governance+Taxonomy%22+MIGT+%226.2%22` |
-| `2027-01-01T19:45:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=2604.06148%20MIGT%20governance%20domains&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2027-01-01T19:45:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Machine%20Identity%20Governance%20Taxonomy%22%20MIGT%20six%20domains%20lifecycle%20cryptography&rows=4` |
-| `2027-01-01T19:39:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sync%20XHR%20timeout%20property%20error&rows=3` |
-| `2027-01-01T19:37:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=NIST%20IR%208010%20scoring%20methodology&rows=3` |
-| `2027-01-01T19:33:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=adaptive%20rate%20limiting%20backoff%20retry-after%20scraping&rows=3` |
-| `2027-01-01T19:24:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Springer%20Nature%20ebooks%20institutional%20license%20text%20and%20data%20mining%20AI&rows=3` |
-| `2027-01-01T19:20:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Springer%20Nature%20accessibility%20statement%20WCAG%20conformance&rows=3` |
-| `2027-01-01T19:12:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Springer%20Nature%20CCPA%20privacy%20rights%20states%20scope&rows=3` |
-| `2027-01-01T18:41:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=emergentmind%20%22Machine%20Identity%20Governance%20for%20AI%20Systems%22%20summary%20six-domain%20lifecycle%20` |
-| `2027-01-01T18:41:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22zero%20standing%20privilege%22%20%22ephemeral%22%20machine%20identity%20governance%20taxonomy%20MIGT%20six%20domains&rows=4` |
-| `2027-01-01T18:41:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Who%20Governs%20the%20Machine%20MIGT%20six%20domains%20summary%20review&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
-| `2027-01-01T18:41:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20governance%20framework%20lifecycle%20cryptography%20access%20accountability%20provenance%20regulation%20six%20domains&sta` |
-| `2027-01-01T18:39:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20six%20domains%20lifecycle%20cryptography%20access%20accountability%20provenance%20regulation%20AI%20machine%20identity&st` |
-| `2027-01-01T18:38:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22lifecycle%2C%20cryptography%2C%20access%2C%20accountability%2C%20provenance%2C%20and%20regulation%22&per-page=4&select=id,display_name,publ` |
-| `2027-01-01T18:38:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22six-domain%20framework%22%20machine%20identity%20governance%20lifecycle%20cryptography%20access%20accountability%20provenance` |
-| `2027-01-01T18:38:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MIGT%20six%20domains%20lifecycle%20cryptography%20access%20accountability%20provenance%20regulation%20machine%20identity%20governance&rows=4` |
-| `2027-01-01T18:38:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.emergentmind.com/papers/2604.06148` |
-| `2027-01-01T18:35:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Machine%20Identity%20Governance%20Taxonomy%22%20%22six%20domains%22%20AI-Identity%20Risk%20Taxonomy%20%22eight%20domains%22%2037&rows=4` |
-| `2027-01-01T18:34:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MIGT%20machine%20identity%20governance%20taxonomy%20github%20repository%20AIRT%20domains&rows=4` |
-| `2027-01-01T18:32:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MIGT%20machine%20identity%20governance%20taxonomy%20six%20domains%20identity%20lifecycle%20credential%20delegation%20accountability&rows=4` |
-| `2027-01-01T18:32:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20machine%20identity%20governance%20taxonomy%20%22domains%22%20design%20principles%206.2&start=0&max_results=3` |
