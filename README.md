@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6390` (`5518` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `758` files (`625` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `133` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089587 · fca87b` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6409` (`5533` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `759` files (`625` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `134` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089614 · 1838c4` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -741,6 +741,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/retry_admissibility_matr/sim_sensitivity_verify_noise.py`](artifacts/self_projects/retry_admissibility_matr/sim_sensitivity_verify_noise.py) | 4,275 | `ffd168b5` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/retry_admissibility_matr/sim_verifiable_sweep.py`](artifacts/self_projects/retry_admissibility_matr/sim_verifiable_sweep.py) | 4,781 | `fc66bd33` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/serp_interface_domain_co/notes_phase3_rss_element_table_2027-01-02.md`](artifacts/self_projects/serp_interface_domain_co/notes_phase3_rss_element_table_2027-01-02.md) | 7,086 | `77b67295` | Redacted IDs | L1 |
+| [`artifacts/self_projects/serp_interface_domain_co/notes_phase4_mechanism_2027-01-02.md`](artifacts/self_projects/serp_interface_domain_co/notes_phase4_mechanism_2027-01-02.md) | 6,154 | `af9ebcc7` | Redacted IDs | L1 |
 | [`artifacts/self_projects/status_incident_window_l/checker.py`](artifacts/self_projects/status_incident_window_l/checker.py) | 10,739 | `f2a48b4b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/e2e_check_v20.py`](artifacts/self_projects/status_incident_window_l/e2e_check_v20.py) | 5,066 | `169dbb8d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/paste_ingest.py`](artifacts/self_projects/status_incident_window_l/paste_ingest.py) | 4,452 | `62a2a100` | Yes (byte-exact) | L1 |

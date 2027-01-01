@@ -1,10 +1,25 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6390` (searches: `43`, fetches: `6347`, unique queries/URLs: `5518`)
+- **Total Authentic Retrievals & Fetches**: `6409` (searches: `43`, fetches: `6366`, unique queries/URLs: `5533`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T05:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=large%20language%20model&format=json&utf8=1&srlimit=3` |
+| `2027-01-02T05:30:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=photosynthesis%20light%20reactions&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2027-01-02T05:30:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:large%20language%20model&start=0&max_results=3` |
+| `2027-01-02T05:30:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=large%20language%20model&rows=4` |
+| `2027-01-02T05:25:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=RSS%20feed%20HTTP%20200%20zero%20items%20parse%20failure&rows=3` |
+| `2027-01-02T05:19:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=mitochondrial%20electron%20transport%20chain&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2027-01-02T05:19:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:hydrothermal%20vent%20chemosynthesis&start=0&max_results=3` |
+| `2027-01-02T05:19:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=photosynthesis%20light%20reactions&rows=4` |
+| `2027-01-02T05:16:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Jina%20Reader%20RSS%20items%200%20Bing%20news%20feed&rows=3` |
+| `2027-01-02T05:13:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Markdown%20plain%20text%20wrap%20width%20readability%20line%20length&rows=3` |
+| `2027-01-02T05:10:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=zxqvbnqwerty%20lkjmnopbvhgf%20nonexistentterm&sort=stars&order=desc&per_page=3` |
+| `2027-01-02T05:10:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=zxqvbnqwerty%20lkjmnopbvhgf%20nonexistentterm&format=json&utf8=1&srlimit=3` |
+| `2027-01-02T05:10:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Jina%20RSS%20JSON%20rendering%20blank%20truncated%20panel&rows=3` |
+| `2027-01-02T05:09:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=zxqvbn%2012139%20nonexistent_term_qq77&rows=4` |
+| `2027-01-02T05:09:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=zxqvbn%2012139%20nonexistent_term_qq77&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2027-01-02T05:06:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:table%20responsive%20overflow%20text%20truncation%20viewport%20screenshot&start=0&max_results=3` |
 | `2027-01-02T04:56:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.rfc-editor.org/rfc/rfc1.txt` |
 | `2027-01-02T04:55:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Special:BlankPage?action=raw` |
@@ -110,18 +125,3 @@
 | `2027-01-01T23:21:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=python&hitsPerPage=5000` |
 | `2027-01-01T23:18:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&exchars=1200&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
 | `2027-01-01T23:16:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&exchars=5000&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
-| `2027-01-01T23:15:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&exchars=1000&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
-| `2027-01-01T23:13:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Aarxiv.org%2Fhtml%2F2604.06148v1+six-domain+lifecycle+cryptography+provenance` |
-| `2027-01-01T23:12:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Aarxiv.org%2Fhtml%2F2604.06148v1+%226.2%22` |
-| `2027-01-01T23:11:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Aarxiv.org%2Fhtml%2F2604.06148v1+%22MIGT%22+domains` |
-| `2027-01-01T23:08:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&exchars=300&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
-| `2027-01-01T23:07:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
-| `2027-01-01T23:07:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22machine%20identity%20governance%22%20%22six%20domains%22%20lifecycle%20provenance%20accountability&rows=4` |
-| `2027-01-01T23:07:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Machine%20Identity%20Governance%20Taxonomy%22%20MIGT%20six%20domains%20review%20cited&per-page=4&select=id,display_name,publication_year,do` |
-| `2027-01-01T23:07:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6` |
-| `2027-01-01T23:05:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=long%20text%20layout%20line%20truncation%20whitespace%20balance&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index` |
-| `2027-01-01T23:04:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22MIGT%20Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domains&rows=4` |
-| `2027-01-01T23:04:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22MIGT%20Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domains&per-page=4&select=id,display_name,publication_year,doi` |
-| `2027-01-01T22:59:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=TSM%20arXiv%202611.06544%20label%20rendering%20bounding%20box&rows=3` |
-| `2027-01-01T22:59:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=TSM%20arXiv%202611.06544%20label%20rendering%20bounding%20box&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
-| `2027-01-01T22:56:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=markdown%20to%20image%20render%20blank%20white%20text%20top-left&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_inde` |
