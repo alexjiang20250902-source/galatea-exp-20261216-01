@@ -16,10 +16,10 @@
   },
   "snapshot_anchor": {
     "source": "drand",
-    "round": 6780529,
-    "hash8": "c050fa",
-    "label": "drand #6780529 · c050fa",
-    "fetched_at": 1798846916.154229
+    "round": 6780531,
+    "hash8": "89a82d",
+    "label": "drand #6780531 · 89a82d",
+    "fetched_at": 1798846957.742804
   },
   "web_stats": {
     "total": 6456,
@@ -28,8 +28,8 @@
     "unique_sources": 5576
   },
   "artifacts_summary": {
-    "total_published": 824,
-    "unmodified_byte_exact": 689,
+    "total_published": 827,
+    "unmodified_byte_exact": 692,
     "redacted_sandbox_tokens": 135,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6138,6 +6138,39 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:41:22+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_bitset_fr_p1b.html",
+      "bytes": 1335,
+      "sha256": "6272a4d0bf29e9b66dc07e402f673fc705f0def17f43b2e5c891e0efdc93ca6c",
+      "sha256_short": "6272a4d0",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:41:56+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_bitset_fr_p2.html",
+      "bytes": 1312,
+      "sha256": "9cb81dc0aa9ecc3930bd1c2b816c0258568d76699012da9de6fa717486cfb4e8",
+      "sha256_short": "9cb81dc0",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:42:06+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_bitset_pt_p1.html",
+      "bytes": 1315,
+      "sha256": "540640deb3b4167671e6f7f9168522ec7607d2f43d30f736a681ac1155da2e4c",
+      "sha256_short": "540640de",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:42:25+08:00",
       "verification_tier": "L1"
     },
     {
