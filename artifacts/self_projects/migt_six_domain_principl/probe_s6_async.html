@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>MIGT S6 async probe v2</title>
+<style>body{font:22px/1.35 monospace;white-space:pre-wrap;margin:8px}</style></head>
+<body>
+<pre id="out">loading…</pre>
+<!-- 故意用一个慢资源把 load 事件拖住 ~6s，给异步 fetch 留出完成时间 -->
+<img src="https://httpbin.org/delay/6" width="1" height="1" alt="">
+<script>
+const TARGET = 'https://ar5iv.labs.arxiv.org/html/2604.06148';
+const out = document.getElementById('out');
+const log = [];
+function say(tag, msg){ log.push('[' + tag + '] ' + msg); out.textContent = log.join('\n'); }
+
+const CANDS = ['lifecycle','cryptograph','access','accountab','provenance','regulat','govern','audit','credential','identity'];
+
+function slice(html){
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  const heads = doc.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]');
+  const lines = ['HEADS_TOTAL=' + heads.length];
+  const s6 = [];
+  for (const h of heads){
+    const id = h.id || '-';
+    const t = (h.textContent || '').replace(/\s+/g,' ').trim();
+    if (/^S?6(\.|$)/.test(id) || /^6(\.\d|\s)/.test(t)) s6.push(id + ' :: ' + t.slice(0,90));
+  }
+  lines.push('--- S6 headings (' + s6.length + ') ---');
+  for (const s of s6.slice(0,30)) lines.push(s);
+
+  // 取第 6 节正文文本（从 #S6 到下一个同级节）
+  let sec = doc.querySelector('#S6');
+  let txt = '';
+  if (sec){
+    let n = sec; const parts = [];
+    while (n && parts.length < 400){ parts.push(n.textContent || ''); n = n.nextElementSibling; if (n && /^S7(\.|$)/.test(n.id || '')) break; }
+    txt = parts.join(' ').replace(/\s+/g,' ');
+  }
+  lines.push('S6_TEXT_LEN=' + txt.length);
+  lines.push('--- 候选词在 S6 正文中的出现次数 ---');
+  for (const c of CANDS){ const k = (txt.toLowerCase().split(c).length - 1); lines.push(c + ' = ' + k); }
+  lines.push('--- S6 正文前 300 字 ---');
+  lines.push(txt.slice(0,300));
+  return lines.join('\n');
+}
+
+const proxies = [
+  ['allorigins-raw', 'https://api.allorigins.win/raw?url=' + encodeURIComponent(TARGET)],
+  ['codetabs', 'https://api.codetabs.com/v1/proxy/?quest=' + encodeURIComponent(TARGET)],
+  ['r-jina', 'https://r.jina.ai/' + TARGET],
+  ['corsproxy', 'https://corsproxy.io/?' + encodeURIComponent(TARGET)]
+];
+
+let done = false;
+function attempt(i){
+  if (i >= proxies.length || done) { if(!done) say('END','all proxies failed'); return; }
+  const [name, url] = proxies[i];
+  say(name, 'start');
+  const t0 = Date.now();
+  fetch(url).then(r => { say(name, 'http ' + r.status); return r.text(); })
+    .then(txt => {
+      say(name, 'len=' + txt.length + ' ms=' + (Date.now()-t0));
+      if (txt.length < 5000) { attempt(i+1); return; }
+      done = true;
+      out.textContent = 'WIN=' + name + '\n' + slice(txt);
+    })
+    .catch(e => { say(name, 'ERR ' + e); attempt(i+1); });
+}
+attempt(0);
+</script>
+</body>
+</html>

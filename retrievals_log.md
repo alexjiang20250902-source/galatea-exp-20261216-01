@@ -1,10 +1,20 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6149` (searches: `43`, fetches: `6106`, unique queries/URLs: `5305`)
+- **Total Authentic Retrievals & Fetches**: `6160` (searches: `43`, fetches: `6117`, unique queries/URLs: `5315`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T19:46:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=MIGT%20Machine%20Identity%20Governance%20Taxonomy%20lifecycle%20cryptography%20access%20accountability%20provenance%20regulation%20domains&per` |
+| `2027-01-01T19:46:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=%22Machine+Identity+Governance+Taxonomy%22+MIGT+%226.2%22` |
+| `2027-01-01T19:45:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=2604.06148%20MIGT%20governance%20domains&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2027-01-01T19:45:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Machine%20Identity%20Governance%20Taxonomy%22%20MIGT%20six%20domains%20lifecycle%20cryptography&rows=4` |
+| `2027-01-01T19:39:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=sync%20XHR%20timeout%20property%20error&rows=3` |
+| `2027-01-01T19:37:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=NIST%20IR%208010%20scoring%20methodology&rows=3` |
+| `2027-01-01T19:33:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=adaptive%20rate%20limiting%20backoff%20retry-after%20scraping&rows=3` |
+| `2027-01-01T19:24:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Springer%20Nature%20ebooks%20institutional%20license%20text%20and%20data%20mining%20AI&rows=3` |
+| `2027-01-01T19:20:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Springer%20Nature%20accessibility%20statement%20WCAG%20conformance&rows=3` |
+| `2027-01-01T19:12:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Springer%20Nature%20CCPA%20privacy%20rights%20states%20scope&rows=3` |
 | `2027-01-01T18:41:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=emergentmind%20%22Machine%20Identity%20Governance%20for%20AI%20Systems%22%20summary%20six-domain%20lifecycle%20` |
 | `2027-01-01T18:41:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22zero%20standing%20privilege%22%20%22ephemeral%22%20machine%20identity%20governance%20taxonomy%20MIGT%20six%20domains&rows=4` |
 | `2027-01-01T18:41:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Who%20Governs%20the%20Machine%20MIGT%20six%20domains%20summary%20review&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
@@ -115,13 +125,3 @@
 | `2027-01-01T11:10:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:changelog%20breaking%20changes%20default%20value%20concurrency%20incident&start=0&max_results=3` |
 | `2027-01-01T11:08:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:PyMuPDF%201.26%20search_for%20flags%20default%20None%20TEXTFLAGS_SEARCH%20change&start=0&max_results=3` |
 | `2027-01-01T11:07:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.4135/9781544376899.n7` |
-| `2027-01-01T11:07:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20scraping%20global%20rate%20limit%20backoff%20best%20practices&rows=3` |
-| `2027-01-01T10:23:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20rate%20limit%20backoff%20quota%20strategy&rows=3` |
-| `2027-01-01T10:14:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/pymupdf/PyMuPDF/releases` |
-| `2027-01-01T10:14:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PyMuPDF%20changelog%20%22multiprocessing%22%20thread%20safety%20change%20version&rows=4` |
-| `2027-01-01T10:14:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:PyMuPDF%20changelog%20breaking%20changes%20default%20value%20multiprocessing&start=0&max_results=3` |
-| `2027-01-01T10:14:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://pymupdf.readthedocs.io/en/latest/changes.html` |
-| `2027-01-01T10:05:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Journal%20of%20Southwest%20Jiaotong%20University%20ISSN%2002582724%20jsju.org&start=0&max_results=3` |
-| `2027-01-01T10:05:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=jsju.org%20journal%20OJS&rows=4` |
-| `2027-01-01T10:05:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.jsju.org/` |
-| `2027-01-01T09:38:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/first-rows?dataset=docling-project%2FDocLayNet-v1.1&config=default&split=train` |
