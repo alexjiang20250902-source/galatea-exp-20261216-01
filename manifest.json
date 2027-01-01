@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089727,
-    "hash8": "299e9d",
-    "timestamp_utc": "2027-01-01T23:25:00.000Z",
-    "label": "NIST Beacon #2089727 · 299e9d",
-    "fetched_at": 1798846025.694159
+    "round": 2089728,
+    "hash8": "d12e9e",
+    "timestamp_utc": "2027-01-01T23:26:00.000Z",
+    "label": "NIST Beacon #2089728 · d12e9e",
+    "fetched_at": 1798846047.4503849
   },
   "web_stats": {
     "total": 6454,
@@ -29,8 +29,8 @@
     "unique_sources": 5575
   },
   "artifacts_summary": {
-    "total_published": 770,
-    "unmodified_byte_exact": 636,
+    "total_published": 771,
+    "unmodified_byte_exact": 637,
     "redacted_sandbox_tokens": 134,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6150,6 +6150,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:25:44+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_org_jekyll_repos.html",
+      "bytes": 1145,
+      "sha256": "ebe4d8c681a3d097e19723af76536cd6d1671c3a35dfa2734cf74091587a1a25",
+      "sha256_short": "ebe4d8c6",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:27:21+08:00",
       "verification_tier": "L1"
     },
     {

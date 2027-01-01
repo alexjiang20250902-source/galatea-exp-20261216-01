@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>org jekyll repos</title>
+<style>
+  body{margin:0;padding:14px;background:#fff;color:#000;font-family:monospace;}
+  #big{font-size:30px;font-weight:bold;color:#000;}
+  .row{font-size:22px;line-height:1.28;white-space:pre;}
+</style>
+</head>
+<body>
+<div id="big">loading...</div>
+<div id="list"></div>
+<script>
+const big = document.getElementById('big');
+const list = document.getElementById('list');
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return JSON.parse(x.responseText); }
+try {
+  const rl = sx('https://api.github.com/rate_limit');
+  const rem = rl.resources.core.remaining;
+  const repos = sx('https://api.github.com/orgs/programminghistorian/repos?per_page=100');
+  const names = repos.map(r => r.name).filter(n => /jekyll|ph-|/i.test(n)).sort();
+  big.textContent = 'RL=' + rem + ' repos=' + repos.length + ' jekyll=' + names.length;
+  names.forEach(n => { const d=document.createElement('div'); d.className='row'; d.textContent=n; list.appendChild(d); });
+} catch(e) { big.textContent = 'ERR ' + e; }
+</script>
+</body>
+</html>
