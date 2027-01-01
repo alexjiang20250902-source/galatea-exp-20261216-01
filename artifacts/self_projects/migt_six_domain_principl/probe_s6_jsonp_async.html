@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>MIGT S6 JSONP-async probe v5</title>
+<style>
+  body{margin:4px;font:15px/1.25 monospace;white-space:pre-wrap}
+  #out{margin:0}
+</style></head>
+<body>
+<pre id="out">loading…</pre>
+<!-- 慢图把 load 事件拖后约 5 秒，给 JSONP 留时间 -->
+<img src="https://httpbin.org/delay/5" width="1" height="1" alt="">
+<script>
+var TARGET = 'https://ar5iv.labs.arxiv.org/html/2604.06148';
+var out = document.getElementById('out');
+
+function slice(html){
+  var doc = new DOMParser().parseFromString(html, 'text/html');
+  var heads = doc.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]');
+  var lines = ['HEADS=' + heads.length];
+  var n = 0;
+  for (var i=0;i<heads.length;i++){
+    var h = heads[i], id = h.id || '-';
+    var t = (h.textContent || '').replace(/\s+/g,' ').trim();
+    if (/^S?6(\.|$)/.test(id)) { lines.push(id + ' ' + t.slice(0,60)); n++; if (n>=14) break; }
+  }
+  var sec = doc.querySelector('#S6'), txt = '';
+  if (sec){
+    var p = sec, parts = [], k = 0;
+    while (p && k < 200){ parts.push(p.textContent || ''); p = p.nextElementSibling; k++; if (p && /^S7(\.|$)/.test(p.id || '')) break; }
+    txt = parts.join(' ').replace(/\s+/g,' ');
+  }
+  lines.push('S6LEN=' + txt.length);
+  var c = ['lifecycle','cryptograph','access','accountab','provenance','regulat'];
+  var cnt = [];
+  for (var j=0;j<c.length;j++){ cnt.push(c[j] + ':' + (txt.toLowerCase().split(c[j]).length - 1)); }
+  lines.push(cnt.join(' | '));
+  lines.push(txt.slice(0, 300));
+  return lines.join('\n').slice(0, 1800);
+}
+
+window.__cb = function(d){
+  try {
+    var html = (d && d.contents) ? d.contents : '';
+    if (html.length < 5000) { out.textContent = 'CB_EMPTY len=' + html.length; return; }
+    out.textContent = 'CB_OK len=' + html.length + '\n' + slice(html);
+  } catch(e){ out.textContent = 'ERR ' + e; }
+};
+
+var s = document.createElement('script');
+s.src = 'https://api.allorigins.win/get?url=' + encodeURIComponent(TARGET) + '&callback=__cb';
+s.async = true;
+document.head.appendChild(s);
+</script>
+</body>
+</html>
