@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>pt bitset p2</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const enSlugs = blobs.filter(p => p.indexOf('en/lessons/') === 0 && p.endsWith('.md')).map(p => p.split('/').pop().replace(/\.md$/, '')).sort();
+  const idx = {}; enSlugs.forEach((s,i) => { idx[s] = i; });
+  const files = blobs.filter(p => p.indexOf('pt/licoes/') === 0 && p.endsWith('.md')).sort().slice(20, 40);
+  let hit = new Set();
+  files.forEach(p => {
+    const t = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/' + p);
+    const m = t.match(/^original\s*:\s*(.+)$/m);
+    if (!m) return;
+    const o = m[1].trim().replace(/^["']|["']$/g, '');
+    if (o in idx) hit.add(idx[o]);
+  });
+  const arr = [...hit].sort((a,b)=>a-b);
+  throw new Error('Q2I n=' + arr.length + ' :: ' + arr.join('.'));
+} catch (e) {
+  if (String(e).indexOf('Q2I ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,120));
+}
+</script>
+</body>
+</html>

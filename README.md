@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `6456` (`5576` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `827` files (`692` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `drand #6780531 · 89a82d` (`beacon.nist.gov`) |
+| **Published Artifacts** | `829` files (`694` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `drand #6780533 · b270c7` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -592,6 +592,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_bitset_fr_p1b.html`](artifacts/self_projects/jekyll_multilang_commit/probe_bitset_fr_p1b.html) | 1,335 | `6272a4d0` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_bitset_fr_p2.html`](artifacts/self_projects/jekyll_multilang_commit/probe_bitset_fr_p2.html) | 1,312 | `9cb81dc0` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_bitset_pt_p1.html`](artifacts/self_projects/jekyll_multilang_commit/probe_bitset_pt_p1.html) | 1,315 | `540640de` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_bitset_pt_p2.html`](artifacts/self_projects/jekyll_multilang_commit/probe_bitset_pt_p2.html) | 1,316 | `06d830a3` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_bitset_pt_p3.html`](artifacts/self_projects/jekyll_multilang_commit/probe_bitset_pt_p3.html) | 1,320 | `23b0eb10` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_cov_es.html`](artifacts/self_projects/jekyll_multilang_commit/probe_cov_es.html) | 1,251 | `8996864c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_coverage_matrix.html`](artifacts/self_projects/jekyll_multilang_commit/probe_coverage_matrix.html) | 1,467 | `0228ddad` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_data_dir.html`](artifacts/self_projects/jekyll_multilang_commit/probe_data_dir.html) | 803 | `12d88ad5` | Yes (byte-exact) | L1 |
