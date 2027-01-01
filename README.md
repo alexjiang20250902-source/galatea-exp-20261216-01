@@ -601,7 +601,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_dom_echo_test.html`](artifacts/self_projects/jekyll_multilang_commit/probe_dom_echo_test.html) | 267 | `ad113789` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_en_dir_count.html`](artifacts/self_projects/jekyll_multilang_commit/probe_en_dir_count.html) | 988 | `d54d8571` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_count_check.html`](artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_count_check.html) | 976 | `3e21ea63` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_reconcile.html`](artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_reconcile.html) | 1,162 | `21bcde3a` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_reconcile.html`](artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_reconcile.html) | 1,267 | `c696af1b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_reconcile_nothrow.html`](artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_reconcile_nothrow.html) | 1,257 | `62c32e18` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_batch0.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_batch0.html) | 1,367 | `b55828c2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_es_batch1.html`](artifacts/self_projects/jekyll_multilang_commit/probe_es_batch1.html) | 1,340 | `94f1659c` | Yes (byte-exact) | L1 |
