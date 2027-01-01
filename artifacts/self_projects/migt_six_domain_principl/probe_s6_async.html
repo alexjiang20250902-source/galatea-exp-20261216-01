@@ -1,17 +1,17 @@
 <!doctype html>
 <html lang="zh">
-<head><meta charset="utf-8"><title>MIGT S6 async probe v3</title>
-<style>body{font:20px/1.3 monospace;white-space:pre-wrap;margin:8px}#out{font-size:20px}</style></head>
+<head><meta charset="utf-8"><title>MIGT S6 async probe v4</title>
+<style>body{font:20px/1.3 monospace;white-space:pre-wrap;margin:8px}</style></head>
 <body>
 <pre id="out">loading…</pre>
-<!-- 用「慢资源」把 load 事件拖住 ~7-9 秒，让异步 fetch 有机会先完成；截图发生在 load 之后 -->
-<img src="https://httpstat.us/200?sleep=7000" width="1" height="1" alt="">
-<img src="https://deelay.me/6000/https://example.com/x.png" width="1" height="1" alt="">
+<!-- 用慢图把 load 事件拖后 ~5s（httpbin.org 在 v2 里未报 SSL 错） -->
+<img src="https://httpbin.org/delay/5" width="1" height="1" alt="">
 <script>
 const TARGET = 'https://ar5iv.labs.arxiv.org/html/2604.06148';
 const out = document.getElementById('out');
 const log = [];
-function say(tag, msg){ log.push('[' + tag + '] ' + msg); out.textContent = log.join('\n'); }
+const T0 = Date.now();
+function say(tag, msg){ log.push('[' + ((Date.now()-T0)/1000).toFixed(1) + 's ' + tag + '] ' + msg); out.textContent = log.join('\n'); }
 
 const CANDS = ['lifecycle','cryptograph','access','accountab','provenance','regulat','govern','audit','credential','identity','domain'];
 
@@ -27,18 +27,11 @@ function slice(html){
   }
   lines.push('--- S6 headings (' + s6.length + ') ---');
   for (const s of s6.slice(0,20)) lines.push(s);
-
-  let sec = doc.querySelector('#S6');
-  let txt = '';
-  if (sec){
-    let n = sec; const parts = [];
-    while (n && parts.length < 300){ parts.push(n.textContent || ''); n = n.nextElementSibling; if (n && /^S7(\.|$)/.test(n.id || '')) break; }
-    txt = parts.join(' ').replace(/\s+/g,' ');
-  }
+  let sec = doc.querySelector('#S6'); let txt = '';
+  if (sec){ let n = sec; const parts = []; while (n && parts.length < 300){ parts.push(n.textContent || ''); n = n.nextElementSibling; if (n && /^S7(\.|$)/.test(n.id || '')) break; } txt = parts.join(' ').replace(/\s+/g,' '); }
   lines.push('S6_TEXT_LEN=' + txt.length);
-  lines.push('--- 候选词在 S6 正文中的出现次数 ---');
-  for (const c of CANDS){ const k = (txt.toLowerCase().split(c).length - 1); lines.push(c + '=' + k); }
-  lines.push('--- S6 正文前 200 字 ---');
+  for (const c of CANDS){ lines.push(c + '=' + (txt.toLowerCase().split(c).length - 1)); }
+  lines.push('--- S6 head 200 ---');
   lines.push(txt.slice(0,200));
   return lines.join('\n');
 }
@@ -51,13 +44,12 @@ const proxies = [
 
 let done = false;
 function attempt(i){
-  if (i >= proxies.length || done) { if(!done) say('END','all proxies failed'); return; }
+  if (i >= proxies.length || done) { if(!done) say('END','all failed'); return; }
   const [name, url] = proxies[i];
   say(name, 'start');
-  const t0 = Date.now();
   fetch(url).then(r => { say(name, 'http ' + r.status); return r.text(); })
     .then(txt => {
-      say(name, 'len=' + txt.length + ' ms=' + (Date.now()-t0));
+      say(name, 'len=' + txt.length);
       if (txt.length < 5000) { attempt(i+1); return; }
       done = true;
       out.textContent = 'WIN=' + name + '\n' + slice(txt);
