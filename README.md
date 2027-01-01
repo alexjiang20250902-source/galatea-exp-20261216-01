@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6121` (`5277` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `745` files (`618` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `127` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2088897 · b82c61` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6124` (`5280` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `746` files (`618` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `128` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2088898 · bfecf2` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -693,6 +693,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_2027-01-01.md) | 2,709 | `57eee432` | Redacted IDs | L2 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round2_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round2_2027-01-01.md) | 6,412 | `674991bf` | Redacted IDs | L2 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round3_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round3_2027-01-01.md) | 5,235 | `d9d29dc1` | Redacted IDs | L2 |
+| [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round4_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round4_2027-01-01.md) | 4,303 | `a2c1b267` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md`](artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md) | 1,216 | `9cf876b8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/02_analysis_and_draft.md`](artifacts/self_projects/opaque_param_epoch_probe/02_analysis_and_draft.md) | 1,989 | `71bc0e3d` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/03_verdict_and_lessons.md`](artifacts/self_projects/opaque_param_epoch_probe/03_verdict_and_lessons.md) | 1,693 | `286e4fa9` | Redacted IDs | L1 |

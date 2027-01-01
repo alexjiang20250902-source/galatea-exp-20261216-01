@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6121` (searches: `43`, fetches: `6078`, unique queries/URLs: `5277`)
+- **Total Authentic Retrievals & Fetches**: `6124` (searches: `43`, fetches: `6081`, unique queries/URLs: `5280`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T17:37:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&meta=false&data.a.selector=%23S6.SS2%20h3&data.b.selector=%23S6.SS3%20h3&data.c.selector=%23S6.` |
+| `2027-01-01T17:36:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20scraping%20rate%20limit%20backoff%20retry-after%20429&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pri` |
+| `2027-01-01T17:36:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://microlink.io/docs/api/parameters/data` |
 | `2027-01-01T17:35:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=%22MIGT%20Design%20Principles%22&sort=stars&order=desc&per_page=5` |
 | `2027-01-01T17:35:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22MIGT%20Design%20Principles%22&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
 | `2027-01-01T17:35:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:HTTP%20521%20status%20code%20Cloudflare%20%22web%20server%20is%20down%22%20origin&start=0&max_results=3` |
@@ -122,6 +125,3 @@
 | `2027-01-01T08:58:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WebFetch%20application%2Fjson%20response%20handling%20fetch%20API&rows=3` |
 | `2027-01-01T08:53:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ORCID%200000-0002-6343-5656&rows=3` |
 | `2027-01-01T08:31:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/rows?dataset=nielsr/funsd&config=default&split=train&offset=0&length=1&columns=bboxes` |
-| `2027-01-01T08:31:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/rows?dataset=nielsr/funsd&config=default&split=train&offset=0&length=1` |
-| `2027-01-01T08:30:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=nielsr%20funsd%20huggingface%20dataset%20tokens%20bboxes&rows=4` |
-| `2027-01-01T08:29:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/api/datasets/ds4sd/DocLayNet` |
