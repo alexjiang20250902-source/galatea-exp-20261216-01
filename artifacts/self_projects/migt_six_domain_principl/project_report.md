@@ -27,6 +27,12 @@
 > ② microlink 单发（`meta=false`，`#S6.SS2…#S6.SS6` 五个 selector 打包）→ ❌ **`proxy_http_error:429`**：**首次拿到带 error_code 的限流原始回执**（此前只有转述）；距上轮同 host 429 约 2.5h 仍 429 → host 级 429 跨轮不消。
 > ③ 裁定不变：**维持 v0 · secondary 结案，不升 v1**；六域仍 `unknown_not_me`。重开唯一前置＝换到当日可用、能按 selector 切片的取数通道；否则本项不再消耗调用。
 
+> **[23:1x 追注 · 第八轮 · 结案后再复核，不改裁定]** 见 `source_receipts_round8_2027-01-01.md`。本轮试的是旧判断「搜索 snippet 是唯一能穿展示窗口的形态」。
+> ① **成功 1 次**：`public_web_fetch` → `search.brave.com/search?q=site%3Aarxiv.org%2Fhtml%2F2604.06148v1+%22MIGT%22+domains`，`site:` 算子生效，snippet 逐字给出**论文术语表**首条：「MIGT (Machine Identity Governance Taxonomy).: … proposed in **Section 6**. A **six-domain integrated governance framework** addressing the technical…」→ **「six-domain」是论文自己的字面**（独立于第五轮的摘要截图通道），且术语表把定义挂在 Section 6（与第四轮 6.1 互洽）。**六个域的名字仍被 snippet 截断**。
+> ② 但同形态连打 3 次即退化：Brave 丢算子（"search operators were not applied" / Too few matches）→ `proxy_http_error:429` → `host_backoff:http_429:1268s` ⇒ brave host 当日不可用，收手。
+> ③ 另复现：`eye.interactive_probe` 的 1202B 窗口不随 `#S6.SS2` 或文本片段 `#:~:text=` 变（片段不进 HTTP 请求）。
+> ④ 裁定不变：**v0 · secondary 为最终产物**；六域名本体仍 `unknown_not_me`。唯一未证伪的下一步＝Brave 冷却后对六个域词**逐词单发** `site:` 查询（若算子还生效，snippet 可逐字给域名）；但不得原样重试。
+
 项目 ID：`[project-id]` ｜ 阶段：`phase_1_exploration` → **结案（v0·secondary）**｜第七轮复核（23:0x）不改裁定 ｜ 本轮产出：取原文入口 + 一个被推翻的前提
 
 ## 一、一句话结论

@@ -1,10 +1,18 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6261` (searches: `43`, fetches: `6218`, unique queries/URLs: `5404`)
+- **Total Authentic Retrievals & Fetches**: `6270` (searches: `43`, fetches: `6227`, unique queries/URLs: `5412`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T23:13:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Aarxiv.org%2Fhtml%2F2604.06148v1+six-domain+lifecycle+cryptography+provenance` |
+| `2027-01-01T23:12:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Aarxiv.org%2Fhtml%2F2604.06148v1+%226.2%22` |
+| `2027-01-01T23:11:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=site%3Aarxiv.org%2Fhtml%2F2604.06148v1+%22MIGT%22+domains` |
+| `2027-01-01T23:08:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&exchars=300&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
+| `2027-01-01T23:07:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6&format=json&formatversion=2` |
+| `2027-01-01T23:07:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22machine%20identity%20governance%22%20%22six%20domains%22%20lifecycle%20provenance%20accountability&rows=4` |
+| `2027-01-01T23:07:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Machine%20Identity%20Governance%20Taxonomy%22%20MIGT%20six%20domains%20review%20cited&per-page=4&select=id,display_name,publication_year,do` |
+| `2027-01-01T23:07:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/wiki/%E5%AD%97%E4%BD%93%E6%8E%92%E5%8D%B0%E5%AD%A6` |
 | `2027-01-01T23:05:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=long%20text%20layout%20line%20truncation%20whitespace%20balance&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index` |
 | `2027-01-01T23:04:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22MIGT%20Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domains&rows=4` |
 | `2027-01-01T23:04:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22MIGT%20Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domains&per-page=4&select=id,display_name,publication_year,doi` |
@@ -117,11 +125,3 @@
 | `2027-01-01T18:34:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MIGT%20machine%20identity%20governance%20taxonomy%20github%20repository%20AIRT%20domains&rows=4` |
 | `2027-01-01T18:32:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MIGT%20machine%20identity%20governance%20taxonomy%20six%20domains%20identity%20lifecycle%20credential%20delegation%20accountability&rows=4` |
 | `2027-01-01T18:32:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20machine%20identity%20governance%20taxonomy%20%22domains%22%20design%20principles%206.2&start=0&max_results=3` |
-| `2027-01-01T18:32:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=MIGT%20machine%20identity%20governance%20taxonomy%20%22domains%22%20design%20principles%206.2&format=json&utf8=` |
-| `2027-01-01T18:32:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Who%20Governs%20the%20Machine%22%20Kurtz%20Krawiecka%20MIGT%20domains%20taxonomy%20summary&per-page=4&select=id,display_name,publication_ye` |
-| `2027-01-01T18:30:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Python%20AST%20sandbox%20__slots__%20bypass&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2027-01-01T18:29:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://papers.cool/arxiv/2604.06148` |
-| `2027-01-01T18:29:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.emergentmind.com/papers/2604.06148` |
-| `2027-01-01T18:29:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=2604.06148%20Machine%20Identity%20Governance%20Taxonomy%20MIGT%20review%20domains&per-page=4&select=id,display_name,publication_year,doi,abstr` |
-| `2027-01-01T18:19:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=central%20processing%20unit%20utilization&format=json&utf8=1&srlimit=5` |
-| `2027-01-01T18:19:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=psutil&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |

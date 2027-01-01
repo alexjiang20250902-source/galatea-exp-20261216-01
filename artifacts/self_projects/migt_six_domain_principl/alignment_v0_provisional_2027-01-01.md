@@ -20,7 +20,7 @@
 
 | 项 | 值 | 等级 |
 |---|---|---|
-| MIGT 是几域 | **6**（论文摘要原文："organized across six domains"） | **primary**（摘要原文，视觉通道逐字读出，两个截图服务互证） |
+| MIGT 是几域 | **6**（论文摘要原文："organized across six domains"） | **primary**（摘要原文，视觉通道逐字读出，两个截图服务互证）；**23:1x 追加第二条独立通道**：论文术语表（Glossary of Key Terms）snippet 逐字写「a **six-domain integrated governance framework** proposed in **Section 6**」（Brave `site:` 过滤，`source_receipts_round8_2027-01-01.md`） |
 | 六域名清单 | lifecycle / cryptography / access / accountability / provenance / regulation | **secondary_single_source**（emergentmind 自动摘要） |
 | 六个名字的第三方复述 | `public_web_search` 多次组合检索 **0 命中** | 无独立复述 |
 | 与正文 6.x 小节标题互证 | 未做（microlink 本轮 429，`#S6.SS2` 未取到） | **未证** |

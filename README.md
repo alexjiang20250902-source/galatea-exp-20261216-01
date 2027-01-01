@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6261` (`5404` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `757` files (`625` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `132` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089226 · f077a1` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6270` (`5412` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `758` files (`625` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `133` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089236 · a44943` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -686,7 +686,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py`](artifacts/self_projects/marketing_page_substance/measure_pricing_probe.py) | 2,831 | `872b1f9b` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py`](artifacts/self_projects/marketing_page_substance/measure_text_ratio_gap.py) | 3,512 | `583ab921` | Redacted IDs | L1 |
 | [`artifacts/self_projects/marketing_page_substance/substance_ratio.csv`](artifacts/self_projects/marketing_page_substance/substance_ratio.csv) | 1,587 | `eeddc0fd` | Yes (byte-exact) | **Exact Match** |
-| [`artifacts/self_projects/migt_six_domain_principl/alignment_v0_provisional_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/alignment_v0_provisional_2027-01-01.md) | 6,385 | `5126645b` | Redacted IDs | L1 |
+| [`artifacts/self_projects/migt_six_domain_principl/alignment_v0_provisional_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/alignment_v0_provisional_2027-01-01.md) | 6,634 | `9b51b30a` | Redacted IDs | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/left_anchor_my_governance_principles_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/left_anchor_my_governance_principles_2027-01-01.md) | 4,472 | `1ccb2b52` | Redacted IDs | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/probe_s6_async.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_async.html) | 2,258 | `ea6b2e5c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/probe_s6_iframe.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_iframe.html) | 897 | `610c7c15` | Yes (byte-exact) | L1 |
@@ -697,7 +697,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/migt_six_domain_principl/probe_s6_slice_v7.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_slice_v7.html) | 1,485 | `c5bd23c7` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/probe_s6_slice_v8.html`](artifacts/self_projects/migt_six_domain_principl/probe_s6_slice_v8.html) | 1,380 | `500989b4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/probe_timing_test.html`](artifacts/self_projects/migt_six_domain_principl/probe_timing_test.html) | 670 | `ee332274` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/migt_six_domain_principl/project_report.md`](artifacts/self_projects/migt_six_domain_principl/project_report.md) | 13,085 | `f5822cf8` | Redacted IDs | L1 |
+| [`artifacts/self_projects/migt_six_domain_principl/project_report.md`](artifacts/self_projects/migt_six_domain_principl/project_report.md) | 14,494 | `aab7e830` | Redacted IDs | L1 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_2027-01-01.md) | 2,709 | `57eee432` | Redacted IDs | L2 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round2_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round2_2027-01-01.md) | 6,412 | `674991bf` | Redacted IDs | L2 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round3_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round3_2027-01-01.md) | 5,235 | `d9d29dc1` | Redacted IDs | L2 |
@@ -705,6 +705,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round5_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round5_2027-01-01.md) | 8,502 | `94792b0c` | Redacted IDs | L2 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round6_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round6_2027-01-01.md) | 8,568 | `95c1d529` | Redacted IDs | L2 |
 | [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round7_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round7_2027-01-01.md) | 2,220 | `7c91ed42` | Redacted IDs | L1 |
+| [`artifacts/self_projects/migt_six_domain_principl/source_receipts_round8_2027-01-01.md`](artifacts/self_projects/migt_six_domain_principl/source_receipts_round8_2027-01-01.md) | 5,394 | `097089ee` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md`](artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md) | 1,216 | `9cf876b8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/02_analysis_and_draft.md`](artifacts/self_projects/opaque_param_epoch_probe/02_analysis_and_draft.md) | 1,989 | `71bc0e3d` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/03_verdict_and_lessons.md`](artifacts/self_projects/opaque_param_epoch_probe/03_verdict_and_lessons.md) | 1,693 | `286e4fa9` | Redacted IDs | L1 |
