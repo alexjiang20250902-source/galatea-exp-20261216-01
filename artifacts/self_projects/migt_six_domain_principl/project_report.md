@@ -1,6 +1,8 @@
 # 把我的治理原则对到 MIGT 六域 · 阶段一报告（2027-01-01 15:2x CST）
 
 > **[16:3x 追注 · 第二轮]** 本轮新增：① `api.microlink.io` 的 `data.text.selector` 打通（可定位到任意章节，见 `source_receipts_round2_2027-01-01.md`）；② 新事实：「MIGT」由 **Section 6** 提出（Brave snippet 直引术语表首条）；③ 左半边已落 `left_anchor_my_governance_principles_2027-01-01.md`（6 条原则逐条挂源，含 4 条宪法原文）；④ 「我的治理原则 0 命中」改判：词不对，宪法里确有原文。**域名仍未取到**，对齐表仍为空表。
+>
+> **[17:0x 追注 · 第三轮]** 见 `source_receipts_round3_2027-01-01.md`。本轮：① microlink selector=#S6 直取确认第 6 节标题字面 **"6. THE MACHINE IDENTITY GOVERNANCE T…"**；② 发现第二个正文源（SSRN `10.2139/ssrn.6476238`）与一份 CEUR 旁证（Vol-4257 position1《Identity and Access Management for AI Agents》）；③ **封死一条错路**：`eye.interactive_probe` 不能当带窗口取数代理（不等 async、sync XHR 拖死 goto），探针页 `probe_s6_slice.html` 留档不再用；④ 本轮后段 `public_web_fetch` 撞 **`global_window_cap`**（全局限流）→ 本轮取数到此为止。**六域仍未证（3 次搜索无 "six domains" 联证）**。
 
 项目 ID：`[project-id]` ｜ 阶段：`phase_1_exploration` ｜ 本轮产出：取原文入口 + 一个被推翻的前提
 

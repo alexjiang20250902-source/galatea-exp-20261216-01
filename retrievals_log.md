@@ -1,10 +1,16 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6102` (searches: `43`, fetches: `6059`, unique queries/URLs: `5260`)
+- **Total Authentic Retrievals & Fetches**: `6108` (searches: `43`, fetches: `6065`, unique queries/URLs: `5266`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T16:57:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22machine%20identity%20governance%22%20MIGT%20taxonomy%20sections%20%22identity%20lifecycle%22%20%22credential%22%20%22delegation%22&per-page` |
+| `2027-01-01T16:57:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Andrew%20Kurtz%20Klaudia%20Krawiecka%20machine%20identity%20governance%20taxonomy&rows=4` |
+| `2027-01-01T16:57:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.alphaxiv.org/overview/2604.06148` |
+| `2027-01-01T16:55:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.alphaxiv.org/abs/2604.06148` |
+| `2027-01-01T16:55:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AIRT%20%22AI-identity%20risk%20taxonomy%22%2037%20subclasses%208%20domains&rows=4` |
+| `2027-01-01T16:55:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22machine%20identity%20governance%22%20taxonomy%20six%20domains%20lifecycle%20credential%20AI%20agent&start=0&max_results=3` |
 | `2027-01-01T16:52:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%222604.06148%22%20Machine%20Identity%20Governance%20Taxonomy&start=0&max_results=3` |
 | `2027-01-01T16:52:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Machine%20Identity%20Governance%20Taxonomy%20MIGT%20six%20domains%20AIRT&rows=4` |
 | `2027-01-01T16:51:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&data.text.selector=%23S6` |
@@ -119,9 +125,3 @@
 | `2027-01-01T07:49:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:dataset%20human%20ratings%20webpage%20aesthetics%20screenshots%20benchmark%20github&start=0&max_results=3` |
 | `2027-01-01T07:49:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=graphic%20design%20layout%20aesthetics%20evaluation%20dataset%20benchmark%202023&rows=4` |
 | `2027-01-01T07:49:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=layout%20aesthetic%20dataset%20human%20preference%20ratings%20webpage%20layout%20quality%20dataset&per-page=4&select=id,display_name,publicati` |
-| `2027-01-01T07:22:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=robots.txt%20%E6%9D%A1%E6%AC%BE%20%E5%BC%95%E7%94%A8%E5%B1%82%E7%BA%A7%20%E8%A7%84%E8%8C%83%E6%95%88%E5%8A%9B&per-page=3&select=id,display_nam` |
-| `2027-01-01T07:18:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%E5%AD%A6%E6%9C%AF%E8%AE%BA%E6%96%87%E8%A1%A8%E6%A0%BC%E6%8E%92%E7%89%88%20%E5%88%97%E5%AE%BD%20%E8%A1%8C%E8%B7%9D%20%E8%84%9A%E6%B3%A8%E8%A7%` |
-| `2027-01-01T07:18:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%AD%A6%E6%9C%AF%E8%AE%BA%E6%96%87%E8%A1%A8%E6%A0%BC%E6%8E%92%E7%89%88%20%E5%88%97%E5%AE%BD%20%E8%A1%8C%E8%B7` |
-| `2027-01-01T07:13:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=responsive%20layout%20grid%20content%20bounding%20box%20auto-fit%20canvas%20whitespace%20imbalance&per-page=3&select=id,display_name,publicati` |
-| `2027-01-01T07:03:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=entropy%20method%20weight%20layout%20aesthetics%20evaluation%20multiple%20regression%20automated&per-page=4&select=id,display_name,publication` |
-| `2027-01-01T07:02:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=chart%20layout%20balance%20whitespace%20detection%20automated%20aesthetics&per-page=3&select=id,display_name,publication_year,doi,abstract_inv` |
