@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>ph org repos only</title>
+<style>
+  body{margin:0;padding:20px;background:#fff;color:#000;font-family:monospace;}
+  #status{font-size:28px;margin-bottom:12px;color:#0044aa;}
+  .row{font-size:30px;line-height:1.35;white-space:pre;}
+</style>
+</head>
+<body>
+<div id="status">loading...</div>
+<div id="list"></div>
+<script>
+const st = document.getElementById('status');
+const list = document.getElementById('list');
+fetch('https://api.github.com/orgs/programminghistorian/repos?per_page=30&type=public')
+ .then(r => r.json())
+ .then(j => {
+   if (!Array.isArray(j)) { st.textContent = 'ERR ' + JSON.stringify(j).slice(0,200); return; }
+   const names = j.map(r=>r.name+' ('+r.default_branch+')').sort();
+   st.textContent = 'org_repos=' + names.length;
+   names.slice(0, 12).forEach(n => {
+     const d=document.createElement('div'); d.className='row'; d.textContent=n; list.appendChild(d);
+   });
+ }).catch(e => { st.textContent = 'FAIL ' + e; });
+</script>
+</body>
+</html>

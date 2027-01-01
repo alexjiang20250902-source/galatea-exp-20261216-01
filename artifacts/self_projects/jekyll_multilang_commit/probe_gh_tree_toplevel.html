@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>gh tree summary</title>
+<style>
+  body{margin:0;padding:20px;background:#fff;color:#000;font-family:monospace;}
+  #status{font-size:26px;margin-bottom:10px;color:#0044aa;}
+  .row{font-size:30px;line-height:1.32;white-space:pre;}
+</style>
+</head>
+<body>
+<div id="status">loading...</div>
+<div id="list"></div>
+<script>
+const st = document.getElementById('status');
+const list = document.getElementById('list');
+const API = 'https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1';
+fetch(API).then(r => r.json()).then(j => {
+  if (!j || !Array.isArray(j.tree)) { st.textContent = 'ERR ' + JSON.stringify(j).slice(0,180); return; }
+  const paths = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const top = {};
+  paths.forEach(p => { const seg = p.split('/')[0]; top[seg] = (top[seg]||0)+1; });
+  const rows = Object.entries(top).sort((a,b)=>b[1]-a[1]).slice(0, 12);
+  st.textContent = 'entries=' + j.tree.length + ' blobs=' + paths.length + ' trunc=' + j.truncated;
+  rows.forEach(([k,v]) => {
+    const d=document.createElement('div'); d.className='row'; d.textContent = k + '  ' + v; list.appendChild(d);
+  });
+}).catch(e => { st.textContent = 'FAIL ' + e; });
+</script>
+</body>
+</html>

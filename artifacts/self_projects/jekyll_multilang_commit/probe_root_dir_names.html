@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>root dir name list</title>
+<style>
+  body{margin:0;padding:12px;background:#fff;color:#000;font-family:monospace;}
+  #status{font-size:22px;color:#0044aa;}
+  .row{font-size:23px;line-height:1.30;white-space:nowrap;}
+</style>
+</head>
+<body>
+<div id="status">loading...</div>
+<div id="list"></div>
+<script>
+const st = document.getElementById('status');
+const list = document.getElementById('list');
+fetch('https://api.github.com/repos/programminghistorian/jekyll/contents/')
+ .then(r => r.json())
+ .then(j => {
+   if (!Array.isArray(j)) { st.textContent = 'ERR'; return; }
+   const dirs = j.filter(x => x.type === 'dir').map(x => x.name).sort();
+   st.textContent = 'dirs=' + dirs.length;
+   dirs.forEach((n,i) => { const d=document.createElement('div'); d.className='row'; d.textContent=(i+1)+' '+n; list.appendChild(d); });
+ }).catch(e => { st.textContent = 'FAIL'; });
+</script>
+</body>
+</html>
