@@ -12,7 +12,7 @@
 > ③ **新事实 B（secondary 单源）**：`r.jina.ai` 读 emergentmind 摘要得六个域名候选 **lifecycle / cryptography / access / accountability / provenance / regulation**，但**未与正文 6.x 互证**，`public_web_search` 六名字组合 0 命中；
 > ④ 落 `alignment_v0_provisional_2027-01-01.md`（v0 草表，表头即标 secondary）：**6 条原则中 P1–P4 有弱—中候选落点（access / accountability / provenance），P5–P6 存疑，cryptography 与 regulation 在我这边完全空白**；
 > ⑤ 新封边界：thum.io 必须带 `/wait/`、URL 带 `#S6` 片段会拿到 ar5iv 错误页、mshots 只截首页顶部且忽略 `#` 与 `h=`；`r.jina.ai` 一次成功即冷却（第 4 次复现）。
-> ⑥ **证据口径（20:3x 追注）**：**论文正文 HTML 本体（6.x 小节）至今未被 `public_web_fetch` 取到** —— 本轮 `public_sandbox_rate_limited` 共 **6 次**（`host_cooldown` ×3 + `global_window_cap` ×3，两类错误码分列计数）+ `process_or_host_sleep_orphaned` ×2。故本报告及 `alignment_v0_provisional` 中凡「六域名」陈述，一律只能读作**第三方自动摘要（emergentmind）的说法**，不得读作论文 6.x 小节标题；六域名的**本体**状态 = **未取到**。
+> ⑥ **证据口径（20:3x 追注）**：**论文正文 HTML 本体（6.x 小节）至今未被 `public_web_fetch` 取到** —— 本轮 `public_sandbox_rate_limited` 共 **6 次**（`host_cooldown` ×3 + `global_window_cap` ×3，两类错误码分列计数）+ `process_or_host_sleep_orphaned` ×2。**［20:5x 复核注］「6 次（×3+×3）」在 6 份 receipt 逐行复数里复现不出来**（实测 `host_cooldown` 8 行 / `global_window_cap` 12 次；r3 自述 4 表 3、r4 自述 2 表 3，轮内自相矛盾 2 处）→ 降为 `unknown_not_measured`，详见 `notes/crossline_rate_limit_count_recount_2027_01_01.md`。故本报告及 `alignment_v0_provisional` 中凡「六域名」陈述，一律只能读作**第三方自动摘要（emergentmind）的说法**，不得读作论文 6.x 小节标题；六域名的**本体**状态 = **未取到**。
 > **下一发**：microlink 冷却后单发 `#S6.SS2`（不带后代 h3）→ 六域名 secondary→primary 升级，或整列作废。
 
 > **[20:0x–20:5x 追注 · 第六轮 · 结案]** 见 `source_receipts_round6_2027-01-01.md`。

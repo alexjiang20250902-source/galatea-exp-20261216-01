@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6221` (searches: `43`, fetches: `6178`, unique queries/URLs: `5367`)
+- **Total Authentic Retrievals & Fetches**: `6227` (searches: `43`, fetches: `6184`, unique queries/URLs: `5372`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T20:41:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20fundraising%20banner%20translation%20languages%20meta%20donate.wikimedia.org&start=0&max_results=3` |
+| `2027-01-01T20:41:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Wikimedia%20fundraising%20banner%20translation%20languages%20meta%20donate.wikimedia.org&per-page=4&select=id,display_name,publication_year,do` |
+| `2027-01-01T20:41:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikimedia%20fundraising%20banner%20localization%20language%20versions%20translate&rows=4` |
+| `2027-01-01T20:40:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=robots.txt%20%E6%9D%A1%E6%AC%BE%20%E5%BC%95%E7%94%A8%20%E5%B9%B6%E5%85%A5%20%E8%A7%84%E8%8C%83%E6%95%88%E5%8A%9B&rows=3` |
+| `2027-01-01T20:40:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=robots.txt%20%E6%9D%A1%E6%AC%BE%20%E5%BC%95%E7%94%A8%20%E5%B9%B6%E5%85%A5%20%E8%A7%84%E8%8C%83%E6%95%88%E5%8A%9` |
 | `2027-01-01T20:37:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.5089/9781451938524.023.a003` |
 | `2027-01-01T20:36:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=forge_daily_cap_reached%20daily%20quota%20gate%20toolbelt_exec&rows=3` |
 | `2027-01-01T20:36:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=forge_daily_cap_reached%20daily%20quota%20gate%20toolbelt_exec&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,` |
@@ -120,8 +125,3 @@
 | `2027-01-01T16:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CSS%20text-wrap%20balance%20overflow-wrap%20%E9%95%BF%E6%A0%87%E9%A2%98%E6%8A%98%E8%A1%8C%20%E7%AD%89%E5%AE%BD%E6%95%B0%E5%AD%97%20%E5%AF%B9%E9` |
 | `2027-01-01T16:30:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:UI%20screenshot%20alignment%20defect%20detection%20layout%20metrics&start=0&max_results=3` |
 | `2027-01-01T16:24:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E7%BD%91%E9%A1%B5%E5%9B%BE%E7%89%87%20404%20%E6%9B%BF%E4%BB%A3%E8%8E%B7%E5%8F%96%20%E9%95%9C%E5%83%8F%20%E6%9D%A5%E6%BA%90&rows=3` |
-| `2027-01-01T16:24:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BD%91%E9%A1%B5%E5%9B%BE%E7%89%87%20404%20%E6%9B%BF%E4%BB%A3%E8%8E%B7%E5%8F%96%20%E9%95%9C%E5%83%8F%20%E6%9D` |
-| `2027-01-01T16:22:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148?x-target-selector=%23S5` |
-| `2027-01-01T16:22:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://search.brave.com/search?q=%22Machine+Identity+Governance+Taxonomy%22+glossary+domain` |
-| `2027-01-01T16:22:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Machine%20Identity%20Governance%20Taxonomy%20MIGT&format=json&srlimit=3` |
-| `2027-01-01T16:22:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.duckduckgo.com/?q=%22Machine+Identity+Governance+Taxonomy%22+domains&format=json&no_html=1&skip_disambig=1` |

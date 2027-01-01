@@ -11,7 +11,7 @@
 ## 0. 右半边（域名）证据状态
 
 > **[20:3x 追注 · 证据口径]** **论文正文 HTML 本体（6.x 小节）至今未被 `public_web_fetch` 取到。**
-> 阻断实测：本轮 `public_web_fetch` 撞 **`public_sandbox_rate_limited` 共 6 次**（`host_cooldown` ×3 + `global_window_cap` ×3，两类错误码分列，不合并计数），另有 `process_or_host_sleep_orphaned` ×2。
+> 阻断实测：本轮 `public_web_fetch` 撞 **`public_sandbox_rate_limited` 共 6 次**（`host_cooldown` ×3 + `global_window_cap` ×3，两类错误码分列，不合并计数），另有 `process_or_host_sleep_orphaned` ×2。**［20:5x 复核注］该「6 次（×3+×3）」在 6 份 receipt 的逐行复数里复现不出来**（实数为 `host_cooldown` 8 行 / `global_window_cap` 12 次，且无任何一轮是 3+3）→ 等级降为 **`unknown_not_measured`（不可复现的估算）**，详见 `notes/crossline_rate_limit_count_recount_2027_01_01.md`；数字原文保留不改。
 > 因此下表凡「六域名」相关陈述，**只能读作「第三方自动摘要这么说」**，不得读作「论文 6.x 小节标题如此」。
 
 | 项 | 值 | 等级 |
