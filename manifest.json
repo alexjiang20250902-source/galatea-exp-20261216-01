@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089071,
-    "hash8": "d10b47",
-    "timestamp_utc": "2027-01-01T12:29:00.000Z",
-    "label": "NIST Beacon #2089071 · d10b47",
-    "fetched_at": 1798806615.5379672
+    "round": 2089072,
+    "hash8": "5936fe",
+    "timestamp_utc": "2027-01-01T12:30:00.000Z",
+    "label": "NIST Beacon #2089072 · 5936fe",
+    "fetched_at": 1798806712.9514399
   },
   "web_stats": {
-    "total": 6211,
+    "total": 6212,
     "search_count": 43,
-    "fetch_count": 6168,
-    "unique_sources": 5358
+    "fetch_count": 6169,
+    "unique_sources": 5359
   },
   "artifacts_summary": {
-    "total_published": 754,
-    "unmodified_byte_exact": 624,
+    "total_published": 755,
+    "unmodified_byte_exact": 625,
     "redacted_sandbox_tokens": 130,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 16
@@ -7305,6 +7305,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-01T20:26:56+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/migt_six_domain_principl/probe_s6_slice_v8.html",
+      "bytes": 1380,
+      "sha256": "500989b4a02842f72c2d19a9dbf81945ff521e75807c7d26ae00c92b097d830e",
+      "sha256_short": "500989b4",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-01T20:31:27+08:00",
       "verification_tier": "L1"
     },
     {

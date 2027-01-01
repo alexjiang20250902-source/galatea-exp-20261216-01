@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>MIGT S6 slice v8</title>
+<style>body{margin:2px;font:13px/1.25 monospace;white-space:pre-wrap}#out{white-space:pre-wrap}</style></head>
+<body>
+<pre id="out">loading…</pre>
+<img src="https://httpbin.org/delay/5" width="1" height="1" alt="">
+<script>
+var TARGET = 'https://arxiv.org/html/2604.06148v1';
+var out = document.getElementById('out');
+var log = [];
+function say(s){ log.push(s); out.textContent = log.join('\n').slice(0,1200); }
+function slice(html){
+  try{
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var heads = doc.querySelectorAll('h1[id],h2[id],h3[id],h4[id],h5[id],h6[id]');
+    var lines = ['HEADS=' + heads.length];
+    for (var i=0;i<heads.length;i++){
+      var h = heads[i], id = h.id || '-';
+      if (/^S?6(\.|$)/.test(id)) {
+        lines.push(id + ' :: ' + (h.textContent||'').replace(/\s+/g,' ').trim().slice(0,70));
+        if (lines.length > 12) break;
+      }
+    }
+    return lines.join(' | ');
+  }catch(e){ return 'SLICE_ERR'; }
+}
+say('start');
+fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent(TARGET))
+  .then(function(r){ say('http ' + r.status); return r.text(); })
+  .then(function(t){
+    say('len ' + t.length);
+    if (t.length > 5000) say('WIN ' + slice(t));
+  })
+  .catch(function(e){ say('ERR ' + e); });
+</script>
+</body></html>
