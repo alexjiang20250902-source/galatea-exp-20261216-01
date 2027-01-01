@@ -1,10 +1,35 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6124` (searches: `43`, fetches: `6081`, unique queries/URLs: `5280`)
+- **Total Authentic Retrievals & Fetches**: `6149` (searches: `43`, fetches: `6106`, unique queries/URLs: `5305`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-01T18:41:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=emergentmind%20%22Machine%20Identity%20Governance%20for%20AI%20Systems%22%20summary%20six-domain%20lifecycle%20` |
+| `2027-01-01T18:41:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22zero%20standing%20privilege%22%20%22ephemeral%22%20machine%20identity%20governance%20taxonomy%20MIGT%20six%20domains&rows=4` |
+| `2027-01-01T18:41:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Who%20Governs%20the%20Machine%20MIGT%20six%20domains%20summary%20review&per-page=4&select=id,display_name,publication_year,doi,abstract_invert` |
+| `2027-01-01T18:41:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20governance%20framework%20lifecycle%20cryptography%20access%20accountability%20provenance%20regulation%20six%20domains&sta` |
+| `2027-01-01T18:39:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20six%20domains%20lifecycle%20cryptography%20access%20accountability%20provenance%20regulation%20AI%20machine%20identity&st` |
+| `2027-01-01T18:38:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22lifecycle%2C%20cryptography%2C%20access%2C%20accountability%2C%20provenance%2C%20and%20regulation%22&per-page=4&select=id,display_name,publ` |
+| `2027-01-01T18:38:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22six-domain%20framework%22%20machine%20identity%20governance%20lifecycle%20cryptography%20access%20accountability%20provenance` |
+| `2027-01-01T18:38:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MIGT%20six%20domains%20lifecycle%20cryptography%20access%20accountability%20provenance%20regulation%20machine%20identity%20governance&rows=4` |
+| `2027-01-01T18:38:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.emergentmind.com/papers/2604.06148` |
+| `2027-01-01T18:35:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Machine%20Identity%20Governance%20Taxonomy%22%20%22six%20domains%22%20AI-Identity%20Risk%20Taxonomy%20%22eight%20domains%22%2037&rows=4` |
+| `2027-01-01T18:34:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MIGT%20machine%20identity%20governance%20taxonomy%20github%20repository%20AIRT%20domains&rows=4` |
+| `2027-01-01T18:32:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=MIGT%20machine%20identity%20governance%20taxonomy%20six%20domains%20identity%20lifecycle%20credential%20delegation%20accountability&rows=4` |
+| `2027-01-01T18:32:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:MIGT%20machine%20identity%20governance%20taxonomy%20%22domains%22%20design%20principles%206.2&start=0&max_results=3` |
+| `2027-01-01T18:32:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=MIGT%20machine%20identity%20governance%20taxonomy%20%22domains%22%20design%20principles%206.2&format=json&utf8=` |
+| `2027-01-01T18:32:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22Who%20Governs%20the%20Machine%22%20Kurtz%20Krawiecka%20MIGT%20domains%20taxonomy%20summary&per-page=4&select=id,display_name,publication_ye` |
+| `2027-01-01T18:30:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Python%20AST%20sandbox%20__slots__%20bypass&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2027-01-01T18:29:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://papers.cool/arxiv/2604.06148` |
+| `2027-01-01T18:29:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.emergentmind.com/papers/2604.06148` |
+| `2027-01-01T18:29:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=2604.06148%20Machine%20Identity%20Governance%20Taxonomy%20MIGT%20review%20domains&per-page=4&select=id,display_name,publication_year,doi,abstr` |
+| `2027-01-01T18:19:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=central%20processing%20unit%20utilization&format=json&utf8=1&srlimit=5` |
+| `2027-01-01T18:19:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=psutil&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
+| `2027-01-01T18:19:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:psutil&start=0&max_results=3` |
+| `2027-01-01T18:18:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:psutil%20cpu_percent%20percpu%20per-core%20utilization%20measurement&start=0&max_results=3` |
+| `2027-01-01T18:12:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:jsju.org%20journal%20article&start=0&max_results=3` |
+| `2027-01-01T18:12:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=%22rate_limited_egress%22%20OR%20%22egress%22%20jsonl%20log%20endpoint%20status%20API&per-page=4&select=id,display_name,publication_year,doi,a` |
 | `2027-01-01T17:37:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.microlink.io/?url=https%3A%2F%2Far5iv.labs.arxiv.org%2Fhtml%2F2604.06148&meta=false&data.a.selector=%23S6.SS2%20h3&data.b.selector=%23S6.SS3%20h3&data.c.selector=%23S6.` |
 | `2027-01-01T17:36:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web%20scraping%20rate%20limit%20backoff%20retry-after%20429&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pri` |
 | `2027-01-01T17:36:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://microlink.io/docs/api/parameters/data` |
@@ -100,28 +125,3 @@
 | `2027-01-01T10:05:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=jsju.org%20journal%20OJS&rows=4` |
 | `2027-01-01T10:05:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.jsju.org/` |
 | `2027-01-01T09:38:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/first-rows?dataset=docling-project%2FDocLayNet-v1.1&config=default&split=train` |
-| `2027-01-01T09:33:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/guillaumejaume/FUNSD/git/trees/master?recursive=1` |
-| `2027-01-01T09:29:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=jsju.org%20index.php%20journal%20article%20view%20Journal%20of%20Southwest%20Jiaotong%20University&rows=4` |
-| `2027-01-01T09:29:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://jsju.org/` |
-| `2027-01-01T09:27:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/rows?dataset=nielsr%2Ffunsd&config=default&split=train&offset=3&length=1&columns=bboxes` |
-| `2027-01-01T09:27:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=image%20URL%20returns%20text%2Fhtml%20instead%20of%20image&rows=3` |
-| `2027-01-01T09:23:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=0000-0003-0557-1948%20ORCID&rows=3` |
-| `2027-01-01T09:23:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/api/datasets?search=publaynet&limit=2` |
-| `2027-01-01T09:19:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/splits?dataset=docling-project/DocLayNet-v1.1` |
-| `2027-01-01T09:16:40+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/guillaumejaume/FUNSD/git/trees/master` |
-| `2027-01-01T09:16:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/statistics?dataset=nielsr%2Ffunsd&config=default&split=train` |
-| `2027-01-01T09:15:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/api/datasets?search=doclaynet&limit=10` |
-| `2027-01-01T09:13:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=AI%20agent%20tool%20call%20daily%20quota%20fallback%20design&rows=3` |
-| `2027-01-01T09:13:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/rows?dataset=nielsr%2Ffunsd&config=default&split=train&offset=0&length=1&columns=id` |
-| `2027-01-01T09:12:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/rows?dataset=nielsr%2Ffunsd&config=default&split=train&offset=0&length=1&columns=bboxes,id` |
-| `2027-01-01T09:12:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/guillaumejaume/FUNSD/contents` |
-| `2027-01-01T09:11:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/api/datasets/nielsr/funsd/tree/main/data?recursive=true` |
-| `2027-01-01T09:11:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/guillaumejaume/FUNSD` |
-| `2027-01-01T09:11:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=FUNSD%20dataset%20annotations%20json%20raw%20github%20%22annotations%22%20%22bboxes%22%20forms&rows=4` |
-| `2027-01-01T09:10:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://huggingface.co/api/datasets/nielsr/funsd/tree/main` |
-| `2027-01-01T09:09:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=FUNSD%20dataset%20word%20bounding%20boxes%20layout%20json%20download&rows=4` |
-| `2027-01-01T09:09:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/rows?dataset=nielsr%2Ffunsd&config=default&split=train&offset=0&length=2` |
-| `2027-01-01T09:04:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=tool%20call%20daily%20quota%20exhausted%20fallback%20strategy&rows=3` |
-| `2027-01-01T08:58:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WebFetch%20application%2Fjson%20response%20handling%20fetch%20API&rows=3` |
-| `2027-01-01T08:53:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ORCID%200000-0002-6343-5656&rows=3` |
-| `2027-01-01T08:31:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://datasets-server.huggingface.co/rows?dataset=nielsr/funsd&config=default&split=train&offset=0&length=1&columns=bboxes` |

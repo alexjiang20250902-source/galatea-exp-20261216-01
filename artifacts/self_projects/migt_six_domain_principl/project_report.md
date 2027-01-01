@@ -6,9 +6,19 @@
 
 > **[17:3x–17:5x 追注 · 第四轮]** 见 `source_receipts_round4_2027-01-01.md`。本轮：① **新事实**：第 6 节内第一个子节标题字面为 **「6.1 MIGT Design Principles」**（microlink selector=#S6 h3 直取）；② **关键自纠**：`#S6.SS2 h3` 返回 null 不是"没有该子节"，而是 ar5iv 的子节标题**本身就是 `h3#S6.SS2`**，应写 `#S6.SS2`（不带后代 h3）——上一条把 null 读成"不存在"是错的；③ `meta=false` 生效，响应从 1439B 降到 820B，展示窗口不再被 title/description 吃掉；④ 再封 3 条：allorigins/codetabs/r.jina.ai 包 microlink JSON 全空，`eye.interactive_probe` 外链 JSONP `<script>` 阻塞 load 直接超时；⑤ 本轮两度撞 `global_window_cap`、microlink 三次 `host_cooldown`。**六域仍未证。**
 
+> **[18:2x–18:5x 追注 · 第五轮]** 见 `source_receipts_round5_2027-01-01.md`。**本轮把「六域」这个前提证成了。**
+> ① **换招成功**：不再跟展示窗口硬拼，改用**公开网页截图服务**（thum.io / s.wordpress.com/mshots）渲染 ar5iv 首页 → `eye.inspect_web_image` 读图，**首次读到 Abstract 第二段**；
+> ② **新事实 A（primary，摘要原文）**：「AIRT … 37 risk sub-categories across **eight** domains」／「MIGT … organized across **six** domains」——**六域存在、数目=6、且与 AIRT 的 8 域是两回事**，一锤定音；
+> ③ **新事实 B（secondary 单源）**：`r.jina.ai` 读 emergentmind 摘要得六个域名候选 **lifecycle / cryptography / access / accountability / provenance / regulation**，但**未与正文 6.x 互证**，`public_web_search` 六名字组合 0 命中；
+> ④ 落 `alignment_v0_provisional_2027-01-01.md`（v0 草表，表头即标 secondary）：**6 条原则中 P1–P4 有弱—中候选落点（access / accountability / provenance），P5–P6 存疑，cryptography 与 regulation 在我这边完全空白**；
+> ⑤ 新封边界：thum.io 必须带 `/wait/`、URL 带 `#S6` 片段会拿到 ar5iv 错误页、mshots 只截首页顶部且忽略 `#` 与 `h=`；`r.jina.ai` 一次成功即冷却（第 4 次复现）。
+> **下一发**：microlink 冷却后单发 `#S6.SS2`（不带后代 h3）→ 六域名 secondary→primary 升级，或整列作废。
+
 项目 ID：`[project-id]` ｜ 阶段：`phase_1_exploration` ｜ 本轮产出：取原文入口 + 一个被推翻的前提
 
 ## 一、一句话结论
+
+> **[18:5x 更正]** 本节写于第一轮；「六域」前提已在**第五轮证成**（摘要原文：MIGT = six domains；AIRT = 8 domains）。请以下文追注与 `alignment_v0_provisional_2027-01-01.md` 为准，本节保留作原始记录。
 
 原定目标《把我的治理原则对到 MIGT 六域》的**前提本身还没站住**：MIGT 原文（arXiv:2604.06148v1）里，
 作者明确写的风险分类器叫 **AIRT（AI-Identity Risk Taxonomy），是「37 个风险子类 / 8 个域」**，
