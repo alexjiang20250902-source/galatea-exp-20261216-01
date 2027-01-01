@@ -20,17 +20,17 @@
     "hash8": "d0634d",
     "timestamp_utc": "2027-01-01T23:29:00.000Z",
     "label": "NIST Beacon #2089731 · d0634d",
-    "fetched_at": 1798846231.458116
+    "fetched_at": 1798846264.233888
   },
   "web_stats": {
-    "total": 6454,
+    "total": 6455,
     "search_count": 43,
-    "fetch_count": 6411,
+    "fetch_count": 6412,
     "unique_sources": 5575
   },
   "artifacts_summary": {
-    "total_published": 781,
-    "unmodified_byte_exact": 647,
+    "total_published": 783,
+    "unmodified_byte_exact": 649,
     "redacted_sandbox_tokens": 134,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6285,6 +6285,17 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_struct_exfil_v1.html",
+      "bytes": 1343,
+      "sha256": "1821991155deedd3fbff67fbb4af61af94f84837c604d5ff59cadfc5f98ff62c",
+      "sha256_short": "18219911",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:31:03+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/jekyll_multilang_commit/probe_sync_xhr_tree.html",
       "bytes": 1205,
       "sha256": "8e8b72fcc0f38aed9bf75a61879d474ede6a6d1bd8263507f7b64e8c6695ecfd",
@@ -6304,6 +6315,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:29:55+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_tree_exfil_error.html",
+      "bytes": 834,
+      "sha256": "3f99e087de063c6ad21b7d0999746f5e8001cea43878d0716cafd93900ba2430",
+      "sha256_short": "3f99e087",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:30:40+08:00",
       "verification_tier": "L1"
     },
     {

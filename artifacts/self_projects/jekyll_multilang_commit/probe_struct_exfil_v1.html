@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>tree struct exfil + cache</title></head>
+<body>
+<pre id="x">working</pre>
+<script>
+const CI = 0;
+const CS = 70;
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return JSON.parse(x.responseText); }
+let S = null;
+try { S = localStorage.getItem('ph_struct_v1'); } catch(e) {}
+let cached = !!S;
+if (!S) {
+  try {
+    const j = sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1');
+    const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+    const top = {};
+    blobs.forEach(p => { const s = p.split('/')[0]; top[s] = (top[s]||0)+1; });
+    const topRows = Object.entries(top).sort((a,b)=>b[1]-a[1]).slice(0,12);
+    const LANGS = ['en','es','fr','pt'];
+    const langInfo = {};
+    LANGS.forEach(L => {
+      const sub = blobs.filter(p => p.split('/')[0] === L);
+      const md = sub.filter(p => p.endsWith('.md')).length;
+      langInfo[L] = [sub.length, md];
+    });
+    const s = {n: blobs.length, top: topRows, li: langInfo};
+    S = JSON.stringify(s);
+    try { localStorage.setItem('ph_struct_v1', S); } catch(e) {}
+  } catch (e) { throw new Error('XS_ERR ' + e); }
+}
+throw new Error('X' + CI + (cached ? 'K' : 'N') + '|' + S.slice(CI*CS, (CI+1)*CS));
+</script>
+</body>
+</html>

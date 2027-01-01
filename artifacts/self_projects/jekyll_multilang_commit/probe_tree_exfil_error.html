@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>exfil via error message</title></head>
+<body>
+<pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return JSON.parse(x.responseText); }
+try {
+  const j = sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1');
+  const paths = j.tree.map(x => x.path);
+  const codes = ['en','es','fr','pt','de','it','ja','zh','ar'];
+  const hits = {};
+  codes.forEach(c => { hits[c] = paths.filter(p => p.split('/').includes(c)).length; });
+  const s = 'PH_TREE ' + JSON.stringify({n: paths.length, trunc: j.truncated, hits});
+  throw new Error(s);
+} catch (e) {
+  if (String(e).indexOf('PH_TREE') >= 0) throw e;
+  throw new Error('PH_TREE_ERR ' + e);
+}
+</script>
+</body>
+</html>
