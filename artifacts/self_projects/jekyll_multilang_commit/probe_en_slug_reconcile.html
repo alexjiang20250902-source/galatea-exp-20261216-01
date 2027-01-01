@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>en slugs reconcile</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const a = blobs.filter(p => p.indexOf('en/lessons/') === 0 && p.endsWith('.md'));
+  const slugs = a.map(p => p.split('/').pop().replace(/\.md$/, '')).sort();
+  const uniq = new Set(slugs);
+  const nested = a.filter(p => p.slice(11).indexOf('/') >= 0);
+  const dup = {};
+  slugs.forEach(s => { dup[s] = (dup[s]||0)+1; });
+  const dups = Object.keys(dup).filter(k => dup[k] > 1);
+  const tail = slugs.slice(135);
+  throw new Error('REC slugs=' + slugs.length + ' uniq=' + uniq.size + ' nested=' + nested.length + ' dups=' + dups.join('|') + ' tail135=' + tail.join(','));
+} catch (e) {
+  if (String(e).indexOf('REC ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,120));
+}
+</script>
+</body>
+</html>

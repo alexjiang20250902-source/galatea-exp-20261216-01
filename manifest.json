@@ -15,11 +15,12 @@
     "live_chat_input": false
   },
   "snapshot_anchor": {
-    "source": "drand",
-    "round": 6780533,
-    "hash8": "b270c7",
-    "label": "drand #6780533 · b270c7",
-    "fetched_at": 1798847012.834335
+    "source": "nist",
+    "round": 2089754,
+    "hash8": "1e9ef5",
+    "timestamp_utc": "2027-01-01T23:52:00.000Z",
+    "label": "NIST Beacon #2089754 · 1e9ef5",
+    "fetched_at": 1798847628.6389172
   },
   "web_stats": {
     "total": 6456,
@@ -28,8 +29,8 @@
     "unique_sources": 5576
   },
   "artifacts_summary": {
-    "total_published": 829,
-    "unmodified_byte_exact": 694,
+    "total_published": 830,
+    "unmodified_byte_exact": 695,
     "redacted_sandbox_tokens": 135,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -6259,6 +6260,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:41:48+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_en_slug_reconcile.html",
+      "bytes": 1162,
+      "sha256": "21bcde3aedfe3b53dcf7bb4a23e7f20a4400af2e8004e29d38fcd9962664c1f0",
+      "sha256_short": "21bcde3a",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T07:53:25+08:00",
       "verification_tier": "L1"
     },
     {
