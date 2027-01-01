@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>fr batch 0-13</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const enSet = new Set(blobs.filter(p => p.indexOf('en/lessons/') === 0 && p.endsWith('.md')).map(p => p.split('/').pop().replace(/\.md$/, '')));
+  const fr = blobs.filter(p => p.indexOf('fr/lecons/') === 0 && p.endsWith('.md')).sort();
+  const batch = fr.slice(0, 14);
+  let hasOrig = 0, match = 0, mism = 0;
+  batch.forEach(p => {
+    const t = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/' + p);
+    const m = t.match(/^original\s*:\s*(.+)$/m);
+    if (m) { hasOrig++; const o = m[1].trim().replace(/^["']|["']$/g,''); if (enSet.has(o)) match++; else mism++; }
+  });
+  throw new Error('F0 n=' + batch.length + ' has=' + hasOrig + ' match=' + match + ' mism=' + mism);
+} catch (e) {
+  if (String(e).indexOf('F0 ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,120));
+}
+</script>
+</body>
+</html>
