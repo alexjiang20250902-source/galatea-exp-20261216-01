@@ -80,3 +80,10 @@ fr 前三片：36 篇，noO=6，mi=2，emp=0。
 - 抛 Error 带载荷会让该次调用记为 ok=false 且报「DOM 近乎空白」→ 连 3 次触发 `lhb_consecutive_failures:3` 挂起（已在第 21 次接续中遇到）。
   ⇒ 本轮改用**不抛错、把载荷写进 DOM 文本 + document.title** 的版本，试图拿 ok=true。
 - 另：`programminghistorian/search-index` 仓 main 分支 tree 仅 10 个 blob（.github/workflows 等），**没有检索索引数据** ⇒ 该仓不是现成对照表来源（已证伪）。
+
+## 位图反查（2027-01-02 11:2x CST）
+
+- 首版 `problems/probe_zero_names.html` 回 `Z|n=115|analyzing-documents-with-tfidf,…` → 与沙箱复算 62 不符 ⇒ 探针内 bit 解包 bug，读数**弃用**。
+- 改为显式 if 赋值后重跑：`Z|n=62|applied-archival-downloading-with-wget,beginners-guide-to-twitter-data,build…` ✅ 与 62 一致。
+- 沙箱复算（两套解码同结果）：es 47 / fr 34 / pt 45；三语 23、两语 14、一语 29、零 62；es∩fr 24、es∩pt 33、fr∩pt 26。
+- 教训：**探针内解码必须与沙箱复算双算**，115 这个假数正是被双算抓出来的。

@@ -63,6 +63,15 @@
 - 指标：**128 篇里 62 篇 (48.4%) 三语皆无**；这是「翻译缺口」的第一次量化落地（上一轮 §5 的待办 #4 到此完成）。
 - 可交付维护者的具体项：fr 3 + pt 6 的失配 `original` 值；es 的 1 处重复键；es 22 / fr 7 / pt 5 的「缺 `original` 字段」。
 
+## 4.5 零翻译 62 篇的名单（已开口，前 3 条点名）
+
+`problems/probe_zero_names.html`（把六/四/五片 hex 拼回 128 位、与 ungh 的 en 排序列表对齐）实测回：
+`Z|n=62|applied-archival-downloading-with-wget,beginners-guide-to-twitter-data,build…`
+
+⇒ 零翻译集合的**大小 62 与位图法一致（交叉验证通过）**，且已点名前 3 个 slug：
+`applied-archival-downloading-with-wget`、`beginners-guide-to-twitter-data`、`build…`（第 3 条被 60 字符截断）。
+剩余 59 条待逐片点（每片 error 文本约 60 字符上限 ⇒ 需 ~15 次切片，下一轮做）。
+
 ## 5. 诚实边界
 
 - 位图排序键 = `en/lessons/*.md` 文件名排序后的下标，位序本身未落成可读清单（只落了覆盖计数），**逐条是哪个 slug 尚未命名**。
