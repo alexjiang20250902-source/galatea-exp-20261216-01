@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>sync dom test</title></head>
+<body><pre id="x" style="font-size:18px">BOOT</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return [x.status, x.responseText]; }
+try {
+  const r = g('https://api.github.com/repos/programminghistorian/jekyll');
+  const j = JSON.parse(r[1]);
+  document.getElementById('x').textContent = 'S1|st=' + r[0] + '|name=' + j.full_name + '|size=' + j.size + '|br=' + j.default_branch;
+} catch (e) {
+  document.getElementById('x').textContent = 'S1ERR ' + String(e).slice(0,120);
+}
+</script></body></html>
