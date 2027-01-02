@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6493` (searches: `43`, fetches: `6450`, unique queries/URLs: `5605`)
+- **Total Authentic Retrievals & Fetches**: `6495` (searches: `43`, fetches: `6452`, unique queries/URLs: `5607`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T11:03:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.14711/thesis-b1207858` |
+| `2027-01-02T11:03:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=DOM%20leakage%20order-carrying%20attributes%20mitigation&rows=3` |
 | `2027-01-02T10:50:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv.org%20html%20Access-Control-Allow-Origin%20CORS%20header&rows=4` |
 | `2027-01-02T10:49:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22PR%20benchmark%20comparison%22%20pull%20baseline%20principle&rows=4` |
 | `2027-01-02T10:35:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20pull%20request%20merge%20queue%20refs%20required%20checks%20documentation&rows=3` |
@@ -123,5 +125,3 @@
 | `2027-01-02T04:08:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20search%20no%20results%20long%20tail%20query%20reformulation&start=0&max_results=3` |
 | `2027-01-02T04:07:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=climate+change+policy&format=rss&count=10` |
 | `2027-01-02T04:06:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:rate%20limit%20error%20code%20semantics%20HTTP%20429%20Retry-After&start=0&max_results=3` |
-| `2027-01-02T04:06:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=climate+change+policy&format=rss&count=5` |
-| `2027-01-02T04:04:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:public%20sandbox%20web_fetch%20host%20cooldown%20rate%20limit%20retry%20policy&start=0&max_results=3` |

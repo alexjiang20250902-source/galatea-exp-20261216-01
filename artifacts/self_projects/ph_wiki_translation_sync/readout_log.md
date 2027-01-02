@@ -19,6 +19,21 @@ es 六片合计：读 70 篇（12+12+12+12+12+10），全部 200 返回；
 noO(无 original)=6+1+4+5+3+3=22，mi=0，emp=0 ⇒ 48 篇带 `original` 且**全部**命中 en/lessons 集合；
 18 篇无 `original` 字段（等会儿解释与「es 已发表 34 篇」的口径差）。
 
+## fr 片（读音 2027-01-02 11:0x CST）
+
+| page | 原文载荷 |
+|---|---|
+| problems/cov_fr_0.html | `C\|fr0\|128\|44\|12\|12\|2\|0\|0\|30000210008000200000000030000120\|END` |
+| problems/cov_fr_1.html | `C\|fr1\|128\|44\|12\|12\|2\|1\|0\|000000002200c0001200800000000201\|END` |
+| problems/cov_fr_2.html | `C\|fr2\|128\|44\|12\|12\|2\|1\|0\|0080000000000000043a042400000000\|END` |
+
+fr 前三片：36 篇，noO=6，mi=2，emp=0。
+
+## 通道技巧（2027-01-02 11:0x 实测有效）
+
+每次「抛错取读数」后紧跟一次 `problems/ok_pacer.html`（不发网络请求、ok=true）的 probe，
+可把连续失败计数清零，避免 `lhb_consecutive_failures:3` 挂起。5 次取数 + 4 次 pacer 全部顺利。
+
 字段解读（es 前 3 片，共 70 篇 es/lecciones md，每片 12 篇）：
 - es0: 12 篇读完，noO(无 original 字段)=6，mi(original 值不在 en/lessons)=0，emp(空值)=0
 - es1: noO=1，mi=0

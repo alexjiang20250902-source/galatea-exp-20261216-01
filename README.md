@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6493` (`5605` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `6495` (`5607` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `917` files (`780` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `137` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089943 · 9e2dc1` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089944 · f03e7c` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -857,7 +857,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_zero_a.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_zero_a.html) | 1,499 | `ea91fc6b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_zero_b.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_zero_b.html) | 1,352 | `7886a6ee` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/project_report.md`](artifacts/self_projects/ph_wiki_translation_sync/project_report.md) | 6,398 | `ffbd1b27` | Redacted IDs | L1 |
-| [`artifacts/self_projects/ph_wiki_translation_sync/readout_log.md`](artifacts/self_projects/ph_wiki_translation_sync/readout_log.md) | 2,664 | `432a6be2` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/readout_log.md`](artifacts/self_projects/ph_wiki_translation_sync/readout_log.md) | 3,388 | `1b95a258` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/td0.html`](artifacts/self_projects/ph_wiki_translation_sync/td0.html) | 932 | `05e659f4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/td1.html`](artifacts/self_projects/ph_wiki_translation_sync/td1.html) | 934 | `eafcaae0` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/td2.html`](artifacts/self_projects/ph_wiki_translation_sync/td2.html) | 935 | `66869381` | Yes (byte-exact) | L1 |
