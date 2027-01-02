@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>preview url status</title></head>
+<body><pre id="x">working</pre>
+<script>
+function st(u){ try { const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.status; } catch(e){ return 'E'; } }
+try {
+  const U = [
+    'http://programminghistorian.github.io/ph-submissions/en/drafts/translations/lesson-file-name-here',
+    'http://programminghistorian.github.io/ph-submissions/es/borradores/traducciones/lesson-file-name-here',
+    'http://programminghistorian.github.io/ph-submissions/fr/en-cours/traductions/lesson-file-name-here',
+    'http://programminghistorian.github.io/ph-submissions/pt/esbocos/traducoes/lesson-file-name-here'
+  ];
+  const out = U.map(u => st(u));
+  throw new Error('PU|' + out.join(' '));
+} catch (e) { if (String(e).indexOf('PU|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,100)); }
+</script></body></html>

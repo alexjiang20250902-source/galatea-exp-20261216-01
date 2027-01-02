@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>tdf c2</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(g('https://api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1'));
+  const paths = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const dirs = {};
+  paths.forEach(p => { const m = p.match(/^((?:en|es|fr|pt)\/[^\/]+\/[^\/]+)\//); if (m) dirs[m[1]] = (dirs[m[1]]||0)+1; });
+  const keys = Object.keys(dirs).filter(k => /traduc|tradu|transl/i.test(k)).sort();
+  const out = keys.map((k,i) => i + '=' + k.replace(/^[a-z]{2}\//,'') + ':' + dirs[k]).join(' | ');
+  throw new Error('C2|' + out.slice(104, 156));
+} catch (e) { if (String(e).indexOf('C2|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,140)); }
+</script></body></html>

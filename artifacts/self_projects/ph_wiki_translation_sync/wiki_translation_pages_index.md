@@ -87,7 +87,33 @@ PT: http://programminghistorian.github.io/ph-submissions/pt/esbocos/traducoes/le
 ⇒ **结论：翻译的「登记表」不在仓库里，而在 wiki。** 仓库侧只有 front matter 的 `original` 字段可反查；
 wiki 侧提供流程、术语与验收清单。两边没有机器可读的对照表 ⇒ 这正是「索引」要补的缺口。
 
-## 5. 索引的下一步（可证伪）
+## 5. 稿件仓 ph-submissions 的翻译目录（第二轮实测，2027-01-02 08:5x CST）
+
+`api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1`：
+**entries=4193，truncated=false**；按 `(en|es|fr|pt)/<层>/<层>/` 归并出 **18 个目录**，
+其中 8 个是翻译目录（其余是 originals / enablar / inativo 等）：
+
+| 语言 | 翻译目录 | blob 数 |
+|---|---|---|
+| en | `en/drafts/translations/` | 1 |
+| en | `en/published/translations/` | 8 |
+| es | `es/borradores/traducciones/` | 7 |
+| es | `es/publicadas/traducciones/` | 35 |
+| fr | `fr/en-cours/traductions/` | 8 |
+| fr | `fr/publiees/traductions/` | 37 |
+| pt | `pt/esbocos/traduções/` | 1 |
+| pt | `pt/publicadas/traducoes/` | 50 |
+| — | **合计** | **147** |
+
+- 口径说明：同一目录「含目录条目」计数比「纯 blob」多 1（es/publicadas/traducciones 36 vs 35），
+  差额是子目录条目本身，属正常，不是数据矛盾。
+- 结论：**「同步」的两端都是本地化目录名**——发布仓 `jekyll`（`es/lecciones` 等）
+  与稿件仓 `ph-submissions`（`es/borradores/traducciones` 等），**没有任何一层用英文 slug 当路径**。
+  因此索引的键只能是 front matter 的 `original`，不能是路径。
+- 阴性对照：`Checklists-translations.md` 里 4 条 preview 模板 URL（含 `lesson-file-name-here` 占位符）
+  实测全部 **404** —— 占位符不可直接访问，属预期，不构成缺陷。
+
+## 6. 下一步（可证伪）
 
 1. 把 8 页的 raw markdown 落盘为 `wiki_raw/*.md`（目前只拿到长度与计数，正文未全量落盘）。
 2. 从 `Technical-Tutorial-on-Translation-Links.md` 里抽出它给出的 `original`/`lang` YAML 示例块，

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>translation dirs only</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return [x.status, x.responseText]; }
+try {
+  const r = g('https://api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1');
+  const j = JSON.parse(r[1]);
+  const paths = j.tree.map(x => x.path);
+  const dirs = {};
+  paths.forEach(p => { const m = p.match(/^((?:en|es|fr|pt)\/[^\/]+\/[^\/]+)\//); if (m) dirs[m[1]] = (dirs[m[1]]||0)+1; });
+  const keys = Object.keys(dirs).filter(k => /traduc|tradu|transl/i.test(k)).sort();
+  const s = keys.map(k => k.split('/').slice(1).join('/') + '=' + dirs[k]).join(' ; ');
+  const p = parseInt((location.search.match(/p=(\d+)/)||[])[1] || '0', 10);
+  throw new Error('TD' + p + '|' + s.slice(p*60, p*60+60));
+} catch (e) { if (String(e).indexOf('TD') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,140)); }
+</script></body></html>
