@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>orig batch fr 0</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return [x.status, x.responseText]; }
+try {
+  const jk = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1')[1]);
+  const paths = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const base = p => p.split('/').pop().replace(/\.md$/i, '').toLowerCase();
+  const en = new Set(paths.filter(p => /^en\/lessons\/[^\/]+\.md$/i.test(p)).map(base));
+  const L = paths.filter(p => /^fr\/lecons\/[^\/]+\.md$/i.test(p) && !/readme/i.test(p)).sort();
+  const R = 'https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/';
+  const CH = 0, N = 10, sl = L.slice(CH * N, CH * N + N);
+  let s = '';
+  sl.forEach(p => {
+    const r = g(R + p.split('/').map(encodeURIComponent).join('/'));
+    if (r[0] !== 200) { s += 'X'; return; }
+    const fm = r[1].slice(0, 1200);
+    const m = fm.match(/^original[ \t]*:[ \t]*(.*)$/m);
+    if (!m) { s += 'Z'; return; }
+    let v = m[1].replace(/["'#]/g, '').trim().toLowerCase().replace(/^\/+|\/+$/g, '');
+    if (!v) { s += '0'; return; }
+    s += en.has(v) ? 'H' : (en.has(v.split('/').pop()) ? 'h' : 'M');
+  });
+  throw new Error('KF' + CH + '|n' + L.length + '|' + s);
+} catch (e) { if (String(e).indexOf('KF') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,60)); }
+</script></body></html>

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>jekyll tree flag</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const jk = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const ps = JSON.parse(g('https://api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1'));
+  const jp = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const cnt = re => jp.filter(p => re.test(p)).length;
+  throw new Error('T1|jt=' + jk.truncated + '|jn=' + jp.length + '|pt=' + ps.truncated + '|pn=' + ps.tree.length + '|en=' + cnt(/^en\//) + '|enL=' + cnt(/^en\/lessons\//) + '|enD=' + cnt(/^en\/drafts\//) + '|enO=' + cnt(/^en\/(?!lessons|drafts)/));
+} catch (e) { if (String(e).indexOf('T1|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,70)); }
+</script></body></html>
