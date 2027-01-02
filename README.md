@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6471` (`5588` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `849` files (`714` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `drand #6780643 · 1de5f9` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6473` (`5590` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `850` files (`715` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089800 · 2266e9` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -793,6 +793,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/h4.html`](artifacts/self_projects/ph_wiki_translation_sync/h4.html) | 659 | `b499528d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/h5.html`](artifacts/self_projects/ph_wiki_translation_sync/h5.html) | 659 | `c75808d4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/h6.html`](artifacts/self_projects/ph_wiki_translation_sync/h6.html) | 659 | `a942c1d3` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_raw_status_matrix.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_raw_status_matrix.html) | 1,110 | `fec0ccf2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_chunk.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_chunk.html) | 694 | `7fdf17ab` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_dom.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_dom.html) | 559 | `f3f3d91f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_links_title.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_links_title.html) | 703 | `f582fa67` | Yes (byte-exact) | L1 |

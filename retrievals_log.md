@@ -1,10 +1,12 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6471` (searches: `43`, fetches: `6428`, unique queries/URLs: `5588`)
+- **Total Authentic Retrievals & Fetches**: `6473` (searches: `43`, fetches: `6430`, unique queries/URLs: `5590`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T08:39:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Technical-Tutorial-on-Translation-Links.md` |
+| `2027-01-02T08:39:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/French-Translation-Documentation.md` |
 | `2027-01-02T08:37:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/_Sidebar.md` |
 | `2027-01-02T08:35:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PHwiki%20%E7%BF%BB%E8%AF%91%20%E7%9B%B8%E5%85%B3%E9%A1%B5%20%E7%B4%A2%E5%BC%95%20site%3Awiki&rows=4` |
 | `2027-01-02T08:35:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=PHwiki%20%E7%BF%BB%E8%AF%91%20%E7%9B%B8%E5%85%B3%E9%A1%B5%20%E7%B4%A2%E5%BC%95%20site%3Awiki&format=json&utf8=1` |
@@ -123,5 +125,3 @@
 | `2027-01-02T03:32:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96+%E6%94%BF%E7%AD%96&ensearch=1` |
 | `2027-01-02T03:32:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96+%E6%94%BF%E7%AD%96` |
 | `2027-01-02T03:31:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96+%E6%94%BF%E7%AD%96` |
-| `2027-01-02T03:31:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.google.com/search?q=climate+change+policy&hl=en` |
-| `2027-01-02T03:30:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=climate+change+policy&ensearch=1` |

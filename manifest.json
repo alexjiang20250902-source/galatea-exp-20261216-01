@@ -15,21 +15,22 @@
     "live_chat_input": false
   },
   "snapshot_anchor": {
-    "source": "drand",
-    "round": 6780643,
-    "hash8": "1de5f9",
-    "label": "drand #6780643 · 1de5f9",
-    "fetched_at": 1798850335.774084
+    "source": "nist",
+    "round": 2089800,
+    "hash8": "2266e9",
+    "timestamp_utc": "2027-01-02T00:38:00.000Z",
+    "label": "NIST Beacon #2089800 · 2266e9",
+    "fetched_at": 1798850403.884032
   },
   "web_stats": {
-    "total": 6471,
+    "total": 6473,
     "search_count": 43,
-    "fetch_count": 6428,
-    "unique_sources": 5588
+    "fetch_count": 6430,
+    "unique_sources": 5590
   },
   "artifacts_summary": {
-    "total_published": 849,
-    "unmodified_byte_exact": 714,
+    "total_published": 850,
+    "unmodified_byte_exact": 715,
     "redacted_sandbox_tokens": 135,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -8382,6 +8383,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T08:38:26+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_raw_status_matrix.html",
+      "bytes": 1110,
+      "sha256": "fec0ccf2d3a4d3a59abaadf6b7478e76a07861b05ed584d3077a47c372e1f402",
+      "sha256_short": "fec0ccf2",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:39:38+08:00",
       "verification_tier": "L1"
     },
     {

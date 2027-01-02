@@ -2,27 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6471,
+    "total": 6473,
     "search_count": 43,
-    "fetch_count": 6428,
-    "unique_sources": 5588
+    "fetch_count": 6430,
+    "unique_sources": 5590
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2027-01-01T12:16:22Z",
-      "at_utc8": "2027-01-01T20:16:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22Machine%20Identity%20Governance%20Taxonomy%22%20MIGT%20domains%20lifecycle%20cryptography%20accountability%20provenance&rows=4"
-    },
-    {
-      "at_utc": "2027-01-01T12:17:28Z",
-      "at_utc8": "2027-01-01T20:17:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=MIGT%20%E6%9C%BA%E5%99%A8%E8%BA%AB%E4%BB%BD%E6%B2%BB%E7%90%86%20%E5%88%86%E7%B1%BB%20%E5%85%AD%E5%9F%9F%20%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F%"
-    },
     {
       "at_utc": "2027-01-01T12:18:20Z",
       "at_utc8": "2027-01-01T20:18:20+08:00",
@@ -1758,6 +1744,20 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/_Sidebar.md"
+    },
+    {
+      "at_utc": "2027-01-02T00:39:09Z",
+      "at_utc8": "2027-01-02T08:39:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/French-Translation-Documentation.md"
+    },
+    {
+      "at_utc": "2027-01-02T00:39:49Z",
+      "at_utc8": "2027-01-02T08:39:49+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Technical-Tutorial-on-Translation-Links.md"
     }
   ]
 }

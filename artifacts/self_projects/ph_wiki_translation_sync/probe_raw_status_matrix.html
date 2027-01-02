@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>wiki raw status matrix</title></head>
+<body><pre id="x">working</pre>
+<script>
+function st(u){ try { const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.status; } catch(e){ return 'E'; } }
+try {
+  const base = 'https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/';
+  const cands = [
+    'Agreed-Terminology-for-PH-en-fran%C3%A7ais.md',
+    'Agreed-Terminology-for-PH-em-portugu%C3%AAs.md',
+    'Agreed-terminology-PH-em-portugu%C3%AAs.md',
+    'French-Translation-Documentation.md',
+    'Technical-Tutorial-on-Translation-Links.md',
+    'Technical-Tutorial-on-Setting-Up-a-New-Language.md',
+    'Achieving-Sustainability-Agreed-terminology-PH-em-portugu%C3%AAs.md',
+    'Requesting-Translation-Guidelines.md',
+    'Checklists-translations.md'
+  ];
+  const out = [];
+  cands.forEach((c,i) => out.push(i + '=' + st(base + c)));
+  throw new Error('ST|' + out.join(' '));
+} catch (e) { if (String(e).indexOf('ST|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,100)); }
+</script></body></html>
