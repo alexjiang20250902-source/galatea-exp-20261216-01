@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `6493` (`5605` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `914` files (`777` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `137` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089935 · a0f976` (`beacon.nist.gov`) |
+| **Published Artifacts** | `915` files (`778` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `137` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089937 · f4c9c3` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -838,6 +838,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_rate_listing.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_rate_listing.html) | 1,002 | `1952cc2e` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_raw_status_matrix.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_raw_status_matrix.html) | 1,110 | `fec0ccf2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_search_index_repo.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_search_index_repo.html) | 1,006 | `5362b44a` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_searchindex_tree.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_searchindex_tree.html) | 940 | `b6c7d901` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_chunk.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_chunk.html) | 694 | `7fdf17ab` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_dom.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_dom.html) | 559 | `f3f3d91f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_links_title.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_links_title.html) | 703 | `f582fa67` | Yes (byte-exact) | L1 |
