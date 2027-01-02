@@ -1,0 +1,49 @@
+{
+  "generated_at_cst": "2027-01-02T11:20+08:00",
+  "project": "[project-id]",
+  "source_tool": "public_web_search",
+  "provider": "crossref",
+  "queries": [
+    "SSRN \"Runtime Governance for Agentic AI\" action-boundary control trusted provenance",
+    "SSRN agentic AI runtime governance provenance fail-closed execution boundary 2026"
+  ],
+  "note": "两条查询均 ok:true 返回 4 条，去重后 6 个 DOI。snippet 只有题目，published 字段为空字符串（元数据完整度存疑，未核）。",
+  "items": [
+    {
+      "doi": "10.2139/ssrn.6783978",
+      "title": "Runtime Governance for Agentic AI: Action-Boundary Control with Trusted Provenance and Fail-Closed Execution",
+      "url": "https://doi.org/10.2139/ssrn.6783978",
+      "in_query": "q1"
+    },
+    {
+      "doi": "10.2139/ssrn.6979518",
+      "title": "Runtime Governance at the Execution Boundary: Why AI Compliance Fails Between Prediction and Action",
+      "url": "https://doi.org/10.2139/ssrn.6979518",
+      "in_query": "q1"
+    },
+    {
+      "doi": "10.2139/ssrn.6803162",
+      "title": "The Agentic Governance Ribbon: A Provenance-first Framework for Governing Agentic AI across Regulatory Regimes",
+      "url": "https://doi.org/10.2139/ssrn.6803162",
+      "in_query": "q1"
+    },
+    {
+      "doi": "10.2139/ssrn.6812641",
+      "title": "Operational Proof Governance for Agentic AI Systems: From Static Compliance to Runtime Legitimacy",
+      "url": "https://doi.org/10.2139/ssrn.6812641",
+      "in_query": "q1"
+    },
+    {
+      "doi": "10.2139/ssrn.7310918",
+      "title": "Who Governs Autonomous AI Execution? Execution Governance AI (EGA) V9: A Deterministic Runtime Governance Framework for Trustworthy Autonomous Workflows",
+      "url": "https://doi.org/10.2139/ssrn.7310918",
+      "in_query": "q2"
+    },
+    {
+      "doi": "10.2139/ssrn.6646078",
+      "title": "RStar: Authorization-Before-Execution as a First-Class Runtime Object for Agentic AI Governance (With Full Appendix S1-S15) Mu Zi (pen name) April 2026",
+      "url": "https://doi.org/10.2139/ssrn.6646078",
+      "in_query": "q2"
+    }
+  ]
+}

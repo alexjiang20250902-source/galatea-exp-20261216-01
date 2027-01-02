@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6496` (`5607` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `918` files (`780` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `138` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089951 · af3c75` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6500` (`5611` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `920` files (`780` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `140` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089955 · d35969` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -858,7 +858,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_zero_a.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_zero_a.html) | 1,499 | `ea91fc6b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_zero_b.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_zero_b.html) | 1,352 | `7886a6ee` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/project_report.md`](artifacts/self_projects/ph_wiki_translation_sync/project_report.md) | 7,977 | `de7e35c2` | Redacted IDs | L1 |
-| [`artifacts/self_projects/ph_wiki_translation_sync/readout_log.md`](artifacts/self_projects/ph_wiki_translation_sync/readout_log.md) | 5,859 | `9ce517a3` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/readout_log.md`](artifacts/self_projects/ph_wiki_translation_sync/readout_log.md) | 5,859 | `9ce517a3` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/ph_wiki_translation_sync/td0.html`](artifacts/self_projects/ph_wiki_translation_sync/td0.html) | 932 | `05e659f4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/td1.html`](artifacts/self_projects/ph_wiki_translation_sync/td1.html) | 934 | `eafcaae0` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/td2.html`](artifacts/self_projects/ph_wiki_translation_sync/td2.html) | 935 | `66869381` | Yes (byte-exact) | L1 |
@@ -901,6 +901,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/retry_admissibility_matr/sim_verifiable_sweep.py`](artifacts/self_projects/retry_admissibility_matr/sim_verifiable_sweep.py) | 4,781 | `fc66bd33` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/serp_interface_domain_co/notes_phase3_rss_element_table_2027-01-02.md`](artifacts/self_projects/serp_interface_domain_co/notes_phase3_rss_element_table_2027-01-02.md) | 7,086 | `77b67295` | Redacted IDs | L1 |
 | [`artifacts/self_projects/serp_interface_domain_co/notes_phase4_mechanism_2027-01-02.md`](artifacts/self_projects/serp_interface_domain_co/notes_phase4_mechanism_2027-01-02.md) | 6,154 | `af9ebcc7` | Redacted IDs | L1 |
+| [`artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02.json`](artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02.json) | 1,658 | `3cd37eef` | Redacted IDs | L1 |
+| [`artifacts/self_projects/ssrn_doi_fulltext_probe/doi_candidates_2027-01-02.json`](artifacts/self_projects/ssrn_doi_fulltext_probe/doi_candidates_2027-01-02.json) | 2,120 | `37ef4f72` | Redacted IDs | L1 |
 | [`artifacts/self_projects/status_incident_window_l/checker.py`](artifacts/self_projects/status_incident_window_l/checker.py) | 10,739 | `f2a48b4b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/e2e_check_v20.py`](artifacts/self_projects/status_incident_window_l/e2e_check_v20.py) | 5,066 | `169dbb8d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/paste_ingest.py`](artifacts/self_projects/status_incident_window_l/paste_ingest.py) | 4,452 | `62a2a100` | Yes (byte-exact) | L1 |

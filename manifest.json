@@ -16,23 +16,23 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089951,
-    "hash8": "af3c75",
-    "timestamp_utc": "2027-01-02T03:09:00.000Z",
-    "label": "NIST Beacon #2089951 · af3c75",
-    "fetched_at": 1798859458.280093
+    "round": 2089955,
+    "hash8": "d35969",
+    "timestamp_utc": "2027-01-02T03:13:00.000Z",
+    "label": "NIST Beacon #2089955 · d35969",
+    "fetched_at": 1798859702.6348002
   },
   "web_stats": {
-    "total": 6496,
+    "total": 6500,
     "search_count": 43,
-    "fetch_count": 6453,
-    "unique_sources": 5607
+    "fetch_count": 6457,
+    "unique_sources": 5611
   },
   "artifacts_summary": {
-    "total_published": 918,
+    "total_published": 920,
     "unmodified_byte_exact": 780,
-    "redacted_sandbox_tokens": 138,
-    "exact_broadcast_l2_matches": 27,
+    "redacted_sandbox_tokens": 140,
+    "exact_broadcast_l2_matches": 28,
     "excluded_internal_files_count": 21
   },
   "artifacts": [
@@ -9106,10 +9106,10 @@
       "sha256": "9ce517a3128c5d305720b43449ea1a3e620b140102e2eddd27d7456a5b8a4efb",
       "sha256_short": "9ce517a3",
       "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": false,
+      "matches_broadcast_l2_receipt": true,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T11:10:34+08:00",
-      "verification_tier": "L1"
+      "verification_tier": "L2"
     },
     {
       "path": "artifacts/self_projects/ph_wiki_translation_sync/td0.html",
@@ -9571,6 +9571,28 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2027-01-02T05:33:23+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02.json",
+      "bytes": 1658,
+      "sha256": "3cd37eef7f4a488ab0d3f906c5310a3e0e9d961cf194e6b594c9b75244b90b63",
+      "sha256_short": "3cd37eef",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-02T11:14:37+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ssrn_doi_fulltext_probe/doi_candidates_2027-01-02.json",
+      "bytes": 2120,
+      "sha256": "37ef4f727e8e3cb1427a05821f98a5fe4dacfec52401fe528b0c3e5a82749466",
+      "sha256_short": "37ef4f72",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-02T11:14:31+08:00",
       "verification_tier": "L1"
     },
     {

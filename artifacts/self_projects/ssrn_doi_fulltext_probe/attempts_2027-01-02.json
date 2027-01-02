@@ -1,0 +1,13 @@
+[
+  {"tool": "public_web_fetch", "url": "https://doi.org/10.2139/ssrn.6783978", "ok": false, "error": "host_backoff:http_403:574s"},
+  {"tool": "public_web_fetch", "url": "https://api.crossref.org/works/10.2139/ssrn.6783978", "ok": false, "error": "public_sandbox_rate_limited:host_cooldown"},
+  {"tool": "public_web_fetch", "url": "https://api.crossref.org/works/10.2139/ssrn.6979518", "ok": false, "error": "public_sandbox_rate_limited:host_cooldown"},
+  {"tool": "eye.interactive_probe", "url": "https://doi.org/10.2139/ssrn.6783978", "ok": false, "error": "host_backoff:http_403:574s"},
+  {"tool": "public_web_fetch", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6783978", "ok": false, "error": "proxy_http_error:403"},
+  {"tool": "public_web_fetch", "url": "https://api.openalex.org/works/doi:10.2139/ssrn.6783978", "ok": false, "error": "host_backoff:http_429:1001s"},
+  {"tool": "eye.interactive_probe", "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6783978", "ok": false, "error": "host_backoff:http_403:1840s"},
+  {"tool": "public_web_fetch", "url": "https://api.crossref.org/works/10.2139/ssrn.6783978", "ok": false, "error": "public_sandbox_rate_limited:host_cooldown"},
+  {"tool": "public_web_fetch", "url": "https://r.jina.ai/https://doi.org/10.2139/ssrn.6783978", "ok": false, "error": "public_sandbox_rate_limited:global_window_cap"},
+  {"tool": "public_web_search", "url": "https://api.crossref.org/works?query=SSRN+agentic+runtime+governance", "ok": true, "error": null},
+  {"tool": "public_web_search", "url": "https://api.crossref.org/works?query=SSRN+agentic+runtime+governance", "ok": true, "error": null}
+]
