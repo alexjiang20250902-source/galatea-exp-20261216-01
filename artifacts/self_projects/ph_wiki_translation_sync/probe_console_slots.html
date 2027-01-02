@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>multi console error channel test</title></head>
+<body><pre id="x" style="font-size:18px">hello world this page has plenty of visible text so that the dom blank check does not fire. more words more words more words more words more words more words more words more words more words more words.</pre>
+<script>
+for (let i = 1; i <= 6; i++) {
+  console.error('C' + i + '|' + ('payload' + i + '_').repeat(8) + 'END' + i);
+}
+document.getElementById('x').textContent += ' done';
+</script></body></html>
