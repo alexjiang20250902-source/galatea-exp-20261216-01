@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>cov es module</title></head>
+<body><pre id="x" style="font-size:20px;white-space:pre-wrap">BOOT</pre>
+<script type="module">
+const LANG = 'es';
+const RE = {es:/^es\/lecciones\/[^\/]+\.md$/i, fr:/^fr\/lecons\/[^\/]+\.md$/i, pt:/^pt\/licoes\/[^\/]+\.md$/i}[LANG];
+try {
+  const t0 = Date.now();
+  const tree = await (await fetch('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1')).json();
+  const jp = tree.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const base = p => p.split('/').pop().replace(/\.md$/i, '').toLowerCase();
+  const E = jp.filter(p => /^en\/lessons\/[^\/]+\.md$/i.test(p) && !/readme/i.test(p)).map(base).sort();
+  const idx = {}; E.forEach((s,i)=>{ idx[s]=i; });
+  const F = jp.filter(p => RE.test(p) && !/readme/i.test(p)).sort();
+  const R = 'https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/';
+  const texts = await Promise.all(F.map(p => fetch(R + p.split('/').map(encodeURIComponent).join('/')).then(r => r.ok ? r.text() : null).catch(() => null)));
+  const bits = new Array(E.length).fill(0);
+  let ok=0, noO=0, miss=0, empty=0;
+  texts.forEach(t => {
+    if (t === null) return;
+    ok++;
+    const m = t.slice(0,1500).match(/^original[ \t]*:[ \t]*(.*)$/m);
+    if (!m) { noO++; return; }
+    const v = m[1].replace(/["']/g,'').trim().toLowerCase().replace(/^\/+|\/+$/g,'').split('/').pop();
+    if (!v) { empty++; return; }
+    if (v in idx) bits[idx[v]] = 1; else miss++;
+  });
+  let hex='';
+  for (let i=0;i<bits.length;i+=4) hex += ((bits[i]||0)+2*(bits[i+1]||0)+4*(bits[i+2]||0)+8*(bits[i+3]||0)).toString(16);
+  const rec = 'CM|' + LANG + '|E=' + E.length + '|F=' + F.length + '|ok=' + ok + '|noO=' + noO + '|empty=' + empty + '|miss=' + miss + '|ms=' + (Date.now()-t0) + '|h=' + hex;
+  document.getElementById('x').textContent = rec;
+  document.title = rec.slice(0, 120);
+  throw new Error(rec);
+} catch(e) {
+  if (String(e).indexOf('CM|') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0, 120));
+}
+</script></body></html>

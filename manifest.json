@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089926,
-    "hash8": "ea6945",
-    "timestamp_utc": "2027-01-02T02:44:00.000Z",
-    "label": "NIST Beacon #2089926 · ea6945",
-    "fetched_at": 1798857959.5176132
+    "round": 2089927,
+    "hash8": "417cde",
+    "timestamp_utc": "2027-01-02T02:45:00.000Z",
+    "label": "NIST Beacon #2089927 · 417cde",
+    "fetched_at": 1798858001.0777678
   },
   "web_stats": {
     "total": 6491,
@@ -29,8 +29,8 @@
     "unique_sources": 5603
   },
   "artifacts_summary": {
-    "total_published": 911,
-    "unmodified_byte_exact": 774,
+    "total_published": 912,
+    "unmodified_byte_exact": 775,
     "redacted_sandbox_tokens": 137,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -8526,6 +8526,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T10:44:17+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_cov_mod_es.html",
+      "bytes": 2106,
+      "sha256": "4c7e6eabe3178bfba08bbc36a52316ca377d629c6cf6e933f9ec621bb46638cb",
+      "sha256_short": "4c7e6eab",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T10:46:16+08:00",
       "verification_tier": "L1"
     },
     {
