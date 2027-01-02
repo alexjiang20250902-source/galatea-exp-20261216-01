@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6491` (`5603` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `912` files (`775` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `137` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089927 · 417cde` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6493` (`5605` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `914` files (`777` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `137` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089935 · a0f976` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -805,6 +805,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_async_throw_test.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_async_throw_test.html) | 696 | `6bd29e5b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_async_wait.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_async_wait.html) | 574 | `ae2285fd` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_console_slots.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_console_slots.html) | 562 | `c3fe6719` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_cov_agg.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_cov_agg.html) | 1,745 | `1e144896` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_cov_en_missing.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_cov_en_missing.html) | 2,030 | `c59746d2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_cov_es0.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_cov_es0.html) | 1,729 | `28aae970` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_cov_mod_es.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_cov_mod_es.html) | 2,106 | `4c7e6eab` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_cov_survey.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_cov_survey.html) | 1,367 | `e08c9ece` | Yes (byte-exact) | L1 |

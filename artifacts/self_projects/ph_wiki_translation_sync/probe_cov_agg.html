@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>coverage aggregate</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const jk = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const ps = JSON.parse(g('https://api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1'));
+  const jb = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const pb = ps.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const base = p => p.split('/').pop().replace(/\.md$/i, '').toLowerCase();
+  const mk = re => new Set(jb.filter(p => re.test(p)).map(base));
+  const ENa = jb.filter(p => /^en\/lessons\/[^\/]+\.md$/.test(p)).map(base).filter(n => n !== 'readme');
+  const EN = new Set(ENa);
+  const esPub = pb.filter(p => /^es\/publicadas\/traducciones\/[^\/]+\.md$/.test(p)).map(base);
+  const frPub = pb.filter(p => /^fr\/publiees\/traductions\/[^\/]+\.md$/.test(p)).map(base);
+  const ptPub = pb.filter(p => /^pt\/publicadas\/traducoes\/[^\/]+\.md$/.test(p)).map(base);
+  const esFn = esPub.filter(n => EN.has(n)), frFn = frPub.filter(n => EN.has(n)), ptFn = ptPub.filter(n => EN.has(n));
+  const cov = new Set([...esFn, ...frFn, ...ptFn]);
+  const miss = ENa.filter(n => !cov.has(n));
+  throw new Error('A|' + ENa.length + '|' + esFn.length + '|' + frFn.length + '|' + ptFn.length + '|' + cov.size + '|' + miss.length + '|' + esPub.length + '|' + frPub.length + '|' + ptPub.length);
+} catch (e) { if (String(e).indexOf('A|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0, 70)); }
+</script></body></html>

@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089927,
-    "hash8": "417cde",
-    "timestamp_utc": "2027-01-02T02:45:00.000Z",
-    "label": "NIST Beacon #2089927 · 417cde",
-    "fetched_at": 1798858001.0777678
+    "round": 2089935,
+    "hash8": "a0f976",
+    "timestamp_utc": "2027-01-02T02:53:00.000Z",
+    "label": "NIST Beacon #2089935 · a0f976",
+    "fetched_at": 1798858463.5413299
   },
   "web_stats": {
-    "total": 6491,
+    "total": 6493,
     "search_count": 43,
-    "fetch_count": 6448,
-    "unique_sources": 5603
+    "fetch_count": 6450,
+    "unique_sources": 5605
   },
   "artifacts_summary": {
-    "total_published": 912,
-    "unmodified_byte_exact": 775,
+    "total_published": 914,
+    "unmodified_byte_exact": 777,
     "redacted_sandbox_tokens": 137,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -8515,6 +8515,28 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T10:43:50+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_cov_agg.html",
+      "bytes": 1745,
+      "sha256": "1e144896ff09baddc292a470f8289904082c6f8bcc707c7219cfee9195eded98",
+      "sha256_short": "1e144896",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T10:54:00+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_cov_en_missing.html",
+      "bytes": 2030,
+      "sha256": "c59746d21abdf63289ab5ebea171589a5c149a4fe5f934f356d108bd568af04f",
+      "sha256_short": "c59746d2",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T10:53:42+08:00",
       "verification_tier": "L1"
     },
     {

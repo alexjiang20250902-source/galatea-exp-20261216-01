@@ -2,27 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6491,
+    "total": 6493,
     "search_count": 43,
-    "fetch_count": 6448,
-    "unique_sources": 5603
+    "fetch_count": 6450,
+    "unique_sources": 5605
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2027-01-01T12:26:43Z",
-      "at_utc8": "2027-01-01T20:26:43+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/W7152064359?select=abstract_inverted_index"
-    },
-    {
-      "at_utc": "2027-01-01T12:27:29Z",
-      "at_utc8": "2027-01-01T20:27:29+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://www.bing.com/search?format=rss&q=%222604.06148%22+cryptography+accountability+provenance&mkt=en-US&count=3"
-    },
     {
       "at_utc": "2027-01-01T12:27:53Z",
       "at_utc8": "2027-01-01T20:27:53+08:00",
@@ -1758,6 +1744,20 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://api.crossref.org/works?query=GitHub%20pull%20request%20merge%20queue%20refs%20required%20checks%20documentation&rows=3"
+    },
+    {
+      "at_utc": "2027-01-02T02:49:35Z",
+      "at_utc8": "2027-01-02T10:49:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%22PR%20benchmark%20comparison%22%20pull%20baseline%20principle&rows=4"
+    },
+    {
+      "at_utc": "2027-01-02T02:50:34Z",
+      "at_utc8": "2027-01-02T10:50:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=arxiv.org%20html%20Access-Control-Allow-Origin%20CORS%20header&rows=4"
     }
   ]
 }
