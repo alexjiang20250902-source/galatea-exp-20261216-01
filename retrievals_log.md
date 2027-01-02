@@ -1,10 +1,29 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6531` (searches: `43`, fetches: `6488`, unique queries/URLs: `5635`)
+- **Total Authentic Retrievals & Fetches**: `6556` (searches: `43`, fetches: `6513`, unique queries/URLs: `5654`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T13:21:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20HTML%20papers%20JavaScript%20rendering%20blank%20page%20static%20fetch&start=0&max_results=3` |
+| `2027-01-02T13:17:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.33142/hst.v3i2.1688` |
+| `2027-01-02T13:17:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20html%20old%20paper%20file%3A%2F%2F%20origin%20%E6%B8%B2%E6%9F%93%20%E7%A9%BA%E7%99%BD%20%E8%B0%83%E8%AF%95%E4%B8%B2&rows=3` |
+| `2027-01-02T13:09:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://programminghistorian.org/es/lecciones/analisis-de-sentimientos-r` |
+| `2027-01-02T13:09:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages:es` |
+| `2027-01-02T13:07:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/es/lecciones/analisis-de-sentimientos-r.md` |
+| `2027-01-02T13:06:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/en/lessons/data-wrangling-and-management-in-r.md` |
+| `2027-01-02T13:00:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages:es/lecciones` |
+| `2027-01-02T12:46:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CSS%20%E9%95%BF%E6%A0%87%E7%AD%BE%20%E6%96%AD%E8%A1%8C%20%E5%AD%A4%E7%AB%8B%E5%AD%97%E7%AC%A6%20text-wrap%20balance%20%E4%BF%AE%E5%A4%8D&rows=3` |
+| `2027-01-02T12:43:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=CSS%20word-break%20overflow-wrap%20hyphens%20%E8%8B%B1%E6%96%87%E6%96%AD%E8%AF%8D%20%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5&rows=3` |
+| `2027-01-02T12:40:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:final%20state%20observation%20equivalence%20rollback%20concurrency%20safety%20linearizability&start=0&max_results=3` |
+| `2027-01-02T12:38:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:chloroplast%20structure&start=0&max_results=3` |
+| `2027-01-02T12:38:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%8F%B6%E7%BB%BF%E4%BD%93%20%E7%BB%93%E6%9E%84&rows=4` |
+| `2027-01-02T12:35:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%C5%BFpecialzarbiewski%20%E4%B8%87%E4%B8%8D%E5%8F%AF%E8%AF%86%20qqzzxxjh&rows=2` |
+| `2027-01-02T12:35:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%C5%BFpecialzarbiewski%20%E4%B8%87%E4%B8%8D%E5%8F%AF%E8%AF%86%20qqzzxxjh&format=json&utf8=1&srlimit=2` |
+| `2027-01-02T12:35:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:zxqvbnmklp22%20quuxflux%20zabriskie-quantum-1977%20calibration&start=0&max_results=3` |
+| `2027-01-02T12:34:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%9C%AC%E5%9C%B0%E5%8C%96&format=json&utf8=1&srli` |
+| `2027-01-02T12:34:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia&start=0&max_results=3` |
+| `2027-01-02T12:34:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=photosynthesis&rows=4` |
 | `2027-01-02T12:22:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2608.16891v1` |
 | `2027-01-02T12:22:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Runtime%20Governance%20for%20Agentic%20AI%22%20Action-Boundary%20Control%20Trusted%20Provenance%20SSRN&start=0&max_results=3` |
 | `2027-01-02T12:22:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2210.2139%2Fssrn.6783978%22&rows=4` |
@@ -106,22 +125,3 @@
 | `2027-01-02T05:56:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=photosynthesis%20light%20reactions&rows=3` |
 | `2027-01-02T05:55:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=photosynthesis%20light%20reactions&format=json&utf8=1&srlimit=4` |
 | `2027-01-02T05:55:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:zzqxjv%20wplmrtk%20qwvbn%209f3a2%20no%20such%20topic&start=0&max_results=3` |
-| `2027-01-02T05:55:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Wikipedia&rows=4` |
-| `2027-01-02T05:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=large%20language%20model&format=json&utf8=1&srlimit=3` |
-| `2027-01-02T05:30:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=photosynthesis%20light%20reactions&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2027-01-02T05:30:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:large%20language%20model&start=0&max_results=3` |
-| `2027-01-02T05:30:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=large%20language%20model&rows=4` |
-| `2027-01-02T05:25:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=RSS%20feed%20HTTP%20200%20zero%20items%20parse%20failure&rows=3` |
-| `2027-01-02T05:19:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=mitochondrial%20electron%20transport%20chain&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2027-01-02T05:19:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:hydrothermal%20vent%20chemosynthesis&start=0&max_results=3` |
-| `2027-01-02T05:19:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=photosynthesis%20light%20reactions&rows=4` |
-| `2027-01-02T05:16:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Jina%20Reader%20RSS%20items%200%20Bing%20news%20feed&rows=3` |
-| `2027-01-02T05:13:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Markdown%20plain%20text%20wrap%20width%20readability%20line%20length&rows=3` |
-| `2027-01-02T05:10:16+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=zxqvbnqwerty%20lkjmnopbvhgf%20nonexistentterm&sort=stars&order=desc&per_page=3` |
-| `2027-01-02T05:10:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=zxqvbnqwerty%20lkjmnopbvhgf%20nonexistentterm&format=json&utf8=1&srlimit=3` |
-| `2027-01-02T05:10:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Jina%20RSS%20JSON%20rendering%20blank%20truncated%20panel&rows=3` |
-| `2027-01-02T05:09:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=zxqvbn%2012139%20nonexistent_term_qq77&rows=4` |
-| `2027-01-02T05:09:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=zxqvbn%2012139%20nonexistent_term_qq77&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location` |
-| `2027-01-02T05:06:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:table%20responsive%20overflow%20text%20truncation%20viewport%20screenshot&start=0&max_results=3` |
-| `2027-01-02T04:56:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.rfc-editor.org/rfc/rfc1.txt` |
-| `2027-01-02T04:55:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Special:BlankPage?action=raw` |

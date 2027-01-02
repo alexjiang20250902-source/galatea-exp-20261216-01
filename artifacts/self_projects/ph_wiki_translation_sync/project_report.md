@@ -141,6 +141,21 @@ pt 56 篇中 45 命中（5 无字段 + 6 失配）。**es 0 失配**；es 48 命
 2. 点名 fr 3 + pt 6 的失配 `original` 值（仍待办）。
 3. 找 es 那处**重复 `original`** 的两篇文件名（仍待办）。
 
+## 9. 第六轮实测（2027-01-02 13:1x–13:2x CST）：换「链接口径」把 62 的 10 条翻案
+
+**产物**：`coverage_correction_zlang_2027_01_02.md`（本轮主产物）；`zero_slug_list.md` 加作废横幅。
+
+- 通道：`problems/zlang_0..7.html`（每片 8 slug）→ 同步 XHR 抓 en 课程页 → 正则抽 es/fr/pt 链接 → 位掩码
+  1=es/2=fr/4=pt → throw 读回 62 位串。沙箱解码 `problems/decode_zlang_2027_01_02.py` 长度断言 62 ✅。
+- 读数：10 条非零（= 已有译文，译文页全部 HTTP 200，`zst_*.html` 逐条验过）；
+  51 条仍零；1 条未定 = `ocr-tutorial`（站上 404，仓库有 md 35,381 字符但索引页 hit=N ⇒ 已撤稿/未发布）。
+- 根因（都实测）：8 条是译文页**缺 `original` 字段**（`zorig_*.html` 回 `orig=(NO_FIELD)`）；
+  2 条是**大小写失配**（`correspondence-analysis-in-R` 的大写 R、`...-OCR-text-file` 的大写 OCR）
+  —— `gen_cov_chunks.py` 把 `original` `.toLowerCase()` 后查大小写敏感的 idx ⇒ 判 mi。
+- 修正计数：**有译文 ≥ 76/128 (59.4%)，零翻译 ≤ 52，确认零 51**（旧：66 / 62）。
+- 下一步：① 把 8 条缺 `original` 的清单交维护者；② 位图匹配改大小写不敏感后重跑，看 66→68；
+  ③ 按 zst 明细把 #23 的「相关课程链接」误命中区分开。
+
 ## 6. 诚实边界
 
 - 未拿到 8 个 wiki 页的完整正文（只到长度/小节数/键命中）；`Technical-Tutorial-on-Translation-Links.md`

@@ -1,4 +1,14 @@
-# 零翻译名单：en/lessons 128 篇里 es/fr/pt 均无译文 的 62 篇
+# ⚠ 已作废部分条目 → 见 `coverage_correction_zlang_2027_01_02.md`
+
+> **2027-01-02 13:2x 交叉核验**：本名单 62 条里有 **10 条其实已有译文**（换「en 页链接」口径抓到的），
+> 原因：8 条译文页缺 `original` 字段、2 条因大写 slug 被 `original` 位图 `.toLowerCase()` 判失配。
+> 修正后 = **51 条确认零 + 1 条未定（ocr-tutorial，站上 404）**。
+> 剔除：#4 calibrating-radiocarbon-dates-r、#11 corpus-analysis-voyant-tools、#13 correspondence-analysis-in-R、
+> #20 designing-database-nodegoat、#21 digital-exhibition-collectionbuilder、#23 encoding-texts-tei-1、
+> #28 generating-an-ordered-data-set-from-an-OCR-text-file、#38 introduction-map-warper、
+> #42 linked-open-data-wikidata、#49 sentiment-analysis-syuzhet。
+
+# 零翻译名单：en/lessons 128 篇里 es/fr/pt 均无译文 的 62 篇（**旧口径，已部分作废**）
 
 时点：2027-01-02 12:0x CST ｜ 项目 [project-id]
 来源：`problems/zt_00..30.html`（31 片，每片 ≤88 字符，经 eye.interactive_probe 抛错带回）

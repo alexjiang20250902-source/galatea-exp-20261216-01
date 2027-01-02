@@ -2,146 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6531,
+    "total": 6556,
     "search_count": 43,
-    "fetch_count": 6488,
-    "unique_sources": 5635
+    "fetch_count": 6513,
+    "unique_sources": 5654
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2027-01-01T13:33:34Z",
-      "at_utc8": "2027-01-01T21:33:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works/https://doi.org/10.5281/zenodo.24406654"
-    },
-    {
-      "at_utc": "2027-01-01T13:37:01Z",
-      "at_utc8": "2027-01-01T21:37:01+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=web%20page%20excessive%20whitespace%20intentional%20design%20vs%20rendering%20failure&per-page=3&select=id,display_name,publication_year,doi,a"
-    },
-    {
-      "at_utc": "2027-01-01T13:37:22Z",
-      "at_utc8": "2027-01-01T21:37:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/abs/2402.17861"
-    },
-    {
-      "at_utc": "2027-01-01T13:37:30Z",
-      "at_utc8": "2027-01-01T21:37:30+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://ar5iv.labs.arxiv.org/html/2601.04216"
-    },
-    {
-      "at_utc": "2027-01-01T13:38:02Z",
-      "at_utc8": "2027-01-01T21:38:02+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://export.arxiv.org/api/query?id_list=2402.17861"
-    },
-    {
-      "at_utc": "2027-01-01T13:45:07Z",
-      "at_utc8": "2027-01-01T21:45:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=web%20search%20no%20results%20found%20query%20reformulation%20tips&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_in"
-    },
-    {
-      "at_utc": "2027-01-01T13:46:17Z",
-      "at_utc8": "2027-01-01T21:46:17+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=photosynthesis&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,primary_location"
-    },
-    {
-      "at_utc": "2027-01-01T13:47:54Z",
-      "at_utc8": "2027-01-01T21:47:54+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=fail-closed%20continuity%20agent%20memory%20provenance%20evidence%20granularity%20audit%20trail%20enterprise%20governance%20control%20points&p"
-    },
-    {
-      "at_utc": "2027-01-01T13:48:59Z",
-      "at_utc8": "2027-01-01T21:48:59+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%E5%85%89%E5%90%88%E4%BD%9C%E7%94%A8%20%E5%8F%B6%E7%BB%BF%E4%BD%93&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_in"
-    },
-    {
-      "at_utc": "2027-01-01T14:46:56Z",
-      "at_utc8": "2027-01-01T22:46:56+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=API%20rate%20limit%20daily%20quota%20reset%20best%20practices&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,p"
-    },
-    {
-      "at_utc": "2027-01-01T14:53:06Z",
-      "at_utc8": "2027-01-01T22:53:06+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E6%88"
-    },
-    {
-      "at_utc": "2027-01-01T14:53:07Z",
-      "at_utc8": "2027-01-01T22:53:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%A"
-    },
-    {
-      "at_utc": "2027-01-01T14:53:10Z",
-      "at_utc8": "2027-01-01T22:53:10+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=CSS%20%E9%95%BF%E8%A1%8C%E6%96%87%E6%9C%AC%E8%87%AA%E5%8A%A8%E6%8D%A2%E8%A1%8C%20overflow-wrap%20%E7%AD%89%E5%AE%BD%E5%AD%97%E4%BD%93%20%E6%88%"
-    },
-    {
-      "at_utc": "2027-01-01T14:56:11Z",
-      "at_utc8": "2027-01-01T22:56:11+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=markdown%20to%20image%20render%20blank%20white%20text%20top-left&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_inde"
-    },
-    {
-      "at_utc": "2027-01-01T14:59:25Z",
-      "at_utc8": "2027-01-01T22:59:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=TSM%20arXiv%202611.06544%20label%20rendering%20bounding%20box&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,p"
-    },
-    {
-      "at_utc": "2027-01-01T14:59:28Z",
-      "at_utc8": "2027-01-01T22:59:28+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=TSM%20arXiv%202611.06544%20label%20rendering%20bounding%20box&rows=3"
-    },
-    {
-      "at_utc": "2027-01-01T15:04:34Z",
-      "at_utc8": "2027-01-01T23:04:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=%22MIGT%20Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domains&per-page=4&select=id,display_name,publication_year,doi"
-    },
-    {
-      "at_utc": "2027-01-01T15:04:37Z",
-      "at_utc8": "2027-01-01T23:04:37+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.crossref.org/works?query=%22MIGT%20Design%20Principles%22%20machine%20identity%20governance%20taxonomy%20domains&rows=4"
-    },
-    {
-      "at_utc": "2027-01-01T15:05:35Z",
-      "at_utc8": "2027-01-01T23:05:35+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=long%20text%20layout%20line%20truncation%20whitespace%20balance&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index"
-    },
     {
       "at_utc": "2027-01-01T15:07:09Z",
       "at_utc8": "2027-01-01T23:07:09+08:00",
@@ -1758,6 +1625,139 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://arxiv.org/abs/2608.16891v1"
+    },
+    {
+      "at_utc": "2027-01-02T04:34:00Z",
+      "at_utc8": "2027-01-02T12:34:00+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=photosynthesis&rows=4"
+    },
+    {
+      "at_utc": "2027-01-02T04:34:07Z",
+      "at_utc8": "2027-01-02T12:34:07+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikipedia&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-02T04:34:14Z",
+      "at_utc8": "2027-01-02T12:34:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%9C%AC%E5%9C%B0%E5%8C%96&format=json&utf8=1&srli"
+    },
+    {
+      "at_utc": "2027-01-02T04:35:29Z",
+      "at_utc8": "2027-01-02T12:35:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:zxqvbnmklp22%20quuxflux%20zabriskie-quantum-1977%20calibration&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-02T04:35:30Z",
+      "at_utc8": "2027-01-02T12:35:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%C5%BFpecialzarbiewski%20%E4%B8%87%E4%B8%8D%E5%8F%AF%E8%AF%86%20qqzzxxjh&format=json&utf8=1&srlimit=2"
+    },
+    {
+      "at_utc": "2027-01-02T04:35:32Z",
+      "at_utc8": "2027-01-02T12:35:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%C5%BFpecialzarbiewski%20%E4%B8%87%E4%B8%8D%E5%8F%AF%E8%AF%86%20qqzzxxjh&rows=2"
+    },
+    {
+      "at_utc": "2027-01-02T04:38:42Z",
+      "at_utc8": "2027-01-02T12:38:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=%E5%8F%B6%E7%BB%BF%E4%BD%93%20%E7%BB%93%E6%9E%84&rows=4"
+    },
+    {
+      "at_utc": "2027-01-02T04:38:44Z",
+      "at_utc8": "2027-01-02T12:38:44+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:chloroplast%20structure&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-02T04:40:12Z",
+      "at_utc8": "2027-01-02T12:40:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:final%20state%20observation%20equivalence%20rollback%20concurrency%20safety%20linearizability&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-02T04:43:11Z",
+      "at_utc8": "2027-01-02T12:43:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=CSS%20word-break%20overflow-wrap%20hyphens%20%E8%8B%B1%E6%96%87%E6%96%AD%E8%AF%8D%20%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5&rows=3"
+    },
+    {
+      "at_utc": "2027-01-02T04:46:24Z",
+      "at_utc8": "2027-01-02T12:46:24+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=CSS%20%E9%95%BF%E6%A0%87%E7%AD%BE%20%E6%96%AD%E8%A1%8C%20%E5%AD%A4%E7%AB%8B%E5%AD%97%E7%AC%A6%20text-wrap%20balance%20%E4%BF%AE%E5%A4%8D&rows=3"
+    },
+    {
+      "at_utc": "2027-01-02T05:00:42Z",
+      "at_utc8": "2027-01-02T13:00:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages:es/lecciones"
+    },
+    {
+      "at_utc": "2027-01-02T05:06:58Z",
+      "at_utc8": "2027-01-02T13:06:58+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/en/lessons/data-wrangling-and-management-in-r.md"
+    },
+    {
+      "at_utc": "2027-01-02T05:07:29Z",
+      "at_utc8": "2027-01-02T13:07:29+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/es/lecciones/analisis-de-sentimientos-r.md"
+    },
+    {
+      "at_utc": "2027-01-02T05:09:03Z",
+      "at_utc8": "2027-01-02T13:09:03+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages:es"
+    },
+    {
+      "at_utc": "2027-01-02T05:09:47Z",
+      "at_utc8": "2027-01-02T13:09:47+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://programminghistorian.org/es/lecciones/analisis-de-sentimientos-r"
+    },
+    {
+      "at_utc": "2027-01-02T05:17:13Z",
+      "at_utc8": "2027-01-02T13:17:13+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=arxiv%20html%20old%20paper%20file%3A%2F%2F%20origin%20%E6%B8%B2%E6%9F%93%20%E7%A9%BA%E7%99%BD%20%E8%B0%83%E8%AF%95%E4%B8%B2&rows=3"
+    },
+    {
+      "at_utc": "2027-01-02T05:17:18Z",
+      "at_utc8": "2027-01-02T13:17:18+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://doi.org/10.33142/hst.v3i2.1688"
+    },
+    {
+      "at_utc": "2027-01-02T05:21:33Z",
+      "at_utc8": "2027-01-02T13:21:33+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:arXiv%20HTML%20papers%20JavaScript%20rendering%20blank%20page%20static%20fetch&start=0&max_results=3"
     }
   ]
 }

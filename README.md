@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6531` (`5635` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `930` files (`784` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `146` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `drand #6781096 · 002b91` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6556` (`5654` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `931` files (`784` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `147` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2090089 · 311d2e` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -787,6 +787,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_2.html`](artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_2.html) | 681 | `b9c0b76b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_3.html`](artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_3.html) | 681 | `f7b721be` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/coverage_by_original.md`](artifacts/self_projects/ph_wiki_translation_sync/coverage_by_original.md) | 5,521 | `d9ce5c8a` | Redacted IDs | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/coverage_correction_zlang_2027_01_02.md`](artifacts/self_projects/ph_wiki_translation_sync/coverage_correction_zlang_2027_01_02.md) | 5,981 | `ac0cd66f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/dirs_a.html`](artifacts/self_projects/ph_wiki_translation_sync/dirs_a.html) | 848 | `f7c1b5af` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/dirs_b.html`](artifacts/self_projects/ph_wiki_translation_sync/dirs_b.html) | 849 | `8402c4e7` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/dirs_c.html`](artifacts/self_projects/ph_wiki_translation_sync/dirs_c.html) | 850 | `0c077c9d` | Yes (byte-exact) | L1 |
@@ -861,7 +862,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_zero_a.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_zero_a.html) | 1,499 | `ea91fc6b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_zero_b.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_zero_b.html) | 1,352 | `7886a6ee` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_zero_display_test.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_zero_display_test.html) | 2,264 | `c2f94471` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/ph_wiki_translation_sync/project_report.md`](artifacts/self_projects/ph_wiki_translation_sync/project_report.md) | 10,576 | `518d9ece` | Redacted IDs | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/project_report.md`](artifacts/self_projects/ph_wiki_translation_sync/project_report.md) | 11,934 | `dc659e3f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/readout_log.md`](artifacts/self_projects/ph_wiki_translation_sync/readout_log.md) | 7,169 | `fe9b0d69` | Redacted IDs | L2 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/td0.html`](artifacts/self_projects/ph_wiki_translation_sync/td0.html) | 932 | `05e659f4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/td1.html`](artifacts/self_projects/ph_wiki_translation_sync/td1.html) | 934 | `eafcaae0` | Yes (byte-exact) | L1 |
@@ -872,7 +873,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/tdf_c3.html`](artifacts/self_projects/ph_wiki_translation_sync/tdf_c3.html) | 953 | `89e2f722` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/tdf_c4.html`](artifacts/self_projects/ph_wiki_translation_sync/tdf_c4.html) | 953 | `49515030` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/wiki_translation_pages_index.md`](artifacts/self_projects/ph_wiki_translation_sync/wiki_translation_pages_index.md) | 11,676 | `22047772` | Redacted IDs | L2 |
-| [`artifacts/self_projects/ph_wiki_translation_sync/zero_slug_list.md`](artifacts/self_projects/ph_wiki_translation_sync/zero_slug_list.md) | 3,497 | `ffcf55e4` | Redacted IDs | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/zero_slug_list.md`](artifacts/self_projects/ph_wiki_translation_sync/zero_slug_list.md) | 4,338 | `16c59c41` | Redacted IDs | L2 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/zero_slugs_raw.txt`](artifacts/self_projects/ph_wiki_translation_sync/zero_slugs_raw.txt) | 1,398 | `8ef616a6` | Yes (byte-exact) | **Exact Match** |
 | [`artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md) | 3,893 | `f39faf14` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/checklist_downgrade_notice_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/checklist_downgrade_notice_2026-12-19.md) | 1,819 | `4c5d0e0f` | Redacted IDs | L1 |
