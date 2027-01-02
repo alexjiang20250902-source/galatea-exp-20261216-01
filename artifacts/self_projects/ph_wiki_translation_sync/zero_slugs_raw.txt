@@ -6,3 +6,15 @@ S4|collaborative-blog-with-jekyll-github,common-similarity-measures
 S5|computer-vision-deep-learning-pt2,corpus-analysis-voyant-tools
 S6|corpus-analysis-with-spacy,correspondence-analysis-in-R
 S7|creating-apis-with-python-and-flask
+S8|creating-guis-in-python-for-digital-humanities-projects
+S9|creating-mobile-augmented-reality-experiences-in-unity
+S10|crowdsourced-data-normalization-with-pandas
+S11|dealing-with-big-data-and-network-analysis-using-neo4j
+S12|designing-a-timeline-tabletop-simulator,designing-database-nodegoat
+S13|digital-exhibition-collectionbuilder,displaying-georeferenced-map-knightlab-storymap-js
+S14|encoding-texts-tei-1,exploring-archived-web-solrwayback,facial-recognition-ai-python
+S15|fetch-and-parse-data-with-openrefine,finding-places-world-historical-gazetteer
+S16|generating-an-ordered-data-set-from-an-OCR-text-file,geoparsing-text-with-edinburgh
+S17|geospatial-data-analysis,gravity-model,iiif-images-and-manifests-github
+S18|image-classification-neural-networks,installing-omeka
+S19|interactive-data-visualization-dashboard,interactive-text-games-using-twine
