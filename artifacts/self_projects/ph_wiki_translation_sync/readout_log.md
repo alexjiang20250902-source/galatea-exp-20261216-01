@@ -34,6 +34,16 @@ fr 前三片：36 篇，noO=6，mi=2，emp=0。
 每次「抛错取读数」后紧跟一次 `problems/ok_pacer.html`（不发网络请求、ok=true）的 probe，
 可把连续失败计数清零，避免 `lhb_consecutive_failures:3` 挂起。5 次取数 + 4 次 pacer 全部顺利。
 
+## 撞限（2027-01-02 11:04 CST，problems/probe_gh_ratelimit.html 实测）
+
+`RL|limit=60|remaining=0|reset=1798860793|now=1798859057|used=60`
+
+⇒ api.github.com 匿名配额 60/h 已用尽，**reset 在 1798860793（约 11:33 CST，+29 分钟）**。
+`problems/cov_fr_3.html` 与 `cov_pt_0..4.html`（5 片）在 11:03 后调用返回 403 → `Cannot read properties of null (reading 'filter')`，
+**不是数据不存在，是限流**。等 reset 后重跑即可；期间不改脚本（模板已验证可用）。
+
+另：`data.jsdelivr.com/v1/package/gh/.../flat` 也 403（被拒，`JD|api=403|len=86`）→ 不能当替代目录源。
+
 字段解读（es 前 3 片，共 70 篇 es/lecciones md，每片 12 篇）：
 - es0: 12 篇读完，noO(无 original 字段)=6，mi(original 值不在 en/lessons)=0，emp(空值)=0
 - es1: noO=1，mi=0
