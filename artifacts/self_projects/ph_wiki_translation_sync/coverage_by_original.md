@@ -63,14 +63,28 @@
 - 指标：**128 篇里 62 篇 (48.4%) 三语皆无**；这是「翻译缺口」的第一次量化落地（上一轮 §5 的待办 #4 到此完成）。
 - 可交付维护者的具体项：fr 3 + pt 6 的失配 `original` 值；es 的 1 处重复键；es 22 / fr 7 / pt 5 的「缺 `original` 字段」。
 
-## 4.5 零翻译 62 篇的名单（已开口，前 3 条点名）
+## 4.5 零翻译 62 篇的名单（已**全量**点名，2027-01-02 12:0x CST）
 
-`problems/probe_zero_names.html`（把六/四/五片 hex 拼回 128 位、与 ungh 的 en 排序列表对齐）实测回：
-`Z|n=62|applied-archival-downloading-with-wget,beginners-guide-to-twitter-data,build…`
+完整名单见同目录 **`zero_slug_list.md`**（62 条，1–62 编号）；原始切片读数见 `zero_slugs_raw.txt`。
 
-⇒ 零翻译集合的**大小 62 与位图法一致（交叉验证通过）**，且已点名前 3 个 slug：
-`applied-archival-downloading-with-wget`、`beginners-guide-to-twitter-data`、`build…`（第 3 条被 60 字符截断）。
-剩余 59 条待逐片点（每片 error 文本约 60 字符上限 ⇒ 需 ~15 次切片，下一轮做）。
+- 通道：`problems/zt_00..30.html`（31 片，每片 ≤88 字符）→ `eye.interactive_probe` 抛错带回 `S<i>|slug,slug`，
+  每片前插 `problems/ok_pacer.html` 清零连续失败计数。
+- 校验：31 片拼起来 **62 条、无重复、与 en 排序一致（index 序）** ⇒ 与位图法 `nzero=62` 精确吻合（两次独立编码互证）。
+- 前 3 条：`applied-archival-downloading-with-wget`、`beginners-guide-to-twitter-data`、`building-3d-environments-threejs-pt-1`。
+
+**口径修正（要点）**：62 是「三语已发表稿里没有任何一篇 `original` 指向它」的补集，
+是**翻译缺口的上界**，不是严格「没译文」。本轮另测出 43 篇译文（es 22 无字段 / fr 7 无字段 / pt 5 无字段 / fr 3 失配 / pt 6 失配）
+没有被 `original` 键计入位图；若其中一部分其实对应到 62 条里的 slug，真实缺口会 < 62。**该误差未量化，是下一步。**
+
+## 5. 诚实边界
+
+- 位图排序键 = `en/lessons/*.md` 文件名排序后的下标；逐条 slug 现已由 `zero_slug_list.md` 落盘（62 条），
+  但**非零翻译的 66 条尚未逐条点名**（只有计数）。
+- 位图置位数（es 47 / fr 34 / pt 45）与命中数（48/34/45）差 1 只在 es 出现 ⇒ 1 处重复 `original`，未点名。
+- `pt` 目录 md 数 56 vs 55 取自两次文件列表快照，未交叉确认哪次含截断。
+- 没有使用任何登录态，全部只读 GET。
+- 通道局限：`eye.interactive_probe` 的报错正文被截断在约 100 字符（实测：`TL|...` 400 字符输入只回 ~100 字符），
+  单次 payload ≤ ~88 字符才不丢字 —— 62 条 slug 因此只能切 31 片取。
 
 ## 5. 诚实边界
 

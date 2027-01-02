@@ -108,6 +108,39 @@ pt 56 篇中 45 命中（5 无字段 + 6 失配）。**es 0 失配**；es 48 命
 2. 点名 fr 3 + pt 6 的失配 `original` 值，判是嵌套 9 篇 / 拼写 / 已下架。
 3. 找 es 那处**重复 `original`** 的两篇文件名。
 
+## 8. 第五轮实测（2027-01-02 12:0x CST）：62 条零翻译 slug 全量点名 —— 待办 #1 完成
+
+**产物**：`zero_slug_list.md`（62 条、带序号）+ `zero_slugs_raw.txt`（31 片原始读数，可复核）。
+`coverage_by_original.md` §4.5 / §5 已同步改写。
+
+**通道（本轮第三次换道，全是实测）**
+- `public_web_fetch` 对 api.github.com / ungh.cc 的大 JSON 抓到了（32,828 字符）但**回传被截在 ~41K 之前且逐次不同**
+  （`text_len=41472` 多次）= 截断，不是完整载荷；`public_web_fetch` 另有 host_cooldown / url_dead_end 弹回。**弃用**。
+- `hand.lab_exec` 沙箱**断网**（`curl: (6) Could not resolve host`）⇒ 不能在沙箱里自己拉数据。
+- 回到 `eye.interactive_probe`：先实测**报错正文上限 ≈ 100 字符**（400 字符 payload 只回 ~100），
+  于是把 62 条 slug 按「每片 ≤88 字符」切成 **31 片**（`problems/zt_00..30.html`），逐片 `throw new Error('S<i>|'+chunk)` 带回；
+  每片前插一次 `problems/ok_pacer.html`（ok=true）清零连续失败计数 ⇒ 本轮 31 次取数 + 12 次 pacer **全程未挂起**。
+- 两个小坑（已修，值得记）：① JS 里 `String(e)` 带 `Error: ` 前缀 → 判别式被自己的 catch 吞掉，要读 `e.message`；
+  ② 用 `re.sub` 批量改 `K` 占位符会把 payload 字符串里的 `K` 也改掉（上一版就是这样二次截断的）。
+
+**读数与校验**
+| 项 | 值 |
+|---|---|
+| 切片数 | 31（每片 1–4 条 slug） |
+| 拼回条数 | **62**（去重后 62、无重复） |
+| 与位图法 nzero 比较 | **62 = 62** ✅（两次独立编码互证） |
+| 排序 | 与 en/lessons index 序一致 ✅ |
+| 最长 slug | 55 字符（`creating-guis-in-python-for-digital-humanities-projects`） |
+
+**本轮最重要的口径修正**：62 是「三语已发表稿里**没有一篇** `original` 指向该 slug」的补集 ⇒ 是**缺口上界**。
+上一轮记的 43 篇「有译文但没被 `original` 计入」的稿子（es 22 无字段 / fr 7 无字段 / pt 5 无字段 / fr 3 失配 / pt 6 失配）
+若有一部分其实指向这 62 条里的某条，真实缺口 < 62。**这个误差没量化，是本项目剩余最大不确定性。**
+
+**下一轮可证伪的三件事（更新）**：
+1. 量化上界误差：把 43 篇「无 original / 失配」的稿子按**文件名/标题**回推，看命中 62 条里的几条 ⇒ 给出真缺口的区间。
+2. 点名 fr 3 + pt 6 的失配 `original` 值（仍待办）。
+3. 找 es 那处**重复 `original`** 的两篇文件名（仍待办）。
+
 ## 6. 诚实边界
 
 - 未拿到 8 个 wiki 页的完整正文（只到长度/小节数/键命中）；`Technical-Tutorial-on-Translation-Links.md`

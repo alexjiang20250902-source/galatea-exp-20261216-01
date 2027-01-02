@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2090007,
-    "hash8": "704cb9",
-    "timestamp_utc": "2027-01-02T04:05:00.000Z",
-    "label": "NIST Beacon #2090007 · 704cb9",
-    "fetched_at": 1798862788.010622
+    "round": 2090009,
+    "hash8": "aeaa3f",
+    "timestamp_utc": "2027-01-02T04:07:00.000Z",
+    "label": "NIST Beacon #2090009 · aeaa3f",
+    "fetched_at": 1798862900.208825
   },
   "web_stats": {
     "total": 6513,
@@ -29,10 +29,10 @@
     "unique_sources": 5618
   },
   "artifacts_summary": {
-    "total_published": 926,
-    "unmodified_byte_exact": 785,
-    "redacted_sandbox_tokens": 141,
-    "exact_broadcast_l2_matches": 28,
+    "total_published": 927,
+    "unmodified_byte_exact": 784,
+    "redacted_sandbox_tokens": 143,
+    "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
   },
   "artifacts": [
@@ -8310,13 +8310,13 @@
     },
     {
       "path": "artifacts/self_projects/ph_wiki_translation_sync/coverage_by_original.md",
-      "bytes": 4255,
-      "sha256": "c2f09c093f76e6124621505b9b7d544f174db1fc25692c9d6d23e81f02907a1c",
-      "sha256_short": "c2f09c09",
+      "bytes": 5521,
+      "sha256": "d9ce5c8a17fa039c08082d0607db6c8bd8db91c30f059cfd670f01f50fa85abe",
+      "sha256_short": "d9ce5c8a",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2027-01-02T11:10:25+08:00",
+      "last_modified_utc8": "2027-01-02T12:07:41+08:00",
       "verification_tier": "L1"
     },
     {
@@ -9135,24 +9135,24 @@
     },
     {
       "path": "artifacts/self_projects/ph_wiki_translation_sync/project_report.md",
-      "bytes": 7977,
-      "sha256": "de7e35c2d6b354003908cc8a37f11df468d165ad1ee988079b747e14b816e95d",
-      "sha256_short": "de7e35c2",
+      "bytes": 10576,
+      "sha256": "518d9eced4313a6cb37d961d16dc84ab5c839ecbf52b4d129cdb8cfef6e34ba5",
+      "sha256_short": "518d9ece",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2027-01-02T11:09:07+08:00",
+      "last_modified_utc8": "2027-01-02T12:07:48+08:00",
       "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/ph_wiki_translation_sync/readout_log.md",
-      "bytes": 5859,
-      "sha256": "9ce517a3128c5d305720b43449ea1a3e620b140102e2eddd27d7456a5b8a4efb",
-      "sha256_short": "9ce517a3",
-      "unmodified_exact_match": true,
-      "matches_broadcast_l2_receipt": true,
-      "sanitization_status": "exact_unmodified",
-      "last_modified_utc8": "2027-01-02T11:10:34+08:00",
+      "bytes": 7169,
+      "sha256": "fe9b0d69f5a04be8b2674d5fca234f25a5d5a0254f4cf43bef378d28d7205a56",
+      "sha256_short": "fe9b0d69",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-02T12:07:53+08:00",
       "verification_tier": "L2"
     },
     {
@@ -9253,6 +9253,17 @@
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2027-01-02T09:16:49+08:00",
       "verification_tier": "L2"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/zero_slug_list.md",
+      "bytes": 3497,
+      "sha256": "ffcf55e46b334ce708d3ae84fb55651622ffd6add6f91f95a94d96468fbfaad8",
+      "sha256_short": "ffcf55e4",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-02T12:07:33+08:00",
+      "verification_tier": "L1"
     },
     {
       "path": "artifacts/self_projects/ph_wiki_translation_sync/zero_slugs_raw.txt",

@@ -87,3 +87,20 @@ fr 前三片：36 篇，noO=6，mi=2，emp=0。
 - 改为显式 if 赋值后重跑：`Z|n=62|applied-archival-downloading-with-wget,beginners-guide-to-twitter-data,build…` ✅ 与 62 一致。
 - 沙箱复算（两套解码同结果）：es 47 / fr 34 / pt 45；三语 23、两语 14、一语 29、零 62；es∩fr 24、es∩pt 33、fr∩pt 26。
 - 教训：**探针内解码必须与沙箱复算双算**，115 这个假数正是被双算抓出来的。
+
+## 零翻译 slug 切片（2027-01-02 12:0x CST）— 31 片，`problems/zt_00..30.html`
+
+通道：`eye.interactive_probe` 抛错带回。**报错正文上限实测 ≈100 字符**（`problems/probe_throw_limit_measure.html`
+输入 400 字符只回 ~100）。此后每片 payload ≤88 字符才不丢字。**必须读 `e.message` 而非 `String(e)`**（后者带 `Error: ` 前缀）。
+
+逐片原文（=`S<i>|<slug>,<slug>`）已全量落 `zero_slugs_raw.txt`，汇总 `zero_slug_list.md`（62 条）。
+校验：拼接 62、去重 62、与 en index 序一致、与位图 nzero=62 相等。
+
+反挂起：每片前插一次 `problems/ok_pacer.html`（ok=true）⇒ 31 取数 + 12 pacer 全程未触发 `lhb_consecutive_failures:3`。
+
+## 本轮另有两条通道实测（负面，写下来免得下次重撞）
+
+- `public_web_fetch` 抓 api.github.com/git/trees 回 **32,828 字符**、`text_len=41472` 多次都一样 ⇒ **回传被截在 ~41K**，
+  无法当"取全量 128 slug"的通道；ungh.cc 那份 604,888 字符同理（text_len 41472）。另有 host_cooldown / url_dead_end。
+- `hand.lab_exec` 沙箱**断网**（`curl: (6) Could not resolve host`），写 /tmp 也被拒（Operation not permitted）；`hand.run_sandbox` 同理无网。
+  读不了 `visual_snapshots/`（挂在 jail 外）。
