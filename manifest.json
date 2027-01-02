@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089956,
-    "hash8": "460720",
-    "timestamp_utc": "2027-01-02T03:14:00.000Z",
-    "label": "NIST Beacon #2089956 · 460720",
-    "fetched_at": 1798859761.5746078
+    "round": 2089990,
+    "hash8": "e5ab31",
+    "timestamp_utc": "2027-01-02T03:48:00.000Z",
+    "label": "NIST Beacon #2089990 · e5ab31",
+    "fetched_at": 1798861764.362026
   },
   "web_stats": {
-    "total": 6500,
+    "total": 6505,
     "search_count": 43,
-    "fetch_count": 6457,
-    "unique_sources": 5611
+    "fetch_count": 6462,
+    "unique_sources": 5615
   },
   "artifacts_summary": {
-    "total_published": 921,
-    "unmodified_byte_exact": 780,
+    "total_published": 922,
+    "unmodified_byte_exact": 781,
     "redacted_sandbox_tokens": 141,
     "exact_broadcast_l2_matches": 28,
     "excluded_internal_files_count": 21
@@ -8614,6 +8614,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T10:13:11+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_dom_carry_test.html",
+      "bytes": 549,
+      "sha256": "e6d07d3b1e8943020823fbc91c65dec7845c1103ade179e490116b2bc8c2d633",
+      "sha256_short": "e6d07d3b",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T11:48:59+08:00",
       "verification_tier": "L1"
     },
     {

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>DOMCARRY n=40 alpha-00</title>
+<style>html,body{margin:0;padding:0;width:360px;overflow-x:hidden}
+pre{white-space:pre-wrap;word-break:break-all;font-size:10px;margin:0;padding:0;max-width:360px}
+</style></head>
+<body><pre id="x">loading</pre>
+<script>
+var names = [];
+for (var i = 0; i < 40; i++) names.push('slug-' + ('0' + i).slice(-2) + '-abcdefghijklmnop');
+document.getElementById('x').textContent = 'PAYLOAD_START|' + names.join(',') + '|PAYLOAD_END';
+</script></body></html>

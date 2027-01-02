@@ -1,10 +1,14 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6500` (searches: `43`, fetches: `6457`, unique queries/URLs: `5611`)
+- **Total Authentic Retrievals & Fetches**: `6505` (searches: `43`, fetches: `6462`, unique queries/URLs: `5615`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T11:47:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://ungh.cc/repos/programminghistorian/jekyll/files/gh-pages` |
+| `2027-01-02T11:35:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20html%20old%20paper%20title%20rendering%20blank%20metadata&rows=3` |
+| `2027-01-02T11:31:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20html%20old%20papers%20author%20metadata%20rendering&rows=3` |
+| `2027-01-02T11:28:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=changelog%20breaking%20change%20default%20concurrency%20incident&rows=3` |
 | `2027-01-02T11:14:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SSRN%20agentic%20AI%20runtime%20governance%20provenance%20fail-closed%20execution%20boundary%202026&rows=4` |
 | `2027-01-02T11:13:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22ssrn.6783978%22%20OR%20%2210.2139%2Fssrn.6783978%22&start=0&max_results=3` |
 | `2027-01-02T11:13:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SSRN%20%22Runtime%20Governance%20for%20Agentic%20AI%22%20action-boundary%20control%20trusted%20provenance&rows=4` |
@@ -121,7 +125,3 @@
 | `2027-01-02T04:11:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=web_search%20no_results_found%20%E6%8E%92%E6%9F%A5%20%E6%A3%80%E7%B4%A2%E8%AF%8D%20%E7%B4%A2%E5%BC%95%20%E6%95%85%E9%9A%9C&per-page=3&select=i` |
 | `2027-01-02T04:11:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=web_search%20no_results_found%20%E6%8E%92%E6%9F%A5%20%E6%A3%80%E7%B4%A2%E8%AF%8D%20%E7%B4%A2%E5%BC%95%20%E6%95%` |
 | `2027-01-02T04:11:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://cn.bing.com/search?q=python+asyncio+tutorial&ensearch=1&format=rss` |
-| `2027-01-02T04:10:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=climate+change+policy&ensearch=1&format=rss` |
-| `2027-01-02T04:10:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.bing.com/search?q=climate+change+policy&format=rss` |
-| `2027-01-02T04:09:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://cn.bing.com/search?q=climate+change+policy&format=rss` |
-| `2027-01-02T04:08:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=python+asyncio+tutorial&format=rss` |
