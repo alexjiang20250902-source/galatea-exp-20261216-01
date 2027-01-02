@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>pt bitset p1 small nothrow</title>
+<style>pre{white-space:pre-wrap;word-break:break-all;max-width:100%}</style></head>
+<body><pre id="x">working</pre>
+<script>
+var T0 = Date.now();
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(sx('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const T1 = Date.now();
+  const blobs = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const enSlugs = blobs.filter(p => p.indexOf('en/lessons/') === 0 && p.endsWith('.md')).map(p => p.split('/').pop().replace(/\.md$/, '')).sort();
+  const idx = {}; enSlugs.forEach((s,i) => { idx[s] = i; });
+  const files = blobs.filter(p => p.indexOf('pt/licoes/') === 0 && p.endsWith('.md')).sort().slice(0, 4);
+  let hit = new Set(); let rawOk = 0, rawErrs = [];
+  files.forEach(p => {
+    let t = '';
+    try { t = sx('https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/' + p); rawOk++; }
+    catch (err) { rawErrs.push(p.split('/').pop().slice(0,16)); return; }
+    const m = t.match(/^original\s*:\s*(.+)$/m);
+    if (!m) return;
+    const o = m[1].trim().replace(/^["']|["']$/g, '');
+    if (o in idx) hit.add(idx[o]);
+  });
+  const arr = [...hit].sort((a,b)=>a-b);
+  const T2 = Date.now();
+  const rec = 'PTSMALL files=' + files.length + ' rawOk=' + rawOk + ' rawErr=' + rawErrs.length + ' hits=' + arr.length
+    + ' :: ' + arr.join('.') + ' TREES_MS=' + (T1 - T0) + ' RAW_MS=' + (T2 - T1) + ' TOT_MS=' + (T2 - T0);
+  document.getElementById('x').textContent = rec;
+  document.title = rec.slice(0, 120);
+} catch (e) {
+  document.getElementById('x').textContent = 'ERR ' + String(e).slice(0,120) + ' TOT_MS=' + (Date.now() - T0);
+  document.title = 'ERR';
+}
+</script>
+</body>
+</html>

@@ -20,7 +20,7 @@
     "hash8": "0249b8",
     "timestamp_utc": "2027-01-02T08:20:00.000Z",
     "label": "NIST Beacon #2090262 · 0249b8",
-    "fetched_at": 1798878099.413486
+    "fetched_at": 1798878133.7836921
   },
   "web_stats": {
     "total": 6607,
@@ -29,8 +29,8 @@
     "unique_sources": 5698
   },
   "artifacts_summary": {
-    "total_published": 937,
-    "unmodified_byte_exact": 785,
+    "total_published": 938,
+    "unmodified_byte_exact": 786,
     "redacted_sandbox_tokens": 152,
     "exact_broadcast_l2_matches": 28,
     "excluded_internal_files_count": 21
@@ -6689,6 +6689,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T07:35:35+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/jekyll_multilang_commit/probe_pt_bitset_p1_small_nothrow_2027_01_02.html",
+      "bytes": 1891,
+      "sha256": "5c6965997dbb6ab2a1f24c9ae09858153f0aaae5fba509ba5ea670482286e914",
+      "sha256_short": "5c696599",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T16:21:48+08:00",
       "verification_tier": "L1"
     },
     {
