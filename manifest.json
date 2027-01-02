@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089914,
-    "hash8": "a506c7",
-    "timestamp_utc": "2027-01-02T02:32:00.000Z",
-    "label": "NIST Beacon #2089914 · a506c7",
-    "fetched_at": 1798857237.6890519
+    "round": 2089915,
+    "hash8": "cd78bb",
+    "timestamp_utc": "2027-01-02T02:33:00.000Z",
+    "label": "NIST Beacon #2089915 · cd78bb",
+    "fetched_at": 1798857291.123871
   },
   "web_stats": {
-    "total": 6488,
+    "total": 6489,
     "search_count": 43,
-    "fetch_count": 6445,
+    "fetch_count": 6446,
     "unique_sources": 5602
   },
   "artifacts_summary": {
-    "total_published": 900,
-    "unmodified_byte_exact": 763,
+    "total_published": 901,
+    "unmodified_byte_exact": 764,
     "redacted_sandbox_tokens": 137,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -8790,6 +8790,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T08:42:33+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_throughput_test.html",
+      "bytes": 1349,
+      "sha256": "119a028cfb300b8d6b21ca1f144eb7ca5f6b49cd75cc7191aac2d8f4be2b8a32",
+      "sha256_short": "119a028c",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T10:34:23+08:00",
       "verification_tier": "L1"
     },
     {

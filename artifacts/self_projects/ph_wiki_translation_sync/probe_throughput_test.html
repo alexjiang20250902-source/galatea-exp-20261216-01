@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>sync throughput + errlen test</title></head>
+<body><pre id="x" style="font-size:16px">BOOT</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return [x.status, x.responseText]; }
+try {
+  const t0 = Date.now();
+  const jk = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1')[1]);
+  const jp = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const es = jp.filter(p => /^es\/lecciones\/[^/]+\.md$/i.test(p)).sort();
+  const R = 'https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/';
+  const N = 10, sl = es.slice(0, N);
+  let ok = 0, tms = 0;
+  sl.forEach(p => {
+    const t1 = Date.now();
+    const r = g(R + p.split('/').map(encodeURIComponent).join('/'));
+    tms += Date.now() - t1;
+    if (r[0] === 200) ok++;
+  });
+  const total = Date.now() - t0;
+  document.title = 'TT|es=' + es.length + '|n=' + N + '|ok=' + ok + '|ms=' + total + '|tms=' + tms;
+  document.getElementById('x').textContent = document.title;
+  throw new Error('TT1|es=' + es.length + '|n=' + N + '|ok=' + ok + '|ms=' + total + '|tms=' + tms);
+} catch (e) {
+  if (String(e).indexOf('TT1|') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0,80));
+}
+</script></body></html>
