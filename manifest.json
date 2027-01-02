@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089997,
-    "hash8": "36d4d4",
-    "timestamp_utc": "2027-01-02T03:55:00.000Z",
-    "label": "NIST Beacon #2089997 · 36d4d4",
-    "fetched_at": 1798862202.5433059
+    "round": 2090003,
+    "hash8": "d8447e",
+    "timestamp_utc": "2027-01-02T04:01:00.000Z",
+    "label": "NIST Beacon #2090003 · d8447e",
+    "fetched_at": 1798862529.454815
   },
   "web_stats": {
-    "total": 6509,
+    "total": 6513,
     "search_count": 43,
-    "fetch_count": 6466,
+    "fetch_count": 6470,
     "unique_sources": 5618
   },
   "artifacts_summary": {
-    "total_published": 924,
-    "unmodified_byte_exact": 783,
+    "total_published": 925,
+    "unmodified_byte_exact": 784,
     "redacted_sandbox_tokens": 141,
     "exact_broadcast_l2_matches": 28,
     "excluded_internal_files_count": 21
@@ -8999,6 +8999,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T11:49:55+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_throw_limit_measure.html",
+      "bytes": 313,
+      "sha256": "3f7b964a01cd7f783a815dd386c10287800ff1c8593c79f4c253b9e5379a108d",
+      "sha256_short": "3f7b964a",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T12:01:43+08:00",
       "verification_tier": "L1"
     },
     {

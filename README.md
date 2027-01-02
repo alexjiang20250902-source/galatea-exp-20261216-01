@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6509` (`5618` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `924` files (`783` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `141` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089997 · 36d4d4` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6513` (`5618` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `925` files (`784` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `141` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2090003 · d8447e` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -849,6 +849,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_tdirs_final.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_tdirs_final.html) | 988 | `5f610b2e` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_throughput_test.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_throughput_test.html) | 1,349 | `119a028c` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_throw_len_test.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_throw_len_test.html) | 596 | `8451a800` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_throw_limit_measure.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_throw_limit_measure.html) | 313 | `3f7b964a` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_translation_dirs_only.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_translation_dirs_only.html) | 1,042 | `95376e35` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_tree_flag.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_tree_flag.html) | 1,007 | `9b7f7298` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_tutorial_key_counts.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_tutorial_key_counts.html) | 908 | `56e91ec1` | Yes (byte-exact) | L1 |

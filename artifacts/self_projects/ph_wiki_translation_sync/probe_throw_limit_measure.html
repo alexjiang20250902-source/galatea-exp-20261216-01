@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>throw limit measure</title></head>
+<body><pre id="x">working</pre>
+<script>
+var s = '';
+for (var i = 0; i < 40; i++) s += ('0' + i).slice(-2) + 'abcdefgh';   /* 10 chars each -> 400 */
+throw new Error('TL|' + s + '|END');
+</script></body></html>
