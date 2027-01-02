@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>throw length test</title>
+<style>html,body{margin:0;padding:0;width:360px;overflow-x:hidden}
+pre{white-space:pre-wrap;word-break:break-all;font-size:10px;margin:0;padding:0;max-width:360px}
+</style></head>
+<body><pre id="x">this page will throw a long error message to measure how much of it the probe returns. padding padding padding padding padding padding padding padding padding.</pre>
+<script>
+var s = '';
+for (var i = 0; i < 60; i++) s += (i + ':abcdefghij ');
+throw new Error('LEN|' + s + '|END');
+</script></body></html>
