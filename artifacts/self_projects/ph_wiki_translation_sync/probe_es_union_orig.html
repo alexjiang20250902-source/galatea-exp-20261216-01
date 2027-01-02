@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>neither-5: union resolution</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const jk = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const ps = JSON.parse(g('https://api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1'));
+  const jpaths = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const ppaths = ps.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const base = p => p.split('/').pop().replace(/\.md$/i, '').toLowerCase();
+  const mk = (re) => new Set(jpaths.filter(p => re.test(p)).map(base));
+  const EN = mk(/^en\/lessons\/[^\/]+\.md$/), ES = mk(/^es\/lecciones\/[^\/]+\.md$/), FR = mk(/^fr\/lecons\/[^\/]+\.md$/), PT = mk(/^pt\/licoes\/[^\/]+\.md$/);
+  const UN = new Set([...EN, ...ES, ...FR, ...PT]);
+  const md = ppaths.filter(p => /^es\/publicadas\/traducciones\/[^\/]+\.md$/.test(p));
+  const un = md.filter(p => !ES.has(base(p)));
+  const R = 'https://raw.githubusercontent.com/programminghistorian/ph-submissions/gh-pages/';
+  let cnt = { en: 0, es: 0, fr: 0, pt: 0, none: 0, noOrig: 0 };
+  un.forEach(p => {
+    const s = g(R + p.split('/').map(encodeURIComponent).join('/')).slice(0, 1200);
+    const mo = s.match(/^original\s*:\s*["']?(.+?)["']?\s*$/m);
+    if (!mo) { cnt.noOrig++; return; }
+    const v = mo[1].trim().toLowerCase();
+    if (EN.has(v)) cnt.en++; else if (ES.has(v)) cnt.es++; else if (FR.has(v)) cnt.fr++; else if (PT.has(v)) cnt.pt++;
+    else if (UN.has(v)) cnt.none++; else cnt.none++;
+  });
+  throw new Error('U1|un=' + un.length + ' en=' + cnt.en + ' es=' + cnt.es + ' fr=' + cnt.fr + ' pt=' + cnt.pt + ' noOrig=' + cnt.noOrig + ' none=' + cnt.none);
+} catch (e) { if (String(e).indexOf('U1|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,80)); }
+</script></body></html>

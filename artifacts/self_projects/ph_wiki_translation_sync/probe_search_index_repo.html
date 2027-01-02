@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>search-index repo probe</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return [x.status, x.responseText]; }
+try {
+  const r = g('https://api.github.com/repos/programminghistorian/search-index');
+  const meta = JSON.parse(r[1]);
+  if (r[0] !== 200) throw new Error('META ' + r[0] + ' ' + (meta.message||''));
+  const br = meta.default_branch;
+  const t = JSON.parse(g('https://api.github.com/repos/programminghistorian/search-index/git/trees/' + br + '?recursive=1')[1]);
+  const blobs = t.tree.filter(x => x.type === 'blob').map(x => x.path + ':' + x.size);
+  throw new Error('SI|br=' + br + ' n=' + blobs.length + ' tr=' + t.truncated + ' | ' + blobs.slice(0, 12).join(' , '));
+} catch (e) { if (String(e).indexOf('SI|') === 0 || String(e).indexOf('META') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,90)); }
+</script></body></html>
