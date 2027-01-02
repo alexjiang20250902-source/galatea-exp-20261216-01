@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>zero translation a</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const jk = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const ps = JSON.parse(g('https://api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1'));
+  const jpaths = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const ppaths = ps.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const base = p => p.split('/').pop().replace(/\.md$/i, '').toLowerCase();
+  const E = [...new Set(jpaths.filter(p => /^en\/lessons\/[^\/]+\.md$/.test(p)).map(base))];
+  const Es = new Set(E);
+  const inE = a => [...new Set(a.filter(x => Es.has(x)))];
+  const fr = inE(ppaths.filter(p => /^fr\/publiees\/traductions\/[^\/]+\.md$/.test(p)).map(base));
+  const pt = inE(ppaths.filter(p => /^pt\/publicadas\/tradu[cç][oõ]es\/[^\/]+\.md$/.test(p)).map(base));
+  const es = inE(ppaths.filter(p => /^es\/publicadas\/traducciones\/[^\/]+\.md$/.test(p)).map(base));
+  const U = new Set([...fr, ...pt, ...es]);
+  throw new Error('Z1|E' + E.length + '|f' + fr.length + '|p' + pt.length + '|e' + es.length + '|u' + U.size);
+} catch (e) { if (String(e).indexOf('Z1|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,60)); }
+</script></body></html>
