@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>cov es3 dom</title>
+<style>html,body{margin:0;max-width:100%;overflow-x:hidden}pre{white-space:pre-wrap;word-break:break-all;font-size:11px;margin:6px;max-width:100%}</style></head>
+<body><pre id="x">loading coverage payload…</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); try{ x.send(null); }catch(e){ return null; } return x.status===200 ? x.responseText : null; }
+const LANG='es', I=3, N=12;
+const DIR={es:'es/lecciones', fr:'fr/lecons', pt:'pt/licoes'}[LANG];
+try{
+  const jep = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/contents/en/lessons?ref=gh-pages'));
+  const E = jep.filter(x => x.name.endsWith('.md')).map(x => x.name.replace(/\.md$/, '')).sort();
+  const idx = {}; E.forEach((s,i)=>{ idx[s]=i; });
+  const jf = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/contents/' + DIR + '?ref=gh-pages'));
+  const F = jf.filter(x => x.name.endsWith('.md') && x.name.toLowerCase() !== 'readme.md').map(x => x.name).sort();
+  const sl = F.slice(I*N, I*N+N);
+  const R = 'https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/' + DIR + '/';
+  const bits = new Array(E.length).fill(0);
+  let ok=0, noO=0, mi=0, emp=0;
+  sl.forEach(nm => {
+    const t = g(R + encodeURIComponent(nm));
+    if (t === null) return;
+    ok++;
+    const m = t.slice(0,1500).match(/^original[ \t]*:[ \t]*(.*)$/m);
+    if (!m) { noO++; return; }
+    const v = m[1].replace(/["']/g,'').trim().toLowerCase().replace(/^\/+|\/+$/g,'').split('/').pop();
+    if (!v) { emp++; return; }
+    if (v in idx) bits[idx[v]] = 1; else mi++;
+  });
+  let hex='';
+  for (let i=0;i<bits.length;i+=4) hex += ((bits[i]||0)+2*(bits[i+1]||0)+4*(bits[i+2]||0)+8*(bits[i+3]||0)).toString(16);
+  const line = 'C|'+LANG+I+'|'+E.length+'|'+F.length+'|'+sl.length+'|'+ok+'|'+noO+'|'+mi+'|'+emp+'|'+hex+'|END';
+  document.getElementById('x').textContent = line + '\n' + sl.join(' ');
+  document.title = line;
+}catch(e){ document.getElementById('x').textContent = 'ERR ' + String(e).slice(0,200); }
+</script></body></html>

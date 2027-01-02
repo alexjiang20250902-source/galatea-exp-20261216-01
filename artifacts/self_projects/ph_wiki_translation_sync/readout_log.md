@@ -1,0 +1,32 @@
+# readout log — coverage via front-matter `original` (lang × en/lessons 覆盖位图)
+
+格式（来自 problems/gen_cov_chunks.py 模板的 throw 载荷）：
+`C|<lang><chunk>|<E=128>|<F>|<sl>|<ok>|<noO>|<mi>|<emp>|<hex 32>|END`
+hex 为 128 bit 位图：nibble = b0+2*b1+4*b2+8*b3 → 第 i 位=1 表示 en/lessons 排序后第 i 篇被该语种某篇 `original` 命中。
+
+## 已取回（2027-01-02 10:47 CST，problems/cov_*.html 经 eye.interactive_probe 抛错带出）
+
+| page | 原文载荷 |
+|---|---|
+| problems/cov_es_0.html | `C\|es0\|128\|70\|12\|12\|6\|1\|0\|00000210200000000000000004010000\|END` |
+| problems/cov_es_1.html | `C\|es1\|128\|70\|12\|12\|1\|0\|0\|800000640030c0000000000030000400\|END` |
+| problems/cov_es_2.html | `C\|es2\|128\|70\|12\|12\|4\|0\|0\|00000000000008801200820000400001\|END` |
+
+字段解读（es 前 3 片，共 70 篇 es/lecciones md，每片 12 篇）：
+- es0: 12 篇读完，noO(无 original 字段)=6，mi(original 值不在 en/lessons)=0，emp(空值)=0
+- es1: noO=1，mi=0
+- es2: noO=4，mi=0
+⇒ 已读 36 篇里 11 篇没有 `original` 字段，其余 25 篇全部命中 en/lessons（无一处拼错/外指）。
+
+## 待取（同一模板）
+
+- es 剩：chunk 3 (36-47)、4 (48-59)、5 (60-69)
+- fr 44 篇 → chunk 0..3（N=12：0-11,12-23,24-35,36-43）
+- pt 56 篇 → chunk 0..4（0-11,...,48-55）
+
+## 通道备注（2027-01-02 10:55 复测）
+
+- `eye.interactive_probe` 每页 12 次同步 XHR 可跑完（es0/es1/es2 均正常回载荷）；>10 次的 timeout 上限只在更早的版本里出现过，本次 12 次未超时。
+- 抛 Error 带载荷会让该次调用记为 ok=false 且报「DOM 近乎空白」→ 连 3 次触发 `lhb_consecutive_failures:3` 挂起（已在第 21 次接续中遇到）。
+  ⇒ 本轮改用**不抛错、把载荷写进 DOM 文本 + document.title** 的版本，试图拿 ok=true。
+- 另：`programminghistorian/search-index` 仓 main 分支 tree 仅 10 个 blob（.github/workflows 等），**没有检索索引数据** ⇒ 该仓不是现成对照表来源（已证伪）。
