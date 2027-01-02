@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>wiki raw probe</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return [x.status, x.responseText]; }
+try {
+  const base = 'https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/';
+  const names = ['_Sidebar.md', 'Home.md', 'Checklists-translations.md'];
+  let out = [];
+  names.forEach(n => {
+    try {
+      const r = sx(base + n);
+      out.push(n + ' => ' + r[0] + ' len=' + r[1].length + ' head=' + r[1].slice(0, 300).replace(/\n/g, '\\n'));
+    } catch (e) { out.push(n + ' => ERR ' + String(e).slice(0, 80)); }
+  });
+  throw new Error('WR ' + out.join(' ### ').slice(0, 2500));
+} catch (e) {
+  if (String(e).indexOf('WR ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0, 200));
+}
+</script>
+</body>
+</html>

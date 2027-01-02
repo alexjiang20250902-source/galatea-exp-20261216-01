@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>sidebar via DOM</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const t = sx('https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/_Sidebar.md');
+  document.getElementById('x').textContent = t;
+  document.title = 'len=' + t.length;
+} catch (e) {
+  document.getElementById('x').textContent = 'ERR ' + String(e).slice(0, 200);
+}
+</script>
+</body>
+</html>

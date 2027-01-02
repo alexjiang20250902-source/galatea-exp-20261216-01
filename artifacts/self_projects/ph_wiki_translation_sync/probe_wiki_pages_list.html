@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>wiki pages probe</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const h = sx('https://github.com/programminghistorian/jekyll/wiki/_pages');
+  const re = /href="\/programminghistorian\/jekyll\/wiki\/([^"#?]+)"/g;
+  const set = {}; let m;
+  while ((m = re.exec(h)) !== null) {
+    let s = decodeURIComponent(m[1]).replace(/\/$/,'');
+    if (s && s !== '_pages' && s !== '_history' && s !== '_new') set[s] = (set[s]||0)+1;
+  }
+  const names = Object.keys(set).sort();
+  document.title = 'n=' + names.length;
+  throw new Error('WP n=' + names.length + ' :: ' + names.join(' | ').slice(0, 3000));
+} catch (e) {
+  if (String(e).indexOf('WP ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0, 200));
+}
+</script>
+</body>
+</html>

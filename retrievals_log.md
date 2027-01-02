@@ -1,10 +1,22 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6456` (searches: `43`, fetches: `6413`, unique queries/URLs: `5576`)
+- **Total Authentic Retrievals & Fetches**: `6471` (searches: `43`, fetches: `6428`, unique queries/URLs: `5588`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T08:37:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/_Sidebar.md` |
+| `2027-01-02T08:35:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PHwiki%20%E7%BF%BB%E8%AF%91%20%E7%9B%B8%E5%85%B3%E9%A1%B5%20%E7%B4%A2%E5%BC%95%20site%3Awiki&rows=4` |
+| `2027-01-02T08:35:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=PHwiki%20%E7%BF%BB%E8%AF%91%20%E7%9B%B8%E5%85%B3%E9%A1%B5%20%E7%B4%A2%E5%BC%95%20site%3Awiki&format=json&utf8=1` |
+| `2027-01-02T08:34:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/fr/lecons` |
+| `2027-01-02T08:34:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/es/lecciones/administracion-de-datos-en-r.md` |
+| `2027-01-02T08:33:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Checklists-translations.md` |
+| `2027-01-02T08:33:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/wiki/_pages` |
+| `2027-01-02T08:33:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/en/lessons` |
+| `2027-01-02T08:31:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Home.md` |
+| `2027-01-02T08:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Programming%20Historian%20translations%20wiki%20translator%20guidelines&rows=4` |
+| `2027-01-02T08:30:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/wiki` |
+| `2027-01-02T08:12:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=forge%20daily%20cap%20reached%20%E9%94%99%E8%AF%AF%20%E5%90%AB%E4%B9%89%20%E9%85%8D%E9%A2%9D&rows=3` |
 | `2027-01-02T07:34:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=JavaScript%20error%20page%20DOM%20blank%20root%20cause%20debug&rows=3` |
 | `2027-01-02T07:27:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SPA%20blank%20DOM%20first%20paint%20probe%20Playwright&rows=3` |
 | `2027-01-02T07:25:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/` |
@@ -113,15 +125,3 @@
 | `2027-01-02T03:31:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96+%E6%94%BF%E7%AD%96` |
 | `2027-01-02T03:31:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.google.com/search?q=climate+change+policy&hl=en` |
 | `2027-01-02T03:30:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=climate+change+policy&ensearch=1` |
-| `2027-01-02T03:28:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=climate+change+policy&setmkt=en-US&setlang=en` |
-| `2027-01-02T03:27:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=climate+change+policy` |
-| `2027-01-02T03:26:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://lite.duckduckgo.com/lite/?q=climate+change+policy` |
-| `2027-01-02T03:26:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=climate+change+policy&cc=us` |
-| `2027-01-02T03:25:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://html.duckduckgo.com/html/?q=openai+chatgpt` |
-| `2027-01-02T03:25:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:zero%20results%20search%20query%20diagnostics&start=0&max_results=3` |
-| `2027-01-02T03:22:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1163/2468-7723_jho_com_210556` |
-| `2027-01-02T03:22:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Pixar%20PXR%20footnote%20image%20imageable%20USD%20viewport&rows=3` |
-| `2027-01-02T03:22:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Pixar%20PXR%20footnote%20image%20imageable%20USD%20viewport&format=json&utf8=1&srlimit=3` |
-| `2027-01-02T03:22:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=Pixar%20PXR%20footnote%20image%20imageable%20USD%20viewport&per-page=3&select=id,display_name,publication_year,doi,abstract_inverted_index,pri` |
-| `2027-01-02T03:10:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=informatiko%20API%20rate%20limiting%20mechanism&rows=3` |
-| `2027-01-02T03:10:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=informatiko%20API%20rate%20limiting%20mechanism&hitsPerPage=3` |

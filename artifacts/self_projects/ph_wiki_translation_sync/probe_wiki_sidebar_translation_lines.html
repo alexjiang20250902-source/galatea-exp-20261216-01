@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>wiki sidebar dump</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return [x.status, x.responseText]; }
+try {
+  const r = sx('https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/_Sidebar.md');
+  const t = r[1];
+  // 只保留含 translation / tradu / traducc / term / language 的行与标题
+  const lines = t.split('\n');
+  const hit = lines.filter(l => /translat|traduc|term|language|lang|espa|fran|portugu/i.test(l));
+  throw new Error('SB status=' + r[0] + ' len=' + t.length + ' hits=' + hit.length + ' :: ' + hit.join(' ## ').slice(0, 2500));
+} catch (e) {
+  if (String(e).indexOf('SB ') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0, 200));
+}
+</script>
+</body>
+</html>

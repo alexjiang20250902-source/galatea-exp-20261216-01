@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>sidebar chunk</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const t = sx('https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/_Sidebar.md');
+  const k = parseInt((location.search.match(/k=(\d+)/)||[])[1] || '0', 10);
+  const CH = 1500;
+  const part = t.slice(k*CH, (k+1)*CH);
+  throw new Error('CH' + k + ' total=' + t.length + ' :: ' + part);
+} catch (e) {
+  if (String(e).indexOf('CH') === 0) throw e;
+  throw new Error('ERR ' + String(e).slice(0, 200));
+}
+</script>
+</body>
+</html>
