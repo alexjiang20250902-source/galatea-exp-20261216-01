@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>module top-level await test</title></head>
+<body><pre id="x" style="font-size:18px;white-space:pre-wrap">BOOT</pre>
+<script type="module">
+const R = 'https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/';
+try {
+  const names = ['es/lecciones/administracion-de-datos-en-r.md','es/lecciones/analisis-de-sentimientos-r.md'];
+  const t0 = Date.now();
+  const rs = await Promise.all(names.map(n => fetch(R + n.split('/').map(encodeURIComponent).join('/')).then(r => r.status)));
+  document.getElementById('x').textContent = 'MA|st=' + rs.join(',') + '|ms=' + (Date.now() - t0);
+} catch (e) {
+  document.getElementById('x').textContent = 'MAERR ' + String(e).slice(0, 100);
+}
+</script></body></html>

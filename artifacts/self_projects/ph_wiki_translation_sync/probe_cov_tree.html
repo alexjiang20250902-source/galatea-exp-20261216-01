@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>coverage tree digest</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return {s:x.status, t:x.responseText}; }
+try {
+  const r = g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1');
+  if (r.s !== 200) throw new Error('ST ' + r.s);
+  const jk = JSON.parse(r.t);
+  const jp = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const base = p => p.split('/').pop().replace(/\.md$/i, '').toLowerCase();
+  const md = p => /\.md$/i.test(p) && p.split('/').pop().toLowerCase() !== 'readme.md';
+  const E = jp.filter(p => /^en\/lessons\/[^\/]+\.md$/i.test(p) && md(p)).map(base);
+  const Es = new Set(E);
+  const names = { es: jp.filter(p => /^es\/lecciones\/[^\/]+\.md$/i.test(p) && md(p)).map(base),
+                  fr: jp.filter(p => /^fr\/lecons\/[^\/]+\.md$/i.test(p) && md(p)).map(base),
+                  pt: jp.filter(p => /^pt\/licoes\/[^\/]+\.md$/i.test(p) && md(p)).map(base) };
+  const hit = {};
+  Object.keys(names).forEach(k => { hit[k] = names[k].filter(x => Es.has(x)); });
+  const U = new Set([].concat(hit.es, hit.fr, hit.pt));
+  const zero = E.filter(x => !U.has(x));
+  throw new Error('CV|E=' + E.length + '|es=' + names.es.length + '|fr=' + names.fr.length + '|pt=' + names.pt.length +
+    '|he=' + hit.es.length + '|hf=' + hit.fr.length + '|hp=' + hit.pt.length + '|u=' + U.size + '|z=' + zero.length);
+} catch (e) { if (String(e).indexOf('CV|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0, 70)); }
+</script></body></html>
