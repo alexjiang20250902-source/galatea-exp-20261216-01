@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>es unmatched part 0</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const jk = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const ps = JSON.parse(g('https://api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1'));
+  const jpaths = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const ppaths = ps.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const base = p => p.split('/').pop().replace(/\.md$/i, '').toLowerCase();
+  const E = new Set(jpaths.filter(p => /^en\/lessons\/[^\/]+\.md$/.test(p)).map(base));
+  const all = ppaths.filter(p => /^es\/publicadas\/traducciones\/[^\/]+\.md$/.test(p));
+  const un = all.filter(p => !E.has(base(p)));
+  const SL = un.slice(0, 5);
+  const R = 'https://raw.githubusercontent.com/programminghistorian/ph-submissions/gh-pages/';
+  let out = [];
+  SL.forEach(p => {
+    try {
+      const s = g(R + p.split('/').map(encodeURIComponent).join('/')).slice(0, 1200);
+      const m = s.match(/^original\s*:\s*["']?(.+?)["']?\s*$/m);
+      const v = m ? m[1].trim().toLowerCase() : 'NONE';
+      out.push(base(p).slice(0, 12) + '=' + (v === 'NONE' ? 'NONE' : (E.has(v) ? 'HIT:' : 'MISS:') + v.slice(0, 16)));
+    } catch (e) { out.push(base(p).slice(0, 8) + '=ERR'); }
+  });
+  throw new Error('E0|n=' + un.length + '|' + out.join(' ; '));
+} catch (e) { if (String(e).indexOf('E0|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,90)); }
+</script></body></html>
