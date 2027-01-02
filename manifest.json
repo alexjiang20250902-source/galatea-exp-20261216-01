@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089916,
-    "hash8": "482fcb",
-    "timestamp_utc": "2027-01-02T02:34:00.000Z",
-    "label": "NIST Beacon #2089916 · 482fcb",
-    "fetched_at": 1798857360.475355
+    "round": 2089917,
+    "hash8": "2d36fc",
+    "timestamp_utc": "2027-01-02T02:35:00.000Z",
+    "label": "NIST Beacon #2089917 · 2d36fc",
+    "fetched_at": 1798857402.6395679
   },
   "web_stats": {
     "total": 6490,
@@ -29,8 +29,8 @@
     "unique_sources": 5603
   },
   "artifacts_summary": {
-    "total_published": 903,
-    "unmodified_byte_exact": 766,
+    "total_published": 904,
+    "unmodified_byte_exact": 767,
     "redacted_sandbox_tokens": 137,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -8735,6 +8735,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T09:13:13+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_rate_listing.html",
+      "bytes": 1002,
+      "sha256": "1952cc2e52ce771df5345d0fc2814e9862162c5b00b62f9514aad3c44f516404",
+      "sha256_short": "1952cc2e",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T10:36:17+08:00",
       "verification_tier": "L1"
     },
     {

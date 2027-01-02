@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>rate and listing timing</title></head>
+<body><pre id="x">BOOT</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return {s:x.status, t:x.responseText}; }
+try {
+  const t0 = Date.now();
+  const rl = g('https://api.github.com/rate_limit');
+  let rem = '?';
+  try { rem = JSON.parse(rl.t).resources.core.remaining + '/' + JSON.parse(rl.t).resources.core.limit; } catch (e) {}
+  const t1 = Date.now();
+  const es = g('https://api.github.com/repos/programminghistorian/jekyll/contents/es/lecciones?ref=gh-pages');
+  const t2 = Date.now();
+  let n = -1;
+  try { n = JSON.parse(es.t).length; } catch (e) {}
+  throw new Error('L1|rlst=' + rl.s + '|rem=' + rem + '|esst=' + es.s + '|n=' + n + '|rlms=' + (t1 - t0) + '|esms=' + (t2 - t1) + '|len=' + es.t.length);
+} catch (e) { if (String(e).indexOf('L1|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0, 70)); }
+</script></body></html>
