@@ -1,10 +1,56 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6607` (searches: `43`, fetches: `6564`, unique queries/URLs: `5698`)
+- **Total Authentic Retrievals & Fetches**: `6655` (searches: `43`, fetches: `6612`, unique queries/URLs: `5744`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-03T01:07:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:short-term%20memory%20duration%20capacity%20Miller%207%20items%20chunking&start=0&max_results=3` |
+| `2027-01-03T01:07:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=capability%20deficit%20decay%20model%20agent%20tool%20failure%20memory%20half-life&rows=3` |
+| `2027-01-03T00:56:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=skill%20not%20found%20tool%20registration%20name%20mismatch&rows=3` |
+| `2027-01-03T00:51:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Springer%20Nature%20institutional%20ebook%20licensing%20pricing%20model&rows=3` |
+| `2027-01-03T00:48:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=checkpoint%20objective%20not%20found%20stale%20reference%20resolution&rows=3` |
+| `2027-01-03T00:09:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Springer%20Nature%20accessibility%20statement%20author%20requirements&rows=3` |
+| `2027-01-03T00:06:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.4016/5235.01` |
+| `2027-01-03T00:06:48+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=objective%20target%20not%20found%20checkpoint%20verification%20failure%20diagnosis&rows=3` |
+| `2027-01-02T23:55:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=photosynthesis&rows=2` |
+| `2027-01-02T23:55:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:photosynthesis&start=0&max_results=2` |
+| `2027-01-02T23:54:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Springer%20Nature%20CCPA%20privacy%20rights%20opt-out%20US%20users&rows=3` |
+| `2027-01-02T23:48:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=blank%20white%20screenshot%20viewport%20rendering%20failure%20monospace&rows=3` |
+| `2027-01-02T23:07:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E5%AD%A6%E8%80%85%E4%B8%BB%E9%A1%B5%E8%B0%B1%E7%B3%BB%20%E7%BB%99%20Scholar%20%E6%A1%A3%E6%A1%88%E5%88%A4%E4%B` |
+| `2027-01-02T21:58:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=R%20package%20GitHub%20rendering%20encoding%20UTF-8%20cran&rows=3` |
+| `2027-01-02T21:05:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=IJSREM%20journal%20peer%20review%20indexing%20APC&rows=3` |
+| `2027-01-02T20:57:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=IJSREM%20journal%20peer%20review%20indexing&rows=3` |
+| `2027-01-02T20:22:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=tool%20call%20daily%20quota%20exhausted%20fallback%20retry%20policy&rows=3` |
+| `2027-01-02T19:45:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.31857/s0002-33372019247-67-8508` |
+| `2027-01-02T19:45:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=time%20window%20length%20dependence%20hidden%20function%20interface%20alignment&rows=3` |
+| `2027-01-02T19:22:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E6%97%A0DOM%20%E6%96%87%E6%9C%AC%E6%97%A5%E5%BF%97%E6%B8%B2%E6%9F%93%20%E8%87%AA%E6%A3%80%E6%88%AA%E5%9B%BE%20%E7%94%BB%E5%B8%83%E5%B8%83%E5%B` |
+| `2027-01-02T19:05:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=render%20screenshot%20blank%20white%20canvas%20diagnosis&rows=3` |
+| `2027-01-02T18:55:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.7546/crabs.2020.12.01` |
+| `2027-01-02T18:55:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ERR_NO_DOM%20headless%20render%20no%20DOM%20error%20cause&rows=3` |
+| `2027-01-02T18:49:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=simulated%20XHR%20timeout%20injected%20read%20fault%20DOM%20residual%20diagnostics&rows=3` |
+| `2027-01-02T18:45:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=TypeScript%20uncaught%20exception%20blank%20white%20screen%20render&rows=3` |
+| `2027-01-02T18:05:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=XHR%20timeout%20javascript%20error%20diagnosis%20headless&rows=3` |
+| `2027-01-02T17:53:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=RECLEN%20read%20fault%20injection%20error%20code%20storage&rows=3` |
+| `2027-01-02T17:49:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=forge_daily_cap_reached%20%E9%85%8D%E9%A2%9D%20%E9%80%80%E9%81%BF%20%E9%87%8D%E8%AF%95%20%E6%8E%92%E9%98%9F&rows=3` |
+| `2027-01-02T17:46:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=perovskite%20solar%20cell%20efficiency&rows=3` |
+| `2027-01-02T17:46:13+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:quantum%20entanglement%20Wikipedia&start=0&max_results=3` |
+| `2027-01-02T17:40:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:web%20search%20API%20empty%20results%20rate%20limit%20vs%20no%20match&start=0&max_results=3` |
+| `2027-01-02T17:35:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Perovskite_solar_cell` |
+| `2027-01-02T17:34:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:zzqxvbnm%20plughkex%207f9k2%20no%20such%20term%20control%20probe&start=0&max_results=3` |
+| `2027-01-02T17:34:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Transformer%20machine%20learning%20Wikipedia&rows=3` |
+| `2027-01-02T17:34:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=terminal%20screenshot%20code%20hard%20wrap%20avoid%20breaking%20identifiers&rows=3` |
+| `2027-01-02T17:19:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=R%20GSUB%20STRSPLIT%20STRWIDTH%20%E6%89%A9%E5%B1%95%20%E7%89%88%E6%9C%AC&rows=3` |
+| `2027-01-02T17:19:56+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=R%20GSUB%20STRSPLIT%20STRWIDTH%20%E6%89%A9%E5%B1%95%20%E7%89%88%E6%9C%AC&format=json&utf8=1&srlimit=3` |
+| `2027-01-02T17:05:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1007/springerreference_28597` |
+| `2027-01-02T17:05:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=monospace%20font%20word%20wrap%20long%20identifier%20soft%20break%20hyphenation&rows=3` |
+| `2027-01-02T16:52:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:typographic%20minimalism%20whitespace%20ratio%20composition%20guidelines&start=0&max_results=3` |
+| `2027-01-02T16:51:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=photosynthesis&rows=3` |
+| `2027-01-02T16:50:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=minimal%20cut%20set%20truncation%20error%20bound%20upper%20bound%20sum%20of%20cut%20set%20probabilities%20fault%20tree%20analysis&rows=4` |
+| `2027-01-02T16:48:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=fault%20tree%20truncation%20error%20bound%20sum%20of%20probabilities%20of%20discarded%20minimal%20cut%20sets&rows=4` |
+| `2027-01-02T16:46:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=XHR%20timeout%20read%20error%20truncation%20fault%20visualization%20logging&rows=3` |
+| `2027-01-02T16:40:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=offscreen%20render%20blank%20white%20frame%20screenshot%20only%20log%20text%20visible&rows=3` |
+| `2027-01-02T16:33:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=headless%20Chrome%20screenshot%20blank%20white%20page%20text%20only&rows=3` |
 | `2027-01-02T16:19:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=working-with-text-files%20slugs%20dedup%20terminal%20screenshot&rows=3` |
 | `2027-01-02T16:05:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=terminal%20text%20rendering%20no%20panel%20border%20pure%20white%20background&rows=3` |
 | `2027-01-02T16:01:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=single%20observation%20evidence%20grading%20%22N%3D1%22%20observational%20claim&rows=3` |
@@ -79,49 +125,3 @@
 | `2027-01-02T12:12:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.6803162` |
 | `2027-01-02T12:12:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7171630081?select=doi,cited_by_count,is_retracted,open_access,primary_location` |
 | `2027-01-02T12:11:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.6979518` |
-| `2027-01-02T12:11:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7161486402?select=doi,cited_by_count,is_retracted,open_access,primary_location` |
-| `2027-01-02T12:10:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20%22Agentic%20Governance%20Ribbon%22%20provenance-first%20framework%20governing%20agentic%20AI%20across%20regulatory%20re` |
-| `2027-01-02T12:10:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.2139/ssrn.6979518` |
-| `2027-01-02T12:10:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Runtime%20Governance%20at%20the%20Execution%20Boundary%22%20Why%20AI%20Compliance%20Fails%20Between%20Prediction%20and%20Action%20arXiv&rows` |
-| `2027-01-02T12:09:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2608.16891` |
-| `2027-01-02T12:09:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.2139/ssrn.6783978` |
-| `2027-01-02T12:09:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%2210.2139%2Fssrn.6783978%22%20Runtime%20Governance%20for%20Agentic%20AI&start=0&max_results=3` |
-| `2027-01-02T12:08:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.6783978` |
-| `2027-01-02T11:54:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://programminghistorian.org/en/lessons` |
-| `2027-01-02T11:53:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/en/lessons?ref=gh-pages` |
-| `2027-01-02T11:49:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages:en/lessons` |
-| `2027-01-02T11:47:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://ungh.cc/repos/programminghistorian/jekyll/files/gh-pages` |
-| `2027-01-02T11:35:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20html%20old%20paper%20title%20rendering%20blank%20metadata&rows=3` |
-| `2027-01-02T11:31:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv%20html%20old%20papers%20author%20metadata%20rendering&rows=3` |
-| `2027-01-02T11:28:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=changelog%20breaking%20change%20default%20concurrency%20incident&rows=3` |
-| `2027-01-02T11:14:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SSRN%20agentic%20AI%20runtime%20governance%20provenance%20fail-closed%20execution%20boundary%202026&rows=4` |
-| `2027-01-02T11:13:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22ssrn.6783978%22%20OR%20%2210.2139%2Fssrn.6783978%22&start=0&max_results=3` |
-| `2027-01-02T11:13:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SSRN%20%22Runtime%20Governance%20for%20Agentic%20AI%22%20action-boundary%20control%20trusted%20provenance&rows=4` |
-| `2027-01-02T11:12:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=audit%20log%20rollback%20vs%20fail-closed%20rejection%20provenance&rows=3` |
-| `2027-01-02T11:03:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.14711/thesis-b1207858` |
-| `2027-01-02T11:03:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=DOM%20leakage%20order-carrying%20attributes%20mitigation&rows=3` |
-| `2027-01-02T10:50:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv.org%20html%20Access-Control-Allow-Origin%20CORS%20header&rows=4` |
-| `2027-01-02T10:49:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22PR%20benchmark%20comparison%22%20pull%20baseline%20principle&rows=4` |
-| `2027-01-02T10:35:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20pull%20request%20merge%20queue%20refs%20required%20checks%20documentation&rows=3` |
-| `2027-01-02T10:30:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=PHwiki%20site%20wiki&sort=stars&order=desc&per_page=6` |
-| `2027-01-02T10:30:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=PHwiki%20%E7%9B%B8%E5%85%B3%E9%A1%B5%20%E7%B4%A2%E5%BC%95%20site%3Awiki%20%E7%BF%BB%E8%AF%91%20%E5%90%8C%E6%AD%` |
-| `2027-01-02T10:29:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20pull%20request%20benchmark%20merge%20time&rows=3` |
-| `2027-01-02T10:12:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1201/9781003242055-4` |
-| `2027-01-02T10:12:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=GitHub%20Pages%20build%20failed%20troubleshooting%20digital%20humanities&rows=3` |
-| `2027-01-02T09:27:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=cmark-gfm%20task%20list%20extension%20specification&format=json&utf8=1&srlimit=4` |
-| `2027-01-02T09:27:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:cmark-gfm%20task%20list%20extension%20specification&start=0&max_results=3` |
-| `2027-01-02T09:27:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=cmark-gfm%20task%20list%20extension%20specification&rows=4` |
-| `2027-01-02T09:12:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/ph-submissions/contents/en/drafts/translations` |
-| `2027-01-02T09:12:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/ph-submissions/gh-pages/es/borradores/traducciones/capas-vectoriales-qgis.md` |
-| `2027-01-02T09:11:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/ph-submissions/contents/es/borradores/traducciones` |
-| `2027-01-02T08:40:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Technical-Tutorial-on-Setting-Up-a-New-Language.md` |
-| `2027-01-02T08:39:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Technical-Tutorial-on-Translation-Links.md` |
-| `2027-01-02T08:39:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/French-Translation-Documentation.md` |
-| `2027-01-02T08:37:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/_Sidebar.md` |
-| `2027-01-02T08:35:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=PHwiki%20%E7%BF%BB%E8%AF%91%20%E7%9B%B8%E5%85%B3%E9%A1%B5%20%E7%B4%A2%E5%BC%95%20site%3Awiki&rows=4` |
-| `2027-01-02T08:35:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=PHwiki%20%E7%BF%BB%E8%AF%91%20%E7%9B%B8%E5%85%B3%E9%A1%B5%20%E7%B4%A2%E5%BC%95%20site%3Awiki&format=json&utf8=1` |
-| `2027-01-02T08:34:50+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/fr/lecons` |
-| `2027-01-02T08:34:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/es/lecciones/administracion-de-datos-en-r.md` |
-| `2027-01-02T08:33:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Checklists-translations.md` |
-| `2027-01-02T08:33:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/wiki/_pages` |
-| `2027-01-02T08:33:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/en/lessons` |

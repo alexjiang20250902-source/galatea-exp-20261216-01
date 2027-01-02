@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2090262,
-    "hash8": "0249b8",
-    "timestamp_utc": "2027-01-02T08:20:00.000Z",
-    "label": "NIST Beacon #2090262 · 0249b8",
-    "fetched_at": 1798878133.7836921
+    "round": 2090821,
+    "hash8": "c257ec",
+    "timestamp_utc": "2027-01-02T17:39:00.000Z",
+    "label": "NIST Beacon #2090821 · c257ec",
+    "fetched_at": 1798911647.737408
   },
   "web_stats": {
-    "total": 6607,
+    "total": 6655,
     "search_count": 43,
-    "fetch_count": 6564,
-    "unique_sources": 5698
+    "fetch_count": 6612,
+    "unique_sources": 5744
   },
   "artifacts_summary": {
-    "total_published": 938,
+    "total_published": 939,
     "unmodified_byte_exact": 786,
-    "redacted_sandbox_tokens": 152,
+    "redacted_sandbox_tokens": 153,
     "exact_broadcast_l2_matches": 28,
     "excluded_internal_files_count": 21
   },
@@ -10286,6 +10286,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2026-12-19T22:28:46+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/tool_app_objective_checkpoint/project_report.md",
+      "bytes": 6139,
+      "sha256": "6c647f934b819d98f732fdb687601b151d71e73c30b9eb84470638fa9d87c130",
+      "sha256_short": "6c647f93",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-03T01:40:21+08:00",
       "verification_tier": "L1"
     },
     {
