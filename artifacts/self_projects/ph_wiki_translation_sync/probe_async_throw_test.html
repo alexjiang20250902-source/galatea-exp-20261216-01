@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>async throw channel test</title></head>
+<body><pre id="x" style="white-space:pre-wrap;word-break:break-all">BOOT</pre>
+<script>
+(async () => {
+  try {
+    const r = await fetch('https://api.github.com/repos/programminghistorian/jekyll');
+    const j = await r.json();
+    const rec = 'AT|st=' + r.status + '|name=' + j.full_name + '|br=' + j.default_branch;
+    document.getElementById('x').textContent = rec;
+    document.title = rec.slice(0, 100);
+    throw new Error(rec);
+  } catch (e) {
+    if (String(e).indexOf('AT|') === 0) throw e;
+    throw new Error('ERR ' + String(e).slice(0, 60));
+  }
+})();
+</script></body></html>

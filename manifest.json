@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089919,
-    "hash8": "0251a4",
-    "timestamp_utc": "2027-01-02T02:37:00.000Z",
-    "label": "NIST Beacon #2089919 · 0251a4",
-    "fetched_at": 1798857537.9855301
+    "round": 2089921,
+    "hash8": "0cb477",
+    "timestamp_utc": "2027-01-02T02:39:00.000Z",
+    "label": "NIST Beacon #2089921 · 0cb477",
+    "fetched_at": 1798857616.177922
   },
   "web_stats": {
     "total": 6491,
@@ -29,8 +29,8 @@
     "unique_sources": 5603
   },
   "artifacts_summary": {
-    "total_published": 905,
-    "unmodified_byte_exact": 768,
+    "total_published": 906,
+    "unmodified_byte_exact": 769,
     "redacted_sandbox_tokens": 137,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -8482,6 +8482,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T10:12:40+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_async_throw_test.html",
+      "bytes": 696,
+      "sha256": "6bd29e5b68036ee7204e816c51c3450563c5550b19e647b2cae9a2010cc3bf3b",
+      "sha256_short": "6bd29e5b",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T10:39:51+08:00",
       "verification_tier": "L1"
     },
     {
