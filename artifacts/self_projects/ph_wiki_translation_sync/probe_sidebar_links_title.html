@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh">
+<head><meta charset="utf-8"><title>title channel test</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const t = sx('https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/_Sidebar.md');
+  const links = [];
+  const re = /\[\[([^\]]+)\]\]/g; let m;
+  while ((m = re.exec(t)) !== null) links.push(m[1]);
+  document.title = 'N=' + links.length + ' :: ' + links.join(' | ');
+  document.getElementById('x').textContent = 'links=' + links.length;
+} catch (e) {
+  document.title = 'ERR ' + String(e).slice(0, 80);
+}
+</script>
+</body>
+</html>

@@ -15,12 +15,11 @@
     "live_chat_input": false
   },
   "snapshot_anchor": {
-    "source": "nist",
-    "round": 2089798,
-    "hash8": "71bd56",
-    "timestamp_utc": "2027-01-02T00:36:00.000Z",
-    "label": "NIST Beacon #2089798 · 71bd56",
-    "fetched_at": 1798850278.890643
+    "source": "drand",
+    "round": 6780643,
+    "hash8": "1de5f9",
+    "label": "drand #6780643 · 1de5f9",
+    "fetched_at": 1798850335.774084
   },
   "web_stats": {
     "total": 6471,
@@ -29,8 +28,8 @@
     "unique_sources": 5588
   },
   "artifacts_summary": {
-    "total_published": 837,
-    "unmodified_byte_exact": 702,
+    "total_published": 849,
+    "unmodified_byte_exact": 714,
     "redacted_sandbox_tokens": 135,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -8265,6 +8264,127 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_0.html",
+      "bytes": 679,
+      "sha256": "e468f50cd36bf650abfc36088485549a1c86d6b697cc032069e45e94a8383ff0",
+      "sha256_short": "e468f50c",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:15+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_1.html",
+      "bytes": 681,
+      "sha256": "851584a91188bd89e5b0ada6a55e7a0dd57caa976f1dd15b394dccebdde52726",
+      "sha256_short": "851584a9",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:15+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_2.html",
+      "bytes": 681,
+      "sha256": "b9c0b76b3bddd59d9aca9eec2d44e7da371d5bd5dba6dc25e0d1584215f1eaaf",
+      "sha256_short": "b9c0b76b",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:15+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_3.html",
+      "bytes": 681,
+      "sha256": "f7b721be5ce825e0994a7a41ac3f4a0588b53676b4ae8688d1f11643c607a023",
+      "sha256_short": "f7b721be",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:15+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/h0.html",
+      "bytes": 656,
+      "sha256": "516e5c2511a727c8c31ef4dd9105b80fba96f10f1196d98415f3b4782a4492cf",
+      "sha256_short": "516e5c25",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:26+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/h1.html",
+      "bytes": 658,
+      "sha256": "c3c379d54fce049fd94d0241c7f363cfe804497b19bcc9eec88a79141f9eb24f",
+      "sha256_short": "c3c379d5",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:26+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/h2.html",
+      "bytes": 659,
+      "sha256": "d62dc599c2ea15bd5928fa9f5984f9627adaeccb1ba40482a72d0583465f2e07",
+      "sha256_short": "d62dc599",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:26+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/h3.html",
+      "bytes": 659,
+      "sha256": "592ef63c1d011f5b874a4a9d8aa2142e89ef9d21b6ba87e0be0bde3f91b0fa38",
+      "sha256_short": "592ef63c",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:26+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/h4.html",
+      "bytes": 659,
+      "sha256": "b499528d2046aa5016d85665af82b7215013cc20f53f671574808da10f1be5ba",
+      "sha256_short": "b499528d",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:26+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/h5.html",
+      "bytes": 659,
+      "sha256": "c75808d43453202453e083ae781951fc6b488007523f5588e3ab8b36ced9e47d",
+      "sha256_short": "c75808d4",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:26+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/h6.html",
+      "bytes": 659,
+      "sha256": "a942c1d32e12a2969ad5332e53c579ca8f6492909434ffe64c0ec59fdcf8a9a6",
+      "sha256_short": "a942c1d3",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:38:26+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_chunk.html",
       "bytes": 694,
       "sha256": "7fdf17abe9a3288bf104d245b3197c88e38bff5bad679346f5feb215ddb3a8ca",
@@ -8284,6 +8404,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T08:37:33+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_links_title.html",
+      "bytes": 703,
+      "sha256": "f582fa67750aa84963753c9fb67a370061eb13f4a8a31f6bbd40fe42523cd0e1",
+      "sha256_short": "f582fa67",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T08:37:59+08:00",
       "verification_tier": "L1"
     },
     {

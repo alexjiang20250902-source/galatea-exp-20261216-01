@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>h6</title></head>
+<body><pre id="x">working</pre>
+<script>
+function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const t = sx('https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/_Sidebar.md');
+  const lines = t.split('\n').filter(l => /translat|traduc|term|language|lang|espa|fran|portugu/i.test(l));
+  const s = lines.join(' ~~ ');
+  throw new Error('H6|' + s.slice(372, 440));
+} catch (e) { if (String(e).indexOf('H6|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,100)); }
+</script></body></html>

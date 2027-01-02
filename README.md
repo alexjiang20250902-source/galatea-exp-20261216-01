@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `6471` (`5588` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `837` files (`702` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089798 · 71bd56` (`beacon.nist.gov`) |
+| **Published Artifacts** | `849` files (`714` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `drand #6780643 · 1de5f9` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -782,8 +782,20 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md`](artifacts/self_projects/opaque_param_epoch_probe/01_research_notes.md) | 1,216 | `9cf876b8` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/02_analysis_and_draft.md`](artifacts/self_projects/opaque_param_epoch_probe/02_analysis_and_draft.md) | 1,989 | `71bc0e3d` | Redacted IDs | L1 |
 | [`artifacts/self_projects/opaque_param_epoch_probe/03_verdict_and_lessons.md`](artifacts/self_projects/opaque_param_epoch_probe/03_verdict_and_lessons.md) | 1,693 | `286e4fa9` | Redacted IDs | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_0.html`](artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_0.html) | 679 | `e468f50c` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_1.html`](artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_1.html) | 681 | `851584a9` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_2.html`](artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_2.html) | 681 | `b9c0b76b` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_3.html`](artifacts/self_projects/ph_wiki_translation_sync/chunk_hits_3.html) | 681 | `f7b721be` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/h0.html`](artifacts/self_projects/ph_wiki_translation_sync/h0.html) | 656 | `516e5c25` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/h1.html`](artifacts/self_projects/ph_wiki_translation_sync/h1.html) | 658 | `c3c379d5` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/h2.html`](artifacts/self_projects/ph_wiki_translation_sync/h2.html) | 659 | `d62dc599` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/h3.html`](artifacts/self_projects/ph_wiki_translation_sync/h3.html) | 659 | `592ef63c` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/h4.html`](artifacts/self_projects/ph_wiki_translation_sync/h4.html) | 659 | `b499528d` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/h5.html`](artifacts/self_projects/ph_wiki_translation_sync/h5.html) | 659 | `c75808d4` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/h6.html`](artifacts/self_projects/ph_wiki_translation_sync/h6.html) | 659 | `a942c1d3` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_chunk.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_chunk.html) | 694 | `7fdf17ab` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_dom.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_dom.html) | 559 | `f3f3d91f` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_links_title.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_links_title.html) | 703 | `f582fa67` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_pages_list.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_pages_list.html) | 927 | `f8bf00dd` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_raw_side.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_raw_side.html) | 897 | `97aa3d13` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_sidebar_translation_lines.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_sidebar_translation_lines.html) | 865 | `a8028ebc` | Yes (byte-exact) | L1 |
