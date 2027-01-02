@@ -1,10 +1,15 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6600` (searches: `43`, fetches: `6557`, unique queries/URLs: `5692`)
+- **Total Authentic Retrievals & Fetches**: `6606` (searches: `43`, fetches: `6563`, unique queries/URLs: `5697`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T16:05:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=terminal%20text%20rendering%20no%20panel%20border%20pure%20white%20background&rows=3` |
+| `2027-01-02T16:01:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=single%20observation%20evidence%20grading%20%22N%3D1%22%20observational%20claim&rows=3` |
+| `2027-01-02T15:49:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=monospace%20list%20typography%20margins%20alignment%20best%20practices&rows=3` |
+| `2027-01-02T15:45:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wilkelab/gridtext/master/R/RcppExports.R` |
+| `2027-01-02T15:40:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ggplot2%20facet%20grid%20blank%20plot%20robt%20text%20cut%20off%20margin&rows=3` |
 | `2027-01-02T15:37:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wilkelab/gridtext/master/R/textbox-grob.R` |
 | `2027-01-02T15:37:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=gridtext%20wilkelab%20github%20textbox_grob%20width%20height%20measure%20text%20newline%20gsub&rows=4` |
 | `2027-01-02T15:36:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/wilkelab/gridtext/contents/R` |
@@ -120,8 +125,3 @@
 | `2027-01-02T08:33:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/wiki/_pages` |
 | `2027-01-02T08:33:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/en/lessons` |
 | `2027-01-02T08:31:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Home.md` |
-| `2027-01-02T08:30:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Programming%20Historian%20translations%20wiki%20translator%20guidelines&rows=4` |
-| `2027-01-02T08:30:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/wiki` |
-| `2027-01-02T08:12:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=forge%20daily%20cap%20reached%20%E9%94%99%E8%AF%AF%20%E5%90%AB%E4%B9%89%20%E9%85%8D%E9%A2%9D&rows=3` |
-| `2027-01-02T07:34:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=JavaScript%20error%20page%20DOM%20blank%20root%20cause%20debug&rows=3` |
-| `2027-01-02T07:27:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SPA%20blank%20DOM%20first%20paint%20probe%20Playwright&rows=3` |

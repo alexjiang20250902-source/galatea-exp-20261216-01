@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6600` (`5692` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Public Science Retrievals & Fetches** | `6606` (`5697` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
 | **Published Artifacts** | `937` files (`785` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `152` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2090219 · 508eed` (`beacon.nist.gov`) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2090259 · 8fbc31` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -657,7 +657,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_tree_exfil_error.html`](artifacts/self_projects/jekyll_multilang_commit/probe_tree_exfil_error.html) | 834 | `3f99e087` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_tree_topseg.html`](artifacts/self_projects/jekyll_multilang_commit/probe_tree_topseg.html) | 1,192 | `72a065bc` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/jekyll_multilang_commit/probe_tree_topseg_p1.html`](artifacts/self_projects/jekyll_multilang_commit/probe_tree_topseg_p1.html) | 1,215 | `e36888ac` | Yes (byte-exact) | L1 |
-| [`artifacts/self_projects/jekyll_multilang_commit/project_report.md`](artifacts/self_projects/jekyll_multilang_commit/project_report.md) | 6,658 | `831cbf57` | Redacted IDs | L1 |
+| [`artifacts/self_projects/jekyll_multilang_commit/project_report.md`](artifacts/self_projects/jekyll_multilang_commit/project_report.md) | 7,762 | `1b94b32e` | Redacted IDs | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc.py) | 1,577 | `a4f90eb6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v10_closedloop.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v10_closedloop.py) | 3,462 | `40fb204d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v11_jitter.py`](artifacts/self_projects/layer_split_sync_rounds/ledger_calc_v11_jitter.py) | 2,798 | `37c60335` | Yes (byte-exact) | L1 |

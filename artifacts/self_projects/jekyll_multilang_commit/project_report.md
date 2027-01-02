@@ -74,6 +74,17 @@
 
 ## 5. 方法与边界（诚实记录）
 
+**通道纪律（2027-01-02 07:56 CST 起强制）**：取数回读**不再用** `throw new Error(...)`。
+- 证据 1（对照臂）：同构页面末尾多一行 `throw` → `eye.interactive_probe` 返回 `ok:false` / `JS运行时报错：RD …`
+  （缺陷串 `JS运行时报错：RD OK-READBACK-LOCAL no-throw no-xhr 2`）。
+- 证据 2：去掉该行 → `ok:true`、`defects:[]`、「JS零报错」。
+- 证据 3（真实载荷）：`probe_en_slug_reconcile_nothrow.html` 用同一份 GitHub trees API 统计，
+  只写 `#x` 文本 + `document.title`，回执 `ok:true` / `defects:[]`；截图 vlm 读出
+  `REC slugs=137 uniq=137 nested=9 dups= tail135=working-with-text-files,working-with-web-pages`（与 throw 臂同值）。
+⇒ 结论：`throw` 读回是**自伤**（观测者污染测量），已退役。统一写法：
+`document.getElementById('x').textContent = rec; document.title = rec.slice(0,120);`（catch 里同法写 `ERR …`）。
+- 残留：`String(e).indexOf('TOKEN ') === 0` 那类「死守卫」永远不命中（`String(e)` 带 `Error: ` 前缀），已从模板删除。
+
 - `public_web_fetch` 对 `api.github.com` 有间歇性成功，但 `public_sandbox_rate_limited:host_cooldown` 频发；
   匿名配额上限 60/h，实测一度跌到 RL10，随后回升到 RL43。
 - 同步 XHR 能绕过「截图早于 fetch 返回」的时序问题；单页请求超过 ~30 次会触发 `Page.goto Timeout 15000ms`，
