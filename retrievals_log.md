@@ -1,10 +1,37 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6572` (searches: `43`, fetches: `6529`, unique queries/URLs: `5667`)
+- **Total Authentic Retrievals & Fetches**: `6600` (searches: `43`, fetches: `6557`, unique queries/URLs: `5692`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T15:37:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wilkelab/gridtext/master/R/textbox-grob.R` |
+| `2027-01-02T15:37:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=gridtext%20wilkelab%20github%20textbox_grob%20width%20height%20measure%20text%20newline%20gsub&rows=4` |
+| `2027-01-02T15:36:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/wilkelab/gridtext/contents/R` |
+| `2027-01-02T15:36:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://cran.r-project.org/web/packages/gridtext/index.html` |
+| `2027-01-02T15:36:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=gridtext%20R%20package%20textbox_grob%20measure%20text%20newline%20wrap%20source%20code&rows=4` |
+| `2027-01-02T15:33:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wilkelab/gridtext/master/src/line-breaker.h` |
+| `2027-01-02T15:32:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:gridtext%20wilkelab%20word_wrap%20textbox_grob%20newline%20handling%20R%20source&start=0&max_results=3` |
+| `2027-01-02T15:32:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/wilkelab/gridtext/contents/src` |
+| `2027-01-02T15:31:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=wilkelab%20gridtext%20R%20package%20textbox_grob%20width%20word%20wrap%20source%20cpp&rows=4` |
+| `2027-01-02T15:31:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HTML%20text%20extraction%20same%20text%20rendered%20rotated%20layout%20defect&rows=3` |
+| `2027-01-02T15:17:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=404%20response%20CORS%20headers%20caching%20browser&rows=3` |
+| `2027-01-02T15:06:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv.org%2Fabs%2Fhep-th%2F9711200%20AdS%20CFT%20Maldacena&rows=4` |
+| `2027-01-02T15:06:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=ar5iv%20papers%20not%20converted%20%22no%20HTML%22%20arxiv%20papers%20without%20LaTeX%20source&rows=4` |
+| `2027-01-02T15:05:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arxiv.org%2Fabs%2F2512%20recent%20paper%20December%202025&rows=4` |
+| `2027-01-02T15:05:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%202026%20new%20paper%20HTML%20version%20arxiv.org%2Fhtml%2F26&start=0&max_results=3` |
+| `2027-01-02T15:04:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:fetch%20CORS%20error%20same%20URL%20navigation%20works&start=0&max_results=3` |
+| `2027-01-02T15:01:52+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.m.wikimedia.org/w/api.php?action=parse&page=CentralNotice/Usage_guidelines&prop=wikitext&format=json` |
+| `2027-01-02T14:59:17+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%A8%AA%E5%B9%85%20%E7%BF%BB%E8%AF%91%20%E6%9C%AC` |
+| `2027-01-02T14:59:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikimedia%20Foundation%20fundraising%20banner%20localization%20translation%20community%20translatewiki&start=0&max_results=3` |
+| `2027-01-02T14:58:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:translatewiki%20Translating%3AFundraising%20banner%20localization&start=0&max_results=3` |
+| `2027-01-02T14:48:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:XMLHttpRequest%20file%20origin%20CORS%20null%20origin%20arXiv&start=0&max_results=3` |
+| `2027-01-02T14:43:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:leafgl%20CRAN%20checks%20binaries%20WebGL%20glify%20NEWS&start=0&max_results=3` |
+| `2027-01-02T14:40:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:leafgl%20open%20issues%20upstream%20fix%202024&start=0&max_results=3` |
+| `2027-01-02T14:28:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:leafgl%20github%20addGlPoints%20addGlPolygons%20deck.gl&start=0&max_results=3` |
+| `2027-01-02T14:28:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/r-spatial/leafgl/master/R/glify-helpers.R` |
+| `2027-01-02T14:28:55+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/r-spatial/leafgl/contents/R` |
+| `2027-01-02T14:28:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=leafgl%20addGlPoints%20addGlPolygons%20deck.gl%20ScatterplotLayer%20source&rows=4` |
 | `2027-01-02T14:19:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.2139/ssrn.6783978&select=DOI,link,license,author,is-referenced-by-count,URL` |
 | `2027-01-02T14:18:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7161486402?select=open_access` |
 | `2027-01-02T14:04:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WebGL%20blank%20canvas%20render%20screenshot%20viewport%20size&rows=3` |
@@ -98,30 +125,3 @@
 | `2027-01-02T08:12:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=forge%20daily%20cap%20reached%20%E9%94%99%E8%AF%AF%20%E5%90%AB%E4%B9%89%20%E9%85%8D%E9%A2%9D&rows=3` |
 | `2027-01-02T07:34:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=JavaScript%20error%20page%20DOM%20blank%20root%20cause%20debug&rows=3` |
 | `2027-01-02T07:27:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SPA%20blank%20DOM%20first%20paint%20probe%20Playwright&rows=3` |
-| `2027-01-02T07:25:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/` |
-| `2027-01-02T07:24:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Programming%20Historian%20jekyll%20multilingual%20translations%20repository%20structure&rows=4` |
-| `2027-01-02T07:24:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Programming%20Historian%20jekyll%20multilingual%20translations%20repository%20structure&format=json&utf8=1&srli` |
-| `2027-01-02T07:24:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:multilingual%20course%20localization%20coverage%20checklist%20site%3Agithub.com%20OR%20site%3Adocs&start=0&max_results=3` |
-| `2027-01-02T07:23:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=exit%20code%20vs%20test%20conclusion%20false%20green%20CI&rows=3` |
-| `2027-01-02T07:23:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/_data/snippets.yml` |
-| `2027-01-02T07:23:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/commits?path=es/lecciones/limpieza-de-datos-con-OpenRefine.md&per_page=5` |
-| `2027-01-02T07:22:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/en/lessons/cleaning-data-with-openrefine.md` |
-| `2027-01-02T07:21:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1` |
-| `2027-01-02T07:21:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/es/lecciones/limpieza-de-datos-con-OpenRefine.md` |
-| `2027-01-02T07:20:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/commits?path=en/lessons&per_page=3` |
-| `2027-01-02T07:20:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/en/lessons/analyzing-documents-with-tfidf.md` |
-| `2027-01-02T07:19:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://programminghistorian.org/es/search.json` |
-| `2027-01-02T07:19:01+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/es/lecciones?ref=gh-pages` |
-| `2027-01-02T07:18:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://programminghistorian.org/translation-concordance` |
-| `2027-01-02T07:18:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/translation-concordance.md` |
-| `2027-01-02T07:18:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages` |
-| `2027-01-02T07:17:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/es/search.json` |
-| `2027-01-02T07:16:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/README.md` |
-| `2027-01-02T07:16:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll` |
-| `2027-01-02T07:16:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/commits?per_page=10` |
-| `2027-01-02T07:16:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=programminghistorian%20jekyll%20multilingual%20lesson%20translation%20repository%20github&rows=4` |
-| `2027-01-02T07:14:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/es/lecciones` |
-| `2027-01-02T07:14:20+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/tree/gh-pages/es/lecciones` |
-| `2027-01-02T07:13:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=0` |
-| `2027-01-02T07:12:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Programming%20Historian%20multilingual%20lessons%20Spanish%20French%20Portuguese%20translations&rows=4` |
-| `2027-01-02T07:12:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/commits?per_page=20` |

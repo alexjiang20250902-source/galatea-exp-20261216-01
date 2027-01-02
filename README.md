@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6572` (`5667` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `936` files (`784` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `152` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2090140 · c6806e` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6600` (`5692` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `937` files (`785` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `152` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2090219 · 508eed` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -579,6 +579,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/githubuniverse_sessionca/probe_api_fetch.html`](artifacts/self_projects/githubuniverse_sessionca/probe_api_fetch.html) | 1,265 | `cfb30be6` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/githubuniverse_sessionca/probe_sync_xhr.html`](artifacts/self_projects/githubuniverse_sessionca/probe_sync_xhr.html) | 1,129 | `a2bd90a9` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/githubuniverse_sessionca/project_report.md`](artifacts/self_projects/githubuniverse_sessionca/project_report.md) | 4,137 | `795830d0` | Redacted IDs | L2 |
+| [`artifacts/self_projects/gridtext_wrap_toggle_geo/probe_fetch_src.html`](artifacts/self_projects/gridtext_wrap_toggle_geo/probe_fetch_src.html) | 1,098 | `1416a64f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json`](artifacts/self_projects/help_leaf_effective_date/evidence_ledger.json) | 13,556 | `86b914ae` | Redacted IDs | L1 |
 | [`artifacts/self_projects/help_leaf_effective_date/project_report.md`](artifacts/self_projects/help_leaf_effective_date/project_report.md) | 20,185 | `a253e705` | Redacted IDs | L2 |
 | [`artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py`](artifacts/self_projects/help_leaf_effective_date/wayback_despike_check.py) | 3,773 | `c3e8f454` | Yes (byte-exact) | L1 |

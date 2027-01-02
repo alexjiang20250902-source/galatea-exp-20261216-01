@@ -1,0 +1,34 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>gridtext source fetch probe</title>
+<pre id="out">loading…</pre>
+<script>
+const FILES = [
+  "https://raw.githubusercontent.com/wilkelab/gridtext/master/R/textbox-grob.R",
+  "https://raw.githubusercontent.com/wilkelab/gridtext/master/R/text-details.R",
+  "https://raw.githubusercontent.com/wilkelab/gridtext/master/R/process-tags.R"
+];
+(async () => {
+  const out = document.getElementById("out");
+  let acc = "";
+  for (const f of FILES) {
+    try {
+      const r = await fetch(f);
+      const t = await r.text();
+      const name = f.split("/").pop();
+      acc += "=== " + name + " len=" + t.length + " status=" + r.status + "\n";
+      const lines = t.split("\n");
+      lines.forEach((ln, i) => {
+        if (/(\\n|wrap|strwidth|text_details|measure|split)/.test(ln)) {
+          acc += (i + 1) + ": " + ln.trim().slice(0, 150) + "\n";
+        }
+      });
+    } catch (e) {
+      acc += "ERR " + f + " " + e + "\n";
+    }
+  }
+  out.textContent = acc.slice(0, 1100);
+  window.__full = acc;
+  console.log("TOTAL_LEN " + acc.length);
+})();
+</script>
