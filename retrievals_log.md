@@ -1,10 +1,24 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6655` (searches: `43`, fetches: `6612`, unique queries/URLs: `5744`)
+- **Total Authentic Retrievals & Fetches**: `6669` (searches: `43`, fetches: `6626`, unique queries/URLs: `5758`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-03T02:13:36+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=multi-prompt%20concatenation%20vs%20composite%20canvas%20layout%20control%20alignment&rows=3` |
+| `2027-01-03T02:13:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://hn.algolia.com/api/v1/search?query=multi-prompt%20concatenation%20vs%20composite%20canvas%20layout%20control%20alignment&hitsPerPage=3` |
+| `2027-01-03T02:13:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/search/repositories?q=multi-prompt%20concatenation%20vs%20composite%20canvas%20layout%20control%20alignment&sort=stars&order=desc&per_page=3` |
+| `2027-01-03T02:12:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works?search=upload.wikimedia.org%20Commons-logo.svg%20direct%20file%20URL&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,p` |
+| `2027-01-03T02:12:35+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=site%3Aupload.wikimedia.org%20direct%20image%20png%20file%20link%20example&rows=4` |
+| `2027-01-03T02:12:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/wiki/Wikipedia:Logos` |
+| `2027-01-03T02:12:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia%20icon%20PNG%20direct%20file%20upload.wikimedia.org%20example%20image&start=0&max_results=3` |
+| `2027-01-03T02:09:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:multimodal%20API%20400%20error%20image_url%20unsupported%20mime%20type%20vs%20invalid%20parameter&start=0&max_results=3` |
+| `2027-01-03T02:08:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=wikimedia%20commons%20direct%20image%20file%20png%20upload%20url%20thumbnail%20example&format=json&utf8=1&srlim` |
+| `2027-01-03T02:08:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:wikimedia%20commons%20direct%20image%20file%20url%20png%20wikipedia%20logo&start=0&max_results=3` |
+| `2027-01-03T02:03:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=HTML%20%E6%88%AA%E5%9B%BE%20API%20%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%20text%2Fhtml%20unsupported&rows=3` |
+| `2027-01-03T02:03:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=HTML%20%E6%88%AA%E5%9B%BE%20API%20%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%20text%2Fhtml%20unsupported&format=json&` |
+| `2027-01-03T01:51:46+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:no%20DOM%20headless%20browser%20screenshot%20logging%20canvas&start=0&max_results=3` |
+| `2027-01-03T01:48:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=agent%20long-horizon%20checkpoint%20recovery%20state%20schema&rows=3` |
 | `2027-01-03T01:07:59+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:short-term%20memory%20duration%20capacity%20Miller%207%20items%20chunking&start=0&max_results=3` |
 | `2027-01-03T01:07:57+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=capability%20deficit%20decay%20model%20agent%20tool%20failure%20memory%20half-life&rows=3` |
 | `2027-01-03T00:56:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=skill%20not%20found%20tool%20registration%20name%20mismatch&rows=3` |
@@ -111,17 +125,3 @@
 | `2027-01-02T12:38:44+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:chloroplast%20structure&start=0&max_results=3` |
 | `2027-01-02T12:38:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%E5%8F%B6%E7%BB%BF%E4%BD%93%20%E7%BB%93%E6%9E%84&rows=4` |
 | `2027-01-02T12:35:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%C5%BFpecialzarbiewski%20%E4%B8%87%E4%B8%8D%E5%8F%AF%E8%AF%86%20qqzzxxjh&rows=2` |
-| `2027-01-02T12:35:30+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%C5%BFpecialzarbiewski%20%E4%B8%87%E4%B8%8D%E5%8F%AF%E8%AF%86%20qqzzxxjh&format=json&utf8=1&srlimit=2` |
-| `2027-01-02T12:35:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:zxqvbnmklp22%20quuxflux%20zabriskie-quantum-1977%20calibration&start=0&max_results=3` |
-| `2027-01-02T12:34:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%20%E5%8B%9F%E6%8D%90%20%E6%9C%AC%E5%9C%B0%E5%8C%96&format=json&utf8=1&srli` |
-| `2027-01-02T12:34:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:Wikipedia&start=0&max_results=3` |
-| `2027-01-02T12:34:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=photosynthesis&rows=4` |
-| `2027-01-02T12:22:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2608.16891v1` |
-| `2027-01-02T12:22:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Runtime%20Governance%20for%20Agentic%20AI%22%20Action-Boundary%20Control%20Trusted%20Provenance%20SSRN&start=0&max_results=3` |
-| `2027-01-02T12:22:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2210.2139%2Fssrn.6783978%22&rows=4` |
-| `2027-01-02T12:17:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20rate%20limit%20host%20cooldown%20alternatives%20sandbox&rows=3` |
-| `2027-01-02T12:16:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.2139%2Fssrn.6783978%20Runtime%20Governance%20for%20Agentic%20AI%20Action-Boundary%20Control&rows=4` |
-| `2027-01-02T12:12:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.2139/ssrn.6803162?select=doi,cited_by_count,open_access` |
-| `2027-01-02T12:12:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.6803162` |
-| `2027-01-02T12:12:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7171630081?select=doi,cited_by_count,is_retracted,open_access,primary_location` |
-| `2027-01-02T12:11:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.6979518` |

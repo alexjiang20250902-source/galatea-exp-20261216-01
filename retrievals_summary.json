@@ -2,111 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6655,
+    "total": 6669,
     "search_count": 43,
-    "fetch_count": 6612,
-    "unique_sources": 5744
+    "fetch_count": 6626,
+    "unique_sources": 5758
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2027-01-01T20:11:21Z",
-      "at_utc8": "2027-01-02T04:11:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=web_search%20no_results_found%20%E6%8E%92%E6%9F%A5%20%E6%A3%80%E7%B4%A2%E8%AF%8D%20%E7%B4%A2%E5%BC%95%20%E6%95%"
-    },
-    {
-      "at_utc": "2027-01-01T20:11:22Z",
-      "at_utc8": "2027-01-02T04:11:22+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.openalex.org/works?search=web_search%20no_results_found%20%E6%8E%92%E6%9F%A5%20%E6%A3%80%E7%B4%A2%E8%AF%8D%20%E7%B4%A2%E5%BC%95%20%E6%95%85%E9%9A%9C&per-page=3&select=i"
-    },
-    {
-      "at_utc": "2027-01-01T20:12:24Z",
-      "at_utc8": "2027-01-02T04:12:24+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cn.bing.com/search?q=python+asyncio+tutorial&ensearch=1&format=rss"
-    },
-    {
-      "at_utc": "2027-01-01T20:12:39Z",
-      "at_utc8": "2027-01-02T04:12:39+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://www.bing.com/search?q=python+asyncio+tutorial&format=rss"
-    },
-    {
-      "at_utc": "2027-01-01T20:13:07Z",
-      "at_utc8": "2027-01-02T04:13:07+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fcn.bing.com%2Fsearch%3Fq%3Dclimate%2Bchange%2Bpolicy%26format%3Drss"
-    },
-    {
-      "at_utc": "2027-01-01T20:13:41Z",
-      "at_utc8": "2027-01-02T04:13:41+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cn.bing.com/search?q=climate+change+policy&ensearch=1&format=rss&count=1"
-    },
-    {
-      "at_utc": "2027-01-01T20:14:34Z",
-      "at_utc8": "2027-01-02T04:14:34+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://www.bing.com/search?q=climate+change+policy&ensearch=1&format=rss"
-    },
-    {
-      "at_utc": "2027-01-01T20:15:25Z",
-      "at_utc8": "2027-01-02T04:15:25+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://cn.bing.com/search?q=open+source+license&format=rss"
-    },
-    {
-      "at_utc": "2027-01-01T20:16:09Z",
-      "at_utc8": "2027-01-02T04:16:09+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cn.bing.com/search?q=climate+change+policy&mkt=en-US&setlang=en&format=rss"
-    },
-    {
-      "at_utc": "2027-01-01T20:16:31Z",
-      "at_utc8": "2027-01-02T04:16:31+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://cn.bing.com/search?q=python+asyncio+tutorial&format=rss"
-    },
-    {
-      "at_utc": "2027-01-01T20:17:42Z",
-      "at_utc8": "2027-01-02T04:17:42+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://feed2json.org/convert?url=https%3A%2F%2Fcn.bing.com%2Fsearch%3Fq%3Dclimate%2Bchange%2Bpolicy%26format%3Drss"
-    },
-    {
-      "at_utc": "2027-01-01T20:18:05Z",
-      "at_utc8": "2027-01-02T04:18:05+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://cn.bing.com/search?q=climate+change+policy"
-    },
-    {
-      "at_utc": "2027-01-01T20:18:51Z",
-      "at_utc8": "2027-01-02T04:18:51+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://cn.bing.com/search?q=%22skibidi_rizz_9293847%22+invalidtoken_qzx&format=rss"
-    },
-    {
-      "at_utc": "2027-01-01T20:19:21Z",
-      "at_utc8": "2027-01-02T04:19:21+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://r.jina.ai/https://www.bing.com/search?q=climate+change+policy&format=rss&mkt=zh-CN"
-    },
     {
       "at_utc": "2027-01-01T20:20:23Z",
       "at_utc8": "2027-01-02T04:20:23+08:00",
@@ -1758,6 +1660,104 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://export.arxiv.org/api/query?search_query=all:short-term%20memory%20duration%20capacity%20Miller%207%20items%20chunking&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-02T17:48:28Z",
+      "at_utc8": "2027-01-03T01:48:28+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=agent%20long-horizon%20checkpoint%20recovery%20state%20schema&rows=3"
+    },
+    {
+      "at_utc": "2027-01-02T17:51:46Z",
+      "at_utc8": "2027-01-03T01:51:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:no%20DOM%20headless%20browser%20screenshot%20logging%20canvas&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-02T18:03:11Z",
+      "at_utc8": "2027-01-03T02:03:11+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=HTML%20%E6%88%AA%E5%9B%BE%20API%20%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%20text%2Fhtml%20unsupported&format=json&"
+    },
+    {
+      "at_utc": "2027-01-02T18:03:14Z",
+      "at_utc8": "2027-01-03T02:03:14+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=HTML%20%E6%88%AA%E5%9B%BE%20API%20%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%20text%2Fhtml%20unsupported&rows=3"
+    },
+    {
+      "at_utc": "2027-01-02T18:08:09Z",
+      "at_utc8": "2027-01-03T02:08:09+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:wikimedia%20commons%20direct%20image%20file%20url%20png%20wikipedia%20logo&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-02T18:08:12Z",
+      "at_utc8": "2027-01-03T02:08:12+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=wikimedia%20commons%20direct%20image%20file%20png%20upload%20url%20thumbnail%20example&format=json&utf8=1&srlim"
+    },
+    {
+      "at_utc": "2027-01-02T18:09:42Z",
+      "at_utc8": "2027-01-03T02:09:42+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:multimodal%20API%20400%20error%20image_url%20unsupported%20mime%20type%20vs%20invalid%20parameter&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-02T18:12:19Z",
+      "at_utc8": "2027-01-03T02:12:19+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://export.arxiv.org/api/query?search_query=all:Wikipedia%20icon%20PNG%20direct%20file%20upload.wikimedia.org%20example%20image&start=0&max_results=3"
+    },
+    {
+      "at_utc": "2027-01-02T18:12:30Z",
+      "at_utc8": "2027-01-03T02:12:30+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://en.wikipedia.org/wiki/Wikipedia:Logos"
+    },
+    {
+      "at_utc": "2027-01-02T18:12:35Z",
+      "at_utc8": "2027-01-03T02:12:35+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=site%3Aupload.wikimedia.org%20direct%20image%20png%20file%20link%20example&rows=4"
+    },
+    {
+      "at_utc": "2027-01-02T18:12:46Z",
+      "at_utc8": "2027-01-03T02:12:46+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.openalex.org/works?search=upload.wikimedia.org%20Commons-logo.svg%20direct%20file%20URL&per-page=4&select=id,display_name,publication_year,doi,abstract_inverted_index,p"
+    },
+    {
+      "at_utc": "2027-01-02T18:13:32Z",
+      "at_utc8": "2027-01-03T02:13:32+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.github.com/search/repositories?q=multi-prompt%20concatenation%20vs%20composite%20canvas%20layout%20control%20alignment&sort=stars&order=desc&per_page=3"
+    },
+    {
+      "at_utc": "2027-01-02T18:13:34Z",
+      "at_utc8": "2027-01-03T02:13:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://hn.algolia.com/api/v1/search?query=multi-prompt%20concatenation%20vs%20composite%20canvas%20layout%20control%20alignment&hitsPerPage=3"
+    },
+    {
+      "at_utc": "2027-01-02T18:13:36Z",
+      "at_utc8": "2027-01-03T02:13:36+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://api.crossref.org/works?query=multi-prompt%20concatenation%20vs%20composite%20canvas%20layout%20control%20alignment&rows=3"
     }
   ]
 }

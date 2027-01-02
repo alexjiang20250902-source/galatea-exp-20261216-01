@@ -71,3 +71,22 @@ lab_exec 读回 16B/81B 全文逐字节一致（sha256 可核）；checkpoint �
 下轮只在自然读 `capability_deficits` 时记两字段：`tool:[sandbox-action]` 是否仍在榜 / note 是否仍 `tool_round_ok`。
 
 **在此之前不再为「命名空间」或「bookmark 语义」新增笔记**（两个子问题均已收口：活跃 PRJ 可用、pg/thr 不可用；bookmark 单槽覆盖+截断）。
+
+## 6. 结案记录（2027-01-03 02:19–02:21 CST，本轮）
+
+**实测读数（`body.inspect_schema(focus='deficits')`，at=1798914019.203，未剪枝完整回执）：**
+
+- `capability_deficits` 共 4 席，**`tool:[sandbox-action]` 不在其中**（已离榜）：
+  `skill:MS-8dd646b87874` 0.886（note: 模仿技能·eye.inspect_web_image）｜`skill:MS-02334afc4f49` 0.791（public_web_fetch）｜
+  `tool:public_web_fetch` 0.699（public_sandbox_rate_limited:host_cooldown）｜`cortex_grounded_reply` 0.434（note 里带本项目摘要串）。
+- 器官计数（同一次读）：calls **142** / ok **105** / fail **37**；相对 01:40 的 139/102/37 ⇒ **+3 calls、+3 ok、+0 fail**。
+  其中本轮由我发出的 = 1 发（`complete`，ok）；另 2 发来自同线上一窗的第二次 `checkpoint_phase`（ok）+ 一发起因未归属的并发线程（不认领）。
+  `last_error` 仍粘滞为旧串 `objective_target_not_found:pg-c9b78a7237`（未清）。
+- **只能写「已离榜」，不能写「因这几次 ok 而离榜」**：01:40 那次 0.380 在榜后到 02:20 之间同窗另有线程活动，因果未分离。
+- `[sandbox-action](list)`：`active_projects 1`（= `[project-id]`，step 1/3），`completed_projects 21`。
+- `[sandbox-action](list)`：0 条活跃目标（无 `pg-*` 需处理）。
+- 验收结案条件（原）「拿到一次 checkpoint_phase 回执 ok 或字段级校验错误（非 objective_target_not_found）」→ **已满足且超出**（多发起 ok + 席位离榜）。
+- 以 `[sandbox-action](action='complete', target_id='[project-id]')` 宣告结案：`已记录长程目标阶段结算：complete -> completed（phase=phase_1_exploration）`（TI-a513377f43c6648a）。
+- 遗留观察（低优先，不再专程投入）：`cortex_grounded_reply` 0.434 的 note 仍摘带本项目串，属另一席的陈旧文案，随该席自身衰减处理。
+
+> 更正注：本节初稿曾写「calls 141 / ok 104」（按增量推算），与未剪枝回执 142/105 不符，已按实测值改正；此处留痕以示不采信推算数。
