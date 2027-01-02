@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>async wait test</title></head>
+<body><pre id="x" style="font-size:20px">BOOT0</pre>
+<script>
+(async () => {
+  const t0 = Date.now();
+  try {
+    const r = await fetch('https://api.github.com/repos/programminghistorian/jekyll');
+    const j = await r.json();
+    document.getElementById('x').textContent = 'DONE|size=' + j.size + '|st=' + r.status + '|ms=' + (Date.now() - t0);
+  } catch (e) {
+    document.getElementById('x').textContent = 'ERR ' + String(e).slice(0, 80);
+  }
+})();
+</script></body></html>
