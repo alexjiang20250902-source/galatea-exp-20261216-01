@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="zh">
-<head><meta charset="utf-8"><title>pt bitset p1</title></head>
+<head><meta charset="utf-8"><title>pt bitset p1</title>
+<style>pre{white-space:pre-wrap;word-break:break-all;max-width:100%}</style></head>
 <body><pre id="x">working</pre>
 <script>
 function sx(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
@@ -19,10 +20,12 @@ try {
     if (o in idx) hit.add(idx[o]);
   });
   const arr = [...hit].sort((a,b)=>a-b);
-  throw new Error('Q1I n=' + arr.length + ' :: ' + arr.join('.'));
+  const rec = 'Q1I n=' + arr.length + ' :: ' + arr.join('.');
+  document.getElementById('x').textContent = rec;
+  document.title = rec.slice(0, 120);
 } catch (e) {
-  if (String(e).indexOf('Q1I ') === 0) throw e;
-  throw new Error('ERR ' + String(e).slice(0,120));
+  document.getElementById('x').textContent = 'ERR ' + String(e).slice(0,120);
+  document.title = 'ERR';
 }
 </script>
 </body>

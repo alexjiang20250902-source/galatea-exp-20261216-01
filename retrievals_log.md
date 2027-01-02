@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6606` (searches: `43`, fetches: `6563`, unique queries/URLs: `5697`)
+- **Total Authentic Retrievals & Fetches**: `6607` (searches: `43`, fetches: `6564`, unique queries/URLs: `5698`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T16:19:00+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=working-with-text-files%20slugs%20dedup%20terminal%20screenshot&rows=3` |
 | `2027-01-02T16:05:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=terminal%20text%20rendering%20no%20panel%20border%20pure%20white%20background&rows=3` |
 | `2027-01-02T16:01:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=single%20observation%20evidence%20grading%20%22N%3D1%22%20observational%20claim&rows=3` |
 | `2027-01-02T15:49:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=monospace%20list%20typography%20margins%20alignment%20best%20practices&rows=3` |
@@ -124,4 +125,3 @@
 | `2027-01-02T08:33:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Checklists-translations.md` |
 | `2027-01-02T08:33:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/wiki/_pages` |
 | `2027-01-02T08:33:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/en/lessons` |
-| `2027-01-02T08:31:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Home.md` |
