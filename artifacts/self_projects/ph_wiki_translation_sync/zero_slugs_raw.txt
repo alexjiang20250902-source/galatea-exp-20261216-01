@@ -1,0 +1,8 @@
+S0|applied-archival-downloading-with-wget,beginners-guide-to-twitter-data
+S1|building-3d-environments-threejs-pt-1,building-3d-environments-threejs-pt-2
+S2|calibrating-radiocarbon-dates-r,choropleth-maps-python-folium
+S3|cleaning-ocrd-text-with-regular-expressions,clustering-visualizing-word-embeddings
+S4|collaborative-blog-with-jekyll-github,common-similarity-measures
+S5|computer-vision-deep-learning-pt2,corpus-analysis-voyant-tools
+S6|corpus-analysis-with-spacy,correspondence-analysis-in-R
+S7|creating-apis-with-python-and-flask
