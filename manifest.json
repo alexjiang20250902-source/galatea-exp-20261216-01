@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089917,
-    "hash8": "2d36fc",
-    "timestamp_utc": "2027-01-02T02:35:00.000Z",
-    "label": "NIST Beacon #2089917 · 2d36fc",
-    "fetched_at": 1798857402.6395679
+    "round": 2089919,
+    "hash8": "0251a4",
+    "timestamp_utc": "2027-01-02T02:37:00.000Z",
+    "label": "NIST Beacon #2089919 · 0251a4",
+    "fetched_at": 1798857537.9855301
   },
   "web_stats": {
-    "total": 6490,
+    "total": 6491,
     "search_count": 43,
-    "fetch_count": 6447,
+    "fetch_count": 6448,
     "unique_sources": 5603
   },
   "artifacts_summary": {
-    "total_published": 904,
-    "unmodified_byte_exact": 767,
+    "total_published": 905,
+    "unmodified_byte_exact": 768,
     "redacted_sandbox_tokens": 137,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -8537,6 +8537,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T09:16:22+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_err_cap400.html",
+      "bytes": 403,
+      "sha256": "e9dfe0b380b9bd6a5da6af27e675ca9e2b91629c254083f7481aaf6ccc4b4e0c",
+      "sha256_short": "e9dfe0b3",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T10:38:35+08:00",
       "verification_tier": "L1"
     },
     {
