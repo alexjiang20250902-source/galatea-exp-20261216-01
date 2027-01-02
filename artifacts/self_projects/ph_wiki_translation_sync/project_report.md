@@ -51,10 +51,36 @@
 
 ## 5. 下一步（可证伪，留给下一次会话）
 
-1. 把 `ph-submissions` 147 个翻译 blob 的文件名列表取回，与 `jekyll` 侧 138 篇 `original` 做匹配
-   → 预期能给出「已发表 / 在译 / 无译文」三态。
+1. ~~把 `ph-submissions` 147 个翻译 blob 的文件名列表取回，与 `jekyll` 侧 138 篇 `original` 做匹配~~
+   → **已在本轮 §5.5 完成**：文件名直配在 fr/pt 100%、es 24/34；草稿 8 篇 `original` 5 命中。
 2. 从 `Technical-Tutorial-on-Translation-Links.md` 抽 YAML 示例键，与实盘 front matter 键做差集。
-3. 产出最终 CSV：`lang, slug, original, status, submissions_dir`。
+3. 产出最终 CSV：`lang, slug, original, status, submissions_dir`（目前只有聚合计数，逐行 CSV 未落盘 — 载体是
+   `eye.interactive_probe` 的 error 文本，长度受限，需按切片分多次取）。
+4. **新增（下一轮首要）**：算「137 篇 en/lessons 的零翻译率」——三语已发表 `original` 命中集合的并集补集。
+
+## 5.5 第三轮实测（2027-01-02 09:1x CST）：把「文件名直配」这件事证伪了
+
+**通道**：`eye.interactive_probe` 打开本地 HTML → 同步 XHR 拉 `jekyll` + `ph-submissions` 两棵
+`git/trees/gh-pages?recursive=1` → **页面内 join** → `throw` 带出聚合读数。
+单页上限：2 次 tree + 5 次 raw（实测 >10 次会 `Page.goto Timeout 15000ms`）。
+
+| 语言 | 已发表目录 md | 文件名与发布仓 slug 相同 |
+|---|---|---|
+| es | 34 | **24** |
+| fr | 37 | **37** |
+| pt | 50 | **50** |
+
+（`J1|es:70/37/24|fr:44/41/37|pt:56/51/50`，`J2|es d=3(0m) r=34(24m) | fr d=4(0m) r=37(37m) | pt d=1(0m) r=50(50m)`）
+
+- **fr / pt 的成功率是 100%** ⇒ 「文件名当键」在 fr/pt 上成立，在 **es 上不成立（24/34）**：
+  `es/lecciones` 里用的是本地化名，稿件仓 `es/publicadas/traducciones` 里是另一个写法。
+- 草稿（在译）8 篇：文件名 **0 命中**，但 front matter 的 `original` **5 篇命中 en/lessons**
+  （`D1|n=8 h=5 m=3 z=0 e=0 HHHMHHMM`，复测 `R1|HHHMHHMM|n=8` 一致）。
+- es 那 10 篇未匹配的：`original` 命中 en **5**、无字段 **3**、字段空值 **2**
+  （`U1|un=10 en=5 es=0 fr=0 pt=0 noOrig=3 none=2`；
+  `N1|bad=2[/en/basic-text-process | review-ticket:]` ⇒ 一处写成了带斜杠的路径，一处 `original:` 后直接换行）。
+- 结论：**`original` 是唯一跨语种可靠的键；文件名只在 fr/pt 上「碰巧」一致，不能当通用键。**
+  并给出 5 个 es 侧待修字段（3 缺 + 2 空），这是本项目第一次产出「可交给维护者的具体修补项」。
 
 ## 6. 诚实边界
 

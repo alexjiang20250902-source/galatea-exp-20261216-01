@@ -120,3 +120,66 @@ wiki 侧提供流程、术语与验收清单。两边没有机器可读的对照
    与 138 篇译文 front matter 的键集合做差集（预期：教程示例键 ⊂ 实盘键）。
 3. 对 `Checklists-translations.md` 的 4 条 preview URL 做 HTTP 探测，确认目录是否真实存在。
 4. 把索引导出成 CSV：`page | slug | http | chars | h2 | has_original | has_lang`。
+
+## 7. 稿件仓 ↔ 发布仓 的实际 join（第三轮实测，2027-01-02 09:1x~09:2x CST）
+
+### 7.1 通道
+
+`eye.interactive_probe` 打开本地 HTML → 同步 XHR 拉 `api.github.com` 两棵 git tree
+（`jekyll@gh-pages` + `ph-submissions@gh-pages`）→ **在页面内完成 join** → `throw new Error('TAG|…')`
+把聚合后的短读数带出。单页 ≤ 2 次 tree 请求 + 5 次 raw 请求（>10 次会触发 Page.goto Timeout 15000ms，
+已实测两次；`public_web_fetch` 同时在 `api.github.com` 上撞 `host_cooldown`）。
+
+### 7.2 文件名直配率（`probe_join_s1.html`）
+
+| 语言 | 发布仓课程 md | 稿件仓翻译 md | 文件名相同 |
+|---|---|---|---|
+| es | 70 | 37 | 24 |
+| fr | 44 | 41 | 37 |
+| pt | 56 | 51 | 50 |
+
+读数原文：`J1|es:70/37/24|fr:44/41/37|pt:56/51/50`
+⇒ **fr / pt 的已发表译文，文件名与发布仓 slug 完全一致（37/37、50/50）；es 只有 24/34 一致。**
+
+> 口径：es 计 70 是**剔除 README 后**的 `es/lecciones/*.md` 数，与早期报告「es 72」的差额属 README 类文件口径未统一，不影响下文结论。
+
+### 7.3 分开「已发表 / 草稿」看（`probe_join_s2.html`）
+
+| 语言 | 草稿目录(在译) md | 其中文件名可配 | 已发表目录 md | 其中文件名可配 |
+|---|---|---|---|---|
+| es | 3 | 0 | 34 | 24 |
+| fr | 4 | 0 | 37 | 37 |
+| pt | 1 | 0 | 50 | 50 |
+
+读数原文：`J2|es d=3(0m) r=34(24m) | fr d=4(0m) r=37(37m) | pt d=1(0m) r=50(50m)`
+⇒ **草稿（在译）8 篇，文件名配上一篇都没有**（可预期：草稿还在改）。
+
+### 7.4 es 那 10 篇未匹配 → 读 front matter 的 `original`（`probe_es_union_orig.html`）
+
+读数原文：`U1|un=10 en=5 es=0 fr=0 pt=0 noOrig=3 none=2`
+（`probe_es_drift_test.html` 复核：`A1|nb=35 nonmd=0 md=34 un=10 both=0 slugOnly=0 origOnly=5 neither=5`）
+
+- **5 篇 `original` 指向 en/lessons 且命中** ⇒ 是「改名后的已发表译文」，不是缺口。
+- 3 篇**无 `original` 字段**。
+- 2 篇 `original` 字段**值为空**（正则把下一行的键抓了出来，见 `probe_anomaly_names.html`
+  读数 `N1|bad=2[/en/basic-text-process | review-ticket:]`：一个是带前导斜杠的路径写法 `/en/basic-text-process`，
+  另一个是 `original:` 后面直接换行 ⇒ 空值）。
+⇒ **es 已发表译文 34 篇里：24 篇文件名可配 + 5 篇靠 `original` 可配 = 29 篇可对上英文课；5 篇对不上（3 缺字段 + 2 空字段）。**
+
+### 7.5 草稿（在译）8 篇的 `original`（`probe_drafts_orig.html` + `probe_drafts_recheck.html` 两次一致）
+
+两次读数原文：`D1|n=8 h=5 m=3 z=0 e=0 HHHMHHMM` ／ `R1|HHHMHHMM|n=8`
+⇒ 8 篇草稿里 **5 篇 `original` 命中 en/lessons**（真正「在译某一英文课」），**3 篇对不上**。
+
+### 7.6 三态表（本轮能站得住的版本）
+
+| 状态 | 判据 | 数量 |
+|---|---|---|
+| 已发表译文（可对上英文课） | 稿件仓已发表目录 + (文件名 或 `original` 命中 en/lessons) | es 29 / fr 37 / pt 50 = **116** |
+| 已发表但 `original` 缺失或为空（待人工确认） | 上一行的补集 | **5（全在 es）** |
+| 在译（草稿，`original` 命中） | 草稿目录 + `original` 命中 | **5** |
+| 在译但 `original` 对不上 | 草稿目录 + 未命中 | **3** |
+| 无译文（英文课未被任何语种覆盖） | 137 篇 en/lessons 的补集 | **本轮未算完，见 §8** |
+
+诚实边界：草稿「未命中」的 3 篇只说明 `original` 不指向 `en/lessons`，**未**排除它指向其它语种
+（早前 `jekyll_multilang_commit` 报过 fr 有 2 篇、pt 有 4 篇指向 es 的跨语言引用）。
