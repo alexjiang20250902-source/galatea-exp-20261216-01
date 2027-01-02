@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>ps tree names</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const j = JSON.parse(g('https://api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1'));
+  const paths = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const RE = /^(en\/(?:drafts|published)\/translations|es\/(?:borradores|publicadas)\/traducciones|fr\/(?:en-cours|publiees)\/traductions|pt\/(?:esbocos|publicadas)\/tradu[cç][oõ]es)\//i;
+  const t = paths.filter(p => RE.test(p) && /\.md$/i.test(p)).sort();
+  document.title = 'N=' + t.length + '|ALL=' + paths.length;
+  document.getElementById('x').textContent = 'COUNT=' + t.length + '\n' + t.join('\n');
+} catch (e) { document.getElementById('x').textContent = 'ERR ' + String(e).slice(0,200); }
+</script></body></html>

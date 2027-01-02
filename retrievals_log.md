@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6474` (searches: `43`, fetches: `6431`, unique queries/URLs: `5591`)
+- **Total Authentic Retrievals & Fetches**: `6477` (searches: `43`, fetches: `6434`, unique queries/URLs: `5594`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T09:12:43+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/ph-submissions/contents/en/drafts/translations` |
+| `2027-01-02T09:12:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/programminghistorian/ph-submissions/gh-pages/es/borradores/traducciones/capas-vectoriales-qgis.md` |
+| `2027-01-02T09:11:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/ph-submissions/contents/es/borradores/traducciones` |
 | `2027-01-02T08:40:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Technical-Tutorial-on-Setting-Up-a-New-Language.md` |
 | `2027-01-02T08:39:49+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Technical-Tutorial-on-Translation-Links.md` |
 | `2027-01-02T08:39:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/French-Translation-Documentation.md` |
@@ -122,6 +125,3 @@
 | `2027-01-02T03:34:18+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.google.co.jp/search?q=climate+change+policy&hl=ja` |
 | `2027-01-02T03:33:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=python+asyncio+tutorial` |
 | `2027-01-02T03:33:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://cn.bing.com/search?q=climate+change+policy&ensearch=1` |
-| `2027-01-02T03:32:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=open+source+license` |
-| `2027-01-02T03:32:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96+%E6%94%BF%E7%AD%96&ensearch=1` |
-| `2027-01-02T03:32:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.bing.com/search?q=%E6%B0%94%E5%80%99%E5%8F%98%E5%8C%96+%E6%94%BF%E7%AD%96` |

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>join probe s1</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const jk = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const ps = JSON.parse(g('https://api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1'));
+  const jpaths = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const ppaths = ps.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const base = p => { const b = p.split('/').pop(); return b.replace(/\.md$/i, '').toLowerCase(); };
+  const LANG = {
+    es: { pub: /^es\/lecciones\/[^\/]+\.md$/, sub: /^es\/(?:borradores|publicadas)\/traducciones\/[^\/]+\.md$/ },
+    fr: { pub: /^fr\/lecons\/[^\/]+\.md$/, sub: /^fr\/(?:en-cours|publiees)\/traductions\/[^\/]+\.md$/ },
+    pt: { pub: /^pt\/licoes\/[^\/]+\.md$/, sub: /^pt\/(?:esbocos|publicadas)\/tradu[cç][oõ]es\/[^\/]+\.md$/ }
+  };
+  let out = [];
+  Object.keys(LANG).forEach(k => {
+    const P = new Set(jpaths.filter(p => LANG[k].pub.test(p)).filter(p => { const b = p.split('/').pop().toLowerCase(); return b !== 'readme.md'; }).map(base));
+    const S = new Set(ppaths.filter(p => LANG[k].sub.test(p)).map(base));
+    let inter = 0; S.forEach(x => { if (P.has(x)) inter++; });
+    out.push(k + ':' + P.size + '/' + S.size + '/' + inter);
+  });
+  throw new Error('J1|' + out.join('|'));
+} catch (e) { if (String(e).indexOf('J1|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,120)); }
+</script></body></html>

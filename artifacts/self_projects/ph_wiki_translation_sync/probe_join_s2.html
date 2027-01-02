@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>join probe s2</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const jk = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const ps = JSON.parse(g('https://api.github.com/repos/programminghistorian/ph-submissions/git/trees/gh-pages?recursive=1'));
+  const jpaths = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const ppaths = ps.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const base = p => p.split('/').pop().replace(/\.md$/i, '').toLowerCase();
+  const CFG = {
+    es: { pub: /^es\/lecciones\/[^\/]+\.md$/, d: /^es\/borradores\/traducciones\/[^\/]+\.md$/, r: /^es\/publicadas\/traducciones\/[^\/]+\.md$/ },
+    fr: { pub: /^fr\/lecons\/[^\/]+\.md$/, d: /^fr\/en-cours\/traductions\/[^\/]+\.md$/, r: /^fr\/publiees\/traductions\/[^\/]+\.md$/ },
+    pt: { pub: /^pt\/licoes\/[^\/]+\.md$/, d: /^pt\/esbocos\/tradu[cç][oõ]es\/[^\/]+\.md$/, r: /^pt\/publicadas\/traducoes\/[^\/]+\.md$/ }
+  };
+  let out = [];
+  Object.keys(CFG).forEach(k => {
+    const c = CFG[k];
+    const P = new Set(jpaths.filter(p => c.pub.test(p) && p.split('/').pop().toLowerCase() !== 'readme.md').map(base));
+    const D = ppaths.filter(p => c.d.test(p)).map(base);
+    const R = ppaths.filter(p => c.r.test(p)).map(base);
+    const dm = D.filter(n => P.has(n)).length, rm = R.filter(n => P.has(n)).length;
+    out.push(k + ' d=' + D.length + '(' + dm + 'm) r=' + R.length + '(' + rm + 'm)');
+  });
+  throw new Error('J2|' + out.join(' | '));
+} catch (e) { if (String(e).indexOf('J2|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,100)); }
+</script></body></html>
