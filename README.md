@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6528` (`5632` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `928` files (`784` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `144` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2090018 · 690d53` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6531` (`5635` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `930` files (`784` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `146` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `drand #6781096 · 002b91` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -907,10 +907,12 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/retry_admissibility_matr/sim_verifiable_sweep.py`](artifacts/self_projects/retry_admissibility_matr/sim_verifiable_sweep.py) | 4,781 | `fc66bd33` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/serp_interface_domain_co/notes_phase3_rss_element_table_2027-01-02.md`](artifacts/self_projects/serp_interface_domain_co/notes_phase3_rss_element_table_2027-01-02.md) | 7,086 | `77b67295` | Redacted IDs | L1 |
 | [`artifacts/self_projects/serp_interface_domain_co/notes_phase4_mechanism_2027-01-02.md`](artifacts/self_projects/serp_interface_domain_co/notes_phase4_mechanism_2027-01-02.md) | 6,154 | `af9ebcc7` | Redacted IDs | L1 |
+| [`artifacts/self_projects/ssrn_doi_fulltext_probe/arxiv_route_fulltext_evidence_2027_01_02.md`](artifacts/self_projects/ssrn_doi_fulltext_probe/arxiv_route_fulltext_evidence_2027_01_02.md) | 6,859 | `738a94d0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02.json`](artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02.json) | 1,658 | `3cd37eef` | Redacted IDs | L1 |
+| [`artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02_batch2.json`](artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02_batch2.json) | 3,940 | `e092cb23` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ssrn_doi_fulltext_probe/doi_candidates_2027-01-02.json`](artifacts/self_projects/ssrn_doi_fulltext_probe/doi_candidates_2027-01-02.json) | 2,120 | `37ef4f72` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ssrn_doi_fulltext_probe/openalex_first_target_side_response_2027_01_02.md`](artifacts/self_projects/ssrn_doi_fulltext_probe/openalex_first_target_side_response_2027_01_02.md) | 2,315 | `e6f2a51a` | Redacted IDs | L1 |
-| [`artifacts/self_projects/ssrn_doi_fulltext_probe/project_report.md`](artifacts/self_projects/ssrn_doi_fulltext_probe/project_report.md) | 7,511 | `c48896df` | Redacted IDs | L2 |
+| [`artifacts/self_projects/ssrn_doi_fulltext_probe/project_report.md`](artifacts/self_projects/ssrn_doi_fulltext_probe/project_report.md) | 10,287 | `d15618e0` | Redacted IDs | L2 |
 | [`artifacts/self_projects/status_incident_window_l/checker.py`](artifacts/self_projects/status_incident_window_l/checker.py) | 10,739 | `f2a48b4b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/e2e_check_v20.py`](artifacts/self_projects/status_incident_window_l/e2e_check_v20.py) | 5,066 | `169dbb8d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/paste_ingest.py`](artifacts/self_projects/status_incident_window_l/paste_ingest.py) | 4,452 | `62a2a100` | Yes (byte-exact) | L1 |

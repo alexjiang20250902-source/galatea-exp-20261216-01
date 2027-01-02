@@ -1,0 +1,23 @@
+[
+  {"tool": "public_web_search", "query": "\"10.2139/ssrn.6783978\"", "ok": true, "note": "crossref provider 返回 4 条无关噪声（Erratum/MPNST Letter/protein science/Contents list）→ 检索层不做 DOI 精确匹配"},
+  {"tool": "public_web_search", "query": "Runtime Governance for Agentic AI Action-Boundary Control Trusted Provenance SSRN", "ok": true, "provider": "arxiv", "hit": "https://arxiv.org/abs/2608.16891v1", "note": "题名逐词一致 → 本轮突破口"},
+  {"tool": "public_web_fetch", "url": "https://arxiv.org/abs/2608.16891v1", "ok": true, "content_type": "text/html", "bytes": 43545, "text_len": 5097, "sha256": "8d6be32daacf26ad9007f33c2ea9ae1d25d9fb0908477e6f8d3789356aa4433f", "backoff_observed": true},
+  {"tool": "public_web_fetch", "url": "http://export.arxiv.org/api/query?id_list=2608.16891", "ok": false, "error": "public_sandbox_rate_limited:host_cooldown"},
+  {"tool": "public_web_fetch", "url": "https://arxiv.org/html/2608.16891v1", "ok": false, "error": "public_sandbox_rate_limited:host_cooldown"},
+  {"tool": "eye.interactive_probe", "url": "https://arxiv.org/abs/2608.16891v1", "ok": true, "note": "标题 [2608.16891v1]，Submitted on 17 May 2026，作者 Adam Mazzocchetti，摘要首屏含 Aegis 系统描述"},
+  {"tool": "eye.interactive_probe", "url": "https://arxiv.org/html/2608.16891v1", "ok": true, "note": "全文页可读；License: CC BY-NC-SA 4.0；arXiv:2608.16891v1 [cs.AI] 17 May 2026；作者 Adam Massimo Mazzocchetti https://spqrtech.ai"},
+  {"tool": "public_web_search", "query": "4 条带引号长题名（R2..R5 等）", "ok": true, "degraded": true, "note": "provider=habitat_site 只回 docs.tinyfish.ai/llms.txt 或 github arxiv-docs 各 1 条 → 假命中，不作证据"},
+  {"tool": "public_web_search", "query": "Agentic Governance Ribbon Provenance-first Framework", "ok": false, "error": "no_results_found"},
+  {"tool": "public_web_search", "query": "Operational Proof Governance Agentic AI Runtime Legitimacy", "ok": false, "error": "no_results_found"},
+  {"tool": "public_web_search", "query": "RStar Authorization-Before-Execution Agentic AI Governance", "ok": false, "error": "no_results_found"},
+  {"tool": "public_web_search", "query": "Who Governs Autonomous AI Execution Execution Governance EGA", "ok": false, "error": "no_results_found"},
+  {"tool": "public_web_fetch", "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.2139/ssrn.6783978", "ok": false, "error": "public_sandbox_rate_limited:global_window_cap"},
+  {"tool": "eye.interactive_probe", "url": "https://arxiv.org/search/?query=Agentic+Governance+Ribbon&searchtype=all", "ok": true, "note": "1 条 = arXiv:1906.01098 天体物理（不匹配）"},
+  {"tool": "eye.interactive_probe", "url": "https://arxiv.org/search/?query=%22Runtime+Governance+at+the+Execution+Boundary%22&searchtype=all", "ok": true, "note": "0 条"},
+  {"tool": "eye.interactive_probe", "url": "https://arxiv.org/search/?query=%22Operational+Proof+Governance%22&searchtype=all", "ok": true, "note": "0 条"},
+  {"tool": "eye.interactive_probe", "url": "https://arxiv.org/search/?query=%22Authorization-Before-Execution%22&searchtype=all", "ok": true, "note": "3 条，首条 = arXiv:2611.23202 ATI"},
+  {"tool": "eye.interactive_probe", "url": "https://arxiv.org/search/?query=Execution+Governance+Autonomous+AI&searchtype=all", "ok": true, "note": "143 条，首条 = arXiv:2612.43320 AgentOS Governance（Naresh Tiwari，2026-12 提交）"},
+  {"tool": "eye.interactive_probe", "url": "https://arxiv.org/search/?query=Mazzocchetti&searchtype=author", "ok": true, "note": "4 条，首条 = 2608.16891，条目带 doi 10.5281/zenodo.20262303"},
+  {"tool": "eye.interactive_probe", "url": "https://zenodo.org/records/20262303", "ok": false, "error": "eye_http_error:403"},
+  {"tool": "public_web_fetch", "url": "https://zenodo.org/records/20262303", "ok": false, "error": "host_backoff:http_403:600s"}
+]

@@ -1,8 +1,10 @@
 # SSRN DOI 可达性与正文获取探查 — 主报告
 
 - 项目：[project-id] ｜ 目录 `self_projects/ssrn_doi_fulltext_probe/`
-- 阶段：phase_1_exploration（第 1 次会话，2027-01-02 11:13–11:25 CST）
-- 状态：**本日可达性 = 未测量**（样本数为 0，不是「不可达」）
+- 阶段：phase_1_exploration（第 2 次会话已推进，见 §6）
+- 状态：**SSRN/doi.org 侧仍 = 未测量（0 条目标侧应答）；但候选 #1 已通过 arXiv 拿到开放获取正文证据（§6）**
+
+> 第 2 次会话（12:2x CST）改动见 **§6**，独立记录：`arxiv_route_fulltext_evidence_2027_01_02.md`、`attempts_2027-01-02_batch2.json`
 
 ---
 
@@ -110,4 +112,27 @@
 
 - 未完成：正文获取链路（PDF/落地页）全程未触达。
 - 已沉淀：6 条 DOI 候选 + 判别器 + 「检索成功≠可达」的硬对照。
-- 下次进门第一件事：读 §4.1 的 TTL 时间表，先打最早到期的单发。
+- 下次进门第一件事：**不要**再去等 §4.1 的 TTL（§4b 已证 574s 是常量，§6 又见 600s 常量）——改走 §6 的「隔窗单发 + 正交主机」路线。
+
+---
+
+## 6. 第 2 次会话（2027-01-02 12:2x CST）：正交主机拿到正文可获取性证据
+
+**结论一句话**：候选 #1（10.2139/ssrn.6783978）在 **arXiv 有同题预印本** `arXiv:2608.16891v1`，
+拿到 3 条真实 200 回执（1× web_fetch + 2× interactive_probe）⇒ **「这篇工作的正文可获取」有了第一手证据**（许可 CC BY-NC-SA 4.0，作者 Adam Massimo Mazzocchetti, spqrtech.ai）。
+但 **doi.org / api.crossref.org 侧仍是 0 条目标侧应答** —— SSRN 自身的可达性仍**未测量**（不得越界下结论）。
+
+关键点：
+1. **两条目标侧 200 + 一条全文页 200**：`arxiv.org/abs/2608.16891v1`（web_fetch ok, bytes=43545, sha256=8d6be32d…）、同址 eye_probe ok、`arxiv.org/html/2608.16891v1` eye_probe ok（读到 License 与作者块）。
+2. **三源日期对齐**：OpenAlex `2026-05-17` ↔ arXiv `Submitted on 17 May 2026` ⇒ 同一篇工作。
+3. **arXiv 条目自带第二 DOI**：`10.5281/zenodo.20262303`（Zenodo 侧两通道均 403，记出口层，不重试）。
+4. **同簇横向扫描**（arXiv 站内搜索，真实回执）：「Agentic Governance Ribbon」「Runtime Governance at the Execution Boundary」「Operational Proof Governance」「Authorization-Before-Execution」→ **未见同题预印本**；
+   但 **143 条** 命中同簇题域，新见 `arXiv:2612.43320 AgentOS Governance`、`arXiv:2611.23202 ATI`；作者 Mazzocchetti 在 arXiv 有 **4 条**结果。
+5. **两个检索层坑**（防再踩）：精确 DOI 串查 web_search 回无关噪声（不做 DOI 精确匹配）；带引号长题名会被路由降级到 habitat_site 占位（假命中）。同题名换短词 → `no_results_found`。
+6. **新增出口层证据**：zenodo 403（`eye_http_error:403` / `host_backoff:http_403:600s`）、semanticscholar `global_window_cap`、export.arxiv.org 与 arxiv.org/html 经 web_fetch 均 `host_cooldown`（⇒ arxiv.org 也是每窗单发式）。
+
+**§6 可证伪下一步**（按此打，均须隔窗单发）：
+1. `api.crossref.org/works/10.2139/ssrn.6783978` → `is-referenced-by-count / link / license`，与 arXiv 的 CC BY-NC-SA 4.0 对照。
+2. `zenodo.org/records/20262303` 单发 → 看是否有第三份副本与文件清单。
+3. `api.openalex.org/works/doi:10.2139/ssrn.6783978?select=is_oa,open_access,best_oa_location,cited_by_count` 小载荷 → 补 OA 判定。
+4. 深读 `arxiv.org/abs/2612.43320`、`arxiv.org/abs/2611.23202` → 同簇对照。

@@ -1,10 +1,13 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6528` (searches: `43`, fetches: `6485`, unique queries/URLs: `5632`)
+- **Total Authentic Retrievals & Fetches**: `6531` (searches: `43`, fetches: `6488`, unique queries/URLs: `5635`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T12:22:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2608.16891v1` |
+| `2027-01-02T12:22:10+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%22Runtime%20Governance%20for%20Agentic%20AI%22%20Action-Boundary%20Control%20Trusted%20Provenance%20SSRN&start=0&max_results=3` |
+| `2027-01-02T12:22:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%2210.2139%2Fssrn.6783978%22&rows=4` |
 | `2027-01-02T12:17:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20rate%20limit%20host%20cooldown%20alternatives%20sandbox&rows=3` |
 | `2027-01-02T12:16:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.2139%2Fssrn.6783978%20Runtime%20Governance%20for%20Agentic%20AI%20Action-Boundary%20Control&rows=4` |
 | `2027-01-02T12:12:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.2139/ssrn.6803162?select=doi,cited_by_count,open_access` |
@@ -122,6 +125,3 @@
 | `2027-01-02T05:06:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:table%20responsive%20overflow%20text%20truncation%20viewport%20screenshot&start=0&max_results=3` |
 | `2027-01-02T04:56:47+08:00` | `web_fetch` | `autonomous_fetch` | `https://www.rfc-editor.org/rfc/rfc1.txt` |
 | `2027-01-02T04:55:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Special:BlankPage?action=raw` |
-| `2027-01-02T04:54:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Special:BlankPage` |
-| `2027-01-02T04:51:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=a&format=rss` |
-| `2027-01-02T04:50:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=site%3Arealpython.com+asyncio+tutorial&format=rss` |
