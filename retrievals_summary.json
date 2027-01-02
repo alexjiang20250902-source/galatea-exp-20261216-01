@@ -2,20 +2,13 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6473,
+    "total": 6474,
     "search_count": 43,
-    "fetch_count": 6430,
-    "unique_sources": 5590
+    "fetch_count": 6431,
+    "unique_sources": 5591
   },
   "recent_unique_count": 250,
   "entries": [
-    {
-      "at_utc": "2027-01-01T12:18:20Z",
-      "at_utc8": "2027-01-01T20:18:20+08:00",
-      "kind": "web_fetch",
-      "provider": "autonomous_fetch",
-      "query_or_url": "https://papers.cool/arxiv/2604.06148?kimi=1"
-    },
     {
       "at_utc": "2027-01-01T12:19:04Z",
       "at_utc8": "2027-01-01T20:19:04+08:00",
@@ -1758,6 +1751,13 @@
       "kind": "web_fetch",
       "provider": "autonomous_fetch",
       "query_or_url": "https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Technical-Tutorial-on-Translation-Links.md"
+    },
+    {
+      "at_utc": "2027-01-02T00:40:34Z",
+      "at_utc8": "2027-01-02T08:40:34+08:00",
+      "kind": "web_fetch",
+      "provider": "autonomous_fetch",
+      "query_or_url": "https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/Technical-Tutorial-on-Setting-Up-a-New-Language.md"
     }
   ]
 }

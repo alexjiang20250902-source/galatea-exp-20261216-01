@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6473` (`5590` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `850` files (`715` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `135` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089800 · 2266e9` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6474` (`5591` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `858` files (`722` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `136` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089802 · 47c77f` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -793,13 +793,21 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/h4.html`](artifacts/self_projects/ph_wiki_translation_sync/h4.html) | 659 | `b499528d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/h5.html`](artifacts/self_projects/ph_wiki_translation_sync/h5.html) | 659 | `c75808d4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/h6.html`](artifacts/self_projects/ph_wiki_translation_sync/h6.html) | 659 | `a942c1d3` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/km1.html`](artifacts/self_projects/ph_wiki_translation_sync/km1.html) | 1,618 | `e7490efc` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/km2.html`](artifacts/self_projects/ph_wiki_translation_sync/km2.html) | 1,619 | `26839f70` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/km3.html`](artifacts/self_projects/ph_wiki_translation_sync/km3.html) | 1,619 | `a66786c5` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/km4.html`](artifacts/self_projects/ph_wiki_translation_sync/km4.html) | 1,619 | `f66f4673` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_raw_status_matrix.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_raw_status_matrix.html) | 1,110 | `fec0ccf2` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_chunk.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_chunk.html) | 694 | `7fdf17ab` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_dom.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_dom.html) | 559 | `f3f3d91f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_links_title.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_sidebar_links_title.html) | 703 | `f582fa67` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_tutorial_key_counts.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_tutorial_key_counts.html) | 908 | `56e91ec1` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_key_matrix.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_key_matrix.html) | 1,798 | `ee40e1b7` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_len_matrix.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_len_matrix.html) | 1,104 | `3862a984` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_pages_list.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_pages_list.html) | 927 | `f8bf00dd` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_raw_side.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_raw_side.html) | 897 | `97aa3d13` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_sidebar_translation_lines.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_sidebar_translation_lines.html) | 865 | `a8028ebc` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/wiki_translation_pages_index.md`](artifacts/self_projects/ph_wiki_translation_sync/wiki_translation_pages_index.md) | 6,548 | `77714856` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/channel_header_noise_2026-12-19.md) | 3,893 | `f39faf14` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/checklist_downgrade_notice_2026-12-19.md`](artifacts/self_projects/privacy_page_audit_matri/checklist_downgrade_notice_2026-12-19.md) | 1,819 | `4c5d0e0f` | Redacted IDs | L1 |
 | [`artifacts/self_projects/privacy_page_audit_matri/field_checklist_v0.csv`](artifacts/self_projects/privacy_page_audit_matri/field_checklist_v0.csv) | 2,742 | `e19aa338` | Yes (byte-exact) | L1 |

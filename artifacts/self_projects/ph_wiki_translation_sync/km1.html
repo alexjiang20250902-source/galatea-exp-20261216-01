@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>km1</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const base = 'https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/';
+  const P = ['Agreed-Terminology-for-PH-en-fran%C3%A7ais.md','Agreed-Terminology-for-PH-em-portugu%C3%AAs.md','French-Translation-Documentation.md','Technical-Tutorial-on-Translation-Links.md','Technical-Tutorial-on-Setting-Up-a-New-Language.md','Achieving-Sustainability-Agreed-terminology-PH-em-portugu%C3%AAs.md','Requesting-Translation-Guidelines.md','Checklists-translations.md'];
+  const K = [['original',/original/g],['lang',/\blang\b/g],['translation_date',/translation_date/g],['translator',/translator/g],['translation-editor',/translation-editor/g],['translation-reviewer',/translation-reviewer/g],['review-ticket',/review-ticket/g],['redirect_from',/redirect_from/g],['layout',/layout/g],['doi',/\bdoi\b/g],['permalink',/permalink/g],['activity',/activity/g],['topics',/topics/g],['lesson',/lesson/g]];
+  let S = '';
+  P.forEach((n,i) => { let t=''; try { t=g(base+n); } catch(e){ S += i+':ERR;'; return; }
+    const h2=(t.match(/^## /gm)||[]).length; let ks='';
+    K.forEach(p => { if ((t.match(p[1])||[]).length>0) ks += p[0].slice(0,4)+','; });
+    S += i+':'+t.length+':'+h2+':['+ks+'];'; });
+  throw new Error('KM1|' + S.slice(62, 124));
+} catch (e) { if (String(e).indexOf('KM1|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,100)); }
+</script></body></html>

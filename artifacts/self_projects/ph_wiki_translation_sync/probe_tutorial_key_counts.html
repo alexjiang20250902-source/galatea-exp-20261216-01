@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>tutorial key counts</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const base = 'https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/';
+  const t = g(base + 'Technical-Tutorial-on-Translation-Links.md');
+  function c(re){ return (t.match(re)||[]).length; }
+  const r = [
+    'len=' + t.length,
+    'original=' + c(/\boriginal\b/g),
+    'lang=' + c(/\blang\b/g),
+    'redirect_from=' + c(/redirect_from/g),
+    'translation=' + c(/translation/gi),
+    'h2=' + c(/^## /gm),
+    'h3=' + c(/^### /gm),
+    'links=' + c(/\]\(/g)
+  ];
+  throw new Error('K|' + r.join(' '));
+} catch (e) { if (String(e).indexOf('K|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,100)); }
+</script></body></html>

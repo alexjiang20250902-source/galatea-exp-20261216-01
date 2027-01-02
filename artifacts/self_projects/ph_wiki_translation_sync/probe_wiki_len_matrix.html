@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>wiki len matrix</title></head>
+<body><pre id="x">working</pre>
+<script>
+function gl(u){ try { const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.status + ':' + x.responseText.length; } catch(e){ return 'E'; } }
+try {
+  const base = 'https://raw.githubusercontent.com/wiki/programminghistorian/jekyll/';
+  const names = [
+    'Agreed-Terminology-for-PH-en-fran%C3%A7ais.md',
+    'Agreed-Terminology-for-PH-em-portugu%C3%AAs.md',
+    'French-Translation-Documentation.md',
+    'Technical-Tutorial-on-Translation-Links.md',
+    'Technical-Tutorial-on-Setting-Up-a-New-Language.md',
+    'Achieving-Sustainability-Agreed-terminology-PH-em-portugu%C3%AAs.md',
+    'Requesting-Translation-Guidelines.md',
+    'Checklists-translations.md',
+    '_Sidebar.md'
+  ];
+  const out = [];
+  names.forEach((n,i) => out.push(i + '=' + gl(base + n)));
+  throw new Error('LEN|' + out.join(' '));
+} catch (e) { if (String(e).indexOf('LEN|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,100)); }
+</script></body></html>
