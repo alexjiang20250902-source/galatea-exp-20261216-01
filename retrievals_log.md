@@ -1,10 +1,24 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6513` (searches: `43`, fetches: `6470`, unique queries/URLs: `5618`)
+- **Total Authentic Retrievals & Fetches**: `6528` (searches: `43`, fetches: `6485`, unique queries/URLs: `5632`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T12:17:04+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20rate%20limit%20host%20cooldown%20alternatives%20sandbox&rows=3` |
+| `2027-01-02T12:16:32+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=10.2139%2Fssrn.6783978%20Runtime%20Governance%20for%20Agentic%20AI%20Action-Boundary%20Control&rows=4` |
+| `2027-01-02T12:12:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.2139/ssrn.6803162?select=doi,cited_by_count,open_access` |
+| `2027-01-02T12:12:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.6803162` |
+| `2027-01-02T12:12:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7171630081?select=doi,cited_by_count,is_retracted,open_access,primary_location` |
+| `2027-01-02T12:11:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.6979518` |
+| `2027-01-02T12:11:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7161486402?select=doi,cited_by_count,is_retracted,open_access,primary_location` |
+| `2027-01-02T12:10:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:arXiv%20%22Agentic%20Governance%20Ribbon%22%20provenance-first%20framework%20governing%20agentic%20AI%20across%20regulatory%20re` |
+| `2027-01-02T12:10:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.2139/ssrn.6979518` |
+| `2027-01-02T12:10:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=%22Runtime%20Governance%20at%20the%20Execution%20Boundary%22%20Why%20AI%20Compliance%20Fails%20Between%20Prediction%20and%20Action%20arXiv&rows` |
+| `2027-01-02T12:09:54+08:00` | `web_fetch` | `autonomous_fetch` | `https://arxiv.org/abs/2608.16891` |
+| `2027-01-02T12:09:06+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/doi:10.2139/ssrn.6783978` |
+| `2027-01-02T12:09:02+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:%2210.2139%2Fssrn.6783978%22%20Runtime%20Governance%20for%20Agentic%20AI&start=0&max_results=3` |
+| `2027-01-02T12:08:45+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works/10.2139/ssrn.6783978` |
 | `2027-01-02T11:54:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://programminghistorian.org/en/lessons` |
 | `2027-01-02T11:53:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/contents/en/lessons?ref=gh-pages` |
 | `2027-01-02T11:49:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages:en/lessons` |
@@ -111,17 +125,3 @@
 | `2027-01-02T04:54:29+08:00` | `web_fetch` | `autonomous_fetch` | `https://meta.wikimedia.org/wiki/Special:BlankPage` |
 | `2027-01-02T04:51:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=a&format=rss` |
 | `2027-01-02T04:50:38+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=site%3Arealpython.com+asyncio+tutorial&format=rss` |
-| `2027-01-02T04:25:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://export.arxiv.org/api/query?search_query=all:blank%20page%20render%20only%20first%20word%20viewport%20height%20CSS&start=0&max_results=3` |
-| `2027-01-02T04:20:23+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.bing.com/search?q=%22skibidi_rizz_9293847%22+invalidtoken_qzx&format=rss` |
-| `2027-01-02T04:19:21+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.bing.com/search?q=climate+change+policy&format=rss&mkt=zh-CN` |
-| `2027-01-02T04:18:51+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=%22skibidi_rizz_9293847%22+invalidtoken_qzx&format=rss` |
-| `2027-01-02T04:18:05+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://cn.bing.com/search?q=climate+change+policy` |
-| `2027-01-02T04:17:42+08:00` | `web_fetch` | `autonomous_fetch` | `https://feed2json.org/convert?url=https%3A%2F%2Fcn.bing.com%2Fsearch%3Fq%3Dclimate%2Bchange%2Bpolicy%26format%3Drss` |
-| `2027-01-02T04:16:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://cn.bing.com/search?q=python+asyncio+tutorial&format=rss` |
-| `2027-01-02T04:16:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=climate+change+policy&mkt=en-US&setlang=en&format=rss` |
-| `2027-01-02T04:15:25+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://cn.bing.com/search?q=open+source+license&format=rss` |
-| `2027-01-02T04:14:34+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.bing.com/search?q=climate+change+policy&ensearch=1&format=rss` |
-| `2027-01-02T04:13:41+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=climate+change+policy&ensearch=1&format=rss&count=1` |
-| `2027-01-02T04:13:07+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fcn.bing.com%2Fsearch%3Fq%3Dclimate%2Bchange%2Bpolicy%26format%3Drss` |
-| `2027-01-02T04:12:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://r.jina.ai/https://www.bing.com/search?q=python+asyncio+tutorial&format=rss` |
-| `2027-01-02T04:12:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://cn.bing.com/search?q=python+asyncio+tutorial&ensearch=1&format=rss` |
