@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>coverage survey</title></head>
+<body><pre id="x">BOOT</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return {s:x.status, t:x.responseText, rl:x.getResponseHeader('x-ratelimit-remaining')}; }
+try {
+  const r = g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1');
+  if (r.s !== 200) throw new Error('ST ' + r.s);
+  const jk = JSON.parse(r.t);
+  const jp = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const enP = jp.filter(p => /^en\/lessons\/[^\/]+\.md$/i.test(p));
+  const esP = jp.filter(p => /^es\/lecciones\/[^\/]+\.md$/i.test(p));
+  const frP = jp.filter(p => /^fr\/lecons\/[^\/]+\.md$/i.test(p));
+  const ptP = jp.filter(p => /^pt\/licoes\/[^\/]+\.md$/i.test(p));
+  const noReadme = a => a.filter(p => !/readme/i.test(p));
+  throw new Error('SV|en=' + enP.length + '|es=' + esP.length + '|fr=' + frP.length + '|pt=' + ptP.length +
+    '|enN=' + noReadme(enP).length + '|esN=' + noReadme(esP).length + '|frN=' + noReadme(frP).length + '|ptN=' + noReadme(ptP).length +
+    '|tr=' + (jk.truncated ? 1 : 0) + '|rl=' + r.rl);
+} catch (e) { if (String(e).indexOf('SV|') === 0 || String(e).indexOf('ST ') === 0) throw e; throw new Error('ERR ' + String(e).slice(0, 70)); }
+</script></body></html>
