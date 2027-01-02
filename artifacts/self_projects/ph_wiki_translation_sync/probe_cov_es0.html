@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>cov es 0</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.status===200 ? x.responseText : null; }
+try{
+  const t = g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1');
+  const j = JSON.parse(t);
+  const jp = j.tree.filter(x => x.type === 'blob').map(x => x.path);
+  const base = p => p.split('/').pop().replace(/\.md$/i, '').toLowerCase();
+  const E = jp.filter(p => /^en\/lessons\/[^\/]+\.md$/i.test(p) && !/readme/i.test(p)).map(base).sort();
+  const idx = {}; E.forEach((s,i) => { idx[s] = i; });
+  const F = jp.filter(p => /^es\/lecciones\/[^\/]+\.md$/i.test(p) && !/readme/i.test(p)).sort();
+  const sl = F.slice(0, 15);
+  const R = 'https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/';
+  const bits = new Array(E.length).fill(0);
+  let ok = 0, noO = 0;
+  sl.forEach(p => {
+    const t = g(R + p.split('/').map(encodeURIComponent).join('/'));
+    if (t === null) return;
+    ok++;
+    const m = t.slice(0, 1500).match(/^original[ \t]*:[ \t]*(.*)$/m);
+    if (!m) { noO++; return; }
+    const v = m[1].replace(/["']/g, '').trim().toLowerCase().replace(/^\/+|\/+$/g, '').split('/').pop();
+    if (v in idx) bits[idx[v]] = 1;
+  });
+  let hex = '';
+  for (let i = 0; i < bits.length; i += 4) hex += ((bits[i]||0) + 2*(bits[i+1]||0) + 4*(bits[i+2]||0) + 8*(bits[i+3]||0)).toString(16);
+  throw new Error('E0|n=' + sl.length + '|ok=' + ok + '|noO=' + noO + '|h=' + hex);
+}catch(e){ if (String(e).indexOf('E0|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0, 90)); }
+</script></body></html>
