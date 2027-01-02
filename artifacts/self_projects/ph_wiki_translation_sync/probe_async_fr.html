@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>async fr original</title></head>
+<body><pre id="x">working</pre>
+<script>
+(async () => {
+  try {
+    const jk = await (await fetch('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1')).json();
+    const jpaths = jk.tree.filter(x => x.type === 'blob').map(x => x.path);
+    const base = p => p.split('/').pop().replace(/\.md$/i, '').toLowerCase();
+    const enP = jpaths.filter(p => /^en\/lessons\/[^\/]+\.md$/i.test(p) && !/readme/i.test(p));
+    const enS = new Set(enP.map(base));
+    const fr = jpaths.filter(p => /^fr\/lecons\/[^\/]+\.md$/i.test(p) && !/readme/i.test(p));
+    const R = 'https://raw.githubusercontent.com/programminghistorian/jekyll/gh-pages/';
+    const txt = await Promise.all(fr.map(p => fetch(R + p.split('/').map(encodeURIComponent).join('/')).then(r => r.text()).catch(() => '')));
+    let hit = 0, noO = 0, miss = 0, err = 0, ex = [];
+    txt.forEach((t, i) => {
+      if (!t) { err++; return; }
+      const fm = t.slice(0, 1500);
+      const m = fm.match(/^original[ \t]*:[ \t]*(.*)$/m);
+      if (!m) { noO++; ex.push('N:' + base(fr[i]).slice(0, 16)); return; }
+      const v = m[1].replace(/["']/g, '').trim().toLowerCase().replace(/^\/|\/$/g, '').split('/').pop();
+      if (enS.has(v)) hit++; else { miss++; ex.push('M:' + base(fr[i]).slice(0, 14) + '>' + v.slice(0, 22)); }
+    });
+    document.title = 'AF1|en=' + enP.length + '|u=' + enS.size + '|fr=' + fr.length + '|hit=' + hit + '|noO=' + noO + '|miss=' + miss + '|e=' + err;
+    document.getElementById('x').textContent = document.title + ' || ' + ex.join(',');
+  } catch (e) {
+    document.getElementById('x').textContent = 'ERR ' + String(e).slice(0, 200);
+  }
+})();
+</script></body></html>

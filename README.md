@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6480` (`5597` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `889` files (`752` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `137` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089893 · 5ca7e7` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6482` (`5599` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `892` files (`755` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `137` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089894 · eab62f` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -801,6 +801,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/km3.html`](artifacts/self_projects/ph_wiki_translation_sync/km3.html) | 1,619 | `a66786c5` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/km4.html`](artifacts/self_projects/ph_wiki_translation_sync/km4.html) | 1,619 | `f66f4673` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_anomaly_names.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_anomaly_names.html) | 2,237 | `ff9781b5` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_async_fr.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_async_fr.html) | 1,788 | `4897cb82` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_data_index.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_data_index.html) | 1,019 | `f4c032a8` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_drafts_orig.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_drafts_orig.html) | 1,746 | `882db455` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_drafts_recheck.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_drafts_recheck.html) | 1,657 | `67f10735` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_es_drift_test.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_es_drift_test.html) | 2,237 | `6c46c0d1` | Yes (byte-exact) | L1 |
@@ -829,6 +831,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_raw_side.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_raw_side.html) | 897 | `97aa3d13` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_sidebar_translation_lines.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_wiki_sidebar_translation_lines.html) | 865 | `a8028ebc` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_zero_a.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_zero_a.html) | 1,499 | `ea91fc6b` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_zero_b.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_zero_b.html) | 1,352 | `7886a6ee` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/project_report.md`](artifacts/self_projects/ph_wiki_translation_sync/project_report.md) | 6,398 | `ffbd1b27` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/td0.html`](artifacts/self_projects/ph_wiki_translation_sync/td0.html) | 932 | `05e659f4` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/td1.html`](artifacts/self_projects/ph_wiki_translation_sync/td1.html) | 934 | `eafcaae0` | Yes (byte-exact) | L1 |

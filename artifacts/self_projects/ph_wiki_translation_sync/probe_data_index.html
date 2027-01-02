@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>jekyll data index scan</title></head>
+<body><pre id="x">working</pre>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); x.send(null); return x.responseText; }
+try {
+  const jk = JSON.parse(g('https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=1'));
+  const paths = jk.tree.map(x => x.path);
+  const data = paths.filter(p => /^_data\//.test(p));
+  const ymljson = paths.filter(p => /(\.yml|\.yaml|\.json)$/i.test(p) && !/^(en|es|fr|pt)\//.test(p)).filter(p => /translat|lang|data/i.test(p));
+  const hits = paths.filter(p => /translat/i.test(p) && !/^(en|es|fr|pt)\//.test(p));
+  throw new Error('Y1|data[' + data.map(p => p.replace('_data/','').slice(0,22)).join(',') + ']|yj[' + ymljson.slice(0,8).join(',') + ']|tr[' + hits.slice(0,10).join(',') + ']');
+} catch (e) { if (String(e).indexOf('Y1|') === 0) throw e; throw new Error('ERR ' + String(e).slice(0,70)); }
+</script></body></html>
