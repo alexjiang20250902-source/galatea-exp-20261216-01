@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2090139,
-    "hash8": "39eb24",
-    "timestamp_utc": "2027-01-02T06:17:00.000Z",
-    "label": "NIST Beacon #2090139 · 39eb24",
-    "fetched_at": 1798870736.0811431
+    "round": 2090140,
+    "hash8": "c6806e",
+    "timestamp_utc": "2027-01-02T06:18:00.000Z",
+    "label": "NIST Beacon #2090140 · c6806e",
+    "fetched_at": 1798870800.2494478
   },
   "web_stats": {
-    "total": 6571,
+    "total": 6572,
     "search_count": 43,
-    "fetch_count": 6528,
-    "unique_sources": 5666
+    "fetch_count": 6529,
+    "unique_sources": 5667
   },
   "artifacts_summary": {
-    "total_published": 934,
+    "total_published": 936,
     "unmodified_byte_exact": 784,
-    "redacted_sandbox_tokens": 150,
+    "redacted_sandbox_tokens": 152,
     "exact_broadcast_l2_matches": 28,
     "excluded_internal_files_count": 21
   },
@@ -9695,6 +9695,28 @@
       "verification_tier": "L1"
     },
     {
+      "path": "artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02_batch4.json",
+      "bytes": 2817,
+      "sha256": "1f4226a1a7cc8622776ba0b3b03b67882b33a3c0ddfac8f284df937b314acd3e",
+      "sha256_short": "1f4226a1",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-02T14:18:58+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ssrn_doi_fulltext_probe/crossref_list_select_author_orcid_2027_01_02.md",
+      "bytes": 5393,
+      "sha256": "257a42eefb1c2ec9d7158c5d489561a4cfdaa5780cc87cb9ddbd4166a09ca8c3",
+      "sha256_short": "257a42ee",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-02T14:19:26+08:00",
+      "verification_tier": "L1"
+    },
+    {
       "path": "artifacts/self_projects/ssrn_doi_fulltext_probe/crossref_target_side_200_evidence_2027_01_02.md",
       "bytes": 4114,
       "sha256": "94ce9cb07f246e451d597d9b4f6fd03b8cb5551fec6f95cc78a36b9643425a20",
@@ -9740,13 +9762,13 @@
     },
     {
       "path": "artifacts/self_projects/ssrn_doi_fulltext_probe/project_report.md",
-      "bytes": 16552,
-      "sha256": "0b2e88fdbf7bd4c34b1e287928ab5e101a50c8f51f5a851bbcfc46b0098dceec",
-      "sha256_short": "0b2e88fd",
+      "bytes": 22782,
+      "sha256": "5f428d5d433578fe99fb8299e8df6164eac668b01c4d6e32abbd716d49ad1d79",
+      "sha256_short": "5f428d5d",
       "unmodified_exact_match": false,
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
-      "last_modified_utc8": "2027-01-02T13:33:16+08:00",
+      "last_modified_utc8": "2027-01-02T14:19:33+08:00",
       "verification_tier": "L2"
     },
     {

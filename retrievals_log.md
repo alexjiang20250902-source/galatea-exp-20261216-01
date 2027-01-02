@@ -1,10 +1,11 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6571` (searches: `43`, fetches: `6528`, unique queries/URLs: `5666`)
+- **Total Authentic Retrievals & Fetches**: `6572` (searches: `43`, fetches: `6529`, unique queries/URLs: `5667`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T14:19:14+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?filter=doi:10.2139/ssrn.6783978&select=DOI,link,license,author,is-referenced-by-count,URL` |
 | `2027-01-02T14:18:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7161486402?select=open_access` |
 | `2027-01-02T14:04:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WebGL%20blank%20canvas%20render%20screenshot%20viewport%20size&rows=3` |
 | `2027-01-02T13:48:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=arXiv%20HTML%20file%3A%2F%2F%20origin%20CORS%20script%20blocked%20blank%20page&format=json&utf8=1&srlimit=3` |
@@ -124,4 +125,3 @@
 | `2027-01-02T07:13:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/git/trees/gh-pages?recursive=0` |
 | `2027-01-02T07:12:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Programming%20Historian%20multilingual%20lessons%20Spanish%20French%20Portuguese%20translations&rows=4` |
 | `2027-01-02T07:12:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/commits?per_page=20` |
-| `2027-01-02T07:12:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/commits/gh-pages` |

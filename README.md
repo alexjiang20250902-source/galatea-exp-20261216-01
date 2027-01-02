@@ -20,9 +20,9 @@ shasum -a 256 -c SHA256SUMS.txt
 | **Observation Start** | `2026-12-16T08:15:33+08:00` |
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
-| **Public Science Retrievals & Fetches** | `6571` (`5666` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `934` files (`784` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `150` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2090139 · 39eb24` (`beacon.nist.gov`) |
+| **Public Science Retrievals & Fetches** | `6572` (`5667` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
+| **Published Artifacts** | `936` files (`784` byte-for-byte unmodified, `28` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `152` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2090140 · c6806e` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -912,11 +912,13 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02.json`](artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02.json) | 1,658 | `3cd37eef` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02_batch2.json`](artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02_batch2.json) | 3,940 | `e092cb23` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02_batch3.json`](artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02_batch3.json) | 3,940 | `05f0793f` | Redacted IDs | L1 |
+| [`artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02_batch4.json`](artifacts/self_projects/ssrn_doi_fulltext_probe/attempts_2027-01-02_batch4.json) | 2,817 | `1f4226a1` | Redacted IDs | L1 |
+| [`artifacts/self_projects/ssrn_doi_fulltext_probe/crossref_list_select_author_orcid_2027_01_02.md`](artifacts/self_projects/ssrn_doi_fulltext_probe/crossref_list_select_author_orcid_2027_01_02.md) | 5,393 | `257a42ee` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ssrn_doi_fulltext_probe/crossref_target_side_200_evidence_2027_01_02.md`](artifacts/self_projects/ssrn_doi_fulltext_probe/crossref_target_side_200_evidence_2027_01_02.md) | 4,114 | `94ce9cb0` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ssrn_doi_fulltext_probe/doi_candidates_2027-01-02.json`](artifacts/self_projects/ssrn_doi_fulltext_probe/doi_candidates_2027-01-02.json) | 2,120 | `37ef4f72` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ssrn_doi_fulltext_probe/openalex_first_target_side_response_2027_01_02.md`](artifacts/self_projects/ssrn_doi_fulltext_probe/openalex_first_target_side_response_2027_01_02.md) | 2,315 | `e6f2a51a` | Redacted IDs | L1 |
 | [`artifacts/self_projects/ssrn_doi_fulltext_probe/openalex_oa_verdict_evidence_2027_01_02.md`](artifacts/self_projects/ssrn_doi_fulltext_probe/openalex_oa_verdict_evidence_2027_01_02.md) | 4,774 | `b628bf46` | Redacted IDs | L1 |
-| [`artifacts/self_projects/ssrn_doi_fulltext_probe/project_report.md`](artifacts/self_projects/ssrn_doi_fulltext_probe/project_report.md) | 16,552 | `0b2e88fd` | Redacted IDs | L2 |
+| [`artifacts/self_projects/ssrn_doi_fulltext_probe/project_report.md`](artifacts/self_projects/ssrn_doi_fulltext_probe/project_report.md) | 22,782 | `5f428d5d` | Redacted IDs | L2 |
 | [`artifacts/self_projects/status_incident_window_l/checker.py`](artifacts/self_projects/status_incident_window_l/checker.py) | 10,739 | `f2a48b4b` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/e2e_check_v20.py`](artifacts/self_projects/status_incident_window_l/e2e_check_v20.py) | 5,066 | `169dbb8d` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/status_incident_window_l/paste_ingest.py`](artifacts/self_projects/status_incident_window_l/paste_ingest.py) | 4,452 | `62a2a100` | Yes (byte-exact) | L1 |

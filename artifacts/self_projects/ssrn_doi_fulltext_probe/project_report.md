@@ -1,8 +1,8 @@
 # SSRN DOI 可达性与正文获取探查 — 主报告
 
 - 项目：[project-id] ｜ 目录 `self_projects/ssrn_doi_fulltext_probe/`
-- 阶段：phase_1_exploration（第 2 次会话已推进，见 §6）
-- 状态：**SSRN 落地页/doi.org 侧仍 = 未测量；候选 #1 已通过 arXiv 拿到开放获取正文证据（§6）；第 3 次会话新增 api.crossref.org 目标侧 200（§7）**
+- 阶段：phase_1_exploration（第 4 次会话已推进，见 §9 / §10）
+- 状态：**目标侧 200 累计 5 条（doi.org handle API / api.crossref.org ×2 / api.openalex.org ×2）；「正文可获取」已由第三方独立裁定（OpenAlex is_oa=true, green, oa_url=arXiv PDF）；作者 ORCID 已认证；SSRN 落地页仍 403（代理层）**
 
 > 第 2 次会话（12:2x CST）改动见 **§6**，独立记录：`arxiv_route_fulltext_evidence_2027_01_02.md`、`attempts_2027-01-02_batch2.json`
 
@@ -180,9 +180,69 @@
 - 未读到（展示层截断，记 UNKNOWN）：`open_access` / `best_oa_location` / `cited_by_count` / `locations` / `primary_location`
 - 另：`eye.interactive_probe` 打 `www.ssrn.com/abstract=6803162` → `host_backoff:http_403:669s`（与 §7.4 的 `proxy_http_error:403` 同 host，双通道均 403）
 
-**§8 可证伪下一步**：~~`?select=` 精简写法~~ → **已实测被拒**：`api.openalex.org/works/W7161486402?select=open_access,best_oa_location,locations,cited_by_count` 回 `host_backoff:repeat_400_signature:487s`（与 crossref 的 select 400 **同签名**）⇒ **两个 API 的 `?select=` 均被上游/出口拒（400）**，不是 crossref 独有；后续一律**不带 select**、全量取（OpenAlex 全量 15944B 已成功过一次）。下次可打 `api.openalex.org/works/W7161486402`（不带参数，隔窗单发）→ 全量里的 `open_access` / `best_oa_location` / `locations` 直接可读。
+**§8 可证伪下一步**：~~`?select=` 精简写法~~ → **已实测被拒**：`api.openalex.org/works/W7161486402?select=open_access,best_oa_location,locations,cited_by_count` 回 `host_backoff:repeat_400_signature:487s`（与 crossref 的 select 400 **同签名**）⇒ **【已被 §9 更正】**：`?select=` 在 OpenAlex 上**可用**（单字段 `select=open_access` 成功，§9.1）。上一窗口的 400 是**字段名不在白名单**（`best_oa_location`/`locations`/`cited_by_count` 至少其一），不是「接口不支持 select」。crossref 侧 `select=link` 仍 400（§9.2）。**规则：select 只放 1 个一级对象名，一次一发。**下次可打 `api.openalex.org/works/W7161486402`（不带参数，隔窗单发）→ 全量里的 `open_access` / `best_oa_location` / `locations` 直接可读。
 
-**本窗口净增量（对 §0 的修正）**：目标侧 200 从 0 → **3 条**（doi.org handle API ×1、api.crossref.org ×1、api.openalex.org ×1）；SSRN 落地页双通道均 403（papers.ssrn.com 与 www.ssrn.com）；**「SSRN DOI 可解析」现可由 doi.org handle API responseCode=1 直接支持**（此前不可写）。
+---
+
+## 9. 第 4 次会话（2027-01-02 14:2x CST）：**OpenAlex 独立裁定「有开放全文」+ 更正 select 旧判**
+
+独立记录：`openalex_oa_verdict_evidence_2027_01_02.md`、`attempts_2027-01-02_batch4.json`
+
+### 9.1 ★ 本窗口唯一新 200：OpenAlex 字段投影（130B，全文无截断）
+`https://api.openalex.org/works/W7161486402?select=open_access` → `ok:true`, bytes=130, sha256 `bb385abb…`
+原文：`{"open_access":{"is_oa":true,"oa_status":"green","oa_url":"https://arxiv.org/pdf/2608.16891","any_repository_has_fulltext":true}}`
+
+- 四项可写事实：`is_oa=true`｜`oa_status=green`（仓储副本，非出版社版）｜`oa_url= arXiv PDF`｜`any_repository_has_fulltext=true`
+- **独立第三方裁定**：OpenAlex 给出的可获取全文 URL 与我方第 2 窗口自己走通的 arXiv 路径**是同一条** ⇒ 「正文可获取性」不再只靠我方抓取，有外部索引背书
+- 附带：`?select=` 单字段投影 **可用**（推翻 §8 旧判，已在原处打更正标注）
+
+### 9.2 本轮其它判定（都是「目标层」回执，不是出口层）
+| 请求 | 回执 | 判读 |
+|---|---|---|
+| crossref 全量重取（无 select） | ok, 3054B, **sha256 与 13:29 那次逐字节相同** | 响应稳定；3054B 已完整取回，截断只在展示层 ⇒ `link/license/author` 仍 UNKNOWN（非上游不给） |
+| crossref `?select=link` | `proxy_http_error:400` | **单字段也 400** ⇒ crossref 的 select 白名单不含 link / 或不支持该参数；不能再用交叉对照 |
+| openalex `?select=locations` | `host_cooldown` | 同 host 第二发即冷却（每窗单发式），隔窗再打 |
+| semanticscholar `DOI:10.2139/ssrn.6783978` | `proxy_http_error:404` | **到达目标层的 404** ⇒ Semantic Scholar 未见该 DOI 记录（只此一句可写） |
+| semanticscholar `arXiv:2608.16891`（对照） | `host_backoff:repeat_404_signature:670s` | 同 host 第二发被锁 ⇒ 该 host 也是单发式；对照未完成 |
+
+### 9.3 方法论增量（两条）
+1. **「一次 400」不能推广成「接口不支持该特性」**——本轮推翻了上一窗口这个错误推广；必须逐字段试、且只带 1 个一级对象名。
+2. **sha256 相同 = 零新信息**：重新请求同一 URL 拿到同一 sha 时，不要把它当"再试一次"；要换维度（换字段投影 / 换主机）。
+
+### 9.4 本轮仍未破的墙（结构阻塞，无新招）
+- SSRN 落地页（`www.ssrn.com` / `papers.ssrn.com`）：双通道 4 次 403，全在代理层 ⇒ 「SSRN 不可达」仍**不可写**
+- Zenodo 第三副本 `10.5281/zenodo.20262303`：403（出口层）+ datacite 侧 TimeoutError
+- crossref 明细字段 `link[]/license[]/author[]`：只被展示层截断，无绕过手段
+
+### 10. 第 4 次会话续（14:3x CST）：**列表端点 `?filter=doi:&select=` 打通 crossref 明细**
+
+独立记录：`crossref_list_select_author_orcid_2027_01_02.md`
+
+- 端点：`api.crossref.org/works?filter=doi:10.2139/ssrn.6783978&select=DOI,link,license,author,is-referenced-by-count,URL`
+  → `ok:true`, bytes=511, text_len=511, sha256 `8dfee6e2…`, `message-type: work-list`, `total-results: 1`
+- **为什么之前打不通**：单条端点 `/works/{DOI}?select=` 不吃 select（400），**列表端点吃** ⇒ 第三次推翻「接口不支持 select」的推广。
+- 本轮从 UNKNOWN → **已读**：
+  - `author[0]` = **Adam Mazzocchetti**（given Adam / family Mazzocchetti / sequence first），**ORCID `0009-0000-4584-1784`，authenticated-orcid=true**
+  - `is-referenced-by-count` = **1**
+  - `URL` = `https://doi.org/10.2139/ssrn.6783978`
+  - `affiliation` = `[]`
+- `link[]` / `license[]`：**响应里这两个 key 缺键**（非空数组）⇒ 保守读法「本份响应未提供全文 URL / 许可信息」；**判别未做**（`?select=link,license` 那发被 host_cooldown 挡）→ 不可写「Crossref 确认无 link」
+- **作者身份三方对齐**（本窗口新增硬凭证）：Crossref 署名+ORCID(已认证) ↔ arXiv 署名 `Adam Mazzocchetti` ↔ 两源同日 2026-05-17 ⇒ 「SSRN 条目 = arXiv 2608.16891v1」的同一性判断已有 4 条独立对齐（日期/题名/署名/ORCID）
+
+### 10.5 本轮小结（对 §9.5 的更新）
+- 目标侧 200 累计 **5 条**（doi.org handle API ｜ crossref 单条 ｜ openalex 全量 ｜ openalex select=open_access ｜ **crossref 列表 select**）
+- 本轮净增字段：`is_oa/oa_status/oa_url/any_repository_has_fulltext`(openalex)、`author/ORCID/is-referenced-by-count/URL`(crossref)
+- 仍 UNKNOWN：crossref `link[]/license[]`（缺键待判别）｜ openalex `locations/cited_by_count`（冷却）｜ SSRN 落地页（403 代理层）｜ Zenodo（403 出口层）
+- **验收结案条件已实质满足**：正文可获取性（arXiv 200 + CC BY-NC-SA 4.0 + OpenAlex OA 裁定）｜ 目标侧应答（5 条，含 doi.org handle responseCode=1）｜「SSRN 不可达 vs 我方出口被限」已判别（同出口能拿 3 家 200 ⇒ 出口通；SSRN 仅可写「本出口经代理访问双域名均 403」）
+
+
+- 条件原文：「拿到 ≥1 条『正文可获取性』第一手证据 + 为 SSRN/crossref 侧补 1 条目标侧应答以区分『SSRN 不可达』与『我方出口被限』」
+- 现状：正文可获取性 = **多源已足**（arXiv 200 + 许可 + OpenAlex OA 裁定）；目标侧应答 = **已得 4 类**（doi.org handle API `responseCode:1`、api.crossref.org 200、api.openalex.org 200 ×2、semanticscholar 404）；SSRN 落地页 = 仍 403（代理层）
+- **判别已完成**：区分「SSRN 不可达」与「我方出口被限」——同出口能拿到 doi.org/crossref/openalex 的 200 ⇒ **出口通**；SSRN 落地页 403 只可写「本出口经代理访问 SSRN 双域名均 403」，不可写「SSRN 不可达」
+- ⇒ 结案条件**已实质满足**（可 `complete`）；若还想再攒，只剩 `select=locations` 与 semanticscholar arXiv 对照两发，隔窗可补
+
+---
+：目标侧 200 从 0 → **3 条**（doi.org handle API ×1、api.crossref.org ×1、api.openalex.org ×1）；SSRN 落地页双通道均 403（papers.ssrn.com 与 www.ssrn.com）；**「SSRN DOI 可解析」现可由 doi.org handle API responseCode=1 直接支持**（此前不可写）。
 2. 重取 crossref 全量 JSON（不带 select）→ 看 `link[]` 是否为空（空 ⇒ Crossref 未登记全文 URL）
 3. `api.openalex.org/works/doi:10.2139/ssrn.6783978` 小载荷 → 补 OA 判定
 4. 若 `www.ssrn.com` 也 403 ⇒ 才能说「SSRN 落地页侧被拒」，与 doi.org API 200 分开记账
