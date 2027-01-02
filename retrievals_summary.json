@@ -2,9 +2,9 @@
   "schema": "galatea_public_retrievals.v1",
   "experiment_id": "EXP-20261216-01",
   "web_stats": {
-    "total": 6495,
+    "total": 6496,
     "search_count": 43,
-    "fetch_count": 6452,
+    "fetch_count": 6453,
     "unique_sources": 5607
   },
   "recent_unique_count": 250,

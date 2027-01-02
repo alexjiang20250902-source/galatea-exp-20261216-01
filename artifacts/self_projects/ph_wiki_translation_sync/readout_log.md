@@ -44,6 +44,24 @@ fr 前三片：36 篇，noO=6，mi=2，emp=0。
 
 另：`data.jsdelivr.com/v1/package/gh/.../flat` 也 403（被拒，`JD|api=403|len=86`）→ 不能当替代目录源。
 
+## 备用目录源 ungh.cc（2027-01-02 11:05 CST 实测可用）
+
+`https://ungh.cc/repos/programminghistorian/jekyll/files/gh-pages` → 200，但 **n=4000（疑似硬上限）**，
+返回 `meta,files` 两键；实测 `en=128, es=70, fr=44, pt=56`。
+- 风险：`cov2_pt_*.html` 里 F(pt) 时而 56 时而 55 ⇒ 4000 上限下文件列表**不稳定**，pt 片计数需带 caveat。
+- 明细探针：`problems/probe_ungh_files.html`、`problems/probe_ungh_trunc.html`（last=troubleshooting.md）。
+
+## 补片（ungh 版，2027-01-02 11:0x CST）
+
+| page | 原文载荷 |
+|---|---|
+| problems/cov2_fr_3.html | `D\|fr3\|128\|44\|8\|8\|1\|1\|0\|0008400000000000800000000040000c\|END` |
+| problems/cov2_pt_0.html | `D\|pt0\|128\|56\|12\|12\|0\|2\|0\|000400500000c0000000000025400010\|END` |
+| problems/cov2_pt_1.html | `D\|pt1\|128\|55\|12\|12\|1\|0\|0\|8000002000960a000000820000000008\|END` |
+| problems/cov2_pt_2.html | `D\|pt2\|128\|56\|12\|12\|0\|2\|0\|0000000000000060162a000000000201\|END` |
+| problems/cov2_pt_3.html | `D\|pt3\|128\|56\|12\|12\|2\|0\|0\|01800000200000000000142c10000020\|END` |
+| problems/cov2_pt_4.html | `D\|pt4\|128\|56\|8\|8\|2\|2\|0\|00080000000000000000000100100004\|END` |
+
 字段解读（es 前 3 片，共 70 篇 es/lecciones md，每片 12 篇）：
 - es0: 12 篇读完，noO(无 original 字段)=6，mi(original 值不在 en/lessons)=0，emp(空值)=0
 - es1: noO=1，mi=0
