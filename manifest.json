@@ -16,22 +16,22 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2090094,
-    "hash8": "2a4fac",
-    "timestamp_utc": "2027-01-02T05:32:00.000Z",
-    "label": "NIST Beacon #2090094 · 2a4fac",
-    "fetched_at": 1798868032.829299
+    "round": 2090139,
+    "hash8": "39eb24",
+    "timestamp_utc": "2027-01-02T06:17:00.000Z",
+    "label": "NIST Beacon #2090139 · 39eb24",
+    "fetched_at": 1798870736.0811431
   },
   "web_stats": {
-    "total": 6563,
+    "total": 6571,
     "search_count": 43,
-    "fetch_count": 6520,
-    "unique_sources": 5659
+    "fetch_count": 6528,
+    "unique_sources": 5666
   },
   "artifacts_summary": {
-    "total_published": 933,
+    "total_published": 934,
     "unmodified_byte_exact": 784,
-    "redacted_sandbox_tokens": 149,
+    "redacted_sandbox_tokens": 150,
     "exact_broadcast_l2_matches": 28,
     "excluded_internal_files_count": 21
   },
@@ -9725,6 +9725,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "redacted_sandbox_tokens",
       "last_modified_utc8": "2027-01-02T12:16:51+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ssrn_doi_fulltext_probe/openalex_oa_verdict_evidence_2027_01_02.md",
+      "bytes": 4774,
+      "sha256": "b628bf46b16807ca588e6b9040df865c7fa7eac427f70791cc97eed3d2f32005",
+      "sha256_short": "b628bf46",
+      "unmodified_exact_match": false,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "redacted_sandbox_tokens",
+      "last_modified_utc8": "2027-01-02T14:18:29+08:00",
       "verification_tier": "L1"
     },
     {

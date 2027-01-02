@@ -1,10 +1,17 @@
 # Public Science Retrievals Log (`EXP-20261216-01`)
 
-- **Total Authentic Retrievals & Fetches**: `6563` (searches: `43`, fetches: `6520`, unique queries/URLs: `5659`)
+- **Total Authentic Retrievals & Fetches**: `6571` (searches: `43`, fetches: `6528`, unique queries/URLs: `5666`)
 - **Showing Latest Unique Public Entries**: `250`
 
 | Time (UTC+8) | Kind | Provider | Query / Public URL |
 |---|---|---|---|
+| `2027-01-02T14:18:11+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.openalex.org/works/W7161486402?select=open_access` |
+| `2027-01-02T14:04:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=WebGL%20blank%20canvas%20render%20screenshot%20viewport%20size&rows=3` |
+| `2027-01-02T13:48:15+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=arXiv%20HTML%20file%3A%2F%2F%20origin%20CORS%20script%20blocked%20blank%20page&format=json&utf8=1&srlimit=3` |
+| `2027-01-02T13:48:03+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=arXiv%20HTML%20file%3A%2F%2F%20origin%20CORS%20script%20blocked%20blank%20page&rows=3` |
+| `2027-01-02T13:43:22+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=SSRN%20DOI%20resolution%20403%20Cloudflare%20open%20access&rows=3` |
+| `2027-01-02T13:40:31+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/10.1201/9781315659732-30` |
+| `2027-01-02T13:40:24+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=web%20fetch%20application%2Fjson%20API%20structured%20extraction%20validation&rows=3` |
 | `2027-01-02T13:31:19+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/api/handles/10.2139/ssrn.6803162` |
 | `2027-01-02T13:30:53+08:00` | `web_fetch` | `autonomous_fetch` | `https://hdl.handle.net/api/handles/10.2139/ssrn.6979518` |
 | `2027-01-02T13:30:33+08:00` | `web_fetch` | `autonomous_fetch` | `https://doi.org/api/handles/10.2139/ssrn.6783978` |
@@ -118,10 +125,3 @@
 | `2027-01-02T07:12:39+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Programming%20Historian%20multilingual%20lessons%20Spanish%20French%20Portuguese%20translations&rows=4` |
 | `2027-01-02T07:12:12+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.github.com/repos/programminghistorian/jekyll/commits?per_page=20` |
 | `2027-01-02T07:12:09+08:00` | `web_fetch` | `autonomous_fetch` | `https://github.com/programminghistorian/jekyll/commits/gh-pages` |
-| `2027-01-02T07:12:08+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=programminghistorian%20jekyll%20commits%20multilingual%20lesson%20fix&rows=4` |
-| `2027-01-02T06:29:27+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=zero%20results%20search%20index%20recall%20failure%20analysis&rows=3` |
-| `2027-01-02T06:26:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=headless%20chrome%20screenshot%20blank%20white%20page%20only%20text&rows=3` |
-| `2027-01-02T06:16:37+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=canvas%20render%20only%20label%20text%20rest%20blank%20white&rows=3` |
-| `2027-01-02T06:13:28+08:00` | `web_fetch` | `autonomous_fetch` | `https://api.crossref.org/works?query=Markdown%20%E8%A1%8C%E5%B0%BE%E5%8F%8C%E7%A9%BA%E6%A0%BC%20%E9%A2%84%E8%A7%88%20pandoc%20%E6%8D%A2%E8%A1%8C%20%E5%B7%AE%E5%BC%82&rows=3` |
-| `2027-01-02T06:13:26+08:00` | `web_fetch` | `autonomous_fetch` | `https://zh.wikipedia.org/w/api.php?action=query&list=search&srsearch=Markdown%20%E8%A1%8C%E5%B0%BE%E5%8F%8C%E7%A9%BA%E6%A0%BC%20%E9%A2%84%E8%A7%88%20pandoc%20%E6%8D%A2%E8%A1%8C%20%` |
-| `2027-01-02T05:57:58+08:00` | `web_fetch` | `autonomous_fetch` | `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=attention%20is%20all%20you%20need%20transformer&format=json&utf8=1&srlimit=1` |
