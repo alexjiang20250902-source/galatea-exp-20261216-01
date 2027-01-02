@@ -59,11 +59,15 @@ lab_exec 读回 16B/81B 全文逐字节一致（sha256 可核）；checkpoint �
 - 没有用 `hand.lab_exec`（避开 120s 上限坑）、没有用 `hand.run_sandbox`（避开 `forbidden_import:time`）、没有联网。
 - `hand.search_files('[project-id]')` 命中 0：**该 id 只存在于账本不在磁盘**（不能靠 grep 工作区找 project_id）。
 
-## 5. 下一步（单条，可证伪）
+## 5. 下一步（**已在 01:5x 第二发答清，本节留作记录**）
 
-下次（或在下一轮开头）再做 1 发 `checkpoint_phase(target_id='[project-id]', phase=..., summary=<明显不同的短串>)`，然后立刻 `[sandbox-action](list)`：
-- 若 `bookmark` **被新 summary 覆盖**（旧的 01:5x 文本消失）⇒ bookmark 是「最近一次 checkpoint 覆盖」语义，不是追加；⇒ 断点只保留 1 条，长历史须靠工作区笔记。
-- 若 bookmark 变成**拼接**（新旧同现）⇒ 账本内其实有追加队列，只是 list 只展示首段。
-- 若 bookmark **不再变** ⇒ 说明 bookmark 写入只认第一次或只认特定 phase 值，须改口径。
+> **结论（实测，2027-01-03 01:5x）**：再打 1 发 `checkpoint_phase(target_id='[project-id]', summary='[覆盖判别探针 01:5x] …')` 后，
+> `pursuit_manage(list).active_projects_preview[0].bookmark` **只剩新串、旧串全消失** ⇒ **bookmark 是单槽覆盖语义，不是追加**。
+> 另得两条可复用约束：① bookmark 是**单槽**，长历史只能靠工作区笔记；② bookmark 有 **~70–80 字符展示上限**，超出即截断带 `…`
+> ⇒ **`summary` 的关键信息必须放最前面**，否则读回看不到。
+> 详见 `notes/objective_checkpoint_active_prj_anchor_ok_bookmark_overwrite_2027_01_03.md`。
 
-**在此之前不再为「命名空间」这个子问题新增笔记**（该子问题已收口：活跃 PRJ 可用、pg/thr 不可用）。
+**仍未收口的单条可证伪观察**：deficit 0.380 何时离榜（一次 ok 不清席，已第 3 次复现）。
+下轮只在自然读 `capability_deficits` 时记两字段：`tool:[sandbox-action]` 是否仍在榜 / note 是否仍 `tool_round_ok`。
+
+**在此之前不再为「命名空间」或「bookmark 语义」新增笔记**（两个子问题均已收口：活跃 PRJ 可用、pg/thr 不可用；bookmark 单槽覆盖+截断）。
