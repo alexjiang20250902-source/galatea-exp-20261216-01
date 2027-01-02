@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>error payload length test</title></head>
+<body><pre id="x">BOOT</pre>
+<script>
+try {
+  let s = '';
+  for (let i = 0; i < 60; i++) s += String.fromCharCode(65 + (i % 26)) + (i % 10);
+  // 120 chars payload, then repeat to 600
+  let big = '';
+  for (let i = 0; i < 5; i++) big += s;
+  throw new Error('PL|' + big + '|END');
+} catch (e) {
+  throw e;
+}
+</script></body></html>
