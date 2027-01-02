@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>zero slug display test</title>
+<style>
+html,body{margin:0;padding:0;width:360px;overflow-x:hidden;background:#fff;color:#000}
+div.s{font-family:monospace;font-size:16px;line-height:1.5;word-break:break-all;padding:2px 4px}
+div.n{font-size:11px;color:#555}
+</style></head>
+<body><div id="host">loading</div>
+<script>
+function g(u){ const x=new XMLHttpRequest(); x.open('GET',u,false); try{ x.send(null); }catch(e){ return null; } return x.status===200 ? x.responseText : null; }
+const HEX = {
+  es: ["00000210200000000000000004010000","800000640030c0000000000030000400","00000000000008801200820000400001","00800000000000200ca0000080000000","01080000100000000000142500000200","0010000000000000000000020008202c"],
+  fr: ["30000210008000200000000030000120","000000002200c0001200800000000201","0080000000000000043a042400000000","0008400000000000800000000040000c"],
+  pt: ["000400500000c0000000000025400010","8000002000960a000000820000000008","0000000000000060162a000000000201","01800000200000000000142c10000020","00080000000000000000000100100004"]
+};
+function bitsOf(hexes){ const b=new Array(128).fill(0); hexes.forEach(h=>{ for(let i=0;i<32;i++){ const v=parseInt(h[i],16); const base=i*4; if(v&1) b[base]=1; if(v&2) b[base+1]=1; if(v&4) b[base+2]=1; if(v&8) b[base+3]=1; } }); return b; }
+try {
+  const jt = JSON.parse(g('https://ungh.cc/repos/programminghistorian/jekyll/files/gh-pages'));
+  const fs = (jt.files||[]).map(f => f.path || f.name || '');
+  const E = fs.filter(p => /^en\/lessons\/[^\/]+\.md$/i.test(p)).map(p => p.split('/').pop().replace(/\.md$/i,'')).sort();
+  if (E.length !== 128) throw new Error('Elen=' + E.length);
+  const b = { es: bitsOf(HEX.es), fr: bitsOf(HEX.fr), pt: bitsOf(HEX.pt) };
+  const zero=[]; for (let i=0;i<128;i++) if (!b.es[i] && !b.fr[i] && !b.pt[i]) zero.push(i);
+  const host = document.getElementById('host'); host.textContent = '';
+  zero.slice(0, 12).forEach((i,k) => {
+    const d = document.createElement('div'); d.className = 's';
+    d.textContent = (k+1) + '. ' + E[i];
+    host.appendChild(d);
+  });
+  document.title = 'Z n=' + zero.length;
+} catch (e) { document.getElementById('host').textContent = 'ERR ' + String(e); }
+</script></body></html>

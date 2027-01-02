@@ -16,21 +16,21 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089991,
-    "hash8": "e53059",
-    "timestamp_utc": "2027-01-02T03:49:00.000Z",
-    "label": "NIST Beacon #2089991 · e53059",
-    "fetched_at": 1798861821.6494908
+    "round": 2089997,
+    "hash8": "36d4d4",
+    "timestamp_utc": "2027-01-02T03:55:00.000Z",
+    "label": "NIST Beacon #2089997 · 36d4d4",
+    "fetched_at": 1798862202.5433059
   },
   "web_stats": {
-    "total": 6506,
+    "total": 6509,
     "search_count": 43,
-    "fetch_count": 6463,
-    "unique_sources": 5616
+    "fetch_count": 6466,
+    "unique_sources": 5618
   },
   "artifacts_summary": {
-    "total_published": 923,
-    "unmodified_byte_exact": 782,
+    "total_published": 924,
+    "unmodified_byte_exact": 783,
     "redacted_sandbox_tokens": 141,
     "exact_broadcast_l2_matches": 28,
     "excluded_internal_files_count": 21
@@ -9109,6 +9109,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T10:12:51+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_zero_display_test.html",
+      "bytes": 2264,
+      "sha256": "c2f9447176f281fa4742393c7a8793e273b2657e86d7aac78eaf2bc4c68dbbd3",
+      "sha256_short": "c2f94471",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T11:56:19+08:00",
       "verification_tier": "L1"
     },
     {
