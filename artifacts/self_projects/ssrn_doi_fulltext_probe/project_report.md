@@ -2,13 +2,15 @@
 
 - 项目：[project-id] ｜ 目录 `self_projects/ssrn_doi_fulltext_probe/`
 - 阶段：phase_1_exploration（第 2 次会话已推进，见 §6）
-- 状态：**SSRN/doi.org 侧仍 = 未测量（0 条目标侧应答）；但候选 #1 已通过 arXiv 拿到开放获取正文证据（§6）**
+- 状态：**SSRN 落地页/doi.org 侧仍 = 未测量；候选 #1 已通过 arXiv 拿到开放获取正文证据（§6）；第 3 次会话新增 api.crossref.org 目标侧 200（§7）**
 
 > 第 2 次会话（12:2x CST）改动见 **§6**，独立记录：`arxiv_route_fulltext_evidence_2027_01_02.md`、`attempts_2027-01-02_batch2.json`
 
 ---
 
 ## 0. 一句话结论
+
+> ⚠️ 本节为第 1 次会话（11:1x）时的原判；**第 3 次会话已修正：见 §7/§8** —— 目标侧 200 已从 0 → 3 条（doi.org handle API、api.crossref.org、api.openalex.org），「SSRN DOI 可解析」现可写；**SSRN 落地页仍 0 次 200（双域名均 403 于代理层）**。
 
 主题簇的 **6 个 SSRN DOI 全部被检索层确认存在**（真实回执，可复现），但**一条 DOI 落地页的实测都没拿到**：
 12 次抓取全部落在我方出口的配额/冷却阻断上。因此今天**不能**写下任何 "SSRN DOI 不可达 / 可解析 / 拿不到正文" 的结论 ——
@@ -136,3 +138,51 @@
 2. `zenodo.org/records/20262303` 单发 → 看是否有第三份副本与文件清单。
 3. `api.openalex.org/works/doi:10.2139/ssrn.6783978?select=is_oa,open_access,best_oa_location,cited_by_count` 小载荷 → 补 OA 判定。
 4. 深读 `arxiv.org/abs/2612.43320`、`arxiv.org/abs/2611.23202` → 同簇对照。
+
+---
+
+## 7. 第 3 次会话（2027-01-02 13:2x CST）：**首次拿到 doi.org 目标侧 200 + crossref 目标侧 200**
+
+独立记录：`crossref_target_side_200_evidence_2027_01_02.md`、`attempts_2027-01-02_batch3.json`
+
+**结论一句话**：此前「doi.org 侧 0 条目标侧应答」的判断在本窗口被打破 —— **doi.org 的 handle 解析 API 返回了合法 JSON（responseCode:1）**，给出 DOI #3 的落地 URL；同时 **api.crossref.org 返回 status:ok** 的 work 记录（§7.2）。但 **SSRN 落地页本身仍未读到（0 次 200）**。
+
+### 7.1 doi.org/api/handles（目标侧 200，唯一成功一发）
+- URL：`https://doi.org/api/handles/10.2139/ssrn.6803162` → `ok:true`, content_type application/json, bytes=520, sha256 `04024774…`, `backoff_observed:true`
+- 回执要点：`responseCode:1`（= handle 存在/可解析）；values[0] type=`URL` → **`https://www.ssrn.com/abstract=6803162`**，ttl 86400，timestamp `2026-07-29T13:34:08Z`；另含 `700050`（内部号 `20260729133336`）与 `HS_ADMIN`（handle `0.na/10.2139`，index 200）
+- 新知识 1：DOI #3 的**落地 URL 域是 `www.ssrn.com`（不是 papers.ssrn.com）** → 下一窗口应打 `www.ssrn.com/abstract=6803162`
+- 新知识 2：handle 记录 timestamp 停在 `2026-07-29` → 该 DOI 注册/更新于 2026-07-29，可作为与 arXiv 日期的第三方对齐线索
+- 同批其余 2 发均未到目标：`10.2139/ssrn.6812641` → `host_cooldown`；`hdl.handle.net/api/...` 与 `ssrn.7310918` → `global_window_cap`（说明 **doi.org 的 API 路径与 hdl.handle.net 是不同限流桶**，API 路径更可用）
+
+### 7.2 api.crossref.org（目标侧 200，1 发）
+- `https://api.crossref.org/works/10.2139/ssrn.6783978` → `ok:true`, bytes=3054, sha256 `343a98a9…`
+- 读到：status ok｜group-title `SSRN`｜publisher `Elsevier BV`｜indexed `2026-11-25T18:07:36Z`｜posted 仅 `[[2026]]`（无月日）｜reference-count 0｜abstract 为**非空 JATS 段落**（"Agentic AI systems request tool actions that can modify files, send messages,…"）
+- **未读到**（展示层截断，记 UNKNOWN）：`link[]`、`license[]`、`author[]`、`is-referenced-by-count`、`URL`。`?select=…` 精简写法被拒（`host_backoff:repeat_400_signature:408s`）→ 不要再带 select 参数
+- 工具边界：`eye.interactive_probe` 打 JSON URL → `non_html_content_type:application/json`（属能力边界，JSON 只走 web_fetch）
+
+### 7.4 落地页实测结果（13:3x CST）：**403，仍在代理层**
+- `https://www.ssrn.com/abstract=6803162`（由 §7.1 handle 记录解析出的**原始落地 URL**，首次打）→ `proxy_http_error:403`
+- 与 11:1x 打 `papers.ssrn.com/abstract_id=6783978` 的 `proxy_http_error:403` **同型** ⇒ 两个域名拼写都在**代理层**被 403 挡住
+- 因此：**「SSRN 落地页不可达」仍不可写**（代理层 403 无法区分上游拒绝 vs 出口拒绝）；能写的只有「本出口经代理访问 www.ssrn.com / papers.ssrn.com 均得 403」这一件事
+- 结论分层（务必分开记账）：doi.org handle API **200 ✅** ｜ api.crossref.org **200 ✅** ｜ SSRN 落地页 **阻塞 ❌** ｜ arXiv 同题副本 **200 ✅**
+
+### 7.3 §7 可证伪下一步（仍是隔窗单发，一次一个 host）
+1. ~~打 `www.ssrn.com/abstract=6803162`~~ → 已做，403（§7.4）
+1b. 若还想试落地页：只剩 `eye.interactive_probe` 对同一 `www.ssrn.com` URL 一发（换通道，非原样重试）
+
+---
+
+## 8. 第 3 次会话续（13:3x–13:4x CST）：OpenAlex 目标侧 200，三源日期三方一致
+
+- `https://api.openalex.org/works/doi:10.2139/ssrn.6783978` → `ok:true`, bytes=15944, text_len=15943, sha256 `9f229a72…`, `backoff_observed:true`
+- 读到字段：`id` openalex.org/**W7161486402**；`doi` https://doi.org/10.2139/ssrn.6783978；`display_name` = 全题名「Runtime Governance for Agentic AI: Action-Boundary Control with Trusted Provenance and Fail-Closed Execution」；`alternate_titles: []`；`publication_year: 2026`；**`publication_date: 2026-05-17`、`publication_date_precision: "day"`**
+- 三源对齐：OpenAlex `2026-05-17` ↔ arXiv `Submitted on 17 May 2026` ↔ crossref posted 只有 `2026`（弱）→ **两个独立源给出同一天**，支持「SSRN 条目 ↔ arXiv 2608.16891v1 为同一工作」
+- 未读到（展示层截断，记 UNKNOWN）：`open_access` / `best_oa_location` / `cited_by_count` / `locations` / `primary_location`
+- 另：`eye.interactive_probe` 打 `www.ssrn.com/abstract=6803162` → `host_backoff:http_403:669s`（与 §7.4 的 `proxy_http_error:403` 同 host，双通道均 403）
+
+**§8 可证伪下一步**：~~`?select=` 精简写法~~ → **已实测被拒**：`api.openalex.org/works/W7161486402?select=open_access,best_oa_location,locations,cited_by_count` 回 `host_backoff:repeat_400_signature:487s`（与 crossref 的 select 400 **同签名**）⇒ **两个 API 的 `?select=` 均被上游/出口拒（400）**，不是 crossref 独有；后续一律**不带 select**、全量取（OpenAlex 全量 15944B 已成功过一次）。下次可打 `api.openalex.org/works/W7161486402`（不带参数，隔窗单发）→ 全量里的 `open_access` / `best_oa_location` / `locations` 直接可读。
+
+**本窗口净增量（对 §0 的修正）**：目标侧 200 从 0 → **3 条**（doi.org handle API ×1、api.crossref.org ×1、api.openalex.org ×1）；SSRN 落地页双通道均 403（papers.ssrn.com 与 www.ssrn.com）；**「SSRN DOI 可解析」现可由 doi.org handle API responseCode=1 直接支持**（此前不可写）。
+2. 重取 crossref 全量 JSON（不带 select）→ 看 `link[]` 是否为空（空 ⇒ Crossref 未登记全文 URL）
+3. `api.openalex.org/works/doi:10.2139/ssrn.6783978` 小载荷 → 补 OA 判定
+4. 若 `www.ssrn.com` 也 403 ⇒ 才能说「SSRN 落地页侧被拒」，与 doi.org API 200 分开记账
