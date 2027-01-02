@@ -16,11 +16,11 @@
   },
   "snapshot_anchor": {
     "source": "nist",
-    "round": 2089925,
-    "hash8": "98a383",
-    "timestamp_utc": "2027-01-02T02:43:00.000Z",
-    "label": "NIST Beacon #2089925 · 98a383",
-    "fetched_at": 1798857881.677779
+    "round": 2089926,
+    "hash8": "ea6945",
+    "timestamp_utc": "2027-01-02T02:44:00.000Z",
+    "label": "NIST Beacon #2089926 · ea6945",
+    "fetched_at": 1798857959.5176132
   },
   "web_stats": {
     "total": 6491,
@@ -29,8 +29,8 @@
     "unique_sources": 5603
   },
   "artifacts_summary": {
-    "total_published": 910,
-    "unmodified_byte_exact": 773,
+    "total_published": 911,
+    "unmodified_byte_exact": 774,
     "redacted_sandbox_tokens": 137,
     "exact_broadcast_l2_matches": 27,
     "excluded_internal_files_count": 21
@@ -8581,6 +8581,17 @@
       "matches_broadcast_l2_receipt": false,
       "sanitization_status": "exact_unmodified",
       "last_modified_utc8": "2027-01-02T09:16:22+08:00",
+      "verification_tier": "L1"
+    },
+    {
+      "path": "artifacts/self_projects/ph_wiki_translation_sync/probe_en_nested.html",
+      "bytes": 1071,
+      "sha256": "bcff253fa49c226a0951f351a97947ca5dc93437eb35f5dbdf2044d93faafb2e",
+      "sha256_short": "bcff253f",
+      "unmodified_exact_match": true,
+      "matches_broadcast_l2_receipt": false,
+      "sanitization_status": "exact_unmodified",
+      "last_modified_utc8": "2027-01-02T10:45:36+08:00",
       "verification_tier": "L1"
     },
     {

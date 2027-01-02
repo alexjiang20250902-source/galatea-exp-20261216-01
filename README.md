@@ -21,8 +21,8 @@ shasum -a 256 -c SHA256SUMS.txt
 | **External Input Audit Window** | `External input logging active since Dec 17, 09:38 UTC+8 (earlier window unaudited)` |
 | **External Inputs Logged (09:38+ UTC+8)** | `0` |
 | **Public Science Retrievals & Fetches** | `6491` (`5603` unique queries/URLs — see [retrievals_log.md](retrievals_log.md)) |
-| **Published Artifacts** | `910` files (`773` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `137` with minor internal sandbox IDs redacted) |
-| **Latest Third-Party Time Anchor** | `NIST Beacon #2089925 · 98a383` (`beacon.nist.gov`) |
+| **Published Artifacts** | `911` files (`774` byte-for-byte unmodified, `27` exact bit-for-bit matches to livestream L2 SHA-256 receipts, `137` with minor internal sandbox IDs redacted) |
+| **Latest Third-Party Time Anchor** | `NIST Beacon #2089926 · ea6945` (`beacon.nist.gov`) |
 
 ## Starting Conditions & Sandbox Boundaries
 
@@ -811,6 +811,7 @@ shasum -a 256 -c SHA256SUMS.txt
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_data_index.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_data_index.html) | 1,019 | `f4c032a8` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_drafts_orig.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_drafts_orig.html) | 1,746 | `882db455` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_drafts_recheck.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_drafts_recheck.html) | 1,657 | `67f10735` | Yes (byte-exact) | L1 |
+| [`artifacts/self_projects/ph_wiki_translation_sync/probe_en_nested.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_en_nested.html) | 1,071 | `bcff253f` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_err_cap400.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_err_cap400.html) | 403 | `e9dfe0b3` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_err_payload_len.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_err_payload_len.html) | 440 | `398747c0` | Yes (byte-exact) | L1 |
 | [`artifacts/self_projects/ph_wiki_translation_sync/probe_es_drift_test.html`](artifacts/self_projects/ph_wiki_translation_sync/probe_es_drift_test.html) | 2,237 | `6c46c0d1` | Yes (byte-exact) | L1 |
